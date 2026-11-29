@@ -28,7 +28,7 @@ import { isPremiumUser, PREMIUM_MEMBER_FIELDS, resolvePremiumMemberState, type P
 export const metadata: Metadata = {
   title: 'Premium - Speel onbeperkt',
   description:
-    'Speel alle bijbelquizzen zo vaak je wilt, lees de uitleg bij elk antwoord en kijk je antwoorden terug na elke quiz. Jaarlijks met 7 dagen gratis proberen.',
+    'Speel alle bijbelquizzen zo vaak je wilt, lees de uitleg bij elk antwoord en kijk je antwoorden terug na elke quiz.',
   alternates: { canonical: '/premium' },
   openGraph: {
     title: 'BijbelQuiz Premium',
@@ -154,7 +154,7 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
       <Container as="section" className="pb-20 pt-[88px] max-m:pt-12">
         <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.75fr)] items-start gap-x-14 gap-y-8 max-m:grid-cols-1">
           <div className="flex flex-col items-start gap-4">
-            <SectionHead title="Vragen over Premium" subtitle="Over de proefperiode, opzeggen en betalen." />
+            <SectionHead title="Vragen over Premium" subtitle={trialDays > 0 ? 'Over de proefperiode, opzeggen en betalen.' : 'Over betalen en opzeggen.'} />
             <Link href="/hulp" className="flex items-center gap-1 text-base font-extrabold no-underline">
               Meer in de hulp
               <svg width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.6} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -165,24 +165,28 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
           <FaqList
             items={[
               {
-                question: 'Hoe werkt de proefperiode?',
+                question: trialDays > 0 ? 'Hoe werkt de proefperiode?' : 'Is er een proefperiode?',
                 open: true,
                 answer:
                   trialDays > 0
                     ? `Kies je Jaarlijks, dan betaal je de eerste ${trialDays} dagen niets.${
                         reminderDay ? ` Op dag ${reminderDay} krijg je een herinnering.` : ''
                       } Zeg je niet op, dan start je jaarabonnement na de ${trialDays} dagen.`
-                    : 'Op dit moment is er geen proefperiode. Je betaalt vanaf de eerste dag en kunt opzeggen wanneer je wilt.',
+                    : 'Nee. Je betaalt vanaf de eerste dag en kunt opzeggen wanneer je wilt.',
               },
               {
                 question: 'Hoe zeg ik op?',
                 answer:
                   'Wanneer je wilt, met de knop Beheer je abonnement op deze pagina of in Instellingen. Je houdt Premium tot het einde van de periode die je al betaald hebt. Betaal je via de app, dan zeg je op in de App Store of Google Play.',
               },
-              {
-                question: 'Wat als ik opzeg in de proefperiode?',
-                answer: 'Dan betaal je niets en speel je gratis verder. Je XP en je reeks blijven bewaard.',
-              },
+              ...(trialDays > 0
+                ? [
+                    {
+                      question: 'Wat als ik opzeg in de proefperiode?',
+                      answer: 'Dan betaal je niets en speel je gratis verder. Je XP en je reeks blijven bewaard.',
+                    },
+                  ]
+                : []),
               {
                 question: 'Werkt Premium ook in de app?',
                 answer: 'Ja. Premium hoort bij je account. Log in de app in met hetzelfde account en alles staat open.',

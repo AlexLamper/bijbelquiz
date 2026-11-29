@@ -27,11 +27,11 @@ export const HELP_QUESTIONS: HelpQuestion[] = [
     featured: true,
     topics: ['start', 'premium'],
     question: 'Is BijbelQuiz gratis?',
-    text: 'Je speelt 3 quizzen gratis, zonder account. Samen spelen is altijd gratis. Wil je alle quizzen en de uitleg bij elk antwoord, dan probeer je Premium 7 dagen gratis.',
+    text: 'Je speelt 3 quizzen gratis, zonder account. Samen spelen is altijd gratis. Wil je alle quizzen en de uitleg bij elk antwoord, dan neem je Premium.',
     answer: (
       <>
         Je speelt 3 quizzen gratis, zonder account. Samen spelen is altijd gratis. Wil je alle quizzen en de uitleg
-        bij elk antwoord, dan probeer je Premium 7 dagen gratis.
+        bij elk antwoord, dan neem je Premium.
       </>
     ),
   },

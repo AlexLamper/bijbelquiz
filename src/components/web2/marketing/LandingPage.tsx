@@ -445,7 +445,6 @@ function PremiumSection() {
             >
               Bekijk Premium
             </Link>
-            <span className="text-sm font-bold text-ink-muted">7 dagen gratis proberen</span>
           </div>
         </div>
 
@@ -490,7 +489,7 @@ function PremiumSection() {
 export const LANDING_FAQ: (FaqItem & { text: string })[] = [
   {
     question: 'Is BijbelQuiz gratis?',
-    text: 'Je speelt 3 quizzen gratis, zonder account. Daarna kun je Premium 7 dagen gratis proberen. Samen spelen met je gezin of vrienden is altijd gratis.',
+    text: 'Je speelt 3 quizzen gratis, zonder account. Wil je alle quizzen spelen, dan neem je Premium. Samen spelen met je gezin of vrienden is altijd gratis.',
   },
   {
     question: 'Heb ik een account nodig?',
