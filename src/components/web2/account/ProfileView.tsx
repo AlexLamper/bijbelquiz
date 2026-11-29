@@ -484,12 +484,12 @@ export default function ProfileView({ identity, level, stats, badges, isPremium,
                 <CrownSolidIcon size={22} />
               </span>
               <span className="flex flex-col">
-                <span className="font-display text-xl leading-[26px] font-semibold">Probeer Premium</span>
+                <span className="font-display text-xl leading-[26px] font-semibold">Word Premium</span>
                 <span className="text-sm font-semibold text-ink-muted">Alle quizzen en uitleg bij elk antwoord</span>
               </span>
             </div>
             <Button href="/premium" size="lg" block>
-              7 dagen gratis
+              Bekijk Premium
             </Button>
           </Card>
         )}

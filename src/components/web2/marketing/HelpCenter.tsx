@@ -22,7 +22,7 @@ const TOPICS: { id: HelpTopic; title: string; text: string; tone: TileTone; icon
   { id: 'start', title: 'Aan de slag', text: 'Een account maken, inloggen en je eerste quiz', tone: 'grey', icon: <PlayIcon /> },
   { id: 'quizzen', title: 'Quizzen en uitleg', text: 'Quizzen spelen, uitleg en bijbelverwijzingen', tone: 'lapis', icon: <BookIcon /> },
   { id: 'samen', title: 'Samen spelen', text: 'Een kamer starten en meedoen met een code', tone: 'green', icon: <PeopleIcon /> },
-  { id: 'premium', title: 'Premium en betalen', text: 'Proefperiode, opzeggen en de groepslicentie', tone: 'gold', icon: <CrownIcon /> },
+  { id: 'premium', title: 'Premium en betalen', text: 'Betalen, opzeggen en de groepslicentie', tone: 'gold', icon: <CrownIcon /> },
   { id: 'account', title: 'Account en privacy', text: 'Je gegevens en je account verwijderen', tone: 'grey', icon: <ShieldCheckIcon /> },
 ];
 
