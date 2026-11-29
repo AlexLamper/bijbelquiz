@@ -19,6 +19,7 @@ import {
   type PremiumPlanId,
   type PremiumPriceLabels,
 } from '@/lib/premium-offer';
+import { priceTestProps, type PriceArmId } from '@/lib/price-test';
 import { cn } from '@/lib/utils';
 import { CheckIcon, ShieldIcon } from './parts';
 
@@ -38,6 +39,8 @@ export interface PlanPickerProps {
   /** Analytics trigger (`?reden=`), forwarded to checkout. */
   trigger: string;
   checkoutCancelled: boolean;
+  /** Price-test arm, when the test is running (src/lib/price-test.ts); sent with every paywall event. */
+  priceArm?: PriceArmId | null;
 }
 
 /**
@@ -66,6 +69,7 @@ export function PlanPicker({
   returnPath,
   trigger,
   checkoutCancelled,
+  priceArm = null,
 }: PlanPickerProps) {
   const offered = React.useMemo(() => new Set(sellable), [sellable]);
   const [plan, setPlan] = React.useState<PremiumPlanId>(() =>
@@ -77,7 +81,8 @@ export function PlanPicker({
   // Shown / left without paying, as the old offer page reported it, so the
   // funnel keeps one series across the redesign.
   React.useEffect(() => {
-    track('paywall_shown', { trigger, surface: locked ? 'premium_locked' : 'premium_page' });
+    const test = priceArm ? priceTestProps(priceArm) : {};
+    track('paywall_shown', { trigger, surface: locked ? 'premium_locked' : 'premium_page', ...test });
     const shownAt = Date.now();
     return () => {
       if (startedCheckout.current) return;
@@ -85,9 +90,10 @@ export function PlanPicker({
         trigger,
         surface: locked ? 'premium_locked' : 'premium_page',
         secondsVisible: Math.round((Date.now() - shownAt) / 1000),
+        ...test,
       });
     };
-  }, [trigger, locked]);
+  }, [trigger, locked, priceArm]);
 
   const yearlyTrial = trialDays > 0;
   const savings = yearlySavingsPercent(prices.monthly, prices.yearly);

@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { cookies } from 'next/headers';
 import { getServerSession } from 'next-auth';
 import type { Types } from 'mongoose';
 import type Stripe from 'stripe';
@@ -7,7 +8,9 @@ import { connectDB, User } from '@/database';
 import { readPaywallTrigger } from '@/lib/analytics/events';
 import { recordServerEvent } from '@/lib/analytics/record';
 import { authOptions } from '@/lib/auth';
-import { premiumPageHref } from '@/lib/premium-offer';
+import { premiumPageHref, readPremiumPlan } from '@/lib/premium-offer';
+import { PRICE_ARM_COOKIE, PRICE_ARMS, PRICE_TEST_ID, priceTestProps } from '@/lib/price-test';
+import { resolvePriceArm } from '@/lib/price-test-server';
 import { getPremiumSnapshot } from '@/lib/premium-state';
 import stripe from '@/lib/stripe';
 import { buildCheckoutSessionParams, resolveCheckoutOrigin } from '@/lib/stripe-checkout';
@@ -69,7 +72,18 @@ export async function POST(req: NextRequest) {
     return NextResponse.redirect(signInUrl, 303);
   }
 
-  const stripePriceId = process.env[selectedConfig.priceEnvKey];
+  // The price test (src/lib/price-test.ts): the arm is decided here on the
+  // server, from the account (or the guest cookie it adopts), never by the
+  // form - nobody can pick the cheapest arm by editing a field.
+  const priceArm = selectedConfig.isGroup
+    ? null
+    : await resolvePriceArm({
+        userId: session.user.id,
+        cookie: (await cookies()).get(PRICE_ARM_COOKIE)?.value ?? null,
+      });
+  const priceEnvKey = priceArm ? PRICE_ARMS[priceArm.arm].stripeEnv[readPremiumPlan(selectedPlan)] : selectedConfig.priceEnvKey;
+  const stripePriceId = process.env[priceEnvKey];
+  const testProps = priceArm?.running ? priceTestProps(priceArm.arm) : null;
 
   let user: CheckoutUser | null = null;
   try {
@@ -92,7 +106,7 @@ export async function POST(req: NextRequest) {
   }
 
   if (!stripePriceId) {
-    console.error(`[Stripe Checkout] Missing environment variable: ${selectedConfig.priceEnvKey}`);
+    console.error(`[Stripe Checkout] Missing environment variable: ${priceEnvKey}`);
     return new NextResponse('Stripe price is not configured', { status: 500 });
   }
 
@@ -105,6 +119,7 @@ export async function POST(req: NextRequest) {
     props: {
       plan: selectedPlan,
       trigger: readPaywallTrigger(formData.get('reden')),
+      ...(testProps ?? {}),
     },
   });
 
@@ -128,6 +143,7 @@ export async function POST(req: NextRequest) {
       returnPath,
       locked: lockedPaywall,
       trialDays: trialDaysForPlan(selectedPlan, process.env.STRIPE_TRIAL_DAYS),
+      priceTest: testProps ? { id: PRICE_TEST_ID, arm: testProps.arm } : null,
     });
 
   try {

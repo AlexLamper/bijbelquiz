@@ -2,7 +2,7 @@ import mongoose from 'mongoose';
 import type Stripe from 'stripe';
 
 import { connectDB, GroupLicense, Payment, User, WebhookEvent } from '@/database';
-import { recordPurchase, recordServerEvent } from '@/lib/analytics/record';
+import { priceTestPropsForEvent, recordPurchase, recordServerEvent } from '@/lib/analytics/record';
 import { endGroupLicense, grantGroupLicense } from '@/lib/group-license';
 import { trialReminderDate } from '@/lib/premium-offer';
 import { STRIPE_WEBHOOK_EVENTS } from '@/lib/stripe-webhook-events';
@@ -269,7 +269,7 @@ export async function applySubscription(
     await recordServerEvent('trial_converted', {
       userId,
       platform: 'web',
-      props: { plan: personalPlan ?? 'monthly', provider: 'stripe' },
+      props: { plan: personalPlan ?? 'monthly', provider: 'stripe', ...(await priceTestPropsForEvent(userId, 'web')) },
     });
   }
 
@@ -406,6 +406,7 @@ export async function applyCheckoutSession(
         provider: 'stripe',
         amountCents: session.amount_total ?? null,
         currency: session.currency ?? 'eur',
+        priceArm: session.metadata?.priceArm ?? null,
       });
     }
 
@@ -490,6 +491,7 @@ export async function applyCheckoutSession(
       isTrial: facts?.status === 'trialing',
       amountCents: session.amount_total ?? null,
       currency: session.currency ?? 'eur',
+      priceArm: session.metadata?.priceArm ?? null,
     });
   }
 

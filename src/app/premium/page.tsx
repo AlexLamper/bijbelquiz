@@ -1,9 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getServerSession } from 'next-auth';
+import { cookies } from 'next/headers';
 
 import { Button, Container } from '@/components/bq';
 import { PlanPicker } from '@/components/web2/premium/PlanPicker';
+import { PriceArmCookie } from '@/components/web2/premium/PriceArmCookie';
 import {
   BenefitList,
   CheckDisc,
@@ -21,6 +23,8 @@ import { GROUP_LICENSE_SEATS } from '@/lib/group-license-constants';
 import { parsePriceLabel, yearlyPricePerWeek } from '@/lib/premium-benefits';
 import { readPremiumPageQuery, trialReminderDay } from '@/lib/premium-offer';
 import { getPremiumPriceLabels, sellablePremiumPlans } from '@/lib/premium-prices';
+import { PRICE_ARM_COOKIE } from '@/lib/price-test';
+import { resolvePriceArm } from '@/lib/price-test-server';
 import { trialDaysForPlan } from '@/lib/stripe-plans';
 import { isMailConfigured } from '@/lib/auth/mail';
 import { isPremiumUser, PREMIUM_MEMBER_FIELDS, resolvePremiumMemberState, type PremiumMemberState } from './member-state';
@@ -61,6 +65,12 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
   const trigger = reden ? readPaywallTrigger(reden) : query.locked ? 'gratis-limiet' : 'direct';
 
   const session = await getServerSession(authOptions);
+  const cookieStore = await cookies();
+  // The price test (src/lib/price-test.ts): which prices this player sees.
+  const priceArm = await resolvePriceArm({
+    userId: session?.user?.id ?? null,
+    cookie: cookieStore.get(PRICE_ARM_COOKIE)?.value ?? null,
+  });
 
   await connectDB();
   const [user, quizCount, prices] = await Promise.all([
@@ -71,7 +81,7 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
           .catch(() => null)
       : null,
     Quiz.countDocuments(PLAYABLE_QUIZ).catch(() => 0),
-    getPremiumPriceLabels(),
+    getPremiumPriceLabels(priceArm.arm),
   ]);
 
   // The database decides, not the session: the session flag lags a purchase.
@@ -107,6 +117,7 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
 
   return (
     <div className="flex flex-col">
+      <PriceArmCookie arm={priceArm.cookie} />
       <Container as="section" className="pt-14 max-m:pt-10">
         <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,500px)] items-center gap-x-16 gap-y-10 max-m:grid-cols-1">
           <div className="flex min-w-0 flex-col items-start gap-[22px]">
@@ -130,7 +141,8 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
               prices={prices}
               trialDays={trialDays}
               trialReminder={trialReminder}
-              sellable={sellablePremiumPlans()}
+              sellable={sellablePremiumPlans(priceArm.arm)}
+              priceArm={priceArm.running ? priceArm.arm : null}
               initialPlan={query.plan}
               isLoggedIn={Boolean(session?.user?.id)}
               locked={query.locked}

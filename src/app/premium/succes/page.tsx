@@ -11,6 +11,7 @@ import { isMailConfigured } from '@/lib/auth/mail';
 import { authOptions } from '@/lib/auth';
 import { formatStripeAmount, trialReminderDate } from '@/lib/premium-offer';
 import { getPremiumPriceLabels } from '@/lib/premium-prices';
+import { CONTROL_ARM, readPriceArm, type PriceArmId } from '@/lib/price-test';
 import { getPremiumSnapshot } from '@/lib/premium-state';
 import { applyCheckoutSession, readSubscription } from '@/lib/stripe-billing';
 import stripe from '@/lib/stripe';
@@ -51,6 +52,8 @@ interface VerifiedPurchase {
   /** "€39,99", from the price Stripe charges. */
   priceLabel: string | null;
   amountPaid: string | null;
+  /** Price-test arm the checkout was made in, for the fallback prices. */
+  priceArm: PriceArmId;
 }
 
 /**
@@ -115,6 +118,7 @@ export default async function SuccessPage({ searchParams }: PageProps) {
           periodEnd: facts?.currentPeriodEnd ?? null,
           priceLabel: formatStripeAmount(item?.price?.unit_amount, item?.price?.currency),
           amountPaid: formatStripeAmount(checkoutSession.amount_total, checkoutSession.currency),
+          priceArm: readPriceArm(checkoutSession.metadata?.priceArm) ?? CONTROL_ARM,
         };
       }
     } catch (error) {
@@ -206,7 +210,7 @@ async function describe(
     };
   }
 
-  const fallbackPrices = await getPremiumPriceLabels();
+  const fallbackPrices = await getPremiumPriceLabels(purchase.priceArm);
 
   if (purchase.plan === 'lifetime') {
     return {

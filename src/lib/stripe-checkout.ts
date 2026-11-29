@@ -32,11 +32,21 @@ export interface CheckoutSessionInput {
   locked: boolean;
   /** Days of free trial for this plan (from `trialDaysForPlan`). */
   trialDays: number;
+  /**
+   * Price-test arm and test id (`price-test.ts`), when the test is running.
+   * Travels in the metadata so every later webhook can tell which arm a sale
+   * came from.
+   */
+  priceTest?: { id: string; arm: string } | null;
 }
 
 export function buildCheckoutSessionParams(input: CheckoutSessionInput): Stripe.Checkout.SessionCreateParams {
   const config = STRIPE_PLANS[input.plan];
-  const metadata = { userId: input.userId, plan: input.plan, returnPath: input.returnPath };
+  const metadata: Record<string, string> = { userId: input.userId, plan: input.plan, returnPath: input.returnPath };
+  if (input.priceTest) {
+    metadata.priceTest = input.priceTest.id;
+    metadata.priceArm = input.priceTest.arm;
+  }
 
   // Built by hand rather than through `URL`: Stripe's placeholder has to reach
   // it as literal braces, and `searchParams` would percent-encode them.
@@ -79,7 +89,13 @@ export function buildCheckoutSessionParams(input: CheckoutSessionInput): Stripe.
       ...(trialDays > 0 ? { trial_period_days: trialDays } : {}),
     };
   } else {
-    params.payment_intent_data = { metadata: { userId: input.userId, plan: input.plan } };
+    params.payment_intent_data = {
+      metadata: {
+        userId: input.userId,
+        plan: input.plan,
+        ...(input.priceTest ? { priceTest: input.priceTest.id, priceArm: input.priceTest.arm } : {}),
+      },
+    };
   }
 
   return params;

@@ -28,6 +28,12 @@ export interface IUser extends Document {
   storeName?: string | null;
   hasLifetimePremium: boolean;
   /**
+   * Price test arms this account was put in, by test id
+   * (`src/lib/price-test.ts`). Written once per test and never changed, so a
+   * player sees the same price on the website and in the app, every visit.
+   */
+  priceTests?: Record<string, string> | null;
+  /**
    * Premium switched on by hand (support, beheer). Set by
    * `recomputeUserPremium` (premium-state.ts) the first time it finds
    * `isPremium` with no Stripe, store or lifetime flag behind it, so a later
@@ -176,6 +182,7 @@ const UserSchema: Schema = new Schema({
   storePlan: { type: String, default: null },
   storeName: { type: String, default: null },
   hasLifetimePremium: { type: Boolean, default: false },
+  priceTests: { type: Schema.Types.Mixed, default: undefined },
   premiumGranted: { type: Boolean },
   groupPremiumUntil: { type: Date, default: null },
   premiumGrantedUntil: { type: Date },

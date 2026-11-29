@@ -1,6 +1,8 @@
 import mongoose from 'mongoose';
 
 import { AnalyticsEvent, User, connectDB } from '@/database';
+import { priceTestProps, readPriceArm } from '@/lib/price-test';
+import { priceArmForEvent } from '@/lib/price-test-server';
 import {
   AnalyticsEventName,
   AnalyticsPlatform,
@@ -153,10 +155,17 @@ export async function recordPurchase(input: {
   isTrial?: boolean;
   amountCents?: number | null;
   currency?: string | null;
+  /**
+   * Price-test arm of this sale (`price-test.ts`): from the checkout metadata
+   * or the store product. Null: not part of the test. Left out: looked up on
+   * the account, when the test is running.
+   */
+  priceArm?: string | null;
 }): Promise<void> {
-  const [trigger, ageDays] = await Promise.all([
+  const [trigger, ageDays, test] = await Promise.all([
     resolveRecentPaywallTrigger(input.userId),
     daysSinceSignup(input.userId),
+    priceTestPropsForEvent(input.userId, input.platform, input.priceArm),
   ]);
 
   await recordServerEvent(input.isTrial ? 'trial_started' : 'purchase_completed', {
@@ -169,8 +178,24 @@ export async function recordPurchase(input: {
       daysSinceSignup: ageDays,
       amountCents: input.amountCents ?? null,
       currency: input.currency ?? null,
+      ...test,
     },
   });
+}
+
+/**
+ * `{ priceTest, arm }` for a purchase-side event, or nothing when the sale is
+ * not part of the price test. See `recordPurchase` for `explicit`.
+ */
+export async function priceTestPropsForEvent(
+  userId: string | null | undefined,
+  platform: AnalyticsPlatform,
+  explicit?: string | null,
+): Promise<Record<string, string>> {
+  if (explicit === null) return {};
+  const arm =
+    explicit !== undefined ? readPriceArm(explicit) : await priceArmForEvent(userId, platform === 'web' ? 'web' : 'app');
+  return arm ? priceTestProps(arm) : {};
 }
 
 /**

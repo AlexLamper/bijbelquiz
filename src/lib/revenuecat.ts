@@ -3,6 +3,7 @@ import { Types } from 'mongoose';
 import { Payment, User, WebhookEvent } from '@/database';
 import { getPremiumSnapshot, recomputeUserPremium } from '@/lib/premium-state';
 import { recordPurchase, recordServerEvent } from '@/lib/analytics/record';
+import { armForStoreProduct, priceTestProps, priceTestRunning, readPriceTestConfig } from '@/lib/price-test';
 
 /**
  * RevenueCat (App Store + Google Play) -> the account.
@@ -602,6 +603,8 @@ async function recordFunnelEvent(event: RevenueCatEvent, userId: string): Promis
   const isTrial = (event.period_type || '').toUpperCase() === 'TRIAL';
   const plan = planFromProductId(event.product_id);
   const platform = platformFromStore(event.store);
+  // The price test in the app (`price-test.ts`): the product says the arm.
+  const priceArm = priceTestRunning(readPriceTestConfig(), 'app') ? armForStoreProduct(event.product_id) : null;
 
   try {
     if (type === 'INITIAL_PURCHASE' || type === 'NON_RENEWING_PURCHASE') {
@@ -616,6 +619,7 @@ async function recordFunnelEvent(event: RevenueCatEvent, userId: string): Promis
             ? Math.round(event.price_in_purchased_currency * 100)
             : null,
         currency: event.currency ?? null,
+        priceArm,
       });
       return;
     }
@@ -624,7 +628,7 @@ async function recordFunnelEvent(event: RevenueCatEvent, userId: string): Promis
       await recordServerEvent('trial_converted', {
         userId,
         platform,
-        props: { plan, provider: 'revenuecat' },
+        props: { plan, provider: 'revenuecat', ...(priceArm ? priceTestProps(priceArm) : {}) },
       });
     }
   } catch (error) {
