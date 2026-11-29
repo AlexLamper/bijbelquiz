@@ -21,8 +21,8 @@ import {
 } from '@/components/web2/beheer-2/parts';
 import { getPriceTestReport, type PriceArmRow } from '@/lib/analytics/price-test-report';
 import { authOptions } from '@/lib/auth';
+import { armSellableOnWeb } from '@/lib/price-test-stripe';
 import {
-  armReadyOnWeb,
   CONTROL_ARM,
   PRICE_ARM_IDS,
   PRICE_ARMS,
@@ -57,7 +57,10 @@ export default async function PriceTestPage() {
   if (!session || session.user.role !== 'admin') redirect('/');
 
   const config = readPriceTestConfig();
-  const report = await getPriceTestReport();
+  const [report, ready] = await Promise.all([
+    getPriceTestReport(),
+    Promise.all(PRICE_ARM_IDS.map(async (id) => [id, await armSellableOnWeb(id)] as const)).then((rows) => new Map(rows)),
+  ]);
   const webRows = report.rows.filter((row) => row.platform === 'web');
   const appRows = report.rows.filter((row) => row.platform === 'app');
   const hasApp = appRows.some((row) => row.visitors > 0);
@@ -107,7 +110,7 @@ export default async function PriceTestPage() {
       {(hasApp || config.app) && <ArmTable title="App (iOS en Android)" rows={appRows} />}
 
       <div className="flex min-w-0 flex-col gap-4">
-        <SectionHeading title="Groepen en instellingen" intro="Prijzen per groep. Een groep zonder Stripe-prijzen krijgt niemand toegewezen." />
+        <SectionHeading title="Groepen en instellingen" intro="Prijzen per groep. De Stripe-prijzen van een testgroep maakt de site zelf aan (vaste lookup key); een groep waarvan de prijs niet te lezen is, krijgt niemand toegewezen." />
         <TableCard
           caption="Groepen"
           minWidth={640}
@@ -142,7 +145,7 @@ export default async function PriceTestPage() {
                 <Td align="right" numeric label="Aandeel">
                   {total > 0 ? `${Math.round((config.weights[id] / total) * 100)}%` : '-'}
                 </Td>
-                <Td label="Website">{armReadyOnWeb(id) ? <Tag tone="positive">Klaar</Tag> : <Tag tone="warning">Stripe-prijzen ontbreken</Tag>}</Td>
+                <Td label="Website">{ready.get(id) ? <Tag tone="positive">Klaar</Tag> : <Tag tone="warning">Stripe-prijs niet bereikbaar</Tag>}</Td>
                 <Td label="App-offering">
                   <Mono>{arm.rcOffering}</Mono>
                 </Td>

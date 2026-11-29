@@ -5,7 +5,6 @@ import mongoose from 'mongoose';
 
 import { connectDB, User } from '@/database';
 import {
-  armReadyOnWeb,
   assignPriceArm,
   CONTROL_ARM,
   effectivePriceArm,
@@ -18,6 +17,7 @@ import {
   type PriceArmId,
   type PriceTestSurface,
 } from './price-test';
+import { armSellableOnWeb } from './price-test-stripe';
 
 /**
  * Which price arm a player is in (see `price-test.ts` for the test itself).
@@ -73,7 +73,13 @@ export async function resolvePriceArm(input: {
   const config = readPriceTestConfig();
   const running = priceTestRunning(config, surface);
   const fromCookie = readPriceArmCookie(input.cookie);
-  const allowed = PRICE_ARM_IDS.filter((arm) => surface === 'app' || armReadyOnWeb(arm));
+  // On the website only arms whose Stripe prices exist (or could be created)
+  // are handed out; only looked up while assigning is possible at all.
+  const sellable =
+    surface === 'web' && running && input.assign !== false
+      ? await Promise.all(PRICE_ARM_IDS.map(async (arm) => [arm, await armSellableOnWeb(arm)] as const))
+      : PRICE_ARM_IDS.map((arm) => [arm, true] as const);
+  const allowed = sellable.filter(([, ok]) => ok).map(([arm]) => arm);
 
   let assigned: PriceArmId | null = null;
 
@@ -103,7 +109,9 @@ export async function resolvePriceArm(input: {
 
   let arm = effectivePriceArm(assigned, config, surface);
   // An arm whose Stripe prices were removed since the player got it.
-  if (surface === 'web' && !armReadyOnWeb(arm)) arm = CONTROL_ARM;
+  // An arm whose Stripe prices cannot be read right now: control, never a
+  // price that checkout could not charge.
+  if (surface === 'web' && arm !== CONTROL_ARM && input.assign !== false && !(await armSellableOnWeb(arm))) arm = CONTROL_ARM;
 
   return {
     arm,

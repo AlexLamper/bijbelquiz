@@ -11,6 +11,7 @@ import { authOptions } from '@/lib/auth';
 import { premiumPageHref, readPremiumPlan } from '@/lib/premium-offer';
 import { PRICE_ARM_COOKIE, PRICE_ARMS, PRICE_TEST_ID, priceTestProps } from '@/lib/price-test';
 import { resolvePriceArm } from '@/lib/price-test-server';
+import { resolveArmPriceId } from '@/lib/price-test-stripe';
 import { getPremiumSnapshot } from '@/lib/premium-state';
 import stripe from '@/lib/stripe';
 import { buildCheckoutSessionParams, resolveCheckoutOrigin } from '@/lib/stripe-checkout';
@@ -82,7 +83,9 @@ export async function POST(req: NextRequest) {
         cookie: (await cookies()).get(PRICE_ARM_COOKIE)?.value ?? null,
       });
   const priceEnvKey = priceArm ? PRICE_ARMS[priceArm.arm].stripeEnv[readPremiumPlan(selectedPlan)] : selectedConfig.priceEnvKey;
-  const stripePriceId = process.env[priceEnvKey];
+  const stripePriceId = priceArm
+    ? await resolveArmPriceId(priceArm.arm, readPremiumPlan(selectedPlan))
+    : process.env[priceEnvKey];
   const testProps = priceArm?.running ? priceTestProps(priceArm.arm) : null;
 
   let user: CheckoutUser | null = null;

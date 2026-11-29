@@ -141,7 +141,7 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
               prices={prices}
               trialDays={trialDays}
               trialReminder={trialReminder}
-              sellable={sellablePremiumPlans(priceArm.arm)}
+              sellable={sellablePremiumPlans()}
               priceArm={priceArm.running ? priceArm.arm : null}
               initialPlan={query.plan}
               isLoggedIn={Boolean(session?.user?.id)}

@@ -1,6 +1,7 @@
 // Server only: imports the Stripe client with the secret key.
 import stripe from '@/lib/stripe';
 import { armListPriceLabels, CONTROL_ARM, PRICE_ARMS, type PriceArmId } from '@/lib/price-test';
+import { resolveArmPriceId } from '@/lib/price-test-stripe';
 import {
   formatStripeAmount,
   pickPriceLabel,
@@ -31,7 +32,7 @@ function stripeConfigured(): boolean {
 }
 
 async function stripeLabel(plan: PremiumPlanId, arm: PriceArmId): Promise<string | null> {
-  const priceId = process.env[PRICE_ARMS[arm].stripeEnv[plan]];
+  const priceId = await resolveArmPriceId(arm, plan);
   if (!priceId) return null;
 
   const lookup = stripe.prices.retrieve(priceId).then((price) => formatStripeAmount(price.unit_amount, price.currency));
@@ -94,7 +95,9 @@ export async function getPremiumPriceLabels(arm: PriceArmId = CONTROL_ARM): Prom
  * page still reads as designed; checkout then reports the missing price, and
  * `/beheer/betalingen` flags it.
  */
-export function sellablePremiumPlans(arm: PriceArmId = CONTROL_ARM): PremiumPlanId[] {
-  const configured = PREMIUM_PLAN_IDS.filter((plan) => Boolean(process.env[PRICE_ARMS[arm].stripeEnv[plan]]));
+export function sellablePremiumPlans(): PremiumPlanId[] {
+  // A test arm sells what the control arm sells (its prices are resolved, or
+  // created, by price-test-stripe.ts; an arm that cannot be is never shown).
+  const configured = PREMIUM_PLAN_IDS.filter((plan) => Boolean(process.env[PRICE_ARMS[CONTROL_ARM].stripeEnv[plan]]));
   return configured.length > 0 ? configured : [...PREMIUM_PLAN_IDS];
 }
