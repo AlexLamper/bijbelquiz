@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 20",
+  "description": "Diez preguntas sobre Apocalipsis 20: Satanás atado por mil años, la primera resurrección, Gog y Magog, y el gran trono blanco.",
+  "slug": "revelation-quiz-part-20",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué tenía el ángel que descendió del cielo?",
+      "explanation": "El versículo 1 dice que el ángel tenía la llave del abismo y una grande cadena en su mano.",
+      "bibleReference": "Apocalipsis 20:1",
+      "answers": [
+        {
+          "text": "Una caña de oro para medir",
+          "isCorrect": false
+        },
+        {
+          "text": "Una hoz aguda y una corona",
+          "isCorrect": false
+        },
+        {
+          "text": "La llave del abismo y una grande cadena",
+          "isCorrect": true
+        },
+        {
+          "text": "Un libro sellado con siete sellos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por cuánto tiempo fue atado el dragón, que es el Diablo y Satanás?",
+      "explanation": "El versículo 2 dice que el ángel prendió al dragón y le ató por mil años.",
+      "bibleReference": "Apocalipsis 20:2",
+      "answers": [
+        {
+          "text": "Por mil años",
+          "isCorrect": true
+        },
+        {
+          "text": "Por cien años",
+          "isCorrect": false
+        },
+        {
+          "text": "Por siete años",
+          "isCorrect": false
+        },
+        {
+          "text": "Por cuarenta años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué fue encerrado y sellado el dragón en el abismo?",
+      "explanation": "El versículo 3 dice que fue sellado para que no engañe más a las naciones hasta que se cumplan los mil años.",
+      "bibleReference": "Apocalipsis 20:3",
+      "answers": [
+        {
+          "text": "Para que no devore a los santos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que no destruya la ciudad amada",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que no suba más al cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que no engañe más a las naciones",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué habían sido degollados aquellos cuyas almas vio el narrador?",
+      "explanation": "El versículo 4 habla de las almas de los degollados por el testimonio de Jesús y por la palabra de Dios.",
+      "bibleReference": "Apocalipsis 20:4",
+      "answers": [
+        {
+          "text": "Por negarse a pagar tributo al emperador",
+          "isCorrect": false
+        },
+        {
+          "text": "Por el testimonio de Jesús y la palabra de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Por haber huido de la gran Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Por haber profetizado contra los reyes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué no tiene potestad sobre los que tienen parte en la primera resurrección?",
+      "explanation": "El versículo 6 dice que sobre ellos la segunda muerte no tiene potestad.",
+      "bibleReference": "Apocalipsis 20:6",
+      "answers": [
+        {
+          "text": "El hambre",
+          "isCorrect": false
+        },
+        {
+          "text": "Los reyes de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "La segunda muerte",
+          "isCorrect": true
+        },
+        {
+          "text": "El fuego del cielo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué nombres da el versículo 8 a las naciones que Satanás saldrá a engañar?",
+      "explanation": "El versículo 8 dice que saldrá a engañar las naciones de los cuatro ángulos de la tierra, a Gog y a Magog.",
+      "bibleReference": "Apocalipsis 20:7-8",
+      "answers": [
+        {
+          "text": "Edom y Moab",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiro y Sidón",
+          "isCorrect": false
+        },
+        {
+          "text": "Egipto y Asiria",
+          "isCorrect": false
+        },
+        {
+          "text": "Gog y Magog",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pasó con los que rodearon el campo de los santos y la ciudad amada?",
+      "explanation": "El versículo 9 dice que de Dios descendió fuego del cielo y los devoró.",
+      "bibleReference": "Apocalipsis 20:9",
+      "answers": [
+        {
+          "text": "Descendió fuego del cielo y los devoró",
+          "isCorrect": true
+        },
+        {
+          "text": "La tierra se abrió y los tragó",
+          "isCorrect": false
+        },
+        {
+          "text": "Un ángel los mató con la espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Cayó sobre ellos gran granizo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo era el gran trono que vio el narrador?",
+      "explanation": "El versículo 11 dice: \"vi un gran trono blanco\".",
+      "bibleReference": "Apocalipsis 20:11",
+      "answers": [
+        {
+          "text": "De oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Blanco",
+          "isCorrect": true
+        },
+        {
+          "text": "De marfil",
+          "isCorrect": false
+        },
+        {
+          "text": "De jaspe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Según qué fueron juzgados los muertos?",
+      "explanation": "El versículo 12 dice que fueron juzgados por las cosas escritas en los libros, según sus obras.",
+      "bibleReference": "Apocalipsis 20:12",
+      "answers": [
+        {
+          "text": "Según sus obras",
+          "isCorrect": true
+        },
+        {
+          "text": "Según sus años de vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Según su tribu",
+          "isCorrect": false
+        },
+        {
+          "text": "Según sus riquezas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pasó al que no fue hallado escrito en el libro de la vida?",
+      "explanation": "El versículo 15 dice que fue lanzado en el lago de fuego.",
+      "bibleReference": "Apocalipsis 20:15",
+      "answers": [
+        {
+          "text": "Fue echado al abismo por mil años",
+          "isCorrect": false
+        },
+        {
+          "text": "Fue dejado fuera de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Fue lanzado en el lago de fuego",
+          "isCorrect": true
+        },
+        {
+          "text": "Fue entregado a la bestia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

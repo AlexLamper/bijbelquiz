@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 22",
+  "description": "Diez preguntas sobre Apocalipsis 22: el río de agua de vida, el árbol de la vida y las últimas palabras del libro: \"Ven, Señor Jesús\".",
+  "slug": "revelation-quiz-part-22",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De dónde salía el río limpio de agua de vida?",
+      "explanation": "El versículo 1 dice que el río salía del trono de Dios y del Cordero.",
+      "bibleReference": "Apocalipsis 22:1",
+      "answers": [
+        {
+          "text": "Del trono de Dios y del Cordero",
+          "isCorrect": true
+        },
+        {
+          "text": "Del monte de los Olivos",
+          "isCorrect": false
+        },
+        {
+          "text": "De debajo del muro de jaspe",
+          "isCorrect": false
+        },
+        {
+          "text": "De la fuente de la plaza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos frutos lleva el árbol de la vida?",
+      "explanation": "El versículo 2 dice que el árbol de la vida lleva doce frutos, dando cada mes su fruto.",
+      "bibleReference": "Apocalipsis 22:2",
+      "answers": [
+        {
+          "text": "Siete frutos",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres frutos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta frutos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce frutos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 4, ¿dónde estará su nombre?",
+      "explanation": "El versículo 4 dice que verán su cara y que su nombre estará en sus frentes.",
+      "bibleReference": "Apocalipsis 22:4",
+      "answers": [
+        {
+          "text": "En sus manos",
+          "isCorrect": false
+        },
+        {
+          "text": "En sus vestiduras",
+          "isCorrect": false
+        },
+        {
+          "text": "En sus frentes",
+          "isCorrect": true
+        },
+        {
+          "text": "En las puertas de sus casas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Juan después de oír y ver estas cosas?",
+      "explanation": "Juan dice que se postró para adorar delante de los pies del ángel que le mostraba estas cosas.",
+      "bibleReference": "Apocalipsis 22:8",
+      "answers": [
+        {
+          "text": "Escribió todo en un libro sellado",
+          "isCorrect": false
+        },
+        {
+          "text": "Se postró para adorar ante los pies del ángel",
+          "isCorrect": true
+        },
+        {
+          "text": "Subió a un monte a orar",
+          "isCorrect": false
+        },
+        {
+          "text": "Volvió a las iglesias para predicar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo el ángel acerca de las palabras de la profecía de este libro?",
+      "explanation": "El versículo 10 dice: \"No selles las palabras de la profecía de este libro; porque el tiempo está cerca\".",
+      "bibleReference": "Apocalipsis 22:10",
+      "answers": [
+        {
+          "text": "Que no las sellara",
+          "isCorrect": true
+        },
+        {
+          "text": "Que las guardara en secreto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que las sellara con siete sellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que las leyera solo a los ancianos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Completa la frase: \"Yo soy Alpha y Omega, principio y fin, ...\"",
+      "explanation": "El versículo 13 dice: \"Yo soy Alpha y Omega, principio y fin, el primero y el postrero\".",
+      "bibleReference": "Apocalipsis 22:13",
+      "answers": [
+        {
+          "text": "el Santo y el Verdadero",
+          "isCorrect": false
+        },
+        {
+          "text": "el Rey de las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "el primero y el postrero",
+          "isCorrect": true
+        },
+        {
+          "text": "el Pastor de las ovejas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes, entre otros, estarán fuera de la ciudad?",
+      "explanation": "El versículo 15 dice que los perros estarán fuera, y los hechiceros, los disolutos, los homicidas, los idólatras y los mentirosos.",
+      "bibleReference": "Apocalipsis 22:15",
+      "answers": [
+        {
+          "text": "Los profetas y los santos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los que guardan sus mandamientos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los siervos del Cordero",
+          "isCorrect": false
+        },
+        {
+          "text": "Los perros y los hechiceros",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se presenta Jesús en el versículo 16?",
+      "explanation": "Jesús dice: \"Yo soy la raíz y el linaje de David, la estrella resplandeciente, y de la mañana\".",
+      "bibleReference": "Apocalipsis 22:16",
+      "answers": [
+        {
+          "text": "Como el hijo de Abraham y de Isaac",
+          "isCorrect": false
+        },
+        {
+          "text": "Como la raíz y el linaje de David",
+          "isCorrect": true
+        },
+        {
+          "text": "Como el pan de vida bajado del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el buen pastor de las ovejas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dicen el Espíritu y la Esposa?",
+      "explanation": "El versículo 17 dice: \"Y el Espíritu y la Esposa dicen: Ven\".",
+      "bibleReference": "Apocalipsis 22:17",
+      "answers": [
+        {
+          "text": "\"Hosanna\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Escuchad\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Ven\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Arrepentíos\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hará Dios con quien añada algo a las palabras de la profecía de este libro?",
+      "explanation": "El versículo 18 dice que Dios pondrá sobre él las plagas que están escritas en este libro.",
+      "bibleReference": "Apocalipsis 22:18",
+      "answers": [
+        {
+          "text": "Pondrá sobre él las plagas escritas en este libro",
+          "isCorrect": true
+        },
+        {
+          "text": "Le quitará la vista de sus ojos para siempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Le atará en el abismo por mil años",
+          "isCorrect": false
+        },
+        {
+          "text": "Le echará fuera de su casa y de su tierra",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

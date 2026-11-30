@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 18",
+  "description": "Diez preguntas sobre Apocalipsis 18: la caída de la gran Babilonia, el llanto de reyes, mercaderes y marineros, y la piedra de molino echada en el mar.",
+  "slug": "revelation-quiz-part-18",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué le ocurrió a la tierra cuando el ángel con gran potencia descendió del cielo?",
+      "explanation": "Apocalipsis 18:1 dice que la tierra fue alumbrada de la gloria de aquel ángel.",
+      "bibleReference": "Apocalipsis 18:1",
+      "answers": [
+        {
+          "text": "Fue alumbrada de su gloria",
+          "isCorrect": true
+        },
+        {
+          "text": "Tembló con gran estruendo",
+          "isCorrect": false
+        },
+        {
+          "text": "Quedó cubierta de tinieblas",
+          "isCorrect": false
+        },
+        {
+          "text": "Se partió en tres partes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el ángel, ¿en qué se ha convertido la gran Babilonia caída?",
+      "explanation": "El ángel clamó que Babilonia es hecha habitación de demonios y guarida de todo espíritu inmundo.",
+      "bibleReference": "Apocalipsis 18:2",
+      "answers": [
+        {
+          "text": "En un desierto de sal",
+          "isCorrect": false
+        },
+        {
+          "text": "En un jardín abandonado",
+          "isCorrect": false
+        },
+        {
+          "text": "En habitación de demonios",
+          "isCorrect": true
+        },
+        {
+          "text": "En un campo de batalla",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandó la otra voz del cielo al pueblo de Dios?",
+      "explanation": "La voz dijo: \"Salid de ella, pueblo mío\", para que no fueran participantes de sus pecados ni recibieran de sus plagas.",
+      "bibleReference": "Apocalipsis 18:4",
+      "answers": [
+        {
+          "text": "Que derribara sus murallas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que saliera de ella",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se quedara en ella orando",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le ofreciera sacrificios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Babilonia en su corazón?",
+      "explanation": "Según el versículo 7, ella dice en su corazón: \"Yo estoy sentada reina, y no soy viuda, y no veré llanto\".",
+      "bibleReference": "Apocalipsis 18:7",
+      "answers": [
+        {
+          "text": "Que pronto será juzgada por sus pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "Que es pobre y está desamparada de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que teme al Señor Dios de los cielos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que está sentada como reina y no es viuda",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 8, ¿cómo será destruida Babilonia?",
+      "explanation": "El versículo 8 dice que vendrán sus plagas en un día y que será quemada con fuego.",
+      "bibleReference": "Apocalipsis 18:8",
+      "answers": [
+        {
+          "text": "Será quemada con fuego",
+          "isCorrect": true
+        },
+        {
+          "text": "Será tragada por la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Será inundada por las aguas",
+          "isCorrect": false
+        },
+        {
+          "text": "Será sepultada bajo la arena",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según los reyes de la tierra, ¿en cuánto tiempo vino el juicio de Babilonia?",
+      "explanation": "Los reyes, estando lejos, dicen: \"¡Ay, ay, de aquella gran ciudad de Babilonia... porque en una hora vino tu juicio!\"",
+      "bibleReference": "Apocalipsis 18:9-10",
+      "answers": [
+        {
+          "text": "En siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "En una hora",
+          "isCorrect": true
+        },
+        {
+          "text": "En un año",
+          "isCorrect": false
+        },
+        {
+          "text": "En cuarenta días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué lloran y se lamentan los mercaderes de la tierra?",
+      "explanation": "El versículo 11 dice que lloran porque ninguno compra más sus mercaderías.",
+      "bibleReference": "Apocalipsis 18:11",
+      "answers": [
+        {
+          "text": "Porque les robaron sus naves",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el rey les prohibió vender",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ya nadie compra sus mercaderías",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque perdieron su oro en el mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué echaron sobre sus cabezas los que viajaban por mar al ver el humo del incendio?",
+      "explanation": "El versículo 19 dice que echaron polvo sobre sus cabezas y dieron voces, llorando y lamentando.",
+      "bibleReference": "Apocalipsis 18:17-19",
+      "answers": [
+        {
+          "text": "Ceniza",
+          "isCorrect": false
+        },
+        {
+          "text": "Aceite",
+          "isCorrect": false
+        },
+        {
+          "text": "Agua del mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Polvo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué echó en la mar un ángel fuerte?",
+      "explanation": "Un ángel fuerte tomó una piedra como una grande piedra de molino y la echó en la mar.",
+      "bibleReference": "Apocalipsis 18:21",
+      "answers": [
+        {
+          "text": "Una piedra como de molino",
+          "isCorrect": true
+        },
+        {
+          "text": "Una copa de oro llena",
+          "isCorrect": false
+        },
+        {
+          "text": "Una espada aguda de dos filos",
+          "isCorrect": false
+        },
+        {
+          "text": "Una llave de hierro grande",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fue hallado en Babilonia según el último versículo?",
+      "explanation": "El versículo 24 dice que en ella fue hallada la sangre de los profetas y de los santos, y de todos los muertos en la tierra.",
+      "bibleReference": "Apocalipsis 18:24",
+      "answers": [
+        {
+          "text": "Los libros de los profetas antiguos",
+          "isCorrect": false
+        },
+        {
+          "text": "El tesoro escondido de los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "La sangre de los profetas y de los santos",
+          "isCorrect": true
+        },
+        {
+          "text": "Las tablas de piedra de la ley",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 21",
+  "description": "Diez preguntas sobre Apocalipsis 21: el cielo nuevo y la tierra nueva, y la santa ciudad, Jerusalem nueva, con sus puertas de perla y su oro puro.",
+  "slug": "revelation-quiz-part-21",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el versículo 1, ¿qué ya no existe cuando aparecen el cielo nuevo y la tierra nueva?",
+      "explanation": "El versículo 1 dice que el primer cielo y la primera tierra se fueron, \"y el mar ya no es\".",
+      "bibleReference": "Apocalipsis 21:1",
+      "answers": [
+        {
+          "text": "El sol",
+          "isCorrect": false
+        },
+        {
+          "text": "Los montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ríos",
+          "isCorrect": false
+        },
+        {
+          "text": "El mar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué se compara la santa ciudad, Jerusalem nueva, que descendía del cielo?",
+      "explanation": "Juan la vio dispuesta como una esposa ataviada para su marido.",
+      "bibleReference": "Apocalipsis 21:2",
+      "answers": [
+        {
+          "text": "Con un rey sentado en su trono",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una esposa ataviada para su marido",
+          "isCorrect": true
+        },
+        {
+          "text": "Con un huerto de olivos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una lámpara encendida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué limpiará Dios de los ojos de ellos?",
+      "explanation": "El versículo 4 dice que Dios limpiará toda lágrima de los ojos de ellos.",
+      "bibleReference": "Apocalipsis 21:4",
+      "answers": [
+        {
+          "text": "Toda lágrima",
+          "isCorrect": true
+        },
+        {
+          "text": "El polvo del camino",
+          "isCorrect": false
+        },
+        {
+          "text": "Toda ceguera",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo sueño",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué promete dar al que tuviere sed el que se llama Alpha y Omega?",
+      "explanation": "El versículo 6 dice: \"Al que tuviere sed, yo le daré de la fuente del agua de vida gratuitamente\".",
+      "bibleReference": "Apocalipsis 21:6",
+      "answers": [
+        {
+          "text": "Vino nuevo de su propia viña cada día",
+          "isCorrect": false
+        },
+        {
+          "text": "Leche y miel en abundancia para siempre",
+          "isCorrect": false
+        },
+        {
+          "text": "De la fuente del agua de vida, gratuitamente",
+          "isCorrect": true
+        },
+        {
+          "text": "Pan del cielo cada mañana en el desierto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué nombres estaban escritos en las doce puertas de la ciudad?",
+      "explanation": "El versículo 12 dice que en las puertas había nombres escritos, los de las doce tribus de los hijos de Israel.",
+      "bibleReference": "Apocalipsis 21:12",
+      "answers": [
+        {
+          "text": "Los de los siete ángeles de las copas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los de los profetas del Señor Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Los de las siete iglesias de Asia",
+          "isCorrect": false
+        },
+        {
+          "text": "Los de las doce tribus de los hijos de Israel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto midió la ciudad con la caña?",
+      "explanation": "El versículo 16 dice que midió la ciudad con la caña, doce mil estadios.",
+      "bibleReference": "Apocalipsis 21:16",
+      "answers": [
+        {
+          "text": "Doce mil estadios",
+          "isCorrect": true
+        },
+        {
+          "text": "Mil estadios",
+          "isCorrect": false
+        },
+        {
+          "text": "Ciento cuarenta y cuatro estadios",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete mil estadios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué era la ciudad?",
+      "explanation": "El versículo 18 dice que la ciudad era de oro puro, semejante al vidrio limpio.",
+      "bibleReference": "Apocalipsis 21:18",
+      "answers": [
+        {
+          "text": "De mármol blanco y piedras labradas",
+          "isCorrect": false
+        },
+        {
+          "text": "De oro puro, semejante al vidrio limpio",
+          "isCorrect": true
+        },
+        {
+          "text": "De madera de cedro y bronce bruñido",
+          "isCorrect": false
+        },
+        {
+          "text": "De piedra labrada y ladrillo cocido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué estaba hecha cada una de las doce puertas?",
+      "explanation": "El versículo 21 dice que las doce puertas eran doce perlas; cada puerta era de una perla.",
+      "bibleReference": "Apocalipsis 21:21",
+      "answers": [
+        {
+          "text": "De zafiro",
+          "isCorrect": false
+        },
+        {
+          "text": "De cobre",
+          "isCorrect": false
+        },
+        {
+          "text": "De una perla",
+          "isCorrect": true
+        },
+        {
+          "text": "De marfil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué la ciudad no tenía necesidad de sol ni de luna?",
+      "explanation": "El versículo 23 dice que la claridad de Dios la iluminó y el Cordero era su lumbrera.",
+      "bibleReference": "Apocalipsis 21:23",
+      "answers": [
+        {
+          "text": "Porque allí siempre era de madrugada",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque la claridad de Dios la iluminó",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque los ángeles llevaban antorchas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque sus muros daban luz propia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes son los únicos que entrarán en la ciudad?",
+      "explanation": "El versículo 27 dice que no entrará nada sucio, sino solamente los que están escritos en el libro de la vida del Cordero.",
+      "bibleReference": "Apocalipsis 21:27",
+      "answers": [
+        {
+          "text": "Los que han visto la ciudad desde el monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Los hijos de los sacerdotes y levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los que ofrecen sacrificios en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Los escritos en el libro de la vida del Cordero",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
