@@ -78,24 +78,24 @@
       ]
     },
     {
-      "text": "¿A qué se dedicaba Lidia y de qué ciudad era?",
+      "text": "¿A qué se dedicaba Lidia, según el texto?",
       "explanation": "Hechos 16:14 dice que Lidia vendía púrpura en la ciudad de Tiatira y era temerosa de Dios.",
       "bibleReference": "Hechos 16:14",
       "answers": [
         {
-          "text": "Vendía púrpura y era de la ciudad de Tiatira",
+          "text": "Vendía púrpura en la ciudad de Tiatira",
           "isCorrect": true
         },
         {
-          "text": "Hacía tiendas y era de Corinto",
+          "text": "Hacía tiendas en Corinto",
           "isCorrect": false
         },
         {
-          "text": "Tejía lino y era de Filipos",
+          "text": "Tejía lino en Filipos",
           "isCorrect": false
         },
         {
-          "text": "Vendía perfumes y era de Troas",
+          "text": "Vendía perfumes en Troas",
           "isCorrect": false
         }
       ]

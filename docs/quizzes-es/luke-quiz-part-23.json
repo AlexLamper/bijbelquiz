@@ -34,7 +34,7 @@
     {
       "text": "¿Qué dijo Pilato a los príncipes de los sacerdotes después de interrogar a Jesús?",
       "explanation": "Pilato dijo: Ninguna culpa hallo en este hombre.",
-      "bibleReference": "Lucas 23:4",
+      "bibleReference": "Lucas 23:3-4",
       "answers": [
         {
           "text": "Este hombre es digno de muerte",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "text": "¿A quién remitió Pilato a Jesús al saber que era de su jurisdicción?",
+      "text": "¿A quién remitió Pilato a Jesús al entender de qué jurisdicción era?",
       "explanation": "Al entender que era de la jurisdicción de Herodes, Pilato se lo remitió, porque Herodes estaba en Jerusalem.",
       "bibleReference": "Lucas 23:7",
       "answers": [
@@ -87,11 +87,11 @@
           "isCorrect": true
         },
         {
-          "text": "A uno de los malhechores",
+          "text": "A un siervo de Herodes",
           "isCorrect": false
         },
         {
-          "text": "A un Galileo",
+          "text": "A un soldado de la guardia",
           "isCorrect": false
         },
         {
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "text": "¿Quién fue obligado a llevar la cruz tras Jesús?",
+      "text": "¿A quién le pusieron encima la cruz para que la llevara tras Jesús?",
       "explanation": "Tomaron a un Simón Cireneo, que venía del campo, y le pusieron encima la cruz.",
       "bibleReference": "Lucas 23:26",
       "answers": [
