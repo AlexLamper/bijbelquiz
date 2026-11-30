@@ -1,0 +1,242 @@
+{
+  "title": "Jonás Quiz bíblico - Capítulo 4",
+  "description": "Diez preguntas sobre Jonás 4: el enojo de Jonás, la calabacera, el gusano y la piedad de Dios por Nínive.",
+  "slug": "jonah-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo reaccionó Jonás cuando Dios no destruyó Nínive?",
+      "explanation": "Jonás 4:1 dice que Jonás se apesadumbró en extremo y se enojó.",
+      "bibleReference": "Jonás 4:1",
+      "answers": [
+        {
+          "text": "Se apesadumbró en extremo y se enojó",
+          "isCorrect": true
+        },
+        {
+          "text": "Se alegró mucho por la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Dio gracias a Dios con cantos",
+          "isCorrect": false
+        },
+        {
+          "text": "Regresó enseguida a Tarsis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué sabía Jonás acerca de Dios, según su oración?",
+      "explanation": "Jonás 4:2 dice que sabía que Dios es clemente y piadoso, tardo a enojarse y de grande misericordia.",
+      "bibleReference": "Jonás 4:2",
+      "answers": [
+        {
+          "text": "Que nunca cambia lo que ha anunciado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que solo tiene piedad de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que es clemente y piadoso, tardo a enojarse",
+          "isCorrect": true
+        },
+        {
+          "text": "Que castiga sin dar advertencia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le rogó Jonás a Jehová?",
+      "explanation": "Jonás 4:3 dice: ruégote que me mates; porque mejor me es la muerte que la vida.",
+      "bibleReference": "Jonás 4:3",
+      "answers": [
+        {
+          "text": "Que destruyera Nínive",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le quitara la vida",
+          "isCorrect": true
+        },
+        {
+          "text": "Que lo llevara de vuelta a su tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le diera una sombra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le preguntó Jehová a Jonás después de su oración?",
+      "explanation": "Jonás 4:4 dice que Jehová le dijo: ¿Haces tú bien en enojarte tanto?",
+      "bibleReference": "Jonás 4:4",
+      "answers": [
+        {
+          "text": "¿Qué haces aquí, Jonás?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿Qué ves, Jonás?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿Por qué huiste a Tarsis?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿Haces tú bien en enojarte tanto?",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se hizo Jonás al oriente de la ciudad?",
+      "explanation": "Jonás 4:5 dice que se hizo allí una choza y se sentó debajo de ella a la sombra.",
+      "bibleReference": "Jonás 4:5",
+      "answers": [
+        {
+          "text": "Un altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Una choza",
+          "isCorrect": true
+        },
+        {
+          "text": "Una torre",
+          "isCorrect": false
+        },
+        {
+          "text": "Una casa de piedra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué planta preparó Jehová Dios para dar sombra a Jonás?",
+      "explanation": "Jonás 4:6 dice que Jehová Dios preparó una calabacera que creció sobre Jonás para hacer sombra sobre su cabeza.",
+      "bibleReference": "Jonás 4:6",
+      "answers": [
+        {
+          "text": "Una calabacera",
+          "isCorrect": true
+        },
+        {
+          "text": "Una higuera",
+          "isCorrect": false
+        },
+        {
+          "text": "Una vid frondosa",
+          "isCorrect": false
+        },
+        {
+          "text": "Un cedro alto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué preparó Dios para que hiriera la calabacera?",
+      "explanation": "Jonás 4:7 dice que Dios preparó un gusano que hirió la calabacera, y se secó.",
+      "bibleReference": "Jonás 4:7",
+      "answers": [
+        {
+          "text": "Langostas",
+          "isCorrect": false
+        },
+        {
+          "text": "Un fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Una cabra",
+          "isCorrect": false
+        },
+        {
+          "text": "Un gusano",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué preparó Dios al salir el sol?",
+      "explanation": "Jonás 4:8 dice que al salir el sol Dios preparó un recio viento solano.",
+      "bibleReference": "Jonás 4:8",
+      "answers": [
+        {
+          "text": "Un viento del norte",
+          "isCorrect": false
+        },
+        {
+          "text": "Una lluvia fuerte",
+          "isCorrect": false
+        },
+        {
+          "text": "Un recio viento solano",
+          "isCorrect": true
+        },
+        {
+          "text": "Una nube de sombra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Jonás cuando Dios le preguntó si se enojaba tanto por la calabacera?",
+      "explanation": "Jonás 4:9 dice que respondió: Mucho me enojo, hasta la muerte.",
+      "bibleReference": "Jonás 4:9",
+      "answers": [
+        {
+          "text": "Mucho me enojo, hasta la muerte",
+          "isCorrect": true
+        },
+        {
+          "text": "No me enojo en nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Me arrepiento de mi enojo",
+          "isCorrect": false
+        },
+        {
+          "text": "Haz lo que tú quieras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas personas había en Nínive que no conocían su mano derecha ni su izquierda?",
+      "explanation": "Jonás 4:11 dice que en Nínive había más de ciento y veinte mil personas que no conocían su mano derecha ni su mano izquierda.",
+      "bibleReference": "Jonás 4:11",
+      "answers": [
+        {
+          "text": "Más de setenta mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Más de ciento y veinte mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Más de diez mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Más de doscientas mil",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

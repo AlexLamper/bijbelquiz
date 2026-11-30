@@ -1,0 +1,242 @@
+{
+  "title": "Jonás Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Jonás 3: Jonás predica en Nínive, la ciudad se arrepiente con ayuno y saco, y Dios no hace el mal anunciado.",
+  "slug": "jonah-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué vez fue la palabra de Jehová a Jonás al comienzo de este capítulo?",
+      "explanation": "Jonás 3:1 dice que fue palabra de Jehová segunda vez a Jonás.",
+      "bibleReference": "Jonás 3:1",
+      "answers": [
+        {
+          "text": "La primera vez",
+          "isCorrect": false
+        },
+        {
+          "text": "La tercera vez",
+          "isCorrect": false
+        },
+        {
+          "text": "La séptima vez",
+          "isCorrect": false
+        },
+        {
+          "text": "La segunda vez",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tan grande era Nínive?",
+      "explanation": "Jonás 3:3 dice que Nínive era ciudad sobremanera grande, de tres días de camino.",
+      "bibleReference": "Jonás 3:3",
+      "answers": [
+        {
+          "text": "De dos días de camino",
+          "isCorrect": false
+        },
+        {
+          "text": "De tres días de camino",
+          "isCorrect": true
+        },
+        {
+          "text": "De siete días de camino",
+          "isCorrect": false
+        },
+        {
+          "text": "De diez días de camino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dentro de cuántos días dijo Jonás que Nínive sería destruida?",
+      "explanation": "Jonás 3:4 dice que pregonaba: De aquí a cuarenta días Nínive será destruida.",
+      "bibleReference": "Jonás 3:4",
+      "answers": [
+        {
+          "text": "Cuarenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Diez",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete",
+          "isCorrect": false
+        },
+        {
+          "text": "Treinta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pregonaron los hombres de Nínive cuando creyeron a Dios?",
+      "explanation": "Jonás 3:5 dice que los hombres de Nínive creyeron a Dios y pregonaron ayuno.",
+      "bibleReference": "Jonás 3:5",
+      "answers": [
+        {
+          "text": "Una fiesta",
+          "isCorrect": false
+        },
+        {
+          "text": "La guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Ayuno",
+          "isCorrect": true
+        },
+        {
+          "text": "Un jubileo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué se vistieron los ninivitas, desde el mayor hasta el menor?",
+      "explanation": "Jonás 3:5 dice que se vistieron de sacos desde el mayor de ellos hasta el menor de ellos.",
+      "bibleReference": "Jonás 3:5",
+      "answers": [
+        {
+          "text": "De sacos",
+          "isCorrect": true
+        },
+        {
+          "text": "De lino fino",
+          "isCorrect": false
+        },
+        {
+          "text": "De púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "De pieles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre qué se sentó el rey de Nínive?",
+      "explanation": "Jonás 3:6 dice que el rey se levantó de su silla, se cubrió de saco y se sentó sobre ceniza.",
+      "bibleReference": "Jonás 3:6",
+      "answers": [
+        {
+          "text": "Sobre su silla real",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre una alfombra",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre la muralla",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre ceniza",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el pregón del rey, ¿quiénes no debían gustar cosa alguna?",
+      "explanation": "Jonás 3:7 dice: Hombres y animales, bueyes y ovejas, no gusten cosa alguna.",
+      "bibleReference": "Jonás 3:7",
+      "answers": [
+        {
+          "text": "Solo los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo los hombres adultos",
+          "isCorrect": false
+        },
+        {
+          "text": "Hombres y animales, bueyes y ovejas",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo el rey y sus grandes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué debía convertirse cada uno, según el pregón?",
+      "explanation": "Jonás 3:8 dice: conviértase cada uno de su mal camino, de la rapiña que está en sus manos.",
+      "bibleReference": "Jonás 3:8",
+      "answers": [
+        {
+          "text": "De sus fiestas",
+          "isCorrect": false
+        },
+        {
+          "text": "De su mal camino y de la rapiña",
+          "isCorrect": true
+        },
+        {
+          "text": "De su comercio con Tarsis",
+          "isCorrect": false
+        },
+        {
+          "text": "De sus casas de verano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué esperaba el rey que pudiera hacer Dios?",
+      "explanation": "Jonás 3:9 dice: ¿Quién sabe si se volverá y arrepentirá Dios, y se apartará del furor de su ira, y no pereceremos?",
+      "bibleReference": "Jonás 3:9",
+      "answers": [
+        {
+          "text": "Enviar un ejército para defender la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Llevarse a Jonás lejos de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Darles una ciudad nueva y más grande",
+          "isCorrect": false
+        },
+        {
+          "text": "Apartarse del furor de su ira para que no perecieran",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Dios al ver que se convirtieron de su mal camino?",
+      "explanation": "Jonás 3:10 dice que Dios se arrepintió del mal que había dicho que les haría, y no lo hizo.",
+      "bibleReference": "Jonás 3:10",
+      "answers": [
+        {
+          "text": "Se arrepintió del mal anunciado y no lo hizo",
+          "isCorrect": true
+        },
+        {
+          "text": "Destruyó la ciudad de todos modos",
+          "isCorrect": false
+        },
+        {
+          "text": "Destruyó solo la mitad de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperó otros cuarenta días",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

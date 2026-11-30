@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 44",
+  "description": "Diez preguntas sobre Ezequiel 44: la puerta oriental cerrada, el servicio de los Levitas y las leyes para los sacerdotes hijos de Sadoc.",
+  "slug": "ezekiel-quiz-part-44",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Por qué debía estar cerrada la puerta oriental de afuera del santuario?",
+      "explanation": "Jehová dijo: no se abrirá, ni entrará por ella hombre, porque Jehová Dios de Israel entró por ella.",
+      "bibleReference": "Ezequiel 44:2",
+      "answers": [
+        {
+          "text": "Porque estaba en ruinas desde antiguo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el enemigo vendría por ella",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque era la puerta de los cocineros",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Jehová Dios de Israel entró por ella",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién se sentará en esa puerta para comer pan delante de Jehová?",
+      "explanation": "El versículo dice que el príncipe se sentará en ella para comer pan delante de Jehová.",
+      "bibleReference": "Ezequiel 44:3",
+      "answers": [
+        {
+          "text": "El sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Los Levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "El príncipe",
+          "isCorrect": true
+        },
+        {
+          "text": "Los cantores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes había traído Israel al santuario, contaminando la casa de Jehová?",
+      "explanation": "Jehová les reprocha haber traído extranjeros, incircuncisos de corazón e incircuncisos de carne, para estar en su santuario.",
+      "bibleReference": "Ezequiel 44:7",
+      "answers": [
+        {
+          "text": "A los príncipes de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "A extranjeros incircuncisos de corazón y de carne",
+          "isCorrect": true
+        },
+        {
+          "text": "A los profetas de Baal",
+          "isCorrect": false
+        },
+        {
+          "text": "A los mercaderes de Tiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué servicio tendrán los Levitas que se apartaron cuando Israel erró?",
+      "explanation": "Serán ministros en el santuario, porteros a las puertas de la casa y sirvientes en la casa.",
+      "bibleReference": "Ezequiel 44:10-11",
+      "answers": [
+        {
+          "text": "Serán porteros y sirvientes en la casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Serán sumos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Serán jueces sobre Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Serán echados de la tierra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué sacerdotes Levitas guardaron el ordenamiento del santuario cuando Israel se desvió?",
+      "explanation": "Los sacerdotes Levitas, hijos de Sadoc, guardaron el ordenamiento del santuario y serán allegados a Jehová para ministrarle.",
+      "bibleReference": "Ezequiel 44:15",
+      "answers": [
+        {
+          "text": "Los hijos de Sadoc",
+          "isCorrect": true
+        },
+        {
+          "text": "Los hijos de Coré",
+          "isCorrect": false
+        },
+        {
+          "text": "Los hijos de Merari",
+          "isCorrect": false
+        },
+        {
+          "text": "Los hijos de Abiathar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué no debía haber sobre los sacerdotes al ministrar en el atrio interior?",
+      "explanation": "Se vestirán de vestimentas de lino: no asentará sobre ellos lana; tendrán tiaras de lino y pañetes de lino.",
+      "bibleReference": "Ezequiel 44:17-18",
+      "answers": [
+        {
+          "text": "Lino",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiaras",
+          "isCorrect": false
+        },
+        {
+          "text": "Pañetes",
+          "isCorrect": false
+        },
+        {
+          "text": "Lana",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debían hacer los sacerdotes con el cabello?",
+      "explanation": "No raparán su cabeza, ni dejarán crecer el cabello, sino que lo recortarán trasquilando sus cabezas.",
+      "bibleReference": "Ezequiel 44:20",
+      "answers": [
+        {
+          "text": "Raparlo del todo",
+          "isCorrect": false
+        },
+        {
+          "text": "Recortarlo",
+          "isCorrect": true
+        },
+        {
+          "text": "Dejarlo crecer",
+          "isCorrect": false
+        },
+        {
+          "text": "Cubrirlo de ceniza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué no beberá ningún sacerdote cuando haya de entrar en el atrio interior?",
+      "explanation": "El versículo dice: ninguno de los sacerdotes beberá vino cuando hubieren de entrar en el atrio interior.",
+      "bibleReference": "Ezequiel 44:21",
+      "answers": [
+        {
+          "text": "Agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Leche",
+          "isCorrect": false
+        },
+        {
+          "text": "Vino",
+          "isCorrect": true
+        },
+        {
+          "text": "Aceite",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con quiénes podían casarse los sacerdotes?",
+      "explanation": "No tomarán viuda ni repudiada, sino vírgenes del linaje de la casa de Israel, o viuda de sacerdote.",
+      "bibleReference": "Ezequiel 44:22",
+      "answers": [
+        {
+          "text": "Con cualquier viuda del pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una mujer repudiada",
+          "isCorrect": false
+        },
+        {
+          "text": "Con vírgenes de Israel o viuda de sacerdote",
+          "isCorrect": true
+        },
+        {
+          "text": "Con una mujer extranjera",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál será la heredad de los sacerdotes, según el versículo 28?",
+      "explanation": "Jehová dice: yo seré su heredad; y no les daréis posesión en Israel: yo soy su posesión.",
+      "bibleReference": "Ezequiel 44:28",
+      "answers": [
+        {
+          "text": "Una parte de cada tribu",
+          "isCorrect": false
+        },
+        {
+          "text": "Jehová mismo",
+          "isCorrect": true
+        },
+        {
+          "text": "Las ciudades del monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Los campos de Basán",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

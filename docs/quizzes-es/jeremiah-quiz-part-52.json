@@ -1,0 +1,242 @@
+{
+  "title": "Jeremías Quiz bíblico - Capítulo 52",
+  "description": "Diez preguntas sobre Jeremías 52: la caída de Jerusalem, la suerte de Sedechîas, la casa de Jehová quemada y Joachîn sacado de la cárcel.",
+  "slug": "jeremiah-quiz-part-52",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué edad tenía Sedechîas cuando comenzó a reinar?",
+      "explanation": "Sedechîas era de edad de veintiún años cuando comenzó a reinar, y reinó once años en Jerusalem.",
+      "bibleReference": "Jeremías 52:1",
+      "answers": [
+        {
+          "text": "Dieciocho años",
+          "isCorrect": false
+        },
+        {
+          "text": "Veinticinco años",
+          "isCorrect": false
+        },
+        {
+          "text": "Veintiún años",
+          "isCorrect": true
+        },
+        {
+          "text": "Treinta y dos años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba la madre de Sedechîas?",
+      "explanation": "Su madre se llamaba Hamutal, hija de Jeremías, de Libna.",
+      "bibleReference": "Jeremías 52:1",
+      "answers": [
+        {
+          "text": "Hamutal",
+          "isCorrect": true
+        },
+        {
+          "text": "Nehusta",
+          "isCorrect": false
+        },
+        {
+          "text": "Jedida",
+          "isCorrect": false
+        },
+        {
+          "text": "Maachâ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde alcanzó el ejército de los Caldeos a Sedechîas?",
+      "explanation": "El ejército de los Caldeos siguió al rey y alcanzó a Sedechîas en los llanos de Jericó.",
+      "bibleReference": "Jeremías 52:8",
+      "answers": [
+        {
+          "text": "En el valle de Hinnom",
+          "isCorrect": false
+        },
+        {
+          "text": "En los llanos de Jericó",
+          "isCorrect": true
+        },
+        {
+          "text": "En el monte de las Olivas",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto al río Eufrates",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo el rey de Babilonia con Sedechîas mismo en Ribla?",
+      "explanation": "Le sacó los ojos, le aprisionó con grillos y lo hizo llevar a Babilonia, a la casa de la cárcel, hasta el día en que murió.",
+      "bibleReference": "Jeremías 52:11",
+      "answers": [
+        {
+          "text": "Lo dejó volver a Jerusalem como siervo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo hizo gobernador sobre Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo sentó a su mesa todos los días",
+          "isCorrect": false
+        },
+        {
+          "text": "Le sacó los ojos y lo llevó preso a Babilonia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién vino a Jerusalem en el mes quinto y quemó la casa de Jehová?",
+      "explanation": "Vino Nabuzaradán, capitán de la guardia, y quemó la casa de Jehová, la casa del rey y todas las casas de Jerusalem.",
+      "bibleReference": "Jeremías 52:12-13",
+      "answers": [
+        {
+          "text": "Evil-merodach, rey de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Sophonías, segundo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Seraías, principal sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Nabuzaradán, capitán de la guardia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué dejó Nabuzaradán a algunos de los pobres del país?",
+      "explanation": "Dejó de los pobres del país para viñadores y labradores.",
+      "bibleReference": "Jeremías 52:16",
+      "answers": [
+        {
+          "text": "Para soldados de su ejército",
+          "isCorrect": false
+        },
+        {
+          "text": "Para viñadores y labradores",
+          "isCorrect": true
+        },
+        {
+          "text": "Para porteros del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para cantores del rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué había debajo de las basas que hizo el rey Salomón?",
+      "explanation": "El texto menciona las dos columnas, un mar, y doce bueyes de bronce que estaban debajo de las basas.",
+      "bibleReference": "Jeremías 52:20",
+      "answers": [
+        {
+          "text": "Doce bueyes de bronce",
+          "isCorrect": true
+        },
+        {
+          "text": "Doce leones de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete candeleros de plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuatro ruedas de hierro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué altura tenía cada columna de bronce?",
+      "explanation": "La altura de la columna era de dieciocho codos, y un hilo de doce codos la rodeaba.",
+      "bibleReference": "Jeremías 52:21",
+      "answers": [
+        {
+          "text": "Cinco codos",
+          "isCorrect": false
+        },
+        {
+          "text": "Treinta codos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dieciocho codos",
+          "isCorrect": true
+        },
+        {
+          "text": "Diez codos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 30, ¿cuántas personas fueron trasportadas en total?",
+      "explanation": "El versículo 30 concluye: todas las personas fueron cuatro mil seiscientas.",
+      "bibleReference": "Jeremías 52:30",
+      "answers": [
+        {
+          "text": "Cuatro mil seiscientas",
+          "isCorrect": true
+        },
+        {
+          "text": "Tres mil veintitrés",
+          "isCorrect": false
+        },
+        {
+          "text": "Ochocientas treinta y dos",
+          "isCorrect": false
+        },
+        {
+          "text": "Setecientas cuarenta y cinco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué rey de Babilonia sacó a Joachîn de la casa de la cárcel?",
+      "explanation": "En el año primero de su reinado, Evil-merodach, rey de Babilonia, alzó la cabeza de Joachîn y lo sacó de la cárcel.",
+      "bibleReference": "Jeremías 52:31",
+      "answers": [
+        {
+          "text": "Nabucodonosor",
+          "isCorrect": false
+        },
+        {
+          "text": "Evil-merodach",
+          "isCorrect": true
+        },
+        {
+          "text": "Merodach",
+          "isCorrect": false
+        },
+        {
+          "text": "Nabuzaradán",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

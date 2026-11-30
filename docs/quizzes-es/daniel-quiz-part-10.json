@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 10",
+  "description": "Diez preguntas sobre Daniel 10: el ayuno de tres semanas de Daniel, la visión del varón vestido de lienzos junto al río Hiddekel y la ayuda de Miguel.",
+  "slug": "daniel-quiz-part-10",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿En qué año de Ciro rey de Persia fue revelada la palabra a Daniel?",
+      "explanation": "Daniel 10:1 dice que fue en el tercer año de Ciro rey de Persia.",
+      "bibleReference": "Daniel 10:1",
+      "answers": [
+        {
+          "text": "En el primer año",
+          "isCorrect": false
+        },
+        {
+          "text": "En el segundo año",
+          "isCorrect": false
+        },
+        {
+          "text": "En el séptimo año",
+          "isCorrect": false
+        },
+        {
+          "text": "En el tercer año",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por cuánto tiempo estuvo Daniel triste?",
+      "explanation": "Daniel 10:2 dice que Daniel se contristó por espacio de tres semanas.",
+      "bibleReference": "Daniel 10:2",
+      "answers": [
+        {
+          "text": "Por siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Por tres semanas",
+          "isCorrect": true
+        },
+        {
+          "text": "Por cuarenta días",
+          "isCorrect": false
+        },
+        {
+          "text": "Por un año",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué no hizo Daniel durante esos días?",
+      "explanation": "Daniel 10:3 dice que no comió pan delicado, ni entró carne ni vino en su boca, ni se ungió con ungüento.",
+      "bibleReference": "Daniel 10:3",
+      "answers": [
+        {
+          "text": "No salió de su casa ni habló con nadie",
+          "isCorrect": false
+        },
+        {
+          "text": "No durmió en su cama durante esos días",
+          "isCorrect": false
+        },
+        {
+          "text": "No comió pan delicado ni probó carne ni vino",
+          "isCorrect": true
+        },
+        {
+          "text": "No se presentó ante el rey de Persia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A la orilla de qué río estaba Daniel el día veinticuatro del mes primero?",
+      "explanation": "Daniel 10:4 dice que estaba a la orilla del gran río Hiddekel.",
+      "bibleReference": "Daniel 10:4",
+      "answers": [
+        {
+          "text": "Del gran río Hiddekel",
+          "isCorrect": true
+        },
+        {
+          "text": "Del río Ulai en Susán",
+          "isCorrect": false
+        },
+        {
+          "text": "Del gran río Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Del gran río Nilo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué estaban ceñidos los lomos del varón vestido de lienzos?",
+      "explanation": "Daniel 10:5 dice que sus lomos estaban ceñidos de oro de Uphaz.",
+      "bibleReference": "Daniel 10:5",
+      "answers": [
+        {
+          "text": "Con una cuerda de lino",
+          "isCorrect": false
+        },
+        {
+          "text": "Con cuero de carnero",
+          "isCorrect": false
+        },
+        {
+          "text": "Con plata refinada",
+          "isCorrect": false
+        },
+        {
+          "text": "Con oro de Uphaz",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo eran los ojos del varón que vio Daniel?",
+      "explanation": "Daniel 10:6 dice que sus ojos eran como antorchas de fuego.",
+      "bibleReference": "Daniel 10:6",
+      "answers": [
+        {
+          "text": "Como antorchas de fuego",
+          "isCorrect": true
+        },
+        {
+          "text": "Como zafiros brillantes",
+          "isCorrect": false
+        },
+        {
+          "text": "Como estrellas del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como ojos de paloma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron los hombres que estaban con Daniel?",
+      "explanation": "Daniel 10:7 dice que no vieron la visión, sino que cayó sobre ellos un gran temor, y huyeron y se escondieron.",
+      "bibleReference": "Daniel 10:7",
+      "answers": [
+        {
+          "text": "Vieron la visión con él",
+          "isCorrect": false
+        },
+        {
+          "text": "Huyeron y se escondieron",
+          "isCorrect": true
+        },
+        {
+          "text": "Se postraron y adoraron",
+          "isCorrect": false
+        },
+        {
+          "text": "Se quedaron dormidos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos días se puso contra el mensajero el príncipe del reino de Persia?",
+      "explanation": "Daniel 10:13 dice que el príncipe del reino de Persia se puso contra él veintiún días.",
+      "bibleReference": "Daniel 10:13",
+      "answers": [
+        {
+          "text": "Tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": false
+        },
+        {
+          "text": "Veintiún días",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién vino a ayudar al mensajero, según el versículo 13?",
+      "explanation": "Daniel 10:13 dice que Miguel, uno de los principales príncipes, vino para ayudarlo.",
+      "bibleReference": "Daniel 10:13",
+      "answers": [
+        {
+          "text": "Gabriel",
+          "isCorrect": false
+        },
+        {
+          "text": "Miguel",
+          "isCorrect": true
+        },
+        {
+          "text": "Ciro",
+          "isCorrect": false
+        },
+        {
+          "text": "El príncipe de Grecia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el mensajero, ¿quién vendrá cuando él salga?",
+      "explanation": "Daniel 10:20 dice: en saliendo yo, luego viene el príncipe de Grecia.",
+      "bibleReference": "Daniel 10:20",
+      "answers": [
+        {
+          "text": "El rey de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "El príncipe de Media",
+          "isCorrect": false
+        },
+        {
+          "text": "El rey de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "El príncipe de Grecia",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

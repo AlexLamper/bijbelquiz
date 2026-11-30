@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 8",
+  "description": "Diez preguntas sobre Daniel 8: la visión del carnero y el macho cabrío junto al río Ulai, el cuerno pequeño y la explicación de Gabriel.",
+  "slug": "daniel-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿En qué año del rey Belsasar tuvo Daniel esta visión?",
+      "explanation": "Daniel 8:1 dice que fue en el año tercero del reinado del rey Belsasar.",
+      "bibleReference": "Daniel 8:1",
+      "answers": [
+        {
+          "text": "En el primer año",
+          "isCorrect": false
+        },
+        {
+          "text": "En el segundo año",
+          "isCorrect": false
+        },
+        {
+          "text": "En el año tercero",
+          "isCorrect": true
+        },
+        {
+          "text": "En el año séptimo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Junto a qué río estaba Daniel en la visión?",
+      "explanation": "Daniel 8:2 dice que estaba en Susán y vio en visión estando junto al río Ulai.",
+      "bibleReference": "Daniel 8:2",
+      "answers": [
+        {
+          "text": "El río Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "El río Nilo",
+          "isCorrect": false
+        },
+        {
+          "text": "El río Eufrates",
+          "isCorrect": false
+        },
+        {
+          "text": "El río Ulai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo eran los cuernos del carnero?",
+      "explanation": "Daniel 8:3 dice que el carnero tenía dos cuernos altos, y el uno era más alto que el otro.",
+      "bibleReference": "Daniel 8:3",
+      "answers": [
+        {
+          "text": "Dos cuernos altos, uno más alto que el otro",
+          "isCorrect": true
+        },
+        {
+          "text": "Diez cuernos iguales",
+          "isCorrect": false
+        },
+        {
+          "text": "Un solo cuerno entre los ojos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuatro cuernos hacia los cuatro vientos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenía el macho de cabrío entre sus ojos?",
+      "explanation": "Daniel 8:5 dice que el macho de cabrío tenía un cuerno notable entre sus ojos.",
+      "bibleReference": "Daniel 8:5",
+      "answers": [
+        {
+          "text": "Una corona de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Un cuerno notable",
+          "isCorrect": true
+        },
+        {
+          "text": "Una estrella brillante",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres costillas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pasó cuando fue quebrado el gran cuerno del macho de cabrío?",
+      "explanation": "Daniel 8:8 dice que en su lugar subieron otros cuatro cuernos maravillosos hacia los cuatro vientos del cielo.",
+      "bibleReference": "Daniel 8:8",
+      "answers": [
+        {
+          "text": "El macho de cabrío murió",
+          "isCorrect": false
+        },
+        {
+          "text": "Subieron otros cuatro cuernos en su lugar",
+          "isCorrect": true
+        },
+        {
+          "text": "Subieron diez cuernos pequeños",
+          "isCorrect": false
+        },
+        {
+          "text": "El carnero recobró sus fuerzas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta cuándo durará la visión antes de que el santuario sea purificado?",
+      "explanation": "Daniel 8:14 dice: hasta dos mil y trescientos días de tarde y mañana; y el santuario será purificado.",
+      "bibleReference": "Daniel 8:14",
+      "answers": [
+        {
+          "text": "Hasta setenta semanas determinadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta mil y doscientos días de tarde y mañana",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta siete tiempos y la mitad de un tiempo",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta dos mil y trescientos días de tarde y mañana",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quién mandó la voz entre las riberas de Ulai que enseñara la visión a Daniel?",
+      "explanation": "Daniel 8:16 dice que una voz gritó: Gabriel, enseña la visión a éste.",
+      "bibleReference": "Daniel 8:16",
+      "answers": [
+        {
+          "text": "A Gabriel",
+          "isCorrect": true
+        },
+        {
+          "text": "A Miguel",
+          "isCorrect": false
+        },
+        {
+          "text": "A un vigilante santo",
+          "isCorrect": false
+        },
+        {
+          "text": "A Arioch",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué representa el carnero con cuernos?",
+      "explanation": "Daniel 8:20 dice que el carnero son los reyes de Media y de Persia.",
+      "bibleReference": "Daniel 8:20",
+      "answers": [
+        {
+          "text": "El rey de Javán",
+          "isCorrect": false
+        },
+        {
+          "text": "Los reyes de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Los reyes de Media y de Persia",
+          "isCorrect": true
+        },
+        {
+          "text": "Los reyes de Babilonia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué representa el macho cabrío?",
+      "explanation": "Daniel 8:21 dice que el macho cabrío es el rey de Javán.",
+      "bibleReference": "Daniel 8:21",
+      "answers": [
+        {
+          "text": "El rey de Persia",
+          "isCorrect": false
+        },
+        {
+          "text": "El rey de Media",
+          "isCorrect": false
+        },
+        {
+          "text": "El príncipe de los ejércitos",
+          "isCorrect": false
+        },
+        {
+          "text": "El rey de Javán",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pasó a Daniel después de la visión?",
+      "explanation": "Daniel 8:27 dice que Daniel fue quebrantado y estuvo enfermo algunos días; después hizo el negocio del rey.",
+      "bibleReference": "Daniel 8:27",
+      "answers": [
+        {
+          "text": "Estuvo enfermo algunos días",
+          "isCorrect": true
+        },
+        {
+          "text": "Fue echado en un foso",
+          "isCorrect": false
+        },
+        {
+          "text": "Fue llevado a Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Perdió la vista",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

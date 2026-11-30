@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 6",
+  "description": "Diez preguntas sobre Daniel 6: el edicto de Darío, la oración de Daniel junto a la ventana y su liberación en el foso de los leones.",
+  "slug": "daniel-quiz-part-6",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cuántos gobernadores puso Darío sobre el reino?",
+      "explanation": "Daniel 6:1 dice que pareció bien a Darío constituir sobre el reino ciento veinte gobernadores.",
+      "bibleReference": "Daniel 6:1",
+      "answers": [
+        {
+          "text": "Ciento setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Doscientos veinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta y dos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ciento veinte",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué cargo tenía Daniel según el versículo 2?",
+      "explanation": "Daniel 6:2 dice que sobre los gobernadores había tres presidentes, y que Daniel era uno de ellos.",
+      "bibleReference": "Daniel 6:2",
+      "answers": [
+        {
+          "text": "Era el capitán de la guarda",
+          "isCorrect": false
+        },
+        {
+          "text": "Era uno de los tres presidentes",
+          "isCorrect": true
+        },
+        {
+          "text": "Era el copero del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Era el tesorero del palacio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no hallaban falta alguna en Daniel?",
+      "explanation": "Daniel 6:4 dice que no podían hallar ocasión ni falta porque él era fiel.",
+      "bibleReference": "Daniel 6:4",
+      "answers": [
+        {
+          "text": "Porque el rey lo escondía",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque nunca salía de su casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque él era fiel",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque sobornaba a los gobernadores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Durante cuántos días prohibía el edicto pedir a cualquier dios u hombre, salvo al rey?",
+      "explanation": "Daniel 6:7 habla de un edicto para que nadie hiciera petición a dios u hombre en el espacio de treinta días, sino al rey.",
+      "bibleReference": "Daniel 6:7",
+      "answers": [
+        {
+          "text": "Treinta días",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez días",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hacia dónde estaban las ventanas abiertas de la cámara de Daniel?",
+      "explanation": "Daniel 6:10 dice que las ventanas de su cámara estaban abiertas hacia Jerusalem.",
+      "bibleReference": "Daniel 6:10",
+      "answers": [
+        {
+          "text": "Hacia Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacia Persia",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacia el río",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacia Jerusalem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas veces al día se arrodillaba Daniel para orar?",
+      "explanation": "Daniel 6:10 dice que se hincaba de rodillas tres veces al día y oraba, como lo solía hacer antes.",
+      "bibleReference": "Daniel 6:10",
+      "answers": [
+        {
+          "text": "Tres veces",
+          "isCorrect": true
+        },
+        {
+          "text": "Una vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete veces",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué selló el rey la piedra puesta sobre la puerta del foso?",
+      "explanation": "Daniel 6:17 dice que el rey la selló con su anillo y con el anillo de sus príncipes.",
+      "bibleReference": "Daniel 6:17",
+      "answers": [
+        {
+          "text": "Con cera y cuerdas",
+          "isCorrect": false
+        },
+        {
+          "text": "Con su anillo y el de sus príncipes",
+          "isCorrect": true
+        },
+        {
+          "text": "Con la sangre de un cordero",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una cadena de hierro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo el ángel que Dios envió, según Daniel?",
+      "explanation": "Daniel 6:22 dice que Dios envió su ángel, el cual cerró la boca de los leones.",
+      "bibleReference": "Daniel 6:22",
+      "answers": [
+        {
+          "text": "Mató a los leones",
+          "isCorrect": false
+        },
+        {
+          "text": "Abrió la puerta del foso",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerró la boca de los leones",
+          "isCorrect": true
+        },
+        {
+          "text": "Sacó a Daniel volando",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pasó con los hombres que habían acusado a Daniel?",
+      "explanation": "Daniel 6:24 dice que fueron echados en el foso y que, antes de llegar al suelo, los leones quebrantaron todos sus huesos.",
+      "bibleReference": "Daniel 6:24",
+      "answers": [
+        {
+          "text": "El rey los perdonó y los dejó libres",
+          "isCorrect": false
+        },
+        {
+          "text": "Los leones quebrantaron todos sus huesos",
+          "isCorrect": true
+        },
+        {
+          "text": "Fueron desterrados a la tierra de Media",
+          "isCorrect": false
+        },
+        {
+          "text": "Huyeron del reino antes de ser juzgados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Durante el reinado de quiénes fue prosperado Daniel?",
+      "explanation": "Daniel 6:28 dice que Daniel fue prosperado durante el reinado de Darío y durante el reinado de Ciro, Persa.",
+      "bibleReference": "Daniel 6:28",
+      "answers": [
+        {
+          "text": "De Nabucodonosor y Belsasar",
+          "isCorrect": false
+        },
+        {
+          "text": "De Joacim y Nabucodonosor",
+          "isCorrect": false
+        },
+        {
+          "text": "De Belsasar y Darío",
+          "isCorrect": false
+        },
+        {
+          "text": "De Darío y de Ciro",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

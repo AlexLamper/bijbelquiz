@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre Daniel 5: el banquete de Belsasar con los vasos del templo, la escritura en la pared y su declaración por Daniel.",
+  "slug": "daniel-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A cuántos de sus príncipes hizo Belsasar un gran banquete?",
+      "explanation": "Daniel 5:1 dice que el rey Belsasar hizo un gran banquete a mil de sus príncipes.",
+      "bibleReference": "Daniel 5:1",
+      "answers": [
+        {
+          "text": "A mil",
+          "isCorrect": true
+        },
+        {
+          "text": "A cien",
+          "isCorrect": false
+        },
+        {
+          "text": "A ciento veinte",
+          "isCorrect": false
+        },
+        {
+          "text": "A setenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandó traer Belsasar con el gusto del vino?",
+      "explanation": "Daniel 5:2 dice que mandó traer los vasos de oro y de plata que Nabucodonosor había traído del templo de Jerusalem.",
+      "bibleReference": "Daniel 5:2",
+      "answers": [
+        {
+          "text": "La estatua de oro del campo de Dura",
+          "isCorrect": false
+        },
+        {
+          "text": "Los libros de los magos y astrólogos de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Los vasos de oro y de plata del templo de Jerusalem",
+          "isCorrect": true
+        },
+        {
+          "text": "La corona de los reyes de Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde escribían los dedos de mano de hombre?",
+      "explanation": "Daniel 5:5 dice que escribían delante del candelero sobre lo encalado de la pared del palacio real.",
+      "bibleReference": "Daniel 5:5",
+      "answers": [
+        {
+          "text": "Sobre la mesa de oro del banquete real",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre lo encalado de la pared del palacio",
+          "isCorrect": true
+        },
+        {
+          "text": "En un rollo de pergamino sellado",
+          "isCorrect": false
+        },
+        {
+          "text": "En el suelo de la sala del banquete",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué lugar en el reino prometió el rey a quien leyera la escritura?",
+      "explanation": "Daniel 5:7 dice que se enseñorearía el tercero en el reino.",
+      "bibleReference": "Daniel 5:7",
+      "answers": [
+        {
+          "text": "El segundo",
+          "isCorrect": false
+        },
+        {
+          "text": "El primero",
+          "isCorrect": false
+        },
+        {
+          "text": "El décimo",
+          "isCorrect": false
+        },
+        {
+          "text": "El tercero",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién entró a la sala del banquete y habló al rey acerca de Daniel?",
+      "explanation": "Daniel 5:10-12 dice que la reina entró a la sala del banquete y aconsejó llamar a Daniel.",
+      "bibleReference": "Daniel 5:10-12",
+      "answers": [
+        {
+          "text": "El capitán de la guarda",
+          "isCorrect": false
+        },
+        {
+          "text": "El príncipe de los eunucos",
+          "isCorrect": false
+        },
+        {
+          "text": "La reina",
+          "isCorrect": true
+        },
+        {
+          "text": "Un profeta de Judea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Daniel cuando el rey le ofreció dones?",
+      "explanation": "Daniel 5:17 dice que Daniel respondió: tus dones sean para ti, y tus presentes dalos a otro.",
+      "bibleReference": "Daniel 5:17",
+      "answers": [
+        {
+          "text": "Que se quedara con sus dones o los diera a otro",
+          "isCorrect": true
+        },
+        {
+          "text": "Que aceptaba el collar pero no la púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pedía el doble de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que solo quería volver a Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué significa TEKEL según Daniel?",
+      "explanation": "Daniel 5:27 dice: TEKEL: pesado has sido en balanza, y fuiste hallado falto.",
+      "bibleReference": "Daniel 5:27",
+      "answers": [
+        {
+          "text": "Contó Dios tu reino, y lo ha rematado",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu reino durará para siempre sobre la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Tus dioses de oro y de plata te librarán",
+          "isCorrect": false
+        },
+        {
+          "text": "Pesado has sido en balanza, y fuiste hallado falto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes fue dado el reino según la declaración de PERES?",
+      "explanation": "Daniel 5:28 dice: tu reino fue rompido, y es dado a Medos y Persas.",
+      "bibleReference": "Daniel 5:28",
+      "answers": [
+        {
+          "text": "A los Egipcios",
+          "isCorrect": false
+        },
+        {
+          "text": "A Medos y Persas",
+          "isCorrect": true
+        },
+        {
+          "text": "A los Asirios",
+          "isCorrect": false
+        },
+        {
+          "text": "A los hijos de Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pasó a Belsasar aquella misma noche?",
+      "explanation": "Daniel 5:30 dice que la misma noche fue muerto Belsasar, rey de los Caldeos.",
+      "bibleReference": "Daniel 5:30",
+      "answers": [
+        {
+          "text": "Fue muerto",
+          "isCorrect": true
+        },
+        {
+          "text": "Huyó a Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Se arrepintió y adoró a Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Fue llevado cautivo a Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién tomó el reino al final del capítulo?",
+      "explanation": "Daniel 5:31 dice que Darío de Media tomó el reino, siendo de sesenta y dos años.",
+      "bibleReference": "Daniel 5:31",
+      "answers": [
+        {
+          "text": "Ciro, Persa",
+          "isCorrect": false
+        },
+        {
+          "text": "Darío de Media",
+          "isCorrect": true
+        },
+        {
+          "text": "Nabucodonosor",
+          "isCorrect": false
+        },
+        {
+          "text": "Arioch",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Daniel 1: Daniel y sus compañeros en Babilonia, sus nuevos nombres, la prueba de las legumbres y la sabiduría que Dios les dio.",
+  "slug": "daniel-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué rey de Babilonia vino a Jerusalem y la cercó en el año tercero de Joacim?",
+      "explanation": "Daniel 1:1 dice que en el año tercero del reinado de Joacim vino Nabucodonosor rey de Babilonia a Jerusalem y la cercó.",
+      "bibleReference": "Daniel 1:1",
+      "answers": [
+        {
+          "text": "Nabucodonosor",
+          "isCorrect": true
+        },
+        {
+          "text": "Darío de Media",
+          "isCorrect": false
+        },
+        {
+          "text": "Senaquerib",
+          "isCorrect": false
+        },
+        {
+          "text": "Belsasar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué tierra llevó el rey los vasos de la casa de Dios?",
+      "explanation": "Daniel 1:2 dice que los trajo a tierra de Sinar, a la casa de su dios.",
+      "bibleReference": "Daniel 1:2",
+      "answers": [
+        {
+          "text": "A la tierra de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "A la ciudad de Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "A tierra de Sinar",
+          "isCorrect": true
+        },
+        {
+          "text": "A la tierra de Moab",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién era el príncipe de los eunucos del rey?",
+      "explanation": "Daniel 1:3 dice que el rey habló a Aspenaz, príncipe de sus eunucos.",
+      "bibleReference": "Daniel 1:3",
+      "answers": [
+        {
+          "text": "Melsar",
+          "isCorrect": false
+        },
+        {
+          "text": "Aspenaz",
+          "isCorrect": true
+        },
+        {
+          "text": "Arioch",
+          "isCorrect": false
+        },
+        {
+          "text": "Joacim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué nombre puso el príncipe de los eunucos a Daniel?",
+      "explanation": "Daniel 1:7 dice que a Daniel le puso por nombre Beltsasar.",
+      "bibleReference": "Daniel 1:7",
+      "answers": [
+        {
+          "text": "Sadrach",
+          "isCorrect": false
+        },
+        {
+          "text": "Mesach",
+          "isCorrect": false
+        },
+        {
+          "text": "Abed-nego",
+          "isCorrect": false
+        },
+        {
+          "text": "Beltsasar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué se propuso Daniel no contaminarse?",
+      "explanation": "Daniel 1:8 dice que Daniel propuso en su corazón no contaminarse con la ración de la comida del rey ni con el vino que él bebía.",
+      "bibleReference": "Daniel 1:8",
+      "answers": [
+        {
+          "text": "Con las aguas del río",
+          "isCorrect": false
+        },
+        {
+          "text": "Con el oro de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la comida y el vino del rey",
+          "isCorrect": true
+        },
+        {
+          "text": "Con los libros de los Caldeos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pidió Daniel que les dieran de comer y de beber durante la prueba?",
+      "explanation": "Daniel 1:12 dice que Daniel pidió que les dieran legumbres a comer y agua a beber.",
+      "bibleReference": "Daniel 1:12",
+      "answers": [
+        {
+          "text": "Legumbres y agua",
+          "isCorrect": true
+        },
+        {
+          "text": "Pan y leche",
+          "isCorrect": false
+        },
+        {
+          "text": "Carne y vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Frutas y miel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos días duraría la prueba que propuso Daniel?",
+      "explanation": "Daniel 1:12 y 1:14 dicen que Daniel pidió una prueba de diez días y que así se hizo.",
+      "bibleReference": "Daniel 1:12-14",
+      "answers": [
+        {
+          "text": "Tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez días",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 17, ¿qué entendimiento especial tuvo Daniel?",
+      "explanation": "Daniel 1:17 dice que Daniel tuvo entendimiento en toda visión y sueños.",
+      "bibleReference": "Daniel 1:17",
+      "answers": [
+        {
+          "text": "Conocimiento de las estrellas para la guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Entendimiento en toda visión y sueños",
+          "isCorrect": true
+        },
+        {
+          "text": "Habilidad para construir palacios",
+          "isCorrect": false
+        },
+        {
+          "text": "Fuerza para vencer a los leones",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas veces mejores que los magos y astrólogos halló el rey a los cuatro jóvenes?",
+      "explanation": "Daniel 1:20 dice que el rey los halló diez veces mejores que todos los magos y astrólogos de su reino.",
+      "bibleReference": "Daniel 1:20",
+      "answers": [
+        {
+          "text": "Diez veces",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Cien veces",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta cuándo estuvo Daniel, según el último versículo?",
+      "explanation": "Daniel 1:21 dice que Daniel estuvo hasta el año primero del rey Ciro.",
+      "bibleReference": "Daniel 1:21",
+      "answers": [
+        {
+          "text": "Hasta la muerte de Nabucodonosor",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta el año primero del rey Ciro",
+          "isCorrect": true
+        },
+        {
+          "text": "Hasta el año tercero de Joacim",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta que volvió a Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

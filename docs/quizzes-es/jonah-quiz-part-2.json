@@ -1,0 +1,242 @@
+{
+  "title": "Jonás Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Jonás 2: Jonás en el vientre del pez, su oración a Jehová y su salida a tierra.",
+  "slug": "jonah-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué había preparado Jehová para que tragara a Jonás?",
+      "explanation": "Jonás 2:1 dice que Jehová había prevenido un gran pez que tragase a Jonás.",
+      "bibleReference": "Jonás 2:1",
+      "answers": [
+        {
+          "text": "Una barca",
+          "isCorrect": false
+        },
+        {
+          "text": "Una gran ola",
+          "isCorrect": false
+        },
+        {
+          "text": "Un gran pez",
+          "isCorrect": true
+        },
+        {
+          "text": "Una gran serpiente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo estuvo Jonás en el vientre del pez?",
+      "explanation": "Jonás 2:1 dice que estuvo en el vientre del pez tres días y tres noches.",
+      "bibleReference": "Jonás 2:1",
+      "answers": [
+        {
+          "text": "Tres días y tres noches",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días y cuarenta noches",
+          "isCorrect": false
+        },
+        {
+          "text": "Un día y una noche",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Desde dónde oró Jonás a Jehová su Dios?",
+      "explanation": "Jonás 2:2 dice que oró Jonás desde el vientre del pez a Jehová su Dios.",
+      "bibleReference": "Jonás 2:2",
+      "answers": [
+        {
+          "text": "Desde la nave",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde la orilla del mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde las puertas de Nínive",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde el vientre del pez",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según su oración, ¿qué hizo Jehová cuando Jonás clamó en su tribulación?",
+      "explanation": "Jonás 2:3 dice: Clamé de mi tribulación a Jehová, y él me oyó.",
+      "bibleReference": "Jonás 2:3",
+      "answers": [
+        {
+          "text": "No le respondió",
+          "isCorrect": false
+        },
+        {
+          "text": "Le oyó",
+          "isCorrect": true
+        },
+        {
+          "text": "Le envió más olas",
+          "isCorrect": false
+        },
+        {
+          "text": "Se apartó de él",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jonás que pasaron sobre él?",
+      "explanation": "Jonás 2:4 dice: todas tus ondas y tus olas pasaron sobre mí.",
+      "bibleReference": "Jonás 2:4",
+      "answers": [
+        {
+          "text": "Los peces del mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Las naves de Tarsis",
+          "isCorrect": false
+        },
+        {
+          "text": "Las nubes del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Las ondas y las olas de Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Aunque se sentía echado de delante de los ojos de Dios, ¿qué dice Jonás que aún vería?",
+      "explanation": "Jonás 2:5 dice: Echado soy de delante de tus ojos: mas aun veré tu santo templo.",
+      "bibleReference": "Jonás 2:5",
+      "answers": [
+        {
+          "text": "La ciudad de Tarsis",
+          "isCorrect": false
+        },
+        {
+          "text": "Nínive destruida",
+          "isCorrect": false
+        },
+        {
+          "text": "El santo templo de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "La casa de su padre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se enredó a la cabeza de Jonás?",
+      "explanation": "Jonás 2:6 dice: la ova se enredó a mi cabeza.",
+      "bibleReference": "Jonás 2:6",
+      "answers": [
+        {
+          "text": "Una red de pescar",
+          "isCorrect": false
+        },
+        {
+          "text": "La ova",
+          "isCorrect": true
+        },
+        {
+          "text": "Una cuerda de la nave",
+          "isCorrect": false
+        },
+        {
+          "text": "Una cadena",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta dónde dice Jonás que descendió?",
+      "explanation": "Jonás 2:7 dice: Descendí a las raíces de los montes.",
+      "bibleReference": "Jonás 2:7",
+      "answers": [
+        {
+          "text": "A las raíces de los montes",
+          "isCorrect": true
+        },
+        {
+          "text": "Al fondo del navío",
+          "isCorrect": false
+        },
+        {
+          "text": "A las puertas de Nínive",
+          "isCorrect": false
+        },
+        {
+          "text": "A las arenas de la playa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué abandonan los que guardan las vanidades ilusorias?",
+      "explanation": "Jonás 2:9 dice: Los que guardan las vanidades ilusorias, su misericordia abandonan.",
+      "bibleReference": "Jonás 2:9",
+      "answers": [
+        {
+          "text": "Sus riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Su propia tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Su misericordia",
+          "isCorrect": true
+        },
+        {
+          "text": "Sus promesas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo el pez cuando Jehová le dio la orden?",
+      "explanation": "Jonás 2:10 dice que mandó Jehová al pez, y vomitó a Jonás en tierra.",
+      "bibleReference": "Jonás 2:10",
+      "answers": [
+        {
+          "text": "Llevó a Jonás hasta Tarsis",
+          "isCorrect": false
+        },
+        {
+          "text": "Se hundió en el abismo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dejó a Jonás en la nave",
+          "isCorrect": false
+        },
+        {
+          "text": "Vomitó a Jonás en tierra",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Jonás Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Jonás 1: Jonás huye a Tarsis, la gran tempestad, las suertes y el profeta echado a la mar.",
+  "slug": "jonah-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De quién era hijo Jonás?",
+      "explanation": "Jonás 1:1 dice que la palabra de Jehová fue a Jonás, hijo de Amittai.",
+      "bibleReference": "Jonás 1:1",
+      "answers": [
+        {
+          "text": "De Amós",
+          "isCorrect": false
+        },
+        {
+          "text": "De Amittai",
+          "isCorrect": true
+        },
+        {
+          "text": "De Amasías",
+          "isCorrect": false
+        },
+        {
+          "text": "De Hilcías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué ciudad mandó Jehová a Jonás para pregonar contra ella?",
+      "explanation": "Jonás 1:2 dice: Levántate, y ve a Nínive, ciudad grande, y pregona contra ella.",
+      "bibleReference": "Jonás 1:2",
+      "answers": [
+        {
+          "text": "A Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "A Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "A Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "A Nínive",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde quiso huir Jonás de la presencia de Jehová?",
+      "explanation": "Jonás 1:3 dice que Jonás se levantó para huir de la presencia de Jehová a Tarsis.",
+      "bibleReference": "Jonás 1:3",
+      "answers": [
+        {
+          "text": "A Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "A Chipre",
+          "isCorrect": false
+        },
+        {
+          "text": "A Tarsis",
+          "isCorrect": true
+        },
+        {
+          "text": "A Sidón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué puerto descendió Jonás para encontrar un navío?",
+      "explanation": "Jonás 1:3 dice que descendió a Joppe y halló un navío que partía para Tarsis.",
+      "bibleReference": "Jonás 1:3",
+      "answers": [
+        {
+          "text": "A Joppe",
+          "isCorrect": true
+        },
+        {
+          "text": "A Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "A Gaza",
+          "isCorrect": false
+        },
+        {
+          "text": "A Ascalón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué estaba haciendo Jonás durante la tempestad?",
+      "explanation": "Jonás 1:5 dice que Jonás se había bajado a los lados del buque y se había echado a dormir.",
+      "bibleReference": "Jonás 1:5",
+      "answers": [
+        {
+          "text": "Oraba en la cubierta",
+          "isCorrect": false
+        },
+        {
+          "text": "Remaba con los marineros",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormía en los lados del buque",
+          "isCorrect": true
+        },
+        {
+          "text": "Echaba la carga a la mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pidió el maestre de la nave a Jonás?",
+      "explanation": "Jonás 1:6 dice que el maestre le dijo: Levántate, y clama a tu Dios.",
+      "bibleReference": "Jonás 1:6",
+      "answers": [
+        {
+          "text": "Que le ayudara a echar la carga a la mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se levantara y clamara a su Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Que tomara el timón de la nave",
+          "isCorrect": false
+        },
+        {
+          "text": "Que abandonara la nave en un bote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre quién cayó la suerte que echaron los marineros?",
+      "explanation": "Jonás 1:7 dice que echaron suertes y la suerte cayó sobre Jonás.",
+      "bibleReference": "Jonás 1:7",
+      "answers": [
+        {
+          "text": "Sobre Jonás",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre el maestre",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre el marinero más joven",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre un pasajero de Tarsis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se presentó Jonás ante los marineros?",
+      "explanation": "Jonás 1:9 dice que respondió: Hebreo soy, y temo a Jehová, Dios de los cielos.",
+      "bibleReference": "Jonás 1:9",
+      "answers": [
+        {
+          "text": "Como egipcio que sirve a sus dioses",
+          "isCorrect": false
+        },
+        {
+          "text": "Como ninivita que vuelve a su ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Como mercader que viaja a Tarsis",
+          "isCorrect": false
+        },
+        {
+          "text": "Como hebreo que teme a Jehová",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jonás que hicieran para que la mar se quietara?",
+      "explanation": "Jonás 1:12 dice que les respondió: Tomadme, y echadme a la mar, y la mar se os quietará.",
+      "bibleReference": "Jonás 1:12",
+      "answers": [
+        {
+          "text": "Que volvieran a Joppe",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lo echaran a la mar",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ofrecieran un sacrificio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que echaran suertes otra vez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron los hombres después de que la mar se quietó?",
+      "explanation": "Jonás 1:16 dice que temieron a Jehová con gran temor, ofrecieron sacrificio a Jehová y prometieron votos.",
+      "bibleReference": "Jonás 1:15-16",
+      "answers": [
+        {
+          "text": "Volvieron a llamar cada uno a su dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Echaron al mar el resto de la carga",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofrecieron sacrificio a Jehová y prometieron votos",
+          "isCorrect": true
+        },
+        {
+          "text": "Buscaron a Jonás en el agua sin hallarlo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

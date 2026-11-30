@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 27",
+  "description": "Diez preguntas sobre Ezequiel 27: la endecha sobre Tiro, la nave hermosa, sus mercaderes y su naufragio.",
+  "slug": "ezekiel-quiz-part-27",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué había dicho Tiro de sí misma?",
+      "explanation": "El versículo 3 dice que Tiro decía: Yo soy de perfecta hermosura.",
+      "bibleReference": "Ezequiel 27:3",
+      "answers": [
+        {
+          "text": "Yo soy de perfecta hermosura",
+          "isCorrect": true
+        },
+        {
+          "text": "Yo soy la puerta de las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy la reina de todos los mares",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo nunca seré quebrantada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué madera hicieron el mástil de Tiro?",
+      "explanation": "El versículo 5 dice que tomaron cedros del Líbano para hacerle el mástil.",
+      "bibleReference": "Ezequiel 27:5",
+      "answers": [
+        {
+          "text": "De encinas de Galaad",
+          "isCorrect": false
+        },
+        {
+          "text": "De pinos de Chipre",
+          "isCorrect": false
+        },
+        {
+          "text": "De cedros del Líbano",
+          "isCorrect": true
+        },
+        {
+          "text": "De olivos del Carmelo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué fueron hechos los remos de Tiro?",
+      "explanation": "El versículo 6 dice: de castaños de Basán hicieron tus remos.",
+      "bibleReference": "Ezequiel 27:6",
+      "answers": [
+        {
+          "text": "De robles de Moab",
+          "isCorrect": false
+        },
+        {
+          "text": "De castaños de Basán",
+          "isCorrect": true
+        },
+        {
+          "text": "De sauces del Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "De palmas de Jericó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué era la cortina que servía de vela a Tiro?",
+      "explanation": "El versículo 7 dice que su cortina, que le servía de vela, era de fino lino bordado de Egipto.",
+      "bibleReference": "Ezequiel 27:7",
+      "answers": [
+        {
+          "text": "De pieles de carnero teñidas",
+          "isCorrect": false
+        },
+        {
+          "text": "De seda fina traída de Grecia",
+          "isCorrect": false
+        },
+        {
+          "text": "De lana tejida de Moab",
+          "isCorrect": false
+        },
+        {
+          "text": "De fino lino bordado de Egipto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes fueron los remeros de Tiro, según el versículo 8?",
+      "explanation": "El versículo 8 dice que los moradores de Sidón y de Arvad fueron sus remeros.",
+      "bibleReference": "Ezequiel 27:8",
+      "answers": [
+        {
+          "text": "Los moradores de Gaza y de Asdod",
+          "isCorrect": false
+        },
+        {
+          "text": "Los hijos de Moab y de Ammón",
+          "isCorrect": false
+        },
+        {
+          "text": "Los moradores de Sidón y de Arvad",
+          "isCorrect": true
+        },
+        {
+          "text": "Los marineros de Chipre y Creta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes repararon las hendiduras de la nave?",
+      "explanation": "El versículo 9 dice que los ancianos de Gebal y sus sabios repararon sus hendiduras.",
+      "bibleReference": "Ezequiel 27:9",
+      "answers": [
+        {
+          "text": "Los ancianos de Gebal y sus sabios",
+          "isCorrect": true
+        },
+        {
+          "text": "Los Gammadeos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los príncipes de Cedar",
+          "isCorrect": false
+        },
+        {
+          "text": "Los mercaderes de Seba",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué metales dio Tarsis en las ferias de Tiro?",
+      "explanation": "El versículo 12 dice que Tarsis dio en sus ferias plata, hierro, estaño y plomo.",
+      "bibleReference": "Ezequiel 27:12",
+      "answers": [
+        {
+          "text": "Oro, bronce, cobre y piedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo plata y oro fino",
+          "isCorrect": false
+        },
+        {
+          "text": "Bronce, cobre y marfil",
+          "isCorrect": false
+        },
+        {
+          "text": "Plata, hierro, estaño y plomo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué trajo la casa de Togarma al mercado de Tiro?",
+      "explanation": "El versículo 14 dice que de la casa de Togarma dieron caballos, caballeros y mulos.",
+      "bibleReference": "Ezequiel 27:14",
+      "answers": [
+        {
+          "text": "Camellos, asnos y bueyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Caballos, caballeros y mulos",
+          "isCorrect": true
+        },
+        {
+          "text": "Higos, pasas y dátiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Ovejas, cabras y becerros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué comerciaba Damasco, según el versículo 18?",
+      "explanation": "El versículo 18 dice que Damasco comerciaba con vino de Helbón y lana blanca.",
+      "bibleReference": "Ezequiel 27:18",
+      "answers": [
+        {
+          "text": "Con vino de Helbón y lana blanca",
+          "isCorrect": true
+        },
+        {
+          "text": "Con cuernos de marfil y pavos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con trigos de Minith",
+          "isCorrect": false
+        },
+        {
+          "text": "Con paños para carros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué quebrantó a Tiro en medio de los mares?",
+      "explanation": "El versículo 26 dice: viento solano te quebrantó en medio de los mares.",
+      "bibleReference": "Ezequiel 27:26",
+      "answers": [
+        {
+          "text": "Una tempestad del norte",
+          "isCorrect": false
+        },
+        {
+          "text": "Un terremoto",
+          "isCorrect": false
+        },
+        {
+          "text": "El viento solano",
+          "isCorrect": true
+        },
+        {
+          "text": "Las naves de Tarsis",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

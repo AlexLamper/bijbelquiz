@@ -1,0 +1,242 @@
+{
+  "title": "Joel Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Joel 2: el gran ejército del día de Jehová, el llamado a rasgar el corazón y la promesa del Espíritu sobre toda carne.",
+  "slug": "joel-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Dónde manda tocar trompeta al anunciar el día de Jehová?",
+      "explanation": "Joel 2:1 dice: \"Tocad trompeta en Sión, y pregonad en mi santo monte\".",
+      "bibleReference": "Joel 2:1",
+      "answers": [
+        {
+          "text": "En Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "En Beth-el",
+          "isCorrect": false
+        },
+        {
+          "text": "En Gilgal",
+          "isCorrect": false
+        },
+        {
+          "text": "En Sión",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Como qué es la tierra delante del pueblo grande y fuerte?",
+      "explanation": "Joel 2:3 dice que delante de él la tierra será como el huerto de Edén, y detrás de él como desierto asolado.",
+      "bibleReference": "Joel 2:3",
+      "answers": [
+        {
+          "text": "Como el huerto de Edén",
+          "isCorrect": true
+        },
+        {
+          "text": "Como un mar de cristal",
+          "isCorrect": false
+        },
+        {
+          "text": "Como un campo de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como un valle de huesos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por dónde entrarán en las casas, a manera de ladrones?",
+      "explanation": "Joel 2:9 dice que subirán por las casas y entrarán por las ventanas a manera de ladrones.",
+      "bibleReference": "Joel 2:9",
+      "answers": [
+        {
+          "text": "Por las puertas",
+          "isCorrect": false
+        },
+        {
+          "text": "Por las ventanas",
+          "isCorrect": true
+        },
+        {
+          "text": "Por los tejados",
+          "isCorrect": false
+        },
+        {
+          "text": "Por los sótanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué deben rasgar, según el llamado de Jehová, en lugar de sus vestidos?",
+      "explanation": "Joel 2:13 dice: \"Y lacerad vuestro corazón, y no vuestros vestidos\".",
+      "bibleReference": "Joel 2:13",
+      "answers": [
+        {
+          "text": "Sus mantos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus sacos",
+          "isCorrect": false
+        },
+        {
+          "text": "Su corazón",
+          "isCorrect": true
+        },
+        {
+          "text": "Sus tiendas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién debe salir de su cámara cuando se reúna el pueblo?",
+      "explanation": "Joel 2:16 dice: \"salga de su cámara el novio, y de su tálamo la novia\".",
+      "bibleReference": "Joel 2:16",
+      "answers": [
+        {
+          "text": "El novio",
+          "isCorrect": true
+        },
+        {
+          "text": "El rey",
+          "isCorrect": false
+        },
+        {
+          "text": "El juez",
+          "isCorrect": false
+        },
+        {
+          "text": "El pastor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién promete Jehová alejar y echar en tierra seca y desierta?",
+      "explanation": "Joel 2:20 dice: \"Y haré alejar de vosotros al del aquilón, y echarélo en la tierra seca y desierta\".",
+      "bibleReference": "Joel 2:20",
+      "answers": [
+        {
+          "text": "Al rey de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Al del mediodía",
+          "isCorrect": false
+        },
+        {
+          "text": "Al de Edom",
+          "isCorrect": false
+        },
+        {
+          "text": "Al del aquilón",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué promete Jehová restituir a su pueblo?",
+      "explanation": "Joel 2:25 dice: \"Y os restituiré los años que comió la oruga, la langosta, el pulgón, y el revoltón\".",
+      "bibleReference": "Joel 2:25",
+      "answers": [
+        {
+          "text": "Las ciudades de sus padres",
+          "isCorrect": false
+        },
+        {
+          "text": "El oro que les robaron",
+          "isCorrect": false
+        },
+        {
+          "text": "Los años que comió la oruga",
+          "isCorrect": true
+        },
+        {
+          "text": "Los hijos que perdieron",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre quién promete Dios derramar su Espíritu después de esto?",
+      "explanation": "Joel 2:28 dice: \"derramaré mi Espíritu sobre toda carne\".",
+      "bibleReference": "Joel 2:28",
+      "answers": [
+        {
+          "text": "Solo sobre los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre toda carne",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo sobre los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo sobre los levitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué se tornará la luna antes del día grande y espantoso de Jehová?",
+      "explanation": "Joel 2:31 dice: \"El sol se tornará en tinieblas, y la luna en sangre\".",
+      "bibleReference": "Joel 2:31",
+      "answers": [
+        {
+          "text": "En fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "En sangre",
+          "isCorrect": true
+        },
+        {
+          "text": "En ceniza",
+          "isCorrect": false
+        },
+        {
+          "text": "En humo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién será salvo, según el último versículo?",
+      "explanation": "Joel 2:32 dice que cualquiera que invocare el nombre de Jehová será salvo.",
+      "bibleReference": "Joel 2:32",
+      "answers": [
+        {
+          "text": "Cualquiera que invoque el nombre de Jehová",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo quien viva en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo quien ofrezca holocaustos",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo quien guarde el ayuno",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

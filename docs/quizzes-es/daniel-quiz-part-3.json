@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Daniel 3: la estatua de oro en el campo de Dura, el horno de fuego ardiendo y la liberación de Sadrach, Mesach y Abed-nego.",
+  "slug": "daniel-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué altura tenía la estatua de oro que hizo Nabucodonosor?",
+      "explanation": "Daniel 3:1 dice que la altura de la estatua era de sesenta codos y su anchura de seis codos.",
+      "bibleReference": "Daniel 3:1",
+      "answers": [
+        {
+          "text": "Seis codos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sesenta codos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cien codos",
+          "isCorrect": false
+        },
+        {
+          "text": "Treinta codos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde levantó el rey la estatua de oro?",
+      "explanation": "Daniel 3:1 dice que la levantó en el campo de Dura, en la provincia de Babilonia.",
+      "bibleReference": "Daniel 3:1",
+      "answers": [
+        {
+          "text": "En el campo de Dura",
+          "isCorrect": true
+        },
+        {
+          "text": "En el templo de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "A la orilla del río Ulai",
+          "isCorrect": false
+        },
+        {
+          "text": "En el palacio de Susán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué castigo esperaba al que no se postrara ante la estatua?",
+      "explanation": "Daniel 3:6 dice que sería echado en la misma hora dentro de un horno de fuego ardiendo.",
+      "bibleReference": "Daniel 3:6",
+      "answers": [
+        {
+          "text": "Ser echado al foso de los leones",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser desterrado a la tierra de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser vendido como esclavo a los Medos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser echado en un horno de fuego ardiendo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes denunciaron a los judíos ante el rey?",
+      "explanation": "Daniel 3:8 dice que algunos varones Caldeos se llegaron y denunciaron a los judíos.",
+      "bibleReference": "Daniel 3:8",
+      "answers": [
+        {
+          "text": "Los sacerdotes de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Los eunucos del palacio",
+          "isCorrect": false
+        },
+        {
+          "text": "Algunos varones Caldeos",
+          "isCorrect": true
+        },
+        {
+          "text": "Los soldados de Persia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijeron Sadrach, Mesach y Abed-nego acerca de su Dios en el versículo 17?",
+      "explanation": "Daniel 3:17 dice: nuestro Dios a quien honramos puede librarnos del horno de fuego ardiendo.",
+      "bibleReference": "Daniel 3:17",
+      "answers": [
+        {
+          "text": "Que puede librarlos del horno de fuego ardiendo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que no escucha sus oraciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los castigaría por su desobediencia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que les mandaba adorar la estatua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto más ordenó el rey que se encendiera el horno?",
+      "explanation": "Daniel 3:19 dice que ordenó que el horno se encendiera siete veces más de lo que solía.",
+      "bibleReference": "Daniel 3:19",
+      "answers": [
+        {
+          "text": "Tres veces más",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez veces más",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete veces más",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos veces más",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes mató la llama del fuego?",
+      "explanation": "Daniel 3:22 dice que la llama del fuego mató a los que habían alzado a Sadrach, Mesach y Abed-nego.",
+      "bibleReference": "Daniel 3:22",
+      "answers": [
+        {
+          "text": "Al rey Nabucodonosor y a su consejo",
+          "isCorrect": false
+        },
+        {
+          "text": "A los que habían alzado a los tres varones",
+          "isCorrect": true
+        },
+        {
+          "text": "A los tres varones atados",
+          "isCorrect": false
+        },
+        {
+          "text": "A los Caldeos que habían acusado a los judíos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué vio el rey en medio del fuego?",
+      "explanation": "Daniel 3:25 dice que el rey vio cuatro varones sueltos que se paseaban en medio del fuego, sin ningún daño.",
+      "bibleReference": "Daniel 3:25",
+      "answers": [
+        {
+          "text": "Tres varones atados y quemados",
+          "isCorrect": false
+        },
+        {
+          "text": "Solamente cenizas",
+          "isCorrect": false
+        },
+        {
+          "text": "Un león en medio de las llamas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuatro varones sueltos que se paseaban",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué comprobaron los grandes y gobernadores al mirar a los tres varones?",
+      "explanation": "Daniel 3:27 dice que ni un cabello de sus cabezas fue quemado y que ni olor de fuego había pasado por ellos.",
+      "bibleReference": "Daniel 3:27",
+      "answers": [
+        {
+          "text": "Que ni un cabello de sus cabezas se había quemado",
+          "isCorrect": true
+        },
+        {
+          "text": "Que sus ropas estaban quemadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tenían heridas en las manos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que habían perdido sus turbantes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decretó el rey contra quien dijera blasfemia contra el Dios de los tres varones?",
+      "explanation": "Daniel 3:29 dice que sería descuartizado y su casa puesta por muladar.",
+      "bibleReference": "Daniel 3:29",
+      "answers": [
+        {
+          "text": "Que pagara mil piezas de plata al tesoro del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fuera echado en el horno de fuego ardiendo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fuera descuartizado y su casa puesta por muladar",
+          "isCorrect": true
+        },
+        {
+          "text": "Que fuera desterrado de Babilonia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

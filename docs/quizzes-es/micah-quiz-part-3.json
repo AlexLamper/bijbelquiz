@@ -1,0 +1,242 @@
+{
+  "title": "Miqueas Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Miqueas 3: los príncipes que devoran al pueblo, los profetas que claman paz por comida y Sión arada como campo.",
+  "slug": "micah-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quiénes se dirige el profeta al comienzo del capítulo?",
+      "explanation": "Miqueas 3:1 dice: Oíd ahora, príncipes de Jacob, y cabezas de la casa de Israel.",
+      "bibleReference": "Miqueas 3:1",
+      "answers": [
+        {
+          "text": "A los reyes de todas las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "A los mercaderes de las ciudades",
+          "isCorrect": false
+        },
+        {
+          "text": "A los sacerdotes y levitas del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A los príncipes de Jacob y cabezas de Israel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué compara el profeta cómo quebrantan los huesos del pueblo?",
+      "explanation": "Miqueas 3:3 dice que les quebrantan sus huesos y los rompen como para el caldero, y como carnes en olla.",
+      "bibleReference": "Miqueas 3:3",
+      "answers": [
+        {
+          "text": "Como para el fuego del altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Como para el caldero",
+          "isCorrect": true
+        },
+        {
+          "text": "Como para el horno del pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Como para los perros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hará Jehová cuando ellos clamen?",
+      "explanation": "Miqueas 3:4 dice que no les responderá, antes esconderá de ellos su rostro.",
+      "bibleReference": "Miqueas 3:4",
+      "answers": [
+        {
+          "text": "No les responderá y esconderá su rostro",
+          "isCorrect": true
+        },
+        {
+          "text": "Los librará enseguida de sus enemigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Les enviará un nuevo rey justo",
+          "isCorrect": false
+        },
+        {
+          "text": "Les dará lluvia y pan en abundancia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué claman los profetas que hacen errar al pueblo?",
+      "explanation": "Miqueas 3:5 dice que esos profetas muerden con sus dientes y claman: Paz.",
+      "bibleReference": "Miqueas 3:5",
+      "answers": [
+        {
+          "text": "Guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Arrepentíos",
+          "isCorrect": false
+        },
+        {
+          "text": "Paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Ay de vosotros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pasará con el sol sobre los profetas?",
+      "explanation": "Miqueas 3:6 dice que sobre los profetas se pondrá el sol, y el día se entenebrecerá sobre ellos.",
+      "bibleReference": "Miqueas 3:6",
+      "answers": [
+        {
+          "text": "Se pondrá",
+          "isCorrect": true
+        },
+        {
+          "text": "Brillará siete veces más",
+          "isCorrect": false
+        },
+        {
+          "text": "Se detendrá en el cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Saldrá de noche",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué cubrirán su labio los profetas y los adivinos?",
+      "explanation": "Miqueas 3:7 dice que todos cubrirán su labio, porque no hay respuesta de Dios.",
+      "bibleReference": "Miqueas 3:7",
+      "answers": [
+        {
+          "text": "Porque tienen miedo del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque están enfermos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque es día de ayuno",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no hay respuesta de Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De qué dice el profeta que está lleno?",
+      "explanation": "Miqueas 3:8 dice: Yo empero estoy lleno de fuerza del espíritu de Jehová, y de juicio, y de fortaleza.",
+      "bibleReference": "Miqueas 3:8",
+      "answers": [
+        {
+          "text": "De vino y de sidra en abundancia",
+          "isCorrect": false
+        },
+        {
+          "text": "De temor y de gran vergüenza",
+          "isCorrect": false
+        },
+        {
+          "text": "De fuerza del espíritu de Jehová",
+          "isCorrect": true
+        },
+        {
+          "text": "De riquezas y de honra del rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué edifican a Sión las cabezas de la casa de Jacob?",
+      "explanation": "Miqueas 3:10 dice: Que edificáis a Sión con sangre, y a Jerusalem con injusticia.",
+      "bibleReference": "Miqueas 3:9-10",
+      "answers": [
+        {
+          "text": "Con piedras preciosas",
+          "isCorrect": false
+        },
+        {
+          "text": "Con sangre",
+          "isCorrect": true
+        },
+        {
+          "text": "Con madera de cedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Con oro y plata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo enseñan sus sacerdotes?",
+      "explanation": "Miqueas 3:11 dice que sus sacerdotes enseñan por precio.",
+      "bibleReference": "Miqueas 3:11",
+      "answers": [
+        {
+          "text": "Por temor de Jehová",
+          "isCorrect": false
+        },
+        {
+          "text": "Por mandato de los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Gratuitamente",
+          "isCorrect": false
+        },
+        {
+          "text": "Por precio",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pasará a Sión a causa de ellos?",
+      "explanation": "Miqueas 3:12 dice que a causa de ellos Sión será arada como campo y Jerusalem será majanos.",
+      "bibleReference": "Miqueas 3:12",
+      "answers": [
+        {
+          "text": "Será arada como campo",
+          "isCorrect": true
+        },
+        {
+          "text": "Será reedificada con oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Será cabeza de las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Será cubierta por las aguas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

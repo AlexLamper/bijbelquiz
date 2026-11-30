@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 11",
+  "description": "Diez preguntas sobre Daniel 11: los reyes de Persia, el rey del mediodía y el rey del norte, y el rey que se engrandece sobre todo dios.",
+  "slug": "daniel-quiz-part-11",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el primer versículo, ¿en el año primero de qué rey estuvo el que habla para animarlo y fortalecerlo?",
+      "explanation": "El versículo 1 dice: \"en el año primero de Darío el de Media, yo estuve para animarlo y fortalecerlo\".",
+      "bibleReference": "Daniel 11:1",
+      "answers": [
+        {
+          "text": "Ciro rey de Persia",
+          "isCorrect": false
+        },
+        {
+          "text": "Belsasar rey de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Darío el de Media",
+          "isCorrect": true
+        },
+        {
+          "text": "Nabucodonosor rey de Babilonia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Contra qué reino despertará a todos el cuarto rey de Persia, fortalecido con sus riquezas?",
+      "explanation": "El cuarto rey se hará de grandes riquezas más que todos y, fortificándose con ellas, despertará a todos contra el reino de Javán.",
+      "bibleReference": "Daniel 11:2",
+      "answers": [
+        {
+          "text": "El reino de Javán",
+          "isCorrect": true
+        },
+        {
+          "text": "El reino de Media",
+          "isCorrect": false
+        },
+        {
+          "text": "El reino de Assur",
+          "isCorrect": false
+        },
+        {
+          "text": "El reino de Moab",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo será repartido el reino del rey valiente cuando esté enseñoreado?",
+      "explanation": "Su reino será quebrantado y repartido por los cuatro vientos del cielo, y no a sus descendientes.",
+      "bibleReference": "Daniel 11:3-4",
+      "answers": [
+        {
+          "text": "Entre sus dos hijos mayores",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre sus siete príncipes",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo a sus descendientes",
+          "isCorrect": false
+        },
+        {
+          "text": "Por los cuatro vientos del cielo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién vendrá al rey del norte para hacer los conciertos?",
+      "explanation": "Al cabo de años se concertarán, y la hija del rey del mediodía vendrá al rey del norte para hacer los conciertos.",
+      "bibleReference": "Daniel 11:6",
+      "answers": [
+        {
+          "text": "El hijo del rey de Persia",
+          "isCorrect": false
+        },
+        {
+          "text": "La hija del rey del mediodía",
+          "isCorrect": true
+        },
+        {
+          "text": "La madre del rey del norte",
+          "isCorrect": false
+        },
+        {
+          "text": "Un príncipe de Edom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde llevará cautivos los dioses de ellos y sus vasos preciosos de plata y de oro?",
+      "explanation": "El versículo 8 dice que llevará cautivos a Egipto sus dioses, sus príncipes y sus vasos preciosos de plata y de oro.",
+      "bibleReference": "Daniel 11:8",
+      "answers": [
+        {
+          "text": "A Egipto",
+          "isCorrect": true
+        },
+        {
+          "text": "A Persia",
+          "isCorrect": false
+        },
+        {
+          "text": "A Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "A Media",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo tomará el reino el vil al cual no darán la honra del reino?",
+      "explanation": "El versículo 21 dice que vendrá con paz y tomará el reino con halagos.",
+      "bibleReference": "Daniel 11:21",
+      "answers": [
+        {
+          "text": "Con una gran batalla",
+          "isCorrect": false
+        },
+        {
+          "text": "Por herencia de su padre",
+          "isCorrect": false
+        },
+        {
+          "text": "Con halagos",
+          "isCorrect": true
+        },
+        {
+          "text": "Con ayuda de Egipto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué vendrán contra él, de modo que se contristará y se volverá?",
+      "explanation": "El versículo 30 dice que vendrán contra él naves de Chîttim, y él se contristará y se volverá.",
+      "bibleReference": "Daniel 11:30",
+      "answers": [
+        {
+          "text": "Carros de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Naves de Chîttim",
+          "isCorrect": true
+        },
+        {
+          "text": "Jinetes de Persia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ejércitos de Edom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Después de quitar el continuo sacrificio, ¿qué pondrán?",
+      "explanation": "Contaminarán el santuario de fortaleza, quitarán el continuo sacrificio y pondrán la abominación espantosa.",
+      "bibleReference": "Daniel 11:31",
+      "answers": [
+        {
+          "text": "Una estatua de oro del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Un altar nuevo de bronce",
+          "isCorrect": false
+        },
+        {
+          "text": "Una guarnición de soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "La abominación espantosa",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A qué dios honrará el rey, un dios que sus padres no conocieron?",
+      "explanation": "El versículo 38 dice que honrará al dios Mauzim, dios que sus padres no conocieron, con oro, plata y piedras preciosas.",
+      "bibleReference": "Daniel 11:38",
+      "answers": [
+        {
+          "text": "Al dios Baal",
+          "isCorrect": false
+        },
+        {
+          "text": "Al dios Dagón",
+          "isCorrect": false
+        },
+        {
+          "text": "Al dios Mauzim",
+          "isCorrect": true
+        },
+        {
+          "text": "Al dios Moloch",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando venga a la tierra deseable, ¿qué pueblos escaparán de su mano?",
+      "explanation": "Muchas provincias caerán, pero escaparán de su mano Edom, Moab y lo primero de los hijos de Ammón.",
+      "bibleReference": "Daniel 11:41",
+      "answers": [
+        {
+          "text": "Edom, Moab y lo primero de Ammón",
+          "isCorrect": true
+        },
+        {
+          "text": "Egipto, Libia y Etiopía",
+          "isCorrect": false
+        },
+        {
+          "text": "Persia, Media y Javán",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiro, Sidón y los filisteos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

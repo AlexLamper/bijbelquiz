@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 46",
+  "description": "Diez preguntas sobre Ezequiel 46: la puerta oriental en sábados y lunas nuevas, las ofrendas del príncipe, su herencia y las cocinas del templo.",
+  "slug": "ezekiel-quiz-part-46",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué días se abrirá la puerta del atrio de adentro que mira al oriente?",
+      "explanation": "Estará cerrada los seis días de trabajo, y se abrirá el día del sábado y el día de la nueva luna.",
+      "bibleReference": "Ezequiel 46:1",
+      "answers": [
+        {
+          "text": "El sábado y el día de la nueva luna",
+          "isCorrect": true
+        },
+        {
+          "text": "Los seis días de trabajo",
+          "isCorrect": false
+        },
+        {
+          "text": "Sólo el día de la pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "Un día cada siete años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta cuándo no se cerrará la puerta después de que el príncipe adore y salga?",
+      "explanation": "Después saldrá; mas no se cerrará la puerta hasta la tarde.",
+      "bibleReference": "Ezequiel 46:2",
+      "answers": [
+        {
+          "text": "Hasta el día siguiente",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta la nueva luna",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta el próximo sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta la tarde",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ofrecerá el príncipe en holocausto el día del sábado?",
+      "explanation": "El holocausto del sábado será seis corderos sin defecto, y un carnero sin tacha.",
+      "bibleReference": "Ezequiel 46:4",
+      "answers": [
+        {
+          "text": "Un becerro y siete carneros",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos machos cabríos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis corderos y un carnero",
+          "isCorrect": true
+        },
+        {
+          "text": "Doce corderos y un toro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En las fiestas, ¿por dónde saldrá el que entre por la puerta del norte?",
+      "explanation": "El que entre por la puerta del norte saldrá por la puerta del mediodía; no volverá por la puerta por donde entró.",
+      "bibleReference": "Ezequiel 46:9",
+      "answers": [
+        {
+          "text": "Por la misma puerta del norte",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la puerta del mediodía",
+          "isCorrect": true
+        },
+        {
+          "text": "Por la puerta del oriente",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la puerta del occidente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde entrará el príncipe cuando entre el pueblo?",
+      "explanation": "El versículo dice: el príncipe, cuando ellos entraren, él entrará en medio de ellos.",
+      "bibleReference": "Ezequiel 46:10",
+      "answers": [
+        {
+          "text": "Delante de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Después de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "En medio de ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Por otra puerta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo se sacrificará el cordero de un año del holocausto diario?",
+      "explanation": "Sacrificarás a Jehová cada día en holocausto un cordero de un año sin defecto, cada mañana lo sacrificarás.",
+      "bibleReference": "Ezequiel 46:13",
+      "answers": [
+        {
+          "text": "Cada mañana",
+          "isCorrect": true
+        },
+        {
+          "text": "Cada tarde",
+          "isCorrect": false
+        },
+        {
+          "text": "Al mediodía",
+          "isCorrect": false
+        },
+        {
+          "text": "Cada sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto aceite se ofrecerá con el presente de cada mañana?",
+      "explanation": "Con el cordero se ofrecerá la sexta parte de un epha, y la tercera parte de un hin de aceite para mezclar con la flor de harina.",
+      "bibleReference": "Ezequiel 46:14",
+      "answers": [
+        {
+          "text": "Un hin entero",
+          "isCorrect": false
+        },
+        {
+          "text": "La mitad de un bato",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez batos",
+          "isCorrect": false
+        },
+        {
+          "text": "La tercera parte de un hin",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Si el príncipe da un don de su heredad a uno de sus siervos, ¿hasta cuándo será de él?",
+      "explanation": "Será del siervo hasta el año de libertad, y volverá al príncipe.",
+      "bibleReference": "Ezequiel 46:17",
+      "answers": [
+        {
+          "text": "Para siempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta el año de libertad",
+          "isCorrect": true
+        },
+        {
+          "text": "Por siete años",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta la muerte del príncipe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 18, ¿qué no debe tomar el príncipe?",
+      "explanation": "El príncipe no tomará nada de la herencia del pueblo, por no defraudarlos de su posesión.",
+      "bibleReference": "Ezequiel 46:18",
+      "answers": [
+        {
+          "text": "Nada de los sacrificios",
+          "isCorrect": false
+        },
+        {
+          "text": "Nada de la herencia del pueblo",
+          "isCorrect": true
+        },
+        {
+          "text": "Nada del pan de la mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Nada de los despojos de guerra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué eran los patios de los cuatro rincones del atrio?",
+      "explanation": "Se le dijo: Estos son los aposentos de los cocineros, donde los servidores de la casa cocerán el sacrificio del pueblo.",
+      "bibleReference": "Ezequiel 46:21-24",
+      "answers": [
+        {
+          "text": "Las cámaras de los cantores",
+          "isCorrect": false
+        },
+        {
+          "text": "Los tesoros del príncipe",
+          "isCorrect": false
+        },
+        {
+          "text": "Los establos de los caballos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los aposentos de los cocineros",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

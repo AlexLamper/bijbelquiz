@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 6",
+  "description": "Diez preguntas sobre Ezequiel 6: la profecía contra los montes de Israel, sus altos e ídolos, y el resto que se acordará de Jehová.",
+  "slug": "ezekiel-quiz-part-6",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Hacia dónde debía el profeta poner su rostro para profetizar?",
+      "explanation": "El versículo 2 dice: pon tu rostro hacia los montes de Israel, y profetiza contra ellos.",
+      "bibleReference": "Ezequiel 6:2",
+      "answers": [
+        {
+          "text": "Hacia los montes de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Hacia el mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacia el desierto de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacia las islas lejanas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jehová que destruirá cuando haga venir el cuchillo?",
+      "explanation": "El versículo 3 dice: yo haré venir sobre vosotros cuchillo, y destruiré vuestros altos.",
+      "bibleReference": "Ezequiel 6:3",
+      "answers": [
+        {
+          "text": "Vuestras viñas",
+          "isCorrect": false
+        },
+        {
+          "text": "Vuestros puertos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vuestros altos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vuestros graneros",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué imágenes serán quebradas, según el versículo 4?",
+      "explanation": "El versículo 4 dice que sus altares serán asolados y sus imágenes del sol serán quebradas.",
+      "bibleReference": "Ezequiel 6:4",
+      "answers": [
+        {
+          "text": "Las imágenes del sol",
+          "isCorrect": false
+        },
+        {
+          "text": "Las imágenes de la luna",
+          "isCorrect": true
+        },
+        {
+          "text": "Las imágenes de las estrellas",
+          "isCorrect": false
+        },
+        {
+          "text": "Las imágenes de un becerro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde esparcirá Jehová los huesos de ellos?",
+      "explanation": "El versículo 5 dice: vuestros huesos esparciré en derredor de vuestros altares.",
+      "bibleReference": "Ezequiel 6:5",
+      "answers": [
+        {
+          "text": "En el valle del Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "En derredor de sus altares",
+          "isCorrect": false
+        },
+        {
+          "text": "En el desierto",
+          "isCorrect": true
+        },
+        {
+          "text": "En las calles de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué promesa hace Jehová en medio del juicio?",
+      "explanation": "El versículo 8 dice que dejará que haya de ellos quien escape del cuchillo entre las gentes, cuando sean esparcidos.",
+      "bibleReference": "Ezequiel 6:8",
+      "answers": [
+        {
+          "text": "Que algunos escaparán del cuchillo entre las gentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ninguno será esparcido",
+          "isCorrect": true
+        },
+        {
+          "text": "Que el rey vencerá a sus enemigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los altos quedarán en pie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué harán los que escapen, entre las gentes donde estarán cautivos?",
+      "explanation": "El versículo 9 dice que se acordarán de Jehová y se avergonzarán de sí mismos a causa de los males que hicieron.",
+      "bibleReference": "Ezequiel 6:9",
+      "answers": [
+        {
+          "text": "Se acordarán de Jehová y se avergonzarán de sí mismos",
+          "isCorrect": true
+        },
+        {
+          "text": "Edificarán nuevos altares",
+          "isCorrect": false
+        },
+        {
+          "text": "Se olvidarán de su tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Se harán señores de las naciones",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué gestos le manda Jehová hacer al profeta en el versículo 11?",
+      "explanation": "El versículo 11 dice: Hiere con tu mano, y huella con tu pie, y di: ¡Ay de los males de la casa de Israel!",
+      "bibleReference": "Ezequiel 6:11",
+      "answers": [
+        {
+          "text": "Alzar las manos al cielo y cantar",
+          "isCorrect": false
+        },
+        {
+          "text": "Tocar trompeta y danzar",
+          "isCorrect": false
+        },
+        {
+          "text": "Herir con su mano y hollar con su pie",
+          "isCorrect": false
+        },
+        {
+          "text": "Rasgar sus vestidos y raparse",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo morirá el que estuviere lejos?",
+      "explanation": "El versículo 12 dice: El que estuviere lejos, morirá de pestilencia.",
+      "bibleReference": "Ezequiel 6:12",
+      "answers": [
+        {
+          "text": "Quemado por fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "De pestilencia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ahogado en el mar",
+          "isCorrect": true
+        },
+        {
+          "text": "Devorado por las fieras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Debajo de qué árboles estarán sus muertos, lugares donde dieron olor suave a sus ídolos?",
+      "explanation": "El versículo 13 menciona debajo de todo árbol sombrío y debajo de toda encina espesa.",
+      "bibleReference": "Ezequiel 6:13",
+      "answers": [
+        {
+          "text": "Debajo de todo árbol sombrío y de toda encina espesa",
+          "isCorrect": true
+        },
+        {
+          "text": "Debajo de las palmas y los olivos",
+          "isCorrect": false
+        },
+        {
+          "text": "Debajo de los cedros y cipreses",
+          "isCorrect": false
+        },
+        {
+          "text": "Debajo de las higueras y las vides",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Más asolada que qué desierto quedará la tierra?",
+      "explanation": "El versículo 14 dice que la tierra quedará asolada y desierta más que el desierto hacia Diblath.",
+      "bibleReference": "Ezequiel 6:14",
+      "answers": [
+        {
+          "text": "El desierto hacia Hamath",
+          "isCorrect": false
+        },
+        {
+          "text": "El desierto hacia Bosra",
+          "isCorrect": false
+        },
+        {
+          "text": "El desierto hacia Diblath",
+          "isCorrect": false
+        },
+        {
+          "text": "El desierto hacia Gaza",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

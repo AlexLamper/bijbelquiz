@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Daniel 2: el sueño olvidado de Nabucodonosor, la gran imagen de metales y la piedra que llegó a ser un gran monte.",
+  "slug": "daniel-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿En qué año de su reinado soñó Nabucodonosor los sueños que lo perturbaron?",
+      "explanation": "Daniel 2:1 dice que fue en el segundo año del reinado de Nabucodonosor.",
+      "bibleReference": "Daniel 2:1",
+      "answers": [
+        {
+          "text": "En el primer año",
+          "isCorrect": false
+        },
+        {
+          "text": "En el año tercero",
+          "isCorrect": false
+        },
+        {
+          "text": "En el año séptimo",
+          "isCorrect": false
+        },
+        {
+          "text": "En el segundo año",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué lengua hablaron los Caldeos al rey?",
+      "explanation": "Daniel 2:4 dice que los Caldeos hablaron al rey en lengua aramea.",
+      "bibleReference": "Daniel 2:4",
+      "answers": [
+        {
+          "text": "En lengua hebrea",
+          "isCorrect": false
+        },
+        {
+          "text": "En lengua aramea",
+          "isCorrect": true
+        },
+        {
+          "text": "En lengua egipcia",
+          "isCorrect": false
+        },
+        {
+          "text": "En lengua griega",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién era Arioch?",
+      "explanation": "Daniel 2:14 dice que Arioch era capitán de los de la guarda del rey y había salido para matar a los sabios de Babilonia.",
+      "bibleReference": "Daniel 2:14",
+      "answers": [
+        {
+          "text": "El príncipe de los eunucos",
+          "isCorrect": false
+        },
+        {
+          "text": "Un mago venido de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "El capitán de la guarda del rey",
+          "isCorrect": true
+        },
+        {
+          "text": "El hijo mayor del rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo le fue revelado el secreto a Daniel?",
+      "explanation": "Daniel 2:19 dice que el arcano fue revelado a Daniel en visión de noche.",
+      "bibleReference": "Daniel 2:19",
+      "answers": [
+        {
+          "text": "En visión de noche",
+          "isCorrect": true
+        },
+        {
+          "text": "Por un ángel en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Leyendo los libros de los Caldeos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por una voz en el horno",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué eran los pechos y los brazos de la imagen?",
+      "explanation": "Daniel 2:32 dice que la cabeza era de fino oro y sus pechos y sus brazos, de plata.",
+      "bibleReference": "Daniel 2:32",
+      "answers": [
+        {
+          "text": "De oro",
+          "isCorrect": false
+        },
+        {
+          "text": "De hierro",
+          "isCorrect": false
+        },
+        {
+          "text": "De barro cocido",
+          "isCorrect": false
+        },
+        {
+          "text": "De plata",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué parte de la imagen hirió la piedra cortada no con mano?",
+      "explanation": "Daniel 2:34 dice que la piedra hirió a la imagen en sus pies de hierro y de barro cocido.",
+      "bibleReference": "Daniel 2:34",
+      "answers": [
+        {
+          "text": "En sus pies de hierro y de barro cocido",
+          "isCorrect": true
+        },
+        {
+          "text": "En su cabeza de fino oro",
+          "isCorrect": false
+        },
+        {
+          "text": "En su vientre y sus muslos de metal",
+          "isCorrect": false
+        },
+        {
+          "text": "En sus pechos y brazos de plata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué se convirtió la piedra que hirió a la imagen?",
+      "explanation": "Daniel 2:35 dice que la piedra fue hecha un gran monte que llenó toda la tierra.",
+      "bibleReference": "Daniel 2:35",
+      "answers": [
+        {
+          "text": "En una estatua de oro que llegaba al cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "En un gran monte que llenó toda la tierra",
+          "isCorrect": true
+        },
+        {
+          "text": "En un río caudaloso que regaba la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "En polvo llevado por el viento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Daniel, ¿qué parte de la imagen era el rey Nabucodonosor?",
+      "explanation": "Daniel 2:38 dice al rey: tú eres aquella cabeza de oro.",
+      "bibleReference": "Daniel 2:38",
+      "answers": [
+        {
+          "text": "Los pies de hierro",
+          "isCorrect": false
+        },
+        {
+          "text": "Los muslos de metal",
+          "isCorrect": false
+        },
+        {
+          "text": "La cabeza de oro",
+          "isCorrect": true
+        },
+        {
+          "text": "Los pechos de plata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo será el reino que levantará el Dios del cielo?",
+      "explanation": "Daniel 2:44 dice que el Dios del cielo levantará un reino que nunca jamás se corromperá y que permanecerá para siempre.",
+      "bibleReference": "Daniel 2:44",
+      "answers": [
+        {
+          "text": "Un reino que será dividido",
+          "isCorrect": false
+        },
+        {
+          "text": "Un reino que nunca jamás se corromperá",
+          "isCorrect": true
+        },
+        {
+          "text": "Un reino que durará setenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "Un reino dado a otro pueblo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué cargo le dio el rey a Daniel al final del capítulo?",
+      "explanation": "Daniel 2:48 dice que el rey puso a Daniel por gobernador de toda la provincia de Babilonia.",
+      "bibleReference": "Daniel 2:48",
+      "answers": [
+        {
+          "text": "Capitán de los de la guarda del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Copero mayor del palacio real",
+          "isCorrect": false
+        },
+        {
+          "text": "Príncipe de los eunucos del palacio",
+          "isCorrect": false
+        },
+        {
+          "text": "Gobernador de toda la provincia de Babilonia",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Joel Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Joel 1: la plaga de langostas, la tierra devastada y el llamado a los sacerdotes a pregonar ayuno.",
+  "slug": "joel-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Hijo de quién era Joel?",
+      "explanation": "Joel 1:1 dice que la palabra de Jehová fue a Joel hijo de Pethuel.",
+      "bibleReference": "Joel 1:1",
+      "answers": [
+        {
+          "text": "De Pethuel",
+          "isCorrect": true
+        },
+        {
+          "text": "De Amoz",
+          "isCorrect": false
+        },
+        {
+          "text": "De Beeri",
+          "isCorrect": false
+        },
+        {
+          "text": "De Hilcías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes deben contar los oyentes lo que ha sucedido?",
+      "explanation": "Joel 1:3 dice que lo contarán a sus hijos, y sus hijos a sus hijos, y estos a la otra generación.",
+      "bibleReference": "Joel 1:3",
+      "answers": [
+        {
+          "text": "A los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "A los extranjeros",
+          "isCorrect": false
+        },
+        {
+          "text": "A sus hijos",
+          "isCorrect": true
+        },
+        {
+          "text": "A los profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué comió lo que quedó de la oruga?",
+      "explanation": "Joel 1:4 dice: \"Lo que quedó de la oruga comió la langosta\".",
+      "bibleReference": "Joel 1:4",
+      "answers": [
+        {
+          "text": "El fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Las aves",
+          "isCorrect": false
+        },
+        {
+          "text": "El granizo",
+          "isCorrect": false
+        },
+        {
+          "text": "La langosta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes manda despertar, llorar y aullar a causa del mosto?",
+      "explanation": "Joel 1:5 dice: \"Despertad, borrachos, y llorad; aullad todos los que bebéis vino\".",
+      "bibleReference": "Joel 1:5",
+      "answers": [
+        {
+          "text": "A los pastores",
+          "isCorrect": false
+        },
+        {
+          "text": "A los borrachos",
+          "isCorrect": true
+        },
+        {
+          "text": "A los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "A los guerreros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Como dientes de qué animal son los dientes de la gente que subió a la tierra?",
+      "explanation": "Joel 1:6 dice que sus dientes son dientes de león, y sus muelas, de león.",
+      "bibleReference": "Joel 1:6",
+      "answers": [
+        {
+          "text": "De león",
+          "isCorrect": true
+        },
+        {
+          "text": "De lobo",
+          "isCorrect": false
+        },
+        {
+          "text": "De oso",
+          "isCorrect": false
+        },
+        {
+          "text": "De leopardo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué árbol fue descortezado, según el texto?",
+      "explanation": "Joel 1:7 dice: \"Asoló mi vid, y descortezó mi higuera\".",
+      "bibleReference": "Joel 1:7",
+      "answers": [
+        {
+          "text": "El cedro",
+          "isCorrect": false
+        },
+        {
+          "text": "El olivo",
+          "isCorrect": false
+        },
+        {
+          "text": "La higuera",
+          "isCorrect": true
+        },
+        {
+          "text": "La encina",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Como quién manda llorar el versículo 8?",
+      "explanation": "Joel 1:8 dice: \"Llora tú como moza vestida de saco por el marido de su juventud\".",
+      "bibleReference": "Joel 1:8",
+      "answers": [
+        {
+          "text": "Como madre que perdió a su hijo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como moza vestida de saco por su marido",
+          "isCorrect": true
+        },
+        {
+          "text": "Como viuda sentada a la puerta",
+          "isCorrect": false
+        },
+        {
+          "text": "Como pastor que perdió su rebaño",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pereció de la casa de Jehová, de modo que los sacerdotes hicieron luto?",
+      "explanation": "Joel 1:9 dice: \"Pereció el presente y la libación de la casa de Jehová\".",
+      "bibleReference": "Joel 1:9",
+      "answers": [
+        {
+          "text": "El arca y el propiciatorio",
+          "isCorrect": false
+        },
+        {
+          "text": "Los candeleros de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Los panes de la proposición",
+          "isCorrect": false
+        },
+        {
+          "text": "El presente y la libación",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué deben pregonar los sacerdotes, además de llamar a congregación?",
+      "explanation": "Joel 1:14 dice: \"Pregonad ayuno, llamad a congregación\".",
+      "bibleReference": "Joel 1:14",
+      "answers": [
+        {
+          "text": "Guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Fiesta",
+          "isCorrect": false
+        },
+        {
+          "text": "Ayuno",
+          "isCorrect": true
+        },
+        {
+          "text": "Jubileo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué consumió los pastos del desierto?",
+      "explanation": "Joel 1:19 dice que fuego consumió los pastos del desierto, y llama abrasó todos los árboles del campo.",
+      "bibleReference": "Joel 1:19",
+      "answers": [
+        {
+          "text": "El granizo",
+          "isCorrect": false
+        },
+        {
+          "text": "El fuego",
+          "isCorrect": true
+        },
+        {
+          "text": "Las aguas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ladrones",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

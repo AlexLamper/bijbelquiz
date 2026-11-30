@@ -1,0 +1,242 @@
+{
+  "title": "Oseas Quiz bíblico - Capítulo 7",
+  "description": "Diez preguntas sobre Oseas 7: Ephraim como horno encendido, torta no vuelta y paloma incauta.",
+  "slug": "hosea-quiz-part-7",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Mientras Jehová curaba a Israel, ¿qué se descubrió?",
+      "explanation": "El versículo 1 dice: \"descubrióse la iniquidad de Ephraim, y las maldades de Samaria\".",
+      "bibleReference": "Oseas 7:1",
+      "answers": [
+        {
+          "text": "Un tesoro escondido",
+          "isCorrect": false
+        },
+        {
+          "text": "El libro de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "La iniquidad de Ephraim",
+          "isCorrect": true
+        },
+        {
+          "text": "La bondad de Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué alegran al rey y a los príncipes?",
+      "explanation": "El versículo 3 dice: \"Con su maldad alegran al rey, y á los príncipes con sus mentiras\".",
+      "bibleReference": "Oseas 7:3",
+      "answers": [
+        {
+          "text": "Con su maldad y sus mentiras",
+          "isCorrect": true
+        },
+        {
+          "text": "Con cantos y con arpas",
+          "isCorrect": false
+        },
+        {
+          "text": "Con regalos de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Con victorias en la guerra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué se compara a todos ellos, los adúlteros, en el versículo 4?",
+      "explanation": "El versículo 4 dice que son como horno encendido por el hornero.",
+      "bibleReference": "Oseas 7:4",
+      "answers": [
+        {
+          "text": "Con un río desbordado",
+          "isCorrect": false
+        },
+        {
+          "text": "Con un pozo seco",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una viña plantada",
+          "isCorrect": false
+        },
+        {
+          "text": "Con un horno encendido",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué hicieron enfermar los príncipes al rey en el día del rey?",
+      "explanation": "El versículo 5 dice que los príncipes lo hicieron enfermar con vasos de vino.",
+      "bibleReference": "Oseas 7:5",
+      "answers": [
+        {
+          "text": "Con pan envenenado",
+          "isCorrect": false
+        },
+        {
+          "text": "Con vasos de vino",
+          "isCorrect": true
+        },
+        {
+          "text": "Con malas noticias",
+          "isCorrect": false
+        },
+        {
+          "text": "Con hierbas amargas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 7, ¿a quiénes devoraron?",
+      "explanation": "El versículo 7 dice: \"Todos ellos arden como un horno, y devoraron á sus jueces\".",
+      "bibleReference": "Oseas 7:7",
+      "answers": [
+        {
+          "text": "A sus jueces",
+          "isCorrect": true
+        },
+        {
+          "text": "A sus profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "A sus hijos",
+          "isCorrect": false
+        },
+        {
+          "text": "A sus vecinos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fue Ephraim, según el versículo 8?",
+      "explanation": "El versículo 8 dice: \"Ephraim se envolvió con los pueblos; Ephraim fué torta no vuelta\".",
+      "bibleReference": "Oseas 7:8",
+      "answers": [
+        {
+          "text": "Un pan sin levadura",
+          "isCorrect": false
+        },
+        {
+          "text": "Un odre roto",
+          "isCorrect": false
+        },
+        {
+          "text": "Una torta no vuelta",
+          "isCorrect": true
+        },
+        {
+          "text": "Una vasija de barro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué comieron los extraños sin que él lo supiera?",
+      "explanation": "El versículo 9 dice: \"Comieron extraños su sustancia, y él no lo supo\".",
+      "bibleReference": "Oseas 7:9",
+      "answers": [
+        {
+          "text": "Su ganado",
+          "isCorrect": false
+        },
+        {
+          "text": "Su sustancia",
+          "isCorrect": true
+        },
+        {
+          "text": "Sus primicias",
+          "isCorrect": false
+        },
+        {
+          "text": "Su pan de cada día",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Como qué ave fue Ephraim, sin entendimiento?",
+      "explanation": "El versículo 11 dice: \"fué Ephraim como paloma incauta, sin entendimiento\".",
+      "bibleReference": "Oseas 7:11",
+      "answers": [
+        {
+          "text": "Como águila veloz",
+          "isCorrect": false
+        },
+        {
+          "text": "Como cuervo hambriento",
+          "isCorrect": false
+        },
+        {
+          "text": "Como gorrión solitario",
+          "isCorrect": false
+        },
+        {
+          "text": "Como paloma incauta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Cuando vayan a Egipto y al Asirio, ¿qué extenderá Jehová sobre ellos?",
+      "explanation": "Llamarán a Egipto y acudirán al Asirio; y Jehová dice: \"Cuando fueren, extenderé sobre ellos mi red\".",
+      "bibleReference": "Oseas 7:11-12",
+      "answers": [
+        {
+          "text": "Su mano protectora",
+          "isCorrect": false
+        },
+        {
+          "text": "Una nube",
+          "isCorrect": false
+        },
+        {
+          "text": "Su red",
+          "isCorrect": true
+        },
+        {
+          "text": "Su manto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Como qué fueron al tornarse, pero no al Altísimo?",
+      "explanation": "El versículo 16 dice: \"Tornáronse, mas no al Altísimo: fueron como arco engañoso\".",
+      "bibleReference": "Oseas 7:16",
+      "answers": [
+        {
+          "text": "Como arco engañoso",
+          "isCorrect": true
+        },
+        {
+          "text": "Como espada sin filo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como muro caído",
+          "isCorrect": false
+        },
+        {
+          "text": "Como nube sin agua",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

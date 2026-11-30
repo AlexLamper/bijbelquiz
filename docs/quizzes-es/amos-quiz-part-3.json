@@ -1,0 +1,242 @@
+{
+  "title": "Amós Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Amós 3: la elección de Israel, las preguntas del profeta sobre causa y efecto, y el juicio sobre Samaria y Beth-el.",
+  "slug": "amos-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué dice Jehová de Israel entre todas las familias de la tierra?",
+      "explanation": "Amós 3:2 dice: \"A vosotros solamente he conocido de todas las familias de la tierra\".",
+      "bibleReference": "Amós 3:2",
+      "answers": [
+        {
+          "text": "Que solo a ellos ha conocido",
+          "isCorrect": true
+        },
+        {
+          "text": "Que son la familia más numerosa",
+          "isCorrect": false
+        },
+        {
+          "text": "Que son la más fuerte de todas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que serán reyes de todas ellas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la pregunta del profeta, ¿qué hace falta para que dos anden juntos?",
+      "explanation": "Amós 3:3 pregunta: \"¿Andarán dos juntos, si no estuvieren de concierto?\".",
+      "bibleReference": "Amós 3:3",
+      "answers": [
+        {
+          "text": "Que sean hermanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que vayan al mismo lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tengan el mismo rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Que estén de concierto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pregunta el profeta sobre el león en el monte?",
+      "explanation": "Amós 3:4 pregunta: \"¿Bramará el león en el monte sin hacer presa?\".",
+      "bibleReference": "Amós 3:4",
+      "answers": [
+        {
+          "text": "Si dormirá sin tener hambre",
+          "isCorrect": false
+        },
+        {
+          "text": "Si bramará sin hacer presa",
+          "isCorrect": true
+        },
+        {
+          "text": "Si bajará a beber al río",
+          "isCorrect": false
+        },
+        {
+          "text": "Si huirá del cazador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes revela el Señor Jehová su secreto antes de hacer algo?",
+      "explanation": "Amós 3:7 dice que el Señor Jehová no hará nada sin que revele su secreto a sus siervos los profetas.",
+      "bibleReference": "Amós 3:7",
+      "answers": [
+        {
+          "text": "A los reyes de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "A los sacerdotes de Beth-el",
+          "isCorrect": false
+        },
+        {
+          "text": "A sus siervos los profetas",
+          "isCorrect": true
+        },
+        {
+          "text": "A los ancianos de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Completa la pregunta del profeta: \"hablando el Señor Jehová, ¿quién no ...?\"",
+      "explanation": "Amós 3:8 dice: \"Bramando el león, ¿quién no temerá? hablando el Señor Jehová, ¿quién no profetizará?\".",
+      "bibleReference": "Amós 3:8",
+      "answers": [
+        {
+          "text": "Callará",
+          "isCorrect": false
+        },
+        {
+          "text": "Obedecerá",
+          "isCorrect": false
+        },
+        {
+          "text": "Se postrará",
+          "isCorrect": false
+        },
+        {
+          "text": "Profetizará",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre qué montes deben reunirse para ver las opresiones?",
+      "explanation": "Amós 3:9 dice: \"Reuníos sobre los montes de Samaria, y ved muchas opresiones en medio de ella\".",
+      "bibleReference": "Amós 3:9",
+      "answers": [
+        {
+          "text": "Sobre los montes de Samaria",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre los montes de Galaad",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre los montes de Sión",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre los montes de Basán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué atesoran en sus palacios los que no saben hacer lo recto?",
+      "explanation": "Amós 3:10 dice que no saben hacer lo recto, atesorando rapiñas y despojos en sus palacios.",
+      "bibleReference": "Amós 3:10",
+      "answers": [
+        {
+          "text": "Trigo y cebada",
+          "isCorrect": false
+        },
+        {
+          "text": "Rapiñas y despojos",
+          "isCorrect": true
+        },
+        {
+          "text": "Libros de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Armas y escudos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué libra el pastor de la boca del león, en la comparación del profeta?",
+      "explanation": "Amós 3:12 dice que el pastor libra de la boca del león dos piernas, o la punta de una oreja.",
+      "bibleReference": "Amós 3:12",
+      "answers": [
+        {
+          "text": "Un cordero vivo y sano del rebaño",
+          "isCorrect": false
+        },
+        {
+          "text": "La cabeza y la piel de la oveja",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos piernas o la punta de una oreja",
+          "isCorrect": true
+        },
+        {
+          "text": "Su cayado y su honda de pastor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué será cortado de los altares de Beth-el?",
+      "explanation": "Amós 3:14 dice que serán cortados los cuernos del altar, y caerán a tierra.",
+      "bibleReference": "Amós 3:14",
+      "answers": [
+        {
+          "text": "Las gradas del altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Las columnas del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Los árboles del bosque",
+          "isCorrect": false
+        },
+        {
+          "text": "Los cuernos del altar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué casas perecerán, junto con la casa del invierno y la del verano?",
+      "explanation": "Amós 3:15 dice que herirá la casa del invierno con la casa del verano, y las casas de marfil perecerán.",
+      "bibleReference": "Amós 3:15",
+      "answers": [
+        {
+          "text": "Las casas de cedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Las casas de marfil",
+          "isCorrect": true
+        },
+        {
+          "text": "Las casas de los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Las casas de los profetas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

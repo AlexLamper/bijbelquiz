@@ -1,0 +1,242 @@
+{
+  "title": "Lamentaciones Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre Lamentaciones 5: la oración final del pueblo: su oprobio, su hambre y su súplica a Jehová que permanece para siempre.",
+  "slug": "lamentations-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué le pide el pueblo a Jehová al comienzo del capítulo?",
+      "explanation": "El versículo 1 dice: Acuérdate, oh Jehová, de lo que nos ha sucedido: ve y mira nuestro oprobio.",
+      "bibleReference": "Lamentaciones 5:1",
+      "answers": [
+        {
+          "text": "Que se acuerde de lo que les ha sucedido y mire su oprobio",
+          "isCorrect": true
+        },
+        {
+          "text": "Que destruya a sus enemigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que reconstruya el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que les envíe un profeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo consiguen ahora su agua y su leña?",
+      "explanation": "El versículo 4 dice que beben su agua por dinero y compran su leña por precio.",
+      "bibleReference": "Lamentaciones 5:4",
+      "answers": [
+        {
+          "text": "Las sacan de los pozos de sus padres",
+          "isCorrect": false
+        },
+        {
+          "text": "Las pagan con dinero",
+          "isCorrect": false
+        },
+        {
+          "text": "Las reciben gratis de los extranjeros",
+          "isCorrect": true
+        },
+        {
+          "text": "Las traen los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes dieron la mano para saciarse de pan?",
+      "explanation": "El versículo 6 dice: Al Egipcio y al Asirio dimos la mano, para saciarnos de pan.",
+      "bibleReference": "Lamentaciones 5:6",
+      "answers": [
+        {
+          "text": "Al Egipcio y al Asirio",
+          "isCorrect": false
+        },
+        {
+          "text": "Al Caldeo y al Moabita",
+          "isCorrect": true
+        },
+        {
+          "text": "Al Filisteo y al Edomita",
+          "isCorrect": false
+        },
+        {
+          "text": "Al Sidonio y al Árabe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dicen de sus padres?",
+      "explanation": "El versículo 7 dice que sus padres pecaron y son muertos, y que ellos llevan sus castigos.",
+      "bibleReference": "Lamentaciones 5:7",
+      "answers": [
+        {
+          "text": "Que huyeron a tierra lejana",
+          "isCorrect": false
+        },
+        {
+          "text": "Que todavía gobiernan en Sión",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pecaron, murieron, y ellos llevan sus castigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fueron fieles hasta la muerte",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué se compara su piel ennegrecida por el hambre?",
+      "explanation": "El versículo 10 dice que su piel se ennegreció como un horno a causa del ardor del hambre.",
+      "bibleReference": "Lamentaciones 5:10",
+      "answers": [
+        {
+          "text": "Con un horno",
+          "isCorrect": true
+        },
+        {
+          "text": "Con el carbón",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la noche",
+          "isCorrect": false
+        },
+        {
+          "text": "Con un saco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué llevaron a los mozos?",
+      "explanation": "El versículo 13 dice que llevaron a los mozos a moler, y los muchachos desfallecieron en la leña.",
+      "bibleReference": "Lamentaciones 5:13",
+      "answers": [
+        {
+          "text": "A moler",
+          "isCorrect": false
+        },
+        {
+          "text": "A la guerra",
+          "isCorrect": true
+        },
+        {
+          "text": "A apacentar ovejas",
+          "isCorrect": false
+        },
+        {
+          "text": "A edificar muros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué cayó de su cabeza, según el versículo 16?",
+      "explanation": "El versículo 16 dice: Cayó la corona de nuestra cabeza: ¡ay ahora de nosotros! porque pecamos.",
+      "bibleReference": "Lamentaciones 5:16",
+      "answers": [
+        {
+          "text": "El turbante",
+          "isCorrect": false
+        },
+        {
+          "text": "La ceniza",
+          "isCorrect": false
+        },
+        {
+          "text": "La corona",
+          "isCorrect": false
+        },
+        {
+          "text": "El yelmo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué animales andan por el monte de Sión asolado?",
+      "explanation": "El versículo 18 dice que el monte de Sión está asolado y que zorras andan en él.",
+      "bibleReference": "Lamentaciones 5:18",
+      "answers": [
+        {
+          "text": "Lobos",
+          "isCorrect": false
+        },
+        {
+          "text": "Zorras",
+          "isCorrect": false
+        },
+        {
+          "text": "Leones",
+          "isCorrect": true
+        },
+        {
+          "text": "Avestruces",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué afirma el poeta sobre Jehová en medio del lamento?",
+      "explanation": "El versículo 19 dice: Mas tú, Jehová, permanecerás para siempre: tu trono de generación en generación.",
+      "bibleReference": "Lamentaciones 5:19",
+      "answers": [
+        {
+          "text": "Que permanece para siempre y su trono de generación en generación",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ha dejado su trono en Sión",
+          "isCorrect": false
+        },
+        {
+          "text": "Que reinará solo hasta el fin del castigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se ha ido a otra tierra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué piden a Jehová que renueve?",
+      "explanation": "El versículo 21 pide: Vuélvenos, oh Jehová, a ti, y nos volveremos: renueva nuestros días como al principio.",
+      "bibleReference": "Lamentaciones 5:21",
+      "answers": [
+        {
+          "text": "El pacto con sus padres",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus días, como al principio",
+          "isCorrect": false
+        },
+        {
+          "text": "Los muros de la ciudad",
+          "isCorrect": true
+        },
+        {
+          "text": "El altar del santuario",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

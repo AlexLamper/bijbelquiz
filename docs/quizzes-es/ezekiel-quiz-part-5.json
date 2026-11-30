@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre Ezequiel 5: la navaja de barbero, los pelos repartidos en tres partes y el juicio sobre Jerusalem.",
+  "slug": "ezekiel-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué debía hacer pasar el profeta sobre su cabeza y su barba?",
+      "explanation": "El versículo 1 dice que tomara un cuchillo agudo, una navaja de barbero, y la hiciera pasar sobre su cabeza y su barba.",
+      "bibleReference": "Ezequiel 5:1",
+      "answers": [
+        {
+          "text": "Ceniza del horno",
+          "isCorrect": false
+        },
+        {
+          "text": "Una navaja de barbero",
+          "isCorrect": false
+        },
+        {
+          "text": "Aceite de la unción",
+          "isCorrect": true
+        },
+        {
+          "text": "Agua de purificación",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué debía repartir los pelos?",
+      "explanation": "El versículo 1 dice: tómate después un peso de balanza, y reparte los pelos.",
+      "bibleReference": "Ezequiel 5:1",
+      "answers": [
+        {
+          "text": "Con un peso de balanza",
+          "isCorrect": true
+        },
+        {
+          "text": "Con una caña de medir",
+          "isCorrect": false
+        },
+        {
+          "text": "Con un cordel",
+          "isCorrect": false
+        },
+        {
+          "text": "Echando suertes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Además de quemar una tercera parte y herir otra con cuchillo, ¿qué debía hacer con la última tercera parte?",
+      "explanation": "El versículo 2 dice que una tercera parte la esparciría al viento, y Jehová desenvainaría espada en pos de ellos.",
+      "bibleReference": "Ezequiel 5:2",
+      "answers": [
+        {
+          "text": "Echarla en un río",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardarla en una vasija",
+          "isCorrect": false
+        },
+        {
+          "text": "Esparcirla al viento",
+          "isCorrect": false
+        },
+        {
+          "text": "Enterrarla en el campo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde debía atar unos pocos de los pelos?",
+      "explanation": "El versículo 3 dice que tomaría unos pocos por cuenta y los ataría en el canto de su ropa.",
+      "bibleReference": "Ezequiel 5:3",
+      "answers": [
+        {
+          "text": "En el canto de su ropa",
+          "isCorrect": false
+        },
+        {
+          "text": "En su cinto",
+          "isCorrect": true
+        },
+        {
+          "text": "En el cuerno del altar",
+          "isCorrect": false
+        },
+        {
+          "text": "En la puerta de su casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde dice Jehová que puso a Jerusalem?",
+      "explanation": "El versículo 5 dice: Esta es Jerusalem: púsela en medio de las gentes y de las tierras alrededor de ella.",
+      "bibleReference": "Ezequiel 5:5",
+      "answers": [
+        {
+          "text": "Lejos de toda nación",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto a la gran mar",
+          "isCorrect": false
+        },
+        {
+          "text": "En medio de las gentes y de las tierras alrededor",
+          "isCorrect": false
+        },
+        {
+          "text": "En los confines de la tierra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Jerusalem con los juicios y las ordenanzas de Jehová?",
+      "explanation": "El versículo 6 dice que mudó sus juicios y sus ordenanzas en impiedad más que las gentes.",
+      "bibleReference": "Ezequiel 5:6",
+      "answers": [
+        {
+          "text": "Los mudó en impiedad más que las gentes",
+          "isCorrect": true
+        },
+        {
+          "text": "Los escribió en tablas de piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Los enseñó a las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Los guardó con fidelidad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué cosa terrible anuncia el versículo 10 sobre padres e hijos?",
+      "explanation": "El versículo 10 dice que los padres comerán a los hijos en medio de ella, y los hijos comerán a sus padres.",
+      "bibleReference": "Ezequiel 5:10",
+      "answers": [
+        {
+          "text": "Que los padres huirán dejando a los hijos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los padres comerán a los hijos y los hijos a sus padres",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los hijos serán vendidos como siervos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que los hijos serán llevados a Egipto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué dice Jehová que su ojo no perdonará?",
+      "explanation": "El versículo 11 dice que es por haber violado su santuario con todas sus abominaciones.",
+      "bibleReference": "Ezequiel 5:11",
+      "answers": [
+        {
+          "text": "Por haber violado su santuario con todas sus abominaciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Por no haber traído los diezmos",
+          "isCorrect": true
+        },
+        {
+          "text": "Por haber hecho alianza con Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Por haber matado a los profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 12, ¿de qué morirá una tercera parte en medio de la ciudad?",
+      "explanation": "El versículo 12 dice que una tercera parte morirá de pestilencia y será consumida de hambre en medio de ella.",
+      "bibleReference": "Ezequiel 5:12",
+      "answers": [
+        {
+          "text": "De pestilencia y de hambre",
+          "isCorrect": true
+        },
+        {
+          "text": "De sed y de calor",
+          "isCorrect": false
+        },
+        {
+          "text": "De fuego del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "De mordedura de serpientes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué dice Jehová que tornará a la ciudad entre las gentes de alrededor?",
+      "explanation": "El versículo 14 dice: te tornaré en desierto y en oprobio entre las gentes que están alrededor de ti.",
+      "bibleReference": "Ezequiel 5:14",
+      "answers": [
+        {
+          "text": "En una ciudad de fiesta",
+          "isCorrect": false
+        },
+        {
+          "text": "En desierto y en oprobio",
+          "isCorrect": false
+        },
+        {
+          "text": "En refugio para los pueblos",
+          "isCorrect": true
+        },
+        {
+          "text": "En granero de las naciones",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

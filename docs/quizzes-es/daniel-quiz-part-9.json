@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 9",
+  "description": "Diez preguntas sobre Daniel 9: la oración de Daniel al entender los setenta años de Jeremías, y la profecía de las setenta semanas traída por Gabriel.",
+  "slug": "daniel-quiz-part-9",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De qué nación era Darío hijo de Assuero?",
+      "explanation": "Daniel 9:1 dice que Darío hijo de Assuero era de la nación de los Medos.",
+      "bibleReference": "Daniel 9:1",
+      "answers": [
+        {
+          "text": "De los Medos",
+          "isCorrect": true
+        },
+        {
+          "text": "De los Caldeos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los Persas",
+          "isCorrect": false
+        },
+        {
+          "text": "De los Egipcios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué profeta habló Jehová el número de los años que Daniel entendió en los libros?",
+      "explanation": "Daniel 9:2 dice que Jehová había hablado al profeta Jeremías de que la asolación de Jerusalem concluiría en setenta años.",
+      "bibleReference": "Daniel 9:2",
+      "answers": [
+        {
+          "text": "Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Ezequiel",
+          "isCorrect": false
+        },
+        {
+          "text": "Jeremías",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo buscó Daniel al Señor en oración?",
+      "explanation": "Daniel 9:3 dice que lo buscó en oración y ruego, en ayuno, y cilicio, y ceniza.",
+      "bibleReference": "Daniel 9:3",
+      "answers": [
+        {
+          "text": "Con fiesta y cánticos",
+          "isCorrect": false
+        },
+        {
+          "text": "En ayuno, cilicio y ceniza",
+          "isCorrect": true
+        },
+        {
+          "text": "Con holocaustos en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con vestidos de púrpura",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde está escrita la maldición que ha caído sobre Israel, según la oración?",
+      "explanation": "Daniel 9:11 dice que ha fluido sobre ellos la maldición y el juramento escrito en la ley de Moisés, siervo de Dios.",
+      "bibleReference": "Daniel 9:11",
+      "answers": [
+        {
+          "text": "En los libros de los Caldeos",
+          "isCorrect": false
+        },
+        {
+          "text": "En la pared del palacio",
+          "isCorrect": false
+        },
+        {
+          "text": "En el libro de Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "En la ley de Moisés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De dónde dice Daniel que el Señor sacó a su pueblo con mano poderosa?",
+      "explanation": "Daniel 9:15 dice que el Señor sacó a su pueblo de la tierra de Egipto con mano poderosa.",
+      "bibleReference": "Daniel 9:15",
+      "answers": [
+        {
+          "text": "De la ciudad de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tierra de Sinar",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tierra de Egipto",
+          "isCorrect": true
+        },
+        {
+          "text": "De la tierra de los Medos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué dice Daniel que confían al presentar sus ruegos?",
+      "explanation": "Daniel 9:18 dice que no derraman sus ruegos confiados en sus justicias, sino en las muchas miseraciones de Dios.",
+      "bibleReference": "Daniel 9:18",
+      "answers": [
+        {
+          "text": "En las muchas miseraciones de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "En sus propias justicias",
+          "isCorrect": false
+        },
+        {
+          "text": "En sus sacrificios",
+          "isCorrect": false
+        },
+        {
+          "text": "En la fuerza de sus reyes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué hora tocó Gabriel a Daniel?",
+      "explanation": "Daniel 9:21 dice que Gabriel lo tocó como a la hora del sacrificio de la tarde.",
+      "bibleReference": "Daniel 9:21",
+      "answers": [
+        {
+          "text": "A la medianoche, mientras dormía",
+          "isCorrect": false
+        },
+        {
+          "text": "Al salir el sol sobre Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Al mediodía, en la hora del calor",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a la hora del sacrificio de la tarde",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llamó Gabriel a Daniel?",
+      "explanation": "Daniel 9:23 dice que Gabriel vino porque Daniel era varón de deseos.",
+      "bibleReference": "Daniel 9:23",
+      "answers": [
+        {
+          "text": "Hijo de Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "Varón de deseos",
+          "isCorrect": true
+        },
+        {
+          "text": "Príncipe de los magos",
+          "isCorrect": false
+        },
+        {
+          "text": "Siervo del rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué está determinado sobre el pueblo de Daniel y sobre su santa ciudad?",
+      "explanation": "Daniel 9:24 dice: setenta semanas están determinadas sobre tu pueblo y sobre tu santa ciudad.",
+      "bibleReference": "Daniel 9:24",
+      "answers": [
+        {
+          "text": "Setenta semanas",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete tiempos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos mil y trescientos días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Desde la salida de la palabra para restaurar Jerusalem hasta el Mesías Príncipe, ¿cuánto tiempo habrá?",
+      "explanation": "Daniel 9:25 dice que habrá siete semanas, y sesenta y dos semanas.",
+      "bibleReference": "Daniel 9:25",
+      "answers": [
+        {
+          "text": "Setenta años, y cuarenta días",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete semanas, y sesenta y dos semanas",
+          "isCorrect": true
+        },
+        {
+          "text": "Tres semanas, y veintiún días",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez semanas, y doce semanas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

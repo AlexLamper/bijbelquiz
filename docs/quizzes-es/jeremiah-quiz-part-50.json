@@ -1,0 +1,242 @@
+{
+  "title": "Jeremías Quiz bíblico - Capítulo 50",
+  "description": "Diez preguntas sobre Jeremías 50: la palabra contra Babilonia y la tierra de los Caldeos, y el regreso de Israel a su morada.",
+  "slug": "jeremiah-quiz-part-50",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué ídolo se nombra junto a Bel cuando se anuncia: «Tomada es Babilonia»?",
+      "explanation": "El versículo 2 dice: Tomada es Babilonia, Bel es confundido, deshecho es Merodach.",
+      "bibleReference": "Jeremías 50:2",
+      "answers": [
+        {
+          "text": "Merodach",
+          "isCorrect": true
+        },
+        {
+          "text": "Chêmos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dagón",
+          "isCorrect": false
+        },
+        {
+          "text": "Moloch",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De dónde subió la gente que pondría la tierra de Babilonia en asolamiento?",
+      "explanation": "Dice que subió contra ella gente del aquilón, la cual pondrá su tierra en asolamiento.",
+      "bibleReference": "Jeremías 50:3",
+      "answers": [
+        {
+          "text": "Del mediodía",
+          "isCorrect": false
+        },
+        {
+          "text": "Del oriente",
+          "isCorrect": false
+        },
+        {
+          "text": "De la mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Del aquilón",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por el camino de qué lugar preguntarán los hijos de Israel y de Judá?",
+      "explanation": "Preguntarán por el camino de Sión, hacia donde volverán sus rostros, para juntarse a Jehová con pacto eterno.",
+      "bibleReference": "Jeremías 50:4-5",
+      "answers": [
+        {
+          "text": "Por el camino de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Por el camino de Sión",
+          "isCorrect": true
+        },
+        {
+          "text": "Por el camino del desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Por el camino de Basán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fue el pueblo de Jehová, según el versículo 6?",
+      "explanation": "El texto dice: Ovejas perdidas fueron mi pueblo; sus pastores las hicieron errar.",
+      "bibleReference": "Jeremías 50:6",
+      "answers": [
+        {
+          "text": "Una vid estéril",
+          "isCorrect": false
+        },
+        {
+          "text": "Un vaso quebrado",
+          "isCorrect": false
+        },
+        {
+          "text": "Ovejas perdidas",
+          "isCorrect": true
+        },
+        {
+          "text": "Un árbol cortado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 17, ¿quién devoró primero a Israel antes que Nabucodonosor lo deshuesara?",
+      "explanation": "Israel es ganado descarriado: el rey de Asiria lo devoró el primero, y Nabucodonosor rey de Babilonia lo deshuesó el postrero.",
+      "bibleReference": "Jeremías 50:17",
+      "answers": [
+        {
+          "text": "El rey de Asiria",
+          "isCorrect": true
+        },
+        {
+          "text": "El rey de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "El rey de Moab",
+          "isCorrect": false
+        },
+        {
+          "text": "El rey de Edom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde dice Jehová que pacerá Israel cuando vuelva a su morada?",
+      "explanation": "Jehová volverá a traer a Israel a su morada, y pacerá en el Carmelo y en Basán.",
+      "bibleReference": "Jeremías 50:19",
+      "answers": [
+        {
+          "text": "En Galaad y en Moab",
+          "isCorrect": false
+        },
+        {
+          "text": "En el valle de Hinnom",
+          "isCorrect": false
+        },
+        {
+          "text": "En la tierra de Gosén",
+          "isCorrect": false
+        },
+        {
+          "text": "En el Carmelo y en Basán",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Contra qué tierra y contra los moradores de qué lugar se manda subir en el versículo 21?",
+      "explanation": "Se dice: Sube contra la tierra de Merathaim, contra ella, y contra los moradores de Pekod.",
+      "bibleReference": "Jeremías 50:21",
+      "answers": [
+        {
+          "text": "Ararat y Minni",
+          "isCorrect": false
+        },
+        {
+          "text": "Merathaim y Pekod",
+          "isCorrect": true
+        },
+        {
+          "text": "Cedar y Hasor",
+          "isCorrect": false
+        },
+        {
+          "text": "Temán y Dedán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llama a Babilonia cuando se dice que fue cortada y quebrada?",
+      "explanation": "El texto exclama: ¡Cómo fué cortado y quebrado el martillo de toda la tierra!",
+      "bibleReference": "Jeremías 50:23",
+      "answers": [
+        {
+          "text": "La corona de las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "La espada del mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "La reina del aquilón",
+          "isCorrect": false
+        },
+        {
+          "text": "El martillo de toda la tierra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llama al redentor de los hijos de Israel y de Judá?",
+      "explanation": "El versículo 34 dice: El redentor de ellos es el Fuerte; Jehová de los ejércitos es su nombre.",
+      "bibleReference": "Jeremías 50:34",
+      "answers": [
+        {
+          "text": "El Santo de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "El Pastor de Asiria",
+          "isCorrect": false
+        },
+        {
+          "text": "El Fuerte",
+          "isCorrect": true
+        },
+        {
+          "text": "El Rey de Egipto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué animales dice el versículo 39 que morarían en Babilonia?",
+      "explanation": "Allí morarán bestias monteses con lobos, y morarán también en ella pollos de avestruz.",
+      "bibleReference": "Jeremías 50:39",
+      "answers": [
+        {
+          "text": "Leones y osos del bosque",
+          "isCorrect": false
+        },
+        {
+          "text": "Lobos y pollos de avestruz",
+          "isCorrect": true
+        },
+        {
+          "text": "Águilas y halcones del monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Ciervos y gacelas del campo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 8",
+  "description": "Diez preguntas sobre Ezequiel 8: el profeta llevado en visiones a Jerusalem para ver las abominaciones en la casa de Jehová.",
+  "slug": "ezekiel-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Quiénes estaban sentados delante del profeta en su casa?",
+      "explanation": "El versículo 1 dice que estaba sentado en su casa y los ancianos de Judá estaban sentados delante de él.",
+      "bibleReference": "Ezequiel 8:1",
+      "answers": [
+        {
+          "text": "Los príncipes del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ancianos de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Los sacerdotes del templo",
+          "isCorrect": true
+        },
+        {
+          "text": "Sus hermanos y parientes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por dónde lo tomó la semejanza que extendió la mano?",
+      "explanation": "El versículo 3 dice que lo tomó por las guedejas de su cabeza, y el espíritu lo alzó entre el cielo y la tierra.",
+      "bibleReference": "Ezequiel 8:3",
+      "answers": [
+        {
+          "text": "Por las guedejas de su cabeza",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la mano derecha",
+          "isCorrect": true
+        },
+        {
+          "text": "Por el manto",
+          "isCorrect": false
+        },
+        {
+          "text": "Por el brazo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué imagen vio a la entrada, junto a la puerta del altar, hacia el aquilón?",
+      "explanation": "El versículo 5 dice que vio al aquilón, junto a la puerta del altar, la imagen del celo en la entrada.",
+      "bibleReference": "Ezequiel 8:5",
+      "answers": [
+        {
+          "text": "La imagen de Baal",
+          "isCorrect": false
+        },
+        {
+          "text": "La imagen de una serpiente de bronce",
+          "isCorrect": false
+        },
+        {
+          "text": "La imagen del celo",
+          "isCorrect": false
+        },
+        {
+          "text": "La imagen de un becerro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué halló el profeta cuando cavó en la pared?",
+      "explanation": "El versículo 8 dice: cavé en la pared, y he aquí una puerta.",
+      "bibleReference": "Ezequiel 8:8",
+      "answers": [
+        {
+          "text": "Una puerta",
+          "isCorrect": true
+        },
+        {
+          "text": "Una ventana",
+          "isCorrect": false
+        },
+        {
+          "text": "Un tesoro escondido",
+          "isCorrect": false
+        },
+        {
+          "text": "Un rollo escondido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué vio pintado en la pared alrededor?",
+      "explanation": "El versículo 10 dice que vio imágenes de todas serpientes, animales de abominación y todos los ídolos de la casa de Israel.",
+      "bibleReference": "Ezequiel 8:10",
+      "answers": [
+        {
+          "text": "Querubines y palmas",
+          "isCorrect": false
+        },
+        {
+          "text": "Imágenes de serpientes, animales de abominación e ídolos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los nombres de las tribus de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Escenas de batallas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién estaba en medio de los setenta ancianos con incensarios?",
+      "explanation": "El versículo 11 dice que Jaazanías hijo de Saphán estaba en medio de ellos, cada uno con su incensario en la mano.",
+      "bibleReference": "Ezequiel 8:11",
+      "answers": [
+        {
+          "text": "Jaazanías hijo de Saphán",
+          "isCorrect": true
+        },
+        {
+          "text": "Gedalías hijo de Ahicam",
+          "isCorrect": false
+        },
+        {
+          "text": "Baruch hijo de Nerías",
+          "isCorrect": false
+        },
+        {
+          "text": "Ezequiel hijo de Buzi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían los ancianos que hacían esto en tinieblas?",
+      "explanation": "El versículo 12 dice que decían: No nos ve Jehová; Jehová ha dejado la tierra.",
+      "bibleReference": "Ezequiel 8:12",
+      "answers": [
+        {
+          "text": "No nos ve Jehová; Jehová ha dejado la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Jehová está con nosotros",
+          "isCorrect": true
+        },
+        {
+          "text": "Pronto volveremos a nuestra tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Los profetas nos han engañado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién endechaban las mujeres sentadas a la entrada de la puerta de la casa de Jehová?",
+      "explanation": "El versículo 14 dice que había allí mujeres sentadas endechando a Tammuz.",
+      "bibleReference": "Ezequiel 8:14",
+      "answers": [
+        {
+          "text": "A Dagón",
+          "isCorrect": false
+        },
+        {
+          "text": "A Moloch",
+          "isCorrect": false
+        },
+        {
+          "text": "A Tammuz",
+          "isCorrect": false
+        },
+        {
+          "text": "A Baal",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacían los varones entre la entrada del templo y el altar?",
+      "explanation": "El versículo 16 dice que tenían sus espaldas vueltas al templo de Jehová y sus rostros al oriente, y se encorvaban al nacimiento del sol.",
+      "bibleReference": "Ezequiel 8:16",
+      "answers": [
+        {
+          "text": "Se encorvaban al nacimiento del sol, de espaldas al templo",
+          "isCorrect": true
+        },
+        {
+          "text": "Ofrecían sacrificios sobre el altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Leían el libro de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Lloraban por los pecados del pueblo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jehová que hará cuando le griten a sus oídos con gran voz?",
+      "explanation": "El versículo 18 dice: gritarán a mis oídos con gran voz, y no los oiré.",
+      "bibleReference": "Ezequiel 8:18",
+      "answers": [
+        {
+          "text": "Les enviará un profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "No los oirá",
+          "isCorrect": false
+        },
+        {
+          "text": "Los perdonará",
+          "isCorrect": true
+        },
+        {
+          "text": "Les responderá con paz",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
