@@ -41,3 +41,10 @@ test('NL checkout params carry no site tag and stay Dutch', () => {
   assert.equal('site' in (params.metadata ?? {}), false);
   assert.ok(String(params.success_url).startsWith('https://www.bijbelquiz.com/premium/succes?'));
 });
+
+test('intl checkout shows the site brand, not the shared account name; NL sets no branding', () => {
+  const intl = buildCheckoutSessionParams({ ...base, stripeLocale: 'es', brandName: 'Bible Quizzes' });
+  assert.equal(intl.branding_settings?.display_name, 'Bible Quizzes');
+  const nl = buildCheckoutSessionParams({ ...base, origin: 'https://www.bijbelquiz.com' });
+  assert.equal(nl.branding_settings, undefined);
+});

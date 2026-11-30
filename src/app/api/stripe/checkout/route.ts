@@ -43,6 +43,9 @@ async function ensureCustomer(user: CheckoutUser, userId: string, email: string)
       email,
       name: user.name || undefined,
       metadata: { userId, ...(stripeSiteTag() ? { site: stripeSiteTag()! } : {}) },
+      // Intl: Stripe's receipt and invoice e-mails follow the customer's
+      // preferred locale; the shared account would otherwise send them in Dutch.
+      ...(isNlSite() ? {} : { preferred_locales: [getSiteConfig().defaultLocale] }),
     });
     await User.updateOne({ _id: user._id }, { $set: { stripeCustomerId: customer.id } });
     return customer.id;
@@ -140,6 +143,7 @@ export async function POST(req: NextRequest) {
             stripeLocale: getSiteConfig().defaultLocale as Stripe.Checkout.SessionCreateParams.Locale,
             localize: localizePath,
             siteTag: stripeSiteTag(),
+            brandName: getSiteConfig().brand,
           }),
     });
 

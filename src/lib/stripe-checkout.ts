@@ -38,6 +38,12 @@ export interface CheckoutSessionInput {
   localize?: (path: string) => string;
   /** Intl only: `metadata.site`, see `src/lib/stripe-site.ts`. NL: none. */
   siteTag?: string | null;
+  /**
+   * Intl: the brand shown at the top of the Checkout page. The Stripe account
+   * is shared with BijbelQuiz, whose business name is the dashboard default;
+   * without this a Bible Quizzes buyer would see the Dutch brand.
+   */
+  brandName?: string;
 }
 
 export function buildCheckoutSessionParams(input: CheckoutSessionInput): Stripe.Checkout.SessionCreateParams {
@@ -73,6 +79,8 @@ export function buildCheckoutSessionParams(input: CheckoutSessionInput): Stripe.
     allow_promotion_codes: true,
     metadata,
   };
+
+  if (input.brandName) params.branding_settings = { display_name: input.brandName };
 
   if (input.customerId) {
     params.customer = input.customerId;
