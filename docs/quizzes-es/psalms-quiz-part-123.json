@@ -75,14 +75,14 @@
       ]
     },
     {
-      "text": "Además del menosprecio de los soberbios, ¿de qué dice el verso 4 que está muy harta nuestra alma?",
-      "explanation": "El verso 4 dice: Muy harta está nuestra alma del escarnio de los holgados.",
+      "text": "Según el verso 4, ¿qué está muy harta del escarnio y del menosprecio?",
+      "explanation": "El verso 4 dice: Muy harta está nuestra alma del escarnio de los holgados, y del menosprecio de los soberbios.",
       "bibleReference": "Salmos 123:4",
       "answers": [
-        { "text": "Del escarnio de los holgados", "isCorrect": true },
-        { "text": "Del ruido de las aguas", "isCorrect": false },
-        { "text": "Del peso de la vara", "isCorrect": false },
-        { "text": "Del temor de los reyes", "isCorrect": false }
+        { "text": "Nuestra alma", "isCorrect": true },
+        { "text": "Nuestra boca", "isCorrect": false },
+        { "text": "Nuestra casa", "isCorrect": false },
+        { "text": "Nuestra tierra", "isCorrect": false }
       ]
     },
     {
@@ -114,7 +114,7 @@
       "answers": [
         { "text": "A los montes altos", "isCorrect": false },
         { "text": "A las manos de los hombres", "isCorrect": false },
-        { "text": "A los cielos vacíos", "isCorrect": false },
+        { "text": "Al rostro de los príncipes", "isCorrect": false },
         { "text": "A Jehová nuestro Dios", "isCorrect": true }
       ]
     }

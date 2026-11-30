@@ -42,14 +42,14 @@
       ]
     },
     {
-      "text": "¿Qué clase de saetas menciona el verso 4?",
+      "text": "¿Qué saetas menciona el verso 4?",
       "explanation": "El verso 4 responde: Agudas saetas de valiente, con brasas de enebro.",
       "bibleReference": "Salmos 120:4",
       "answers": [
-        { "text": "Escudos de los príncipes", "isCorrect": false },
+        { "text": "Saetas de cazador", "isCorrect": false },
         { "text": "Agudas saetas de valiente", "isCorrect": true },
-        { "text": "Lanzas de los cazadores", "isCorrect": false },
-        { "text": "Espadas de dos filos", "isCorrect": false }
+        { "text": "Saetas de niño", "isCorrect": false },
+        { "text": "Saetas de rey", "isCorrect": false }
       ]
     },
     {

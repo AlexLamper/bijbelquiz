@@ -53,19 +53,19 @@
       ]
     },
     {
-      "text": "Según el versículo 10, ¿qué dice Dios que es suyo?",
-      "explanation": "El versículo 10 dice: Porque mía es toda bestia del bosque, y los millares de animales en los collados.",
+      "text": "Según el versículo 10, ¿dónde están los millares de animales que Dios dice que son suyos?",
+      "explanation": "El versículo 10 dice que es suya toda bestia del bosque y los millares de animales en los collados.",
       "bibleReference": "Salmos 50:10",
       "answers": [
-        { "text": "Todo becerro de los apriscos", "isCorrect": false },
-        { "text": "Toda bestia del bosque", "isCorrect": true },
-        { "text": "Todo árbol de los montes", "isCorrect": false },
-        { "text": "Toda nave de la mar", "isCorrect": false }
+        { "text": "En los apriscos", "isCorrect": false },
+        { "text": "En los collados", "isCorrect": true },
+        { "text": "En el desierto", "isCorrect": false },
+        { "text": "En las riberas del río", "isCorrect": false }
       ]
     },
     {
       "text": "Según el versículo 12, ¿qué dice Dios que haría si tuviese hambre?",
-      "explanation": "El versículo 12 dice: Si yo tuviese hambre, no te lo diría á ti; porque suyo es el mundo y su plenitud.",
+      "explanation": "El versículo 12 dice que si tuviese hambre no se lo diría, porque suyo es el mundo y su plenitud.",
       "bibleReference": "Salmos 50:12",
       "answers": [
         { "text": "Tomaría becerros de su casa", "isCorrect": false },

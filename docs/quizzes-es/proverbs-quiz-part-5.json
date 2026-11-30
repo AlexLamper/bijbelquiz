@@ -55,9 +55,9 @@
       ]
     },
     {
-      "text": "Según el texto, ¿a dónde descienden sus pies?",
-      "explanation": "Proverbios 5:5 dice: Sus pies descienden á la muerte; sus pasos sustentan el sepulcro.",
-      "bibleReference": "Proverbios 5:5",
+      "text": "Según el texto, ¿a dónde descienden los pies de la extraña?",
+      "explanation": "Proverbios 5:3-5 habla de la extraña y dice: Sus pies descienden á la muerte; sus pasos sustentan el sepulcro.",
+      "bibleReference": "Proverbios 5:3-5",
       "answers": [
         {
           "text": "A la casa del extraño",
@@ -78,24 +78,24 @@
       ]
     },
     {
-      "text": "¿De qué manda el texto no acercarse?",
+      "text": "¿A qué lugar de la extraña manda el texto no acercarse?",
       "explanation": "Proverbios 5:8 dice: Aleja de ella tu camino, y no te acerques á la puerta de su casa.",
       "bibleReference": "Proverbios 5:8",
       "answers": [
         {
-          "text": "De la mesa de los necios",
+          "text": "A la mesa de los necios",
           "isCorrect": false
         },
         {
-          "text": "De la puerta de su casa",
+          "text": "A la puerta de su casa",
           "isCorrect": true
         },
         {
-          "text": "Del camino de los impíos",
+          "text": "Al camino de los impíos",
           "isCorrect": false
         },
         {
-          "text": "De la congregación de los malos",
+          "text": "A la congregación de los malos",
           "isCorrect": false
         }
       ]
@@ -193,9 +193,9 @@
       ]
     },
     {
-      "text": "¿Con qué animales compara el texto a esa mujer?",
-      "explanation": "Proverbios 5:19 la compara con una cierva amada y una graciosa corza.",
-      "bibleReference": "Proverbios 5:19",
+      "text": "¿Con qué animales compara el texto a la mujer de tu mocedad?",
+      "explanation": "Proverbios 5:18-19 habla de la mujer de tu mocedad y dice: Como cierva amada y graciosa corza, sus pechos te satisfagan en todo tiempo.",
+      "bibleReference": "Proverbios 5:18-19",
       "answers": [
         {
           "text": "Con la hormiga y la abeja del campo",

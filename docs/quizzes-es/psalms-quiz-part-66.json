@@ -26,7 +26,7 @@
       "answers": [
         { "text": "Que sus obras son escondidas", "isCorrect": false },
         { "text": "Que sus obras son pequeñas a los ojos de las gentes", "isCorrect": false },
-        { "text": "¡Cuán terribles tus obras!", "isCorrect": true },
+        { "text": "Que sus obras son terribles", "isCorrect": true },
         { "text": "Que sus obras son nuevas cada mañana", "isCorrect": false }
       ]
     },
@@ -38,7 +38,7 @@
         { "text": "Los pozos del desierto", "isCorrect": false },
         { "text": "La mar", "isCorrect": true },
         { "text": "Las fuentes de los montes", "isCorrect": false },
-        { "text": "El río de Dios", "isCorrect": false }
+        { "text": "Los valles de la tierra", "isCorrect": false }
       ]
     },
     {
@@ -79,7 +79,7 @@
       "explanation": "El versículo 12 dice: Hombres hiciste subir sobre nuestra cabeza; entramos en fuego y en aguas, y sacástenos á hartura.",
       "bibleReference": "Salmos 66:12",
       "answers": [
-        { "text": "En el desierto y en la mar", "isCorrect": false },
+        { "text": "En la cueva y en el desierto", "isCorrect": false },
         { "text": "En fuego y en aguas", "isCorrect": true },
         { "text": "En la red y en el lazo", "isCorrect": false },
         { "text": "En la cárcel y en la espada", "isCorrect": false }

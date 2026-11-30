@@ -9,24 +9,24 @@
   "status": "draft",
   "questions": [
     {
-      "text": "¿De qué ciudad dice el primer versículo que allí habitó David?",
+      "text": "¿Qué ciudad llama el primer versículo \"ciudad donde habitó David\"?",
       "explanation": "El versículo dice: ¡Ay de Ariel, ciudad donde habitó David!",
       "bibleReference": "Isaías 29:1",
       "answers": [
         {
-          "text": "De Sión",
+          "text": "Ephraim",
           "isCorrect": false
         },
         {
-          "text": "De Ariel",
+          "text": "Ariel",
           "isCorrect": true
         },
         {
-          "text": "De Jerusalem",
+          "text": "Bosra",
           "isCorrect": false
         },
         {
-          "text": "De Carmelo",
+          "text": "Carmelo",
           "isCorrect": false
         }
       ]

@@ -148,8 +148,8 @@
     },
     {
       "text": "¿Como qué dijo Jehová que pondría a los que quedaron en esta ciudad?",
-      "explanation": "El verso dice que envía contra ellos cuchillo, hambre y pestilencia, y que los pondrá como los malos higos, que de malos no se pueden comer.",
-      "bibleReference": "Jeremías 29:17",
+      "explanation": "El texto habla del pueblo que mora en esta ciudad y dice que Jehová enviará contra ellos cuchillo, hambre y pestilencia, y los pondrá como los malos higos, que de malos no se pueden comer.",
+      "bibleReference": "Jeremías 29:16-17",
       "answers": [
         {
           "text": "Como los malos higos",
@@ -193,9 +193,9 @@
       ]
     },
     {
-      "text": "Según las letras que envió Semaías, ¿de qué culpaba al sacerdote?",
-      "explanation": "El verso pregunta: ¿Por qué pues no has ahora reprendido a Jeremías de Anathoth, que os profetiza falsamente?",
-      "bibleReference": "Jeremías 29:27",
+      "text": "Según las letras que envió Semaías, ¿de qué culpaba a Sophonías sacerdote?",
+      "explanation": "Semaías envió letras a Sophonías sacerdote, preguntando: ¿Por qué pues no has ahora reprendido a Jeremías de Anathoth, que os profetiza falsamente?",
+      "bibleReference": "Jeremías 29:25-27",
       "answers": [
         {
           "text": "De no cerrar las puertas del templo",
@@ -216,24 +216,24 @@
       ]
     },
     {
-      "text": "¿Qué dijo Jehová que haría con Semaías de Nehelam y su generación?",
-      "explanation": "El último verso dice que visitará sobre Semaías de Nehelam y sobre su generación, y que no tendrá varón que more entre este pueblo.",
+      "text": "¿Qué dijo Jehová que le pasaría a Semaías de Nehelam y a su generación?",
+      "explanation": "El último verso dice que Jehová visitará sobre Semaías de Nehelam y sobre su generación: no tendrá varón que more entre este pueblo, porque contra Jehová ha hablado rebelión.",
       "bibleReference": "Jeremías 29:32",
       "answers": [
         {
-          "text": "Darle casa en Jerusalem",
+          "text": "Tendría casa en Jerusalem",
           "isCorrect": false
         },
         {
-          "text": "Llevarlo preso a Babilonia",
+          "text": "Sería llevado preso a Babilonia",
           "isCorrect": false
         },
         {
-          "text": "Visitar sobre él su rebelión",
+          "text": "No tendría varón que more entre este pueblo",
           "isCorrect": true
         },
         {
-          "text": "Ponerlo por sacerdote mayor",
+          "text": "Sería puesto por sacerdote mayor",
           "isCorrect": false
         }
       ]

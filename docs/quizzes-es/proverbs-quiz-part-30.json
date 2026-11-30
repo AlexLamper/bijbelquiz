@@ -15,7 +15,7 @@
       "answers": [
         { "text": "De Agur, hijo de Jachê", "isCorrect": true },
         { "text": "De Ithiel y de Ucal", "isCorrect": false },
-        { "text": "Del varón que subió al cielo", "isCorrect": false },
+        { "text": "De Ucal, hijo de Ithiel", "isCorrect": false },
         { "text": "De los hijos del águila", "isCorrect": false }
       ]
     },
@@ -86,9 +86,9 @@
       ]
     },
     {
-      "text": "Entre los rastros que el texto no alcanza a entender, ¿dónde está el de la culebra?",
-      "explanation": "Proverbios 30:19 nombra el rastro del águila en el aire y el rastro de la culebra sobre la peña.",
-      "bibleReference": "Proverbios 30:19",
+      "text": "Entre las cosas que al que habla le son ocultas, ¿dónde está el rastro de la culebra?",
+      "explanation": "Proverbios 30:18-19 dice que tres cosas le son ocultas, y nombra entre ellas el rastro de la culebra sobre la peña.",
+      "bibleReference": "Proverbios 30:18-19",
       "answers": [
         { "text": "En el aire", "isCorrect": false },
         { "text": "En medio de la mar", "isCorrect": false },
@@ -98,8 +98,8 @@
     },
     {
       "text": "Entre las cuatro cosas más pequeñas y más sabias, ¿dónde ponen su casa los conejos?",
-      "explanation": "Proverbios 30:26 dice: Los conejos, pueblo nada esforzado, y ponen su casa en la piedra.",
-      "bibleReference": "Proverbios 30:26",
+      "explanation": "Proverbios 30:24-26 nombra entre las cuatro cosas más pequeñas de la tierra a los conejos, que ponen su casa en la piedra.",
+      "bibleReference": "Proverbios 30:24-26",
       "answers": [
         { "text": "En los palacios del rey", "isCorrect": false },
         { "text": "En la arroyada", "isCorrect": false },

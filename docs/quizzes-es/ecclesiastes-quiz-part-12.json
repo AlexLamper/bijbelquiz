@@ -34,7 +34,7 @@
     {
       "text": "¿Qué dice el texto que se oscurecerá antes de que lleguen esos años?",
       "explanation": "El versículo nombra el sol, la luz, la luna y las estrellas, y dice que las nubes se tornarán tras la lluvia.",
-      "bibleReference": "Eclesiastés 12:2",
+      "bibleReference": "Eclesiastés 12:1-2",
       "answers": [
         {
           "text": "El sol, la luz, la luna y las estrellas",
@@ -171,7 +171,7 @@
     },
     {
       "text": "¿Con qué compara el texto las palabras de los sabios?",
-      "explanation": "El versículo dice que las palabras de los sabios son como aguijones y como clavos hincados.",
+      "explanation": "El versículo dice que las palabras de los sabios son como aguijones, y las de los maestros de las congregaciones como clavos hincados.",
       "bibleReference": "Eclesiastés 12:11",
       "answers": [
         {
@@ -187,7 +187,7 @@
           "isCorrect": false
         },
         {
-          "text": "Con aguijones y clavos hincados",
+          "text": "Con aguijones",
           "isCorrect": true
         }
       ]
