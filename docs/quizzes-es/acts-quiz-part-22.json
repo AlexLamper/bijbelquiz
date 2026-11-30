@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 22",
+  "description": "Diez preguntas sobre Hechos 22: Pablo cuenta su conversión camino de Damasco y se presenta como ciudadano Romano ante el tribuno.",
+  "slug": "acts-quiz-part-22",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A los pies de quién dice Pablo que fue criado?",
+      "explanation": "Hechos 22:3 dice que Pablo fue criado en esta ciudad a los pies de Gamaliel, enseñado conforme a la verdad de la ley de la patria.",
+      "bibleReference": "Hechos 22:3",
+      "answers": [
+        {
+          "text": "De Ananías",
+          "isCorrect": false
+        },
+        {
+          "text": "De Caifás",
+          "isCorrect": false
+        },
+        {
+          "text": "De Bernabé",
+          "isCorrect": false
+        },
+        {
+          "text": "De Gamaliel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A qué hora le rodeó a Pablo mucha luz del cielo cerca de Damasco?",
+      "explanation": "Hechos 22:6 dice que, llegando cerca de Damasco, como a medio día, de repente lo rodeó mucha luz del cielo.",
+      "bibleReference": "Hechos 22:6",
+      "answers": [
+        {
+          "text": "Como a medio día",
+          "isCorrect": true
+        },
+        {
+          "text": "A media noche",
+          "isCorrect": false
+        },
+        {
+          "text": "Al amanecer",
+          "isCorrect": false
+        },
+        {
+          "text": "A la puesta del sol",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió la voz cuando Pablo preguntó: \"¿Quién eres, Señor?\"?",
+      "explanation": "Hechos 22:8 dice que le respondió: \"Yo soy Jesús de Nazaret, a quien tú persigues\".",
+      "bibleReference": "Hechos 22:8",
+      "answers": [
+        {
+          "text": "\"Yo soy el ángel que guarda a Israel\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Yo soy Jesús de Nazaret, a quien tú persigues\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Yo soy el Dios de Abraham, tu padre\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Yo soy Esteban, a quien tú mataste\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Pablo, ¿qué percibieron los que estaban con él?",
+      "explanation": "Hechos 22:9 dice que vieron la luz y se espantaron, mas no oyeron la voz del que hablaba con él.",
+      "bibleReference": "Hechos 22:9",
+      "answers": [
+        {
+          "text": "Oyeron la voz, pero no vieron la luz",
+          "isCorrect": false
+        },
+        {
+          "text": "No vieron ni oyeron nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Vieron la luz, pero no oyeron la voz",
+          "isCorrect": true
+        },
+        {
+          "text": "Vieron a Jesús y cayeron todos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo Ananías a Pablo al acercarse a él?",
+      "explanation": "Hechos 22:13 dice que Ananías le dijo: \"Hermano Saulo, recibe la vista\", y en aquella hora Pablo le miró.",
+      "bibleReference": "Hechos 22:12-13",
+      "answers": [
+        {
+          "text": "\"Hermano Saulo, recibe la vista\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Sal de Damasco prestamente\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Ve al templo y ofrece sacrificio\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Tu fe te ha salvado\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde estaba Pablo orando cuando fue arrebatado fuera de sí?",
+      "explanation": "Hechos 22:17 dice que, vuelto a Jerusalem, orando en el templo, fue arrebatado fuera de sí.",
+      "bibleReference": "Hechos 22:17-18",
+      "answers": [
+        {
+          "text": "En la casa de Judas en Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "En el camino de Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "En la sinagoga de Tarso",
+          "isCorrect": false
+        },
+        {
+          "text": "En el templo de Jerusalem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacía Pablo cuando se derramaba la sangre de Esteban?",
+      "explanation": "Hechos 22:20 dice que estaba presente, consentía a su muerte y guardaba las ropas de los que le mataban.",
+      "bibleReference": "Hechos 22:20",
+      "answers": [
+        {
+          "text": "Arrojaba la primera piedra contra él",
+          "isCorrect": false
+        },
+        {
+          "text": "Oraba por Esteban en la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardaba las ropas de los que le mataban",
+          "isCorrect": true
+        },
+        {
+          "text": "Estaba preso en una cárcel de Damasco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta qué palabra escuchó la multitud a Pablo antes de gritar contra él?",
+      "explanation": "Hechos 22:21-22 dice que lo oyeron hasta que dijo que el Señor lo enviaría lejos a los Gentiles; entonces gritaron: \"Quita de la tierra a un tal hombre\".",
+      "bibleReference": "Hechos 22:21-22",
+      "answers": [
+        {
+          "text": "Hasta que nombró a Gamaliel ante ellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta que habló de ser enviado a los Gentiles",
+          "isCorrect": true
+        },
+        {
+          "text": "Hasta que habló de la luz del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta que mencionó a Ananías de Damasco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le preguntó Pablo al centurión cuando lo ataron con correas?",
+      "explanation": "Hechos 22:25 dice que Pablo preguntó: \"¿Os es lícito azotar a un hombre Romano sin ser condenado?\".",
+      "bibleReference": "Hechos 22:25",
+      "answers": [
+        {
+          "text": "Si podía hablar otra vez al pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Si podía escribir a sus hermanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Si lo iban a enviar a Cesarea",
+          "isCorrect": false
+        },
+        {
+          "text": "Si podían azotar a un Romano sin condenarlo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo había alcanzado el tribuno la ciudadanía romana?",
+      "explanation": "Hechos 22:28 dice que el tribuno respondió: \"Yo con grande suma alcancé esta ciudadanía\"; Pablo dijo que él lo era de nacimiento.",
+      "bibleReference": "Hechos 22:28",
+      "answers": [
+        {
+          "text": "De nacimiento",
+          "isCorrect": false
+        },
+        {
+          "text": "Por servir en el ejército",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una grande suma",
+          "isCorrect": true
+        },
+        {
+          "text": "Por favor del César",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

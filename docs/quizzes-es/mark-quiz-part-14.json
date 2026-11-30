@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 14",
+  "description": "Diez preguntas sobre Marcos 14: la mujer del alabastro en Bethania, la traición de Judas, la última pascua, Gethsemaní, el juicio ante el sumo sacerdote y la negación de Pedro.",
+  "slug": "mark-quiz-part-14",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Dónde estaba Jesús cuando una mujer derramó sobre su cabeza el ungüento de nardo?",
+      "explanation": "Jesús estaba en Bethania, en casa de Simón el leproso, sentado a la mesa, cuando la mujer quebró el alabastro.",
+      "bibleReference": "Marcos 14:3",
+      "answers": [
+        {
+          "text": "En el gran cenáculo de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "En el patio del sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "En Bethania, en casa de Simón el leproso",
+          "isCorrect": true
+        },
+        {
+          "text": "En el lugar llamado Gethsemaní",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por cuánto decían algunos que podía haberse vendido el ungüento?",
+      "explanation": "Algunos dijeron que podía venderse por más de trescientos denarios y darse a los pobres.",
+      "bibleReference": "Marcos 14:4-5",
+      "answers": [
+        {
+          "text": "Por poco más de cien denarios",
+          "isCorrect": false
+        },
+        {
+          "text": "Por más de trescientos denarios",
+          "isCorrect": true
+        },
+        {
+          "text": "Por solo dos blancas de cobre",
+          "isCorrect": false
+        },
+        {
+          "text": "Por mil denarios de plata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué prometieron los príncipes de los sacerdotes a Judas Iscariote?",
+      "explanation": "Cuando Judas vino para entregar a Jesús, ellos se holgaron y prometieron que le darían dineros.",
+      "bibleReference": "Marcos 14:10-11",
+      "answers": [
+        {
+          "text": "Que le harían sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le darían un campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le pondrían en el concilio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le darían dineros",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué llevaba el hombre al que debían seguir los dos discípulos en la ciudad?",
+      "explanation": "Jesús les dijo que les encontraría un hombre que llevaba un cántaro de agua, y que le siguiesen.",
+      "bibleReference": "Marcos 14:13",
+      "answers": [
+        {
+          "text": "Una lámpara encendida",
+          "isCorrect": false
+        },
+        {
+          "text": "Un cordero para la pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "Un cántaro de agua",
+          "isCorrect": true
+        },
+        {
+          "text": "Un alabastro de ungüento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué anunció Jesús a Pedro cuando este dijo que no sería escandalizado?",
+      "explanation": "Jesús le dijo que esa misma noche, antes que el gallo hubiese cantado dos veces, le negaría tres veces.",
+      "bibleReference": "Marcos 14:29-30",
+      "answers": [
+        {
+          "text": "Que le negaría tres veces antes de que el gallo cantase dos veces",
+          "isCorrect": true
+        },
+        {
+          "text": "Que le negaría siete veces antes del amanecer",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sería el primero en ser entregado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se quedaría solo velando en Gethsemaní",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En Gethsemaní, ¿qué pidió Jesús al Padre en su oración?",
+      "explanation": "Jesús dijo: \"Abba, Padre, todas las cosas son á ti posibles; traspasa de mí este vaso\", pero no lo que él quería, sino lo que el Padre quería.",
+      "bibleReference": "Marcos 14:36",
+      "answers": [
+        {
+          "text": "Que traspasase de él este vaso",
+          "isCorrect": true
+        },
+        {
+          "text": "Que enviase ángeles para defenderle",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sus discípulos no se durmiesen",
+          "isCorrect": false
+        },
+        {
+          "text": "Que destruyese a los que venían a prenderle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué señal había dado Judas a la compañía que venía a prender a Jesús?",
+      "explanation": "Judas les había dicho: \"Al que yo besare, aquél es: prendedle\".",
+      "bibleReference": "Marcos 14:44",
+      "answers": [
+        {
+          "text": "Que el que él besara era Jesús",
+          "isCorrect": true
+        },
+        {
+          "text": "Que le señalaría con una antorcha",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sería el que estuviera orando de rodillas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le tomaría de la mano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le cortó uno de los presentes al siervo del sumo sacerdote?",
+      "explanation": "Uno de los que estaban allí sacó la espada, hirió al siervo del sumo sacerdote y le cortó la oreja.",
+      "bibleReference": "Marcos 14:47",
+      "answers": [
+        {
+          "text": "La mano derecha",
+          "isCorrect": false
+        },
+        {
+          "text": "La oreja",
+          "isCorrect": true
+        },
+        {
+          "text": "El cabello",
+          "isCorrect": false
+        },
+        {
+          "text": "La nariz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la respuesta de Jesús al sumo sacerdote, ¿cómo verían al Hijo del hombre?",
+      "explanation": "Jesús respondió \"Yo soy\" y dijo que verían al Hijo del hombre sentado a la diestra de la potencia de Dios y viniendo en las nubes del cielo.",
+      "bibleReference": "Marcos 14:61-62",
+      "answers": [
+        {
+          "text": "Derribando el templo hecho de mano",
+          "isCorrect": false
+        },
+        {
+          "text": "Reinando en un trono dentro del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Rodeado de los doce en Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "Sentado a la diestra de la potencia de Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Pedro cuando el gallo cantó la segunda vez y se acordó de las palabras de Jesús?",
+      "explanation": "Al cantar el gallo la segunda vez, Pedro se acordó de lo que Jesús le había dicho y, pensando en esto, lloraba.",
+      "bibleReference": "Marcos 14:72",
+      "answers": [
+        {
+          "text": "Volvió corriendo a Gethsemaní",
+          "isCorrect": false
+        },
+        {
+          "text": "Lloraba",
+          "isCorrect": true
+        },
+        {
+          "text": "Fue a buscar a Judas",
+          "isCorrect": false
+        },
+        {
+          "text": "Habló con valor ante el concilio",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

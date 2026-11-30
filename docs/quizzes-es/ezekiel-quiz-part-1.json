@@ -14,19 +14,19 @@
       "bibleReference": "Ezequiel 1:1",
       "answers": [
         {
-          "text": "El Eufrates",
+          "text": "El río Eufrates",
           "isCorrect": false
         },
         {
           "text": "El río de Chebar",
-          "isCorrect": false
-        },
-        {
-          "text": "El Jordán",
           "isCorrect": true
         },
         {
-          "text": "El Nilo",
+          "text": "El río Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "El río Nilo",
           "isCorrect": false
         }
       ]
@@ -69,11 +69,11 @@
         },
         {
           "text": "De Buzi",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "De Hilcías",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -84,11 +84,11 @@
       "answers": [
         {
           "text": "Del aquilón",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Del oriente",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Del mediodía",
@@ -134,11 +134,11 @@
         },
         {
           "text": "De hombre, de león, de buey y de águila",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "De hombre, de oso, de buey y de paloma",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "De hombre, de león, de caballo y de cuervo",
@@ -152,12 +152,8 @@
       "bibleReference": "Ezequiel 1:16",
       "answers": [
         {
-          "text": "Al color del topacio",
-          "isCorrect": false
-        },
-        {
           "text": "Al color de la esmeralda",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Al color del jaspe",
@@ -166,6 +162,10 @@
         {
           "text": "Al color del oro",
           "isCorrect": false
+        },
+        {
+          "text": "Al color del topacio",
+          "isCorrect": true
         }
       ]
     },
@@ -184,11 +184,11 @@
         },
         {
           "text": "Como sonido de muchas aguas",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Como el canto de las aves",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -203,14 +203,14 @@
         },
         {
           "text": "De piedra de zafiro",
-          "isCorrect": false
-        },
-        {
-          "text": "De marfil",
           "isCorrect": true
         },
         {
-          "text": "De cedro",
+          "text": "De marfil blanco",
+          "isCorrect": false
+        },
+        {
+          "text": "De madera de cedro",
           "isCorrect": false
         }
       ]
@@ -220,10 +220,6 @@
       "explanation": "El versículo 28 dice que era como el arco del cielo que está en las nubes el día que llueve.",
       "bibleReference": "Ezequiel 1:28",
       "answers": [
-        {
-          "text": "Con el arco del cielo en las nubes el día que llueve",
-          "isCorrect": true
-        },
         {
           "text": "Con el sol al mediodía",
           "isCorrect": false
@@ -235,6 +231,10 @@
         {
           "text": "Con las estrellas del cielo",
           "isCorrect": false
+        },
+        {
+          "text": "Con el arco del cielo",
+          "isCorrect": true
         }
       ]
     }

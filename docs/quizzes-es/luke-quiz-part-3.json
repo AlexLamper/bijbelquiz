@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Lucas 3: la predicación de Juan en el desierto, sus consejos al pueblo, su encarcelamiento, el bautismo de Jesús y su genealogía.",
+  "slug": "luke-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿En qué año del imperio de Tiberio César vino palabra del Señor sobre Juan?",
+      "explanation": "El texto sitúa la palabra del Señor a Juan en el año quince del imperio de Tiberio César.",
+      "bibleReference": "Lucas 3:1-2",
+      "answers": [
+        {
+          "text": "En el año quince",
+          "isCorrect": true
+        },
+        {
+          "text": "En el año doce",
+          "isCorrect": false
+        },
+        {
+          "text": "En el año treinta",
+          "isCorrect": false
+        },
+        {
+          "text": "En el año primero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes eran los sumos sacerdotes cuando vino palabra del Señor sobre Juan en el desierto?",
+      "explanation": "Siendo sumos sacerdotes Anás y Caifás, vino palabra del Señor sobre Juan, hijo de Zacarías, en el desierto.",
+      "bibleReference": "Lucas 3:2",
+      "answers": [
+        {
+          "text": "Zacarías y Abías",
+          "isCorrect": false
+        },
+        {
+          "text": "Felipe y Lisanias",
+          "isCorrect": false
+        },
+        {
+          "text": "Elí y Mathat",
+          "isCorrect": false
+        },
+        {
+          "text": "Anás y Caifás",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué libro está escrito \"Voz del que clama en el desierto\"?",
+      "explanation": "El texto dice que está escrito en el libro de las palabras del profeta Isaías.",
+      "bibleReference": "Lucas 3:4",
+      "answers": [
+        {
+          "text": "En el libro del profeta Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "En el libro del profeta Isaías",
+          "isCorrect": true
+        },
+        {
+          "text": "En el libro del profeta Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "En el libro del profeta Malaquías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debía hacer el que tiene dos túnicas, según Juan?",
+      "explanation": "Juan respondió a las gentes: \"El que tiene dos túnicas, dé al que no tiene\".",
+      "bibleReference": "Lucas 3:10-11",
+      "answers": [
+        {
+          "text": "Dar una al que no tiene",
+          "isCorrect": true
+        },
+        {
+          "text": "Venderlas para dar el precio al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar una para el invierno",
+          "isCorrect": false
+        },
+        {
+          "text": "Llevarlas a Juan para el bautismo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué les dijo Juan a los soldados que le preguntaron qué debían hacer?",
+      "explanation": "Juan les dijo que no hicieran extorsión a nadie, que no calumniaran y que se contentaran con sus pagas.",
+      "bibleReference": "Lucas 3:14",
+      "answers": [
+        {
+          "text": "Que dejaran las armas y le siguieran al desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no hicieran extorsión y se contentaran con sus pagas",
+          "isCorrect": true
+        },
+        {
+          "text": "Que dieran la mitad de su paga a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no obedecieran a Herodes el tetrarca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Juan, ¿cómo bautizaría el que viene, más poderoso que él?",
+      "explanation": "Juan dijo que él bautizaba en agua, pero que el que viene bautizaría en Espíritu Santo y fuego.",
+      "bibleReference": "Lucas 3:16",
+      "answers": [
+        {
+          "text": "En agua del Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Con aceite y vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la sangre de un cordero",
+          "isCorrect": false
+        },
+        {
+          "text": "En Espíritu Santo y fuego",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Herodes el tetrarca después de ser reprendido por Juan?",
+      "explanation": "Herodes, reprendido por Juan a causa de Herodías y de sus maldades, añadió a todo esto que encerró a Juan en la cárcel.",
+      "bibleReference": "Lucas 3:19-20",
+      "answers": [
+        {
+          "text": "Se hizo bautizar por Juan",
+          "isCorrect": false
+        },
+        {
+          "text": "Desterró a Juan a Iturea",
+          "isCorrect": false
+        },
+        {
+          "text": "Encerró a Juan en la cárcel",
+          "isCorrect": true
+        },
+        {
+          "text": "Envió a Juan a los sumos sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué forma descendió el Espíritu Santo sobre Jesús cuando fue bautizado?",
+      "explanation": "El Espíritu Santo descendió sobre él en forma corporal, como paloma, y se oyó una voz del cielo.",
+      "bibleReference": "Lucas 3:21-22",
+      "answers": [
+        {
+          "text": "Como lenguas de fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Como un viento recio",
+          "isCorrect": false
+        },
+        {
+          "text": "Como una nube resplandeciente",
+          "isCorrect": false
+        },
+        {
+          "text": "En forma corporal, como paloma",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el texto, ¿como de cuántos años era Jesús cuando comenzaba?",
+      "explanation": "El texto dice que Jesús comenzaba a ser como de treinta años.",
+      "bibleReference": "Lucas 3:23",
+      "answers": [
+        {
+          "text": "Como de treinta años",
+          "isCorrect": true
+        },
+        {
+          "text": "Como de doce años",
+          "isCorrect": false
+        },
+        {
+          "text": "Como de cuarenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "Como de veinticinco años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Al final de la genealogía, ¿de quién se dice que fue Adam?",
+      "explanation": "La genealogía termina con Seth, \"que fué de Adam, que fué de Dios\".",
+      "bibleReference": "Lucas 3:38",
+      "answers": [
+        {
+          "text": "De Seth",
+          "isCorrect": false
+        },
+        {
+          "text": "De Noé",
+          "isCorrect": false
+        },
+        {
+          "text": "De Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "De Abraham",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Hechos 2: la venida del Espíritu Santo en Pentecostés, el discurso de Pedro y la vida de la primera iglesia.",
+  "slug": "acts-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Como qué era el estruendo que vino del cielo el día de Pentecostés?",
+      "explanation": "De repente vino un estruendo del cielo como de un viento recio que llenó toda la casa.",
+      "bibleReference": "Hechos 2:1-2",
+      "answers": [
+        {
+          "text": "Como de un viento recio",
+          "isCorrect": true
+        },
+        {
+          "text": "Como de un trueno",
+          "isCorrect": false
+        },
+        {
+          "text": "Como de muchas aguas",
+          "isCorrect": false
+        },
+        {
+          "text": "Como de una trompeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se les apareció y se asentó sobre cada uno de ellos?",
+      "explanation": "Se les aparecieron lenguas repartidas, como de fuego, que se asentaron sobre cada uno.",
+      "bibleReference": "Hechos 2:3",
+      "answers": [
+        {
+          "text": "Una paloma blanca del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Una nube resplandeciente y espesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Lenguas repartidas, como de fuego",
+          "isCorrect": true
+        },
+        {
+          "text": "Una corona de luz sobre la cabeza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían burlándose algunos de los presentes?",
+      "explanation": "Otros, burlándose, decían que estaban llenos de mosto.",
+      "bibleReference": "Hechos 2:13",
+      "answers": [
+        {
+          "text": "Que eran samaritanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tenían demonio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que eran discípulos de Juan",
+          "isCorrect": false
+        },
+        {
+          "text": "Que estaban llenos de mosto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hora del día era, según Pedro, cuando decía que no estaban borrachos?",
+      "explanation": "Pedro dijo que no estaban borrachos, siendo la hora tercia del día.",
+      "bibleReference": "Hechos 2:15",
+      "answers": [
+        {
+          "text": "La hora sexta",
+          "isCorrect": false
+        },
+        {
+          "text": "La hora tercia",
+          "isCorrect": true
+        },
+        {
+          "text": "La hora nona",
+          "isCorrect": false
+        },
+        {
+          "text": "La hora undécima",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué profeta citó Pedro para explicar lo que estaba ocurriendo?",
+      "explanation": "Pedro dijo: «Esto es lo que fue dicho por el profeta Joel».",
+      "bibleReference": "Hechos 2:16",
+      "answers": [
+        {
+          "text": "Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Joel",
+          "isCorrect": true
+        },
+        {
+          "text": "Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "Ezequiel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la profecía citada, ¿qué harían los viejos?",
+      "explanation": "La profecía dice que los mancebos verían visiones y los viejos soñarían sueños.",
+      "bibleReference": "Hechos 2:17",
+      "answers": [
+        {
+          "text": "Edificarían el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Contarían las estrellas",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardarían silencio",
+          "isCorrect": false
+        },
+        {
+          "text": "Soñarían sueños",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ha hecho Dios a Jesús, según la conclusión de Pedro?",
+      "explanation": "Pedro dijo que a este Jesús que ellos crucificaron, Dios le ha hecho Señor y Cristo.",
+      "bibleReference": "Hechos 2:36",
+      "answers": [
+        {
+          "text": "Señor y Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Rey de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Juez de los gentiles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando le preguntaron «¿qué haremos?», ¿qué les dijo Pedro que hicieran?",
+      "explanation": "Pedro les dijo que se arrepintieran y que cada uno se bautizara en el nombre de Jesucristo para perdón de los pecados.",
+      "bibleReference": "Hechos 2:37-38",
+      "answers": [
+        {
+          "text": "Ofrecer sacrificios por el pecado en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar el sábado y ayunar dos veces por semana",
+          "isCorrect": false
+        },
+        {
+          "text": "Arrepentirse y bautizarse en el nombre de Jesucristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Volver cada uno a su tierra y esperar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas personas fueron añadidas aquel día?",
+      "explanation": "Los que recibieron su palabra fueron bautizados, y aquel día fueron añadidas como tres mil personas.",
+      "bibleReference": "Hechos 2:41",
+      "answers": [
+        {
+          "text": "Como cinco mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Como quinientas",
+          "isCorrect": false
+        },
+        {
+          "text": "Como tres mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Como ciento veinte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se dice de los que creían en cuanto a sus bienes?",
+      "explanation": "Todos los que creían estaban juntos y tenían todas las cosas comunes.",
+      "bibleReference": "Hechos 2:44",
+      "answers": [
+        {
+          "text": "Daban el diezmo al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Tenían todas las cosas comunes",
+          "isCorrect": true
+        },
+        {
+          "text": "Cada uno guardaba lo suyo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo vendían todo para comprar un campo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

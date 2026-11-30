@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 19",
+  "description": "Diez preguntas sobre Juan 19: la corona de espinas, la crucifixión en Gólgotha y la sepultura de Jesús en un sepulcro nuevo.",
+  "slug": "john-quiz-part-19",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué entretejieron los soldados y pusieron sobre la cabeza de Jesús?",
+      "explanation": "Juan 19:2 dice que entretejieron de espinas una corona y la pusieron sobre su cabeza.",
+      "bibleReference": "Juan 19:2",
+      "answers": [
+        {
+          "text": "Una corona de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Un velo de lino",
+          "isCorrect": false
+        },
+        {
+          "text": "Una guirnalda de olivo",
+          "isCorrect": false
+        },
+        {
+          "text": "Una corona de espinas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Pilato cuando Jesús salió con la corona de espinas y la ropa de grana?",
+      "explanation": "En Juan 19:5 Pilato dijo: \"He aquí el hombre\".",
+      "bibleReference": "Juan 19:5",
+      "answers": [
+        {
+          "text": "¿Qué cosa es verdad?",
+          "isCorrect": false
+        },
+        {
+          "text": "He aquí el hombre",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo que he escrito, he escrito",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy inocente de esta sangre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijeron los Judíos a Pilato que le pasaría si soltaba a Jesús?",
+      "explanation": "Juan 19:12 dice que daban voces: \"Si á éste sueltas, no eres amigo de César\".",
+      "bibleReference": "Juan 19:12",
+      "answers": [
+        {
+          "text": "Que perdería su casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el pueblo le apedrearía",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no sería amigo de César",
+          "isCorrect": true
+        },
+        {
+          "text": "Que los Romanos le quitarían el oficio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba en hebreo el lugar del tribunal donde se sentó Pilato?",
+      "explanation": "Juan 19:13 dice que se sentó en el lugar que se dice Lithóstrotos, y en hebreo Gabbatha.",
+      "bibleReference": "Juan 19:13",
+      "answers": [
+        {
+          "text": "Gabbatha",
+          "isCorrect": true
+        },
+        {
+          "text": "Gólgotha",
+          "isCorrect": false
+        },
+        {
+          "text": "Cedrón",
+          "isCorrect": false
+        },
+        {
+          "text": "Siloé",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba en hebreo el lugar de la Calavera?",
+      "explanation": "Juan 19:17 dice que salió al lugar que se dice de la Calavera, y en hebreo, Gólgotha.",
+      "bibleReference": "Juan 19:17",
+      "answers": [
+        {
+          "text": "Gabbatha",
+          "isCorrect": false
+        },
+        {
+          "text": "Lithóstrotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Gólgotha",
+          "isCorrect": true
+        },
+        {
+          "text": "Bethania",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué lenguas estaba escrito el título que Pilato puso sobre la cruz?",
+      "explanation": "Juan 19:20 dice que estaba escrito en hebreo, en griego y en latín.",
+      "bibleReference": "Juan 19:19-20",
+      "answers": [
+        {
+          "text": "En arameo, en egipcio y en persa",
+          "isCorrect": false
+        },
+        {
+          "text": "En caldeo y en asirio",
+          "isCorrect": false
+        },
+        {
+          "text": "En la lengua de los Samaritanos",
+          "isCorrect": false
+        },
+        {
+          "text": "En hebreo, en griego y en latín",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no partieron los soldados la túnica de Jesús?",
+      "explanation": "Juan 19:23-24 dice que la túnica era sin costura, toda tejida desde arriba, y echaron suertes sobre ella.",
+      "bibleReference": "Juan 19:23-24",
+      "answers": [
+        {
+          "text": "Porque era sin costura, toda tejida",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ya estaba rota",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque se la dieron a su madre",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Pilato la quería para sí",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús a su madre acerca del discípulo que él amaba?",
+      "explanation": "En Juan 19:26 Jesús dice a su madre: \"Mujer, he ahí tu hijo\".",
+      "bibleReference": "Juan 19:26-27",
+      "answers": [
+        {
+          "text": "Mujer, vuelve a Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "Mujer, he ahí tu hijo",
+          "isCorrect": true
+        },
+        {
+          "text": "Mujer, no llores por mí",
+          "isCorrect": false
+        },
+        {
+          "text": "Mujer, quédate con mis hermanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué salió del costado de Jesús cuando un soldado se lo abrió con una lanza?",
+      "explanation": "Juan 19:34 dice que luego salió sangre y agua.",
+      "bibleReference": "Juan 19:34",
+      "answers": [
+        {
+          "text": "Solo sangre",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinagre y hiel",
+          "isCorrect": false
+        },
+        {
+          "text": "Nada en absoluto",
+          "isCorrect": false
+        },
+        {
+          "text": "Sangre y agua",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué trajo Nicodemo para la sepultura de Jesús?",
+      "explanation": "Juan 19:39 dice que trajo un compuesto de mirra y de áloes, como cien libras.",
+      "bibleReference": "Juan 19:39",
+      "answers": [
+        {
+          "text": "Un vaso de alabastro con nardo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un compuesto de mirra y de áloes",
+          "isCorrect": true
+        },
+        {
+          "text": "Una sábana nueva comprada",
+          "isCorrect": false
+        },
+        {
+          "text": "Una piedra para el sepulcro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

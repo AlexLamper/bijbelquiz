@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 12",
+  "description": "Diez preguntas sobre Juan 12: el ungüento de nardo en Bethania, la entrada en Jerusalem y el grano de trigo que muere.",
+  "slug": "john-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cuántos días antes de la Pascua vino Jesús a Bethania?",
+      "explanation": "Juan 12:1 dice que Jesús vino a Bethania seis días antes de la Pascua.",
+      "bibleReference": "Juan 12:1",
+      "answers": [
+        {
+          "text": "Seis días antes",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos días antes",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres días antes",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez días antes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo María con la libra de ungüento de nardo líquido?",
+      "explanation": "Juan 12:3 dice que ungió los pies de Jesús y los limpió con sus cabellos, y la casa se llenó del olor del ungüento.",
+      "bibleReference": "Juan 12:3",
+      "answers": [
+        {
+          "text": "Lo derramó sobre la mesa de la cena",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo vendió y dio el dinero a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Ungió los pies de Jesús y los limpió con sus cabellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo guardó en el sepulcro de Lázaro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por cuánto dijo Judas Iscariote que se podía haber vendido el ungüento?",
+      "explanation": "En Juan 12:5 Judas pregunta por qué no se vendió el ungüento por trescientos dineros y se dio a los pobres.",
+      "bibleReference": "Juan 12:4-5",
+      "answers": [
+        {
+          "text": "Por treinta piezas de plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Por trescientos dineros",
+          "isCorrect": true
+        },
+        {
+          "text": "Por doscientos dineros",
+          "isCorrect": false
+        },
+        {
+          "text": "Por mil dineros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el texto, ¿por qué habló Judas de los pobres?",
+      "explanation": "Juan 12:6 dice que no lo dijo por cuidado de los pobres, sino porque era ladrón y tenía la bolsa.",
+      "bibleReference": "Juan 12:6",
+      "answers": [
+        {
+          "text": "Porque él mismo era pobre",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Jesús se lo había mandado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque María era su hermana",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque era ladrón y tenía la bolsa",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué consultaron los príncipes de los sacerdotes acerca de Lázaro?",
+      "explanation": "Juan 12:10-11 dice que consultaron matar también a Lázaro, porque por causa de él muchos de los Judíos creían en Jesús.",
+      "bibleReference": "Juan 12:10-11",
+      "answers": [
+        {
+          "text": "Hacerle sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Matarle también a él",
+          "isCorrect": true
+        },
+        {
+          "text": "Echarle de Bethania",
+          "isCorrect": false
+        },
+        {
+          "text": "Llevarle ante Pilato",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tomó la gente para salir a recibir a Jesús?",
+      "explanation": "Juan 12:13 dice que tomaron ramos de palmas y salieron a recibirle clamando: \"¡Hosanna!\".",
+      "bibleReference": "Juan 12:13",
+      "answers": [
+        {
+          "text": "Ramos de palmas",
+          "isCorrect": true
+        },
+        {
+          "text": "Ramas de olivo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lámparas encendidas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus mantos de lino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre qué se sentó Jesús, como está escrito?",
+      "explanation": "Juan 12:14 dice que Jesús halló un asnillo y se sentó sobre él, como estaba escrito.",
+      "bibleReference": "Juan 12:14-15",
+      "answers": [
+        {
+          "text": "Sobre un caballo blanco",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre un camello",
+          "isCorrect": false
+        },
+        {
+          "text": "En un carro",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre un asnillo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quién se acercaron los Griegos para pedir ver a Jesús?",
+      "explanation": "Juan 12:21 dice que los Griegos se llegaron a Felipe, que era de Bethsaida de Galilea, y le rogaron ver a Jesús.",
+      "bibleReference": "Juan 12:20-21",
+      "answers": [
+        {
+          "text": "A Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "A Judas Iscariote",
+          "isCorrect": false
+        },
+        {
+          "text": "A Felipe",
+          "isCorrect": true
+        },
+        {
+          "text": "A Tomás",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jesús del grano de trigo que cae en la tierra y muere?",
+      "explanation": "En Juan 12:24 Jesús dice que si el grano de trigo muere, mucho fruto lleva.",
+      "bibleReference": "Juan 12:24",
+      "answers": [
+        {
+          "text": "Que lleva mucho fruto",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se pierde para siempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lo comen las aves",
+          "isCorrect": false
+        },
+        {
+          "text": "Que vuelve a ser semilla seca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decía la gente que había oído la voz del cielo?",
+      "explanation": "Juan 12:29 dice que unos decían que había sido trueno, y otros que un ángel le había hablado.",
+      "bibleReference": "Juan 12:28-29",
+      "answers": [
+        {
+          "text": "Que era la voz de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era el viento del desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que había sido trueno",
+          "isCorrect": true
+        },
+        {
+          "text": "Que era la voz de Elías",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

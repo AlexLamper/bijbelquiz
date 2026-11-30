@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 11",
+  "description": "Diez preguntas sobre Mateo 11: la pregunta de Juan desde la prisión, el testimonio de Jesús sobre Juan, las ciudades que no se arrepintieron y el yugo fácil.",
+  "slug": "matthew-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quiénes envió Juan desde la prisión a Jesús?",
+      "explanation": "Juan, oyendo en la prisión los hechos de Cristo, le envió dos de sus discípulos.",
+      "bibleReference": "Mateo 11:2",
+      "answers": [
+        {
+          "text": "A un sacerdote del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A un hermano suyo",
+          "isCorrect": false
+        },
+        {
+          "text": "A un soldado de Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "A dos de sus discípulos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le preguntaron a Jesús los enviados de Juan?",
+      "explanation": "Le preguntaron: ¿Eres tú aquél que había de venir, o esperaremos a otro?",
+      "bibleReference": "Mateo 11:3",
+      "answers": [
+        {
+          "text": "Por qué sus discípulos no ayunaban",
+          "isCorrect": false
+        },
+        {
+          "text": "Dónde iba a celebrar la pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "Si él era aquel que había de venir",
+          "isCorrect": true
+        },
+        {
+          "text": "Con qué potestad hacía milagros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿dónde están los que traen vestidos delicados?",
+      "explanation": "Jesús dijo: los que traen vestidos delicados, en las casas de los reyes están.",
+      "bibleReference": "Mateo 11:8",
+      "answers": [
+        {
+          "text": "En las casas de los reyes",
+          "isCorrect": true
+        },
+        {
+          "text": "En el desierto de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "En las sinagogas del pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "En el atrio del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién dice Jesús que es Juan, si quieren recibirlo?",
+      "explanation": "Jesús dijo: Y si queréis recibir, él es aquel Elías que había de venir.",
+      "bibleReference": "Mateo 11:14",
+      "answers": [
+        {
+          "text": "El Cristo prometido",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquel Elías que había de venir",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés resucitado",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno de los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían los muchachos sentados en las plazas a sus compañeros?",
+      "explanation": "Decían: Os tañimos flauta, y no bailasteis; os endechamos, y no lamentasteis.",
+      "bibleReference": "Mateo 11:16-17",
+      "answers": [
+        {
+          "text": "Venid, y jugad con nosotros",
+          "isCorrect": false
+        },
+        {
+          "text": "Bienaventurados los que lloran",
+          "isCorrect": false
+        },
+        {
+          "text": "Nadie nos quiere escuchar",
+          "isCorrect": false
+        },
+        {
+          "text": "Os tañimos flauta, y no bailasteis",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llamaban al Hijo del hombre, que come y bebe?",
+      "explanation": "Decían: He aquí un hombre comilón, y bebedor de vino, amigo de publicanos y de pecadores.",
+      "bibleReference": "Mateo 11:19",
+      "answers": [
+        {
+          "text": "Comilón y bebedor de vino",
+          "isCorrect": true
+        },
+        {
+          "text": "Endemoniado y loco",
+          "isCorrect": false
+        },
+        {
+          "text": "Pobre y sin casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Hijo de carpintero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Además de Corazín, ¿a qué ciudad le dice Jesús: ¡Ay de ti!?",
+      "explanation": "Jesús dijo: ¡Ay de ti, Corazín! ¡Ay de ti, Bethsaida!",
+      "bibleReference": "Mateo 11:21",
+      "answers": [
+        {
+          "text": "A Nazaret",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "A Bethsaida",
+          "isCorrect": true
+        },
+        {
+          "text": "A Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta dónde dice Jesús que será abajada Capernaum?",
+      "explanation": "Jesús dijo: Y tú, Capernaum, que eres levantada hasta el cielo, hasta los infiernos serás abajada.",
+      "bibleReference": "Mateo 11:23",
+      "answers": [
+        {
+          "text": "Hasta el polvo",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta los infiernos",
+          "isCorrect": true
+        },
+        {
+          "text": "Hasta el fondo de la mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta el desierto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes ha revelado el Padre las cosas que escondió de los sabios y entendidos?",
+      "explanation": "Jesús alaba al Padre porque escondió estas cosas de los sabios y de los entendidos, y las reveló a los niños.",
+      "bibleReference": "Mateo 11:25",
+      "answers": [
+        {
+          "text": "A los niños",
+          "isCorrect": true
+        },
+        {
+          "text": "A los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "A los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "A los reyes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo describe Jesús su yugo y su carga?",
+      "explanation": "Jesús dice: mi yugo es fácil, y ligera mi carga.",
+      "bibleReference": "Mateo 11:30",
+      "answers": [
+        {
+          "text": "Su yugo es pesado y su carga grande",
+          "isCorrect": false
+        },
+        {
+          "text": "Su yugo es de hierro",
+          "isCorrect": false
+        },
+        {
+          "text": "Su carga es solo para los fuertes",
+          "isCorrect": false
+        },
+        {
+          "text": "Su yugo es fácil y su carga ligera",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

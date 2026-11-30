@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 21",
+  "description": "Diez preguntas sobre Hechos 21: las hijas de Felipe, la profecía de Agabo, Pablo en el templo de Jerusalem y su prisión.",
+  "slug": "acts-quiz-part-21",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿En casa de quién posaron Pablo y sus compañeros en Cesarea?",
+      "explanation": "Hechos 21:8 dice que entraron en casa de Felipe el evangelista, el cual era uno de los siete, y posaron con él.",
+      "bibleReference": "Hechos 21:8",
+      "answers": [
+        {
+          "text": "De Cornelio el centurión",
+          "isCorrect": false
+        },
+        {
+          "text": "De Felipe el evangelista",
+          "isCorrect": true
+        },
+        {
+          "text": "De Simón el curtidor",
+          "isCorrect": false
+        },
+        {
+          "text": "De Agabo el profeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se dice de las cuatro hijas de Felipe?",
+      "explanation": "Hechos 21:9 dice que Felipe tenía cuatro hijas, doncellas, que profetizaban.",
+      "bibleReference": "Hechos 21:9",
+      "answers": [
+        {
+          "text": "Que vendían púrpura en Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que servían en el templo de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que hacían tiendas con su padre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que eran doncellas y profetizaban",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Agabo con el cinto de Pablo?",
+      "explanation": "Hechos 21:11 dice que Agabo tomó el cinto de Pablo y se ató los pies y las manos, diciendo que así atarían los Judíos en Jerusalem al dueño del cinto.",
+      "bibleReference": "Hechos 21:11",
+      "answers": [
+        {
+          "text": "Lo rompió en dos pedazos",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo echó al mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ató con él los pies y las manos",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo quemó delante de todos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Pablo a los que le rogaban que no subiera a Jerusalem?",
+      "explanation": "Hechos 21:13 dice que Pablo estaba presto no sólo a ser atado, mas aun a morir en Jerusalem por el nombre del Señor Jesús.",
+      "bibleReference": "Hechos 21:12-13",
+      "answers": [
+        {
+          "text": "Que estaba presto aun a morir en Jerusalem",
+          "isCorrect": true
+        },
+        {
+          "text": "Que esperaría otra señal antes de decidir",
+          "isCorrect": false
+        },
+        {
+          "text": "Que enviaría a Timoteo en su lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que iría sólo si Agabo lo acompañaba",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién era Mnasón, a quien trajeron consigo los discípulos de Cesarea?",
+      "explanation": "Hechos 21:16 dice que Mnasón era Cyprio, discípulo antiguo.",
+      "bibleReference": "Hechos 21:16",
+      "answers": [
+        {
+          "text": "Un sacerdote del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un Cyprio, discípulo antiguo",
+          "isCorrect": true
+        },
+        {
+          "text": "El tribuno de la compañía",
+          "isCorrect": false
+        },
+        {
+          "text": "Un hermano de Jacobo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le aconsejaron Jacobo y los ancianos a Pablo?",
+      "explanation": "Hechos 21:23-24 dice que le pidieron tomar a cuatro hombres que tenían voto y purificarse con ellos, para que todos entendieran que él también andaba guardando la ley.",
+      "bibleReference": "Hechos 21:23-24",
+      "answers": [
+        {
+          "text": "Salir de Jerusalem esa misma noche",
+          "isCorrect": false
+        },
+        {
+          "text": "Hablar a la multitud en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Circuncidar a Trófimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Purificarse con cuatro hombres que tenían voto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué pensaban los Judíos que Pablo había metido Gentiles en el templo?",
+      "explanation": "Hechos 21:29 dice que antes habían visto con él en la ciudad a Trófimo, Efesio, al cual pensaban que Pablo había metido en el templo.",
+      "bibleReference": "Hechos 21:28-29",
+      "answers": [
+        {
+          "text": "Porque lo habían visto en la ciudad con Trófimo, Efesio",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Pablo lo había anunciado en público",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque un sacerdote lo había acusado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque había comido con los soldados romanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por quién le confundió el tribuno a Pablo?",
+      "explanation": "Hechos 21:38 dice que el tribuno le preguntó si no era aquel Egipcio que levantó una sedición y sacó al desierto cuatro mil hombres salteadores.",
+      "bibleReference": "Hechos 21:37-38",
+      "answers": [
+        {
+          "text": "Por un espía enviado por los Partos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por un esclavo huido de su amo en Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "Por aquel Egipcio que levantó una sedición",
+          "isCorrect": true
+        },
+        {
+          "text": "Por un sacerdote del templo de Diana",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué ciudad dijo Pablo ser ciudadano?",
+      "explanation": "Hechos 21:39 dice que Pablo respondió que era hombre Judío, ciudadano de Tarso, ciudad no obscura de Cilicia.",
+      "bibleReference": "Hechos 21:39",
+      "answers": [
+        {
+          "text": "De Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "De Tarso",
+          "isCorrect": true
+        },
+        {
+          "text": "De Antioquía",
+          "isCorrect": false
+        },
+        {
+          "text": "De Roma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué lengua habló Pablo al pueblo desde las gradas?",
+      "explanation": "Hechos 21:40 dice que, hecho grande silencio, Pablo habló en lengua hebrea.",
+      "bibleReference": "Hechos 21:40",
+      "answers": [
+        {
+          "text": "En lengua hebrea",
+          "isCorrect": true
+        },
+        {
+          "text": "En lengua griega",
+          "isCorrect": false
+        },
+        {
+          "text": "En lengua latina",
+          "isCorrect": false
+        },
+        {
+          "text": "En lengua licaónica",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

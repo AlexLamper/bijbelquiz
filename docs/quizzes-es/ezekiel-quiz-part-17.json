@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 17",
+  "description": "Diez preguntas sobre Ezequiel 17: la parábola de las dos grandes águilas y la vid, el rey que rompió la alianza y el tallo plantado en el monte alto de Israel.",
+  "slug": "ezekiel-quiz-part-17",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Adónde vino la primera gran águila de la parábola?",
+      "explanation": "El versículo 3 dice que la gran águila vino al Líbano y tomó el cogollo del cedro.",
+      "bibleReference": "Ezequiel 17:3",
+      "answers": [
+        {
+          "text": "Al monte Carmelo",
+          "isCorrect": false
+        },
+        {
+          "text": "A Basán",
+          "isCorrect": false
+        },
+        {
+          "text": "Al Líbano",
+          "isCorrect": true
+        },
+        {
+          "text": "Al desierto de Sinaí",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde llevó el águila el principal de los renuevos del cedro?",
+      "explanation": "El versículo 4 dice que lo llevó a la tierra de mercaderes y lo puso en la ciudad de los negociantes.",
+      "bibleReference": "Ezequiel 17:4",
+      "answers": [
+        {
+          "text": "A la tierra de mercaderes",
+          "isCorrect": true
+        },
+        {
+          "text": "A una isla del mar",
+          "isCorrect": false
+        },
+        {
+          "text": "A un monte alto y sublime",
+          "isCorrect": false
+        },
+        {
+          "text": "A la tierra de los pastores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué se convirtió la simiente que el águila plantó junto a grandes aguas?",
+      "explanation": "El versículo 6 dice que brotó y se hizo una vid de mucha rama, baja de estatura.",
+      "bibleReference": "Ezequiel 17:6",
+      "answers": [
+        {
+          "text": "En un cedro alto de ramas anchas",
+          "isCorrect": false
+        },
+        {
+          "text": "En una higuera llena de fruto",
+          "isCorrect": false
+        },
+        {
+          "text": "En un olivo de hojas verdes",
+          "isCorrect": false
+        },
+        {
+          "text": "En una vid de mucha rama, baja de estatura",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Hacia quién extendió la vid sus raíces y sus ramas?",
+      "explanation": "El versículo 7 dice que la vid juntó sus raíces y extendió sus ramos hacia otra grande águila.",
+      "bibleReference": "Ezequiel 17:7",
+      "answers": [
+        {
+          "text": "Hacia el sol del oriente",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacia otra grande águila",
+          "isCorrect": true
+        },
+        {
+          "text": "Hacia el cedro del Líbano",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacia el viento del norte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué viento secaría del todo la vid, según el versículo 10?",
+      "explanation": "El versículo 10 dice que se secaría cuando el viento solano la tocare.",
+      "bibleReference": "Ezequiel 17:10",
+      "answers": [
+        {
+          "text": "El viento del norte",
+          "isCorrect": false
+        },
+        {
+          "text": "El viento del mar",
+          "isCorrect": false
+        },
+        {
+          "text": "El viento solano",
+          "isCorrect": true
+        },
+        {
+          "text": "El viento del occidente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la explicación de la parábola, ¿quién vino a Jerusalem y tomó a su rey y a sus príncipes?",
+      "explanation": "El versículo 12 dice que el rey de Babilonia vino a Jerusalem y se llevó a su rey y a sus príncipes a Babilonia.",
+      "bibleReference": "Ezequiel 17:12",
+      "answers": [
+        {
+          "text": "El rey de Babilonia",
+          "isCorrect": true
+        },
+        {
+          "text": "El rey de Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "El rey de Moab",
+          "isCorrect": false
+        },
+        {
+          "text": "El rey de Edom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pidió a Egipto el que se rebeló, según el versículo 15?",
+      "explanation": "El versículo 15 dice que envió embajadores a Egipto para que le diese caballos y mucha gente.",
+      "bibleReference": "Ezequiel 17:15",
+      "answers": [
+        {
+          "text": "Oro y plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Caballos y mucha gente",
+          "isCorrect": true
+        },
+        {
+          "text": "Trigo y aceite",
+          "isCorrect": false
+        },
+        {
+          "text": "Naves y marineros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde morirá el que menospreció el juramento y rompió la alianza?",
+      "explanation": "El versículo 16 dice que morirá en medio de Babilonia, en el lugar del rey que le hizo reinar.",
+      "bibleReference": "Ezequiel 17:16",
+      "answers": [
+        {
+          "text": "En la tierra de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "En Jerusalem, su ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "En el monte del Líbano",
+          "isCorrect": false
+        },
+        {
+          "text": "En medio de Babilonia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde plantará Jehová el tallo que cortará del cogollo del alto cedro?",
+      "explanation": "Los versículos 22 y 23 dicen que lo plantará sobre el monte alto y sublime, en el monte alto de Israel.",
+      "bibleReference": "Ezequiel 17:22-23",
+      "answers": [
+        {
+          "text": "Junto al río de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "En un valle de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "En el monte alto de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "En el desierto del sur",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes habitarán bajo el magnífico cedro que crecerá?",
+      "explanation": "El versículo 23 dice que habitarán debajo de él todas las aves, a la sombra de sus ramos.",
+      "bibleReference": "Ezequiel 17:23",
+      "answers": [
+        {
+          "text": "Los leones del bosque",
+          "isCorrect": false
+        },
+        {
+          "text": "Los pastores con sus rebaños",
+          "isCorrect": false
+        },
+        {
+          "text": "Los reyes de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Todas las aves",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

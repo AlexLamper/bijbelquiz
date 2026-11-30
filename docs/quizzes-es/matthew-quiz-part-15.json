@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 15",
+  "description": "Diez preguntas sobre Mateo 15: la tradición de los ancianos, lo que contamina al hombre, la mujer Cananea y la alimentación de los cuatro mil.",
+  "slug": "matthew-quiz-part-15",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De qué acusaron los escribas y Fariseos de Jerusalem a los discípulos de Jesús?",
+      "explanation": "Dijeron que traspasaban la tradición de los ancianos, porque no se lavan las manos cuando comen pan.",
+      "bibleReference": "Mateo 15:1-2",
+      "answers": [
+        {
+          "text": "De no ayunar como los Fariseos",
+          "isCorrect": false
+        },
+        {
+          "text": "De trabajar en el día de sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "De no lavarse las manos cuando comen pan",
+          "isCorrect": true
+        },
+        {
+          "text": "De comer con publicanos y pecadores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué profetizó Isaías de este pueblo, según cita Jesús?",
+      "explanation": "Jesús cita a Isaías: Este pueblo de labios me honra; mas su corazón lejos está de mí.",
+      "bibleReference": "Mateo 15:7-8",
+      "answers": [
+        {
+          "text": "Que guarda la ley de todo corazón",
+          "isCorrect": false
+        },
+        {
+          "text": "Que de labios lo honra, pero su corazón está lejos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ha olvidado el sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que adora a dioses ajenos en los montes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué es lo que contamina al hombre?",
+      "explanation": "Jesús dijo: No lo que entra en la boca contamina al hombre; mas lo que sale de la boca, esto contamina al hombre.",
+      "bibleReference": "Mateo 15:11",
+      "answers": [
+        {
+          "text": "Lo que sale de la boca",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo que entra en la boca",
+          "isCorrect": false
+        },
+        {
+          "text": "Comer con las manos sin lavar",
+          "isCorrect": false
+        },
+        {
+          "text": "Tocar a un leproso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Si un ciego guía a otro ciego, ¿qué les pasará?",
+      "explanation": "Jesús dijo: si el ciego guiare al ciego, ambos caerán en el hoyo.",
+      "bibleReference": "Mateo 15:14",
+      "answers": [
+        {
+          "text": "Se perderán en el desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Llegarán tarde a la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno sanará al otro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ambos caerán en el hoyo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién le pidió a Jesús: Decláranos esta parábola?",
+      "explanation": "El texto dice que Pedro le dijo: Decláranos esta parábola.",
+      "bibleReference": "Mateo 15:15",
+      "answers": [
+        {
+          "text": "Juan",
+          "isCorrect": false
+        },
+        {
+          "text": "Andrés",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro",
+          "isCorrect": true
+        },
+        {
+          "text": "Felipe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué partes se fue Jesús al salir de allí?",
+      "explanation": "Mateo 15:21 dice que Jesús se fue a las partes de Tiro y de Sidón.",
+      "bibleReference": "Mateo 15:21",
+      "answers": [
+        {
+          "text": "A las partes de Tiro y de Sidón",
+          "isCorrect": true
+        },
+        {
+          "text": "A la tierra de Genezaret",
+          "isCorrect": false
+        },
+        {
+          "text": "A las partes de Decápolis",
+          "isCorrect": false
+        },
+        {
+          "text": "A la ciudad de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se describe a la mujer que clamaba porque su hija era atormentada del demonio?",
+      "explanation": "El texto dice que era una mujer Cananea que había salido de aquellos términos.",
+      "bibleReference": "Mateo 15:22",
+      "answers": [
+        {
+          "text": "Una mujer Samaritana",
+          "isCorrect": false
+        },
+        {
+          "text": "Una mujer Cananea",
+          "isCorrect": true
+        },
+        {
+          "text": "Una viuda de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Una mujer de Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo la mujer que comen los perrillos?",
+      "explanation": "Ella dijo: los perrillos comen de las migajas que caen de la mesa de sus señores.",
+      "bibleReference": "Mateo 15:27",
+      "answers": [
+        {
+          "text": "El pan de los hijos de la casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo que sobra en los campos",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo que les dan los siervos cada día",
+          "isCorrect": false
+        },
+        {
+          "text": "Las migajas que caen de la mesa de sus señores",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto alzaron de los pedazos que sobraron después de comer los cuatro mil?",
+      "explanation": "Comieron todos y se hartaron, y alzaron de los pedazos que sobraron siete espuertas llenas.",
+      "bibleReference": "Mateo 15:37-38",
+      "answers": [
+        {
+          "text": "Siete espuertas llenas",
+          "isCorrect": true
+        },
+        {
+          "text": "Doce cestas llenas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco espuertas llenas",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres cestas llenas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué términos vino Jesús al final del capítulo, después de subir en el barco?",
+      "explanation": "Despedidas las gentes, subió en el barco y vino a los términos de Magdalá.",
+      "bibleReference": "Mateo 15:39",
+      "answers": [
+        {
+          "text": "A los términos de Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "A la tierra de Genezaret",
+          "isCorrect": false
+        },
+        {
+          "text": "A los términos de Magdalá",
+          "isCorrect": true
+        },
+        {
+          "text": "A los términos de Capernaum",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

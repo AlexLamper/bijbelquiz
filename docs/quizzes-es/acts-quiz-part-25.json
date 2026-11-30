@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 25",
+  "description": "Diez preguntas sobre Hechos 25: Pablo ante Festo, su apelación a César y la llegada del rey Agripa y Bernice a Cesarea.",
+  "slug": "acts-quiz-part-25",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cuántos días después de entrar en la provincia subió Festo de Cesarea a Jerusalem?",
+      "explanation": "Festo, entrado en la provincia, subió de Cesarea a Jerusalem tres días después.",
+      "bibleReference": "Hechos 25:1",
+      "answers": [
+        {
+          "text": "Tres días",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos días",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué planeaban los Judíos al pedir que Pablo fuera traído a Jerusalem?",
+      "explanation": "Pedían que le hiciese traer a Jerusalem, poniendo ellos asechanzas para matarle en el camino.",
+      "bibleReference": "Hechos 25:2-3",
+      "answers": [
+        {
+          "text": "Juzgarle ante todo el pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregarle a los Romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Matarle en el camino",
+          "isCorrect": true
+        },
+        {
+          "text": "Expulsarle de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Contra qué dijo Pablo que no había pecado en nada?",
+      "explanation": "Pablo alegó que no había pecado en nada ni contra la ley de los Judíos, ni contra el templo, ni contra César.",
+      "bibleReference": "Hechos 25:8",
+      "answers": [
+        {
+          "text": "Contra Moisés, los profetas ni los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra la ley de los Judíos, el templo ni César",
+          "isCorrect": true
+        },
+        {
+          "text": "Contra el sumo sacerdote ni el concilio",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra Félix ni sus soldados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le propuso Festo a Pablo para congraciarse con los Judíos?",
+      "explanation": "Festo, queriendo congraciarse con los Judíos, le preguntó si quería subir a Jerusalem y ser juzgado allá delante de él.",
+      "bibleReference": "Hechos 25:9",
+      "answers": [
+        {
+          "text": "Ser enviado de inmediato a Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagar una fianza y quedar libre",
+          "isCorrect": false
+        },
+        {
+          "text": "Volver a su tierra de Cilicia",
+          "isCorrect": false
+        },
+        {
+          "text": "Subir a Jerusalem y ser juzgado allá",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quién apeló Pablo?",
+      "explanation": "Pablo dijo que si nada había de lo que le acusaban, nadie podía entregarle a ellos, y declaró: A César apelo.",
+      "bibleReference": "Hechos 25:11-12",
+      "answers": [
+        {
+          "text": "Al rey Agripa",
+          "isCorrect": false
+        },
+        {
+          "text": "A César",
+          "isCorrect": true
+        },
+        {
+          "text": "Al concilio de los Judíos",
+          "isCorrect": false
+        },
+        {
+          "text": "Al tribuno Lisias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes vinieron a Cesarea a saludar a Festo?",
+      "explanation": "Pasados algunos días, el rey Agripa y Bernice vinieron a Cesarea a saludar a Festo.",
+      "bibleReference": "Hechos 25:13",
+      "answers": [
+        {
+          "text": "El rey Agripa y Bernice",
+          "isCorrect": true
+        },
+        {
+          "text": "Félix y Drusila",
+          "isCorrect": false
+        },
+        {
+          "text": "Ananías y los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Claudio Lisias y sus soldados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Festo, ¿qué no es costumbre de los Romanos?",
+      "explanation": "Festo dijo que no es costumbre de los Romanos dar a alguno a la muerte antes de que el acusado tenga presentes a sus acusadores y pueda defenderse.",
+      "bibleReference": "Hechos 25:16",
+      "answers": [
+        {
+          "text": "Juzgar a un hombre en día de reposo",
+          "isCorrect": false
+        },
+        {
+          "text": "Encarcelar a un ciudadano sin juicio",
+          "isCorrect": false
+        },
+        {
+          "text": "Condenar al acusado sin dejarle defenderse",
+          "isCorrect": true
+        },
+        {
+          "text": "Oír a un Judío en su tribunal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Festo, ¿qué afirmaba Pablo acerca de un cierto Jesús, difunto?",
+      "explanation": "Festo explicó que las cuestiones eran acerca de un cierto Jesús, difunto, el cual Pablo afirmaba que estaba vivo.",
+      "bibleReference": "Hechos 25:19",
+      "answers": [
+        {
+          "text": "Que era rey de Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "Que había sido un sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Que nunca había muerto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que estaba vivo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo dijo Festo que Agripa oiría a Pablo?",
+      "explanation": "Agripa dijo que también quería oír a ese hombre, y Festo respondió: Mañana le oirás.",
+      "bibleReference": "Hechos 25:22",
+      "answers": [
+        {
+          "text": "Mañana",
+          "isCorrect": true
+        },
+        {
+          "text": "Dentro de tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Después de la fiesta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuando llegaran a Roma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué quería Festo que Agripa oyera a Pablo antes de enviarlo?",
+      "explanation": "Festo no tenía nada cierto que escribir al señor, y le parecía fuera de razón enviar un preso sin informar de las causas.",
+      "bibleReference": "Hechos 25:26-27",
+      "answers": [
+        {
+          "text": "Para que Agripa le sentenciara a muerte",
+          "isCorrect": false
+        },
+        {
+          "text": "Para tener algo que escribir sobre las causas del preso",
+          "isCorrect": true
+        },
+        {
+          "text": "Para que Agripa pagara el viaje a Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que Agripa le pusiera en libertad",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

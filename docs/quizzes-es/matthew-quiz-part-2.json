@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Mateo 2: los magos del oriente, la huida a Egipto y el regreso a Nazaret.",
+  "slug": "matthew-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Dónde nació Jesús?",
+      "explanation": "Mateo 2:1 dice que Jesús nació en Bethlehem de Judea en días del rey Herodes.",
+      "bibleReference": "Mateo 2:1",
+      "answers": [
+        {
+          "text": "En Nazaret de Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "En Jerusalem, la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "En Capernaum de Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "En Bethlehem de Judea",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué habían visto los magos en el oriente?",
+      "explanation": "Mateo 2:2 dice que los magos preguntaron: ¿Dónde está el Rey de los Judíos? porque su estrella hemos visto en el oriente.",
+      "bibleReference": "Mateo 2:2",
+      "answers": [
+        {
+          "text": "Un ángel",
+          "isCorrect": false
+        },
+        {
+          "text": "Su estrella",
+          "isCorrect": true
+        },
+        {
+          "text": "Una columna de fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Una nube resplandeciente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el profeta citado, ¿qué saldría de Bethlehem?",
+      "explanation": "Mateo 2:6 dice: de ti saldrá un guiador, que apacentará a mi pueblo Israel.",
+      "bibleReference": "Mateo 2:6",
+      "answers": [
+        {
+          "text": "Un sacerdote para el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un juez para las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Un guiador que apacentará a Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Un profeta como Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dones le ofrecieron los magos al niño?",
+      "explanation": "Mateo 2:11 dice que, abriendo sus tesoros, le ofrecieron dones: oro, incienso y mirra.",
+      "bibleReference": "Mateo 2:11",
+      "answers": [
+        {
+          "text": "Oro, incienso y mirra",
+          "isCorrect": true
+        },
+        {
+          "text": "Plata, aceite y vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Perlas, lino y especias",
+          "isCorrect": false
+        },
+        {
+          "text": "Oro, plata y piedras preciosas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo volvieron los magos a su tierra?",
+      "explanation": "Mateo 2:12 dice que, avisados en sueños que no volviesen a Herodes, se volvieron a su tierra por otro camino.",
+      "bibleReference": "Mateo 2:12",
+      "answers": [
+        {
+          "text": "Pasando por Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Por mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Por otro camino",
+          "isCorrect": true
+        },
+        {
+          "text": "Con escolta de Herodes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde se fue José con el niño y su madre de noche?",
+      "explanation": "Mateo 2:14 dice que José tomó al niño y a su madre de noche, y se fue a Egipto.",
+      "bibleReference": "Mateo 2:14",
+      "answers": [
+        {
+          "text": "A Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "A Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "A Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "A Egipto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De qué edad eran los niños que Herodes mandó matar?",
+      "explanation": "Mateo 2:16 dice que mató a todos los niños que había en Bethlehem y en todos sus términos, de edad de dos años abajo.",
+      "bibleReference": "Mateo 2:16",
+      "answers": [
+        {
+          "text": "De un año abajo",
+          "isCorrect": false
+        },
+        {
+          "text": "De dos años abajo",
+          "isCorrect": true
+        },
+        {
+          "text": "De tres años abajo",
+          "isCorrect": false
+        },
+        {
+          "text": "De siete años abajo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la profecía de Jeremías, ¿quién lloraba a sus hijos en Ramá?",
+      "explanation": "Mateo 2:18 dice: voz fue oída en Ramá: Rachêl que llora sus hijos; y no quiso ser consolada.",
+      "bibleReference": "Mateo 2:18",
+      "answers": [
+        {
+          "text": "Rachêl",
+          "isCorrect": true
+        },
+        {
+          "text": "Rebeca",
+          "isCorrect": false
+        },
+        {
+          "text": "Débora",
+          "isCorrect": false
+        },
+        {
+          "text": "Abigail",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién reinaba en Judea, por lo que José temió ir allá?",
+      "explanation": "Mateo 2:22 dice que, oyendo que Archelao reinaba en Judea en lugar de Herodes su padre, José temió ir allá.",
+      "bibleReference": "Mateo 2:22",
+      "answers": [
+        {
+          "text": "Pilato",
+          "isCorrect": false
+        },
+        {
+          "text": "Lisanias",
+          "isCorrect": false
+        },
+        {
+          "text": "César",
+          "isCorrect": false
+        },
+        {
+          "text": "Archelao",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué ciudad fue a habitar José con el niño?",
+      "explanation": "Mateo 2:23 dice que vino y habitó en la ciudad que se llama Nazaret.",
+      "bibleReference": "Mateo 2:23",
+      "answers": [
+        {
+          "text": "Bethlehem",
+          "isCorrect": false
+        },
+        {
+          "text": "Capernaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Nazaret",
+          "isCorrect": true
+        },
+        {
+          "text": "Caná",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

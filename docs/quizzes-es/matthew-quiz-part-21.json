@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 21",
+  "description": "Diez preguntas sobre Mateo 21: la entrada en Jerusalem, la limpieza del templo, la higuera seca y las parábolas de los dos hijos y de los labradores.",
+  "slug": "matthew-quiz-part-21",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A qué lugar, junto al monte de las Olivas, llegaron antes de que Jesús enviara a dos discípulos?",
+      "explanation": "Mateo 21:1 dice que, al acercarse a Jerusalem, vinieron a Bethfagé, al monte de las Olivas.",
+      "bibleReference": "Mateo 21:1",
+      "answers": [
+        {
+          "text": "A Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "A Bethfagé",
+          "isCorrect": true
+        },
+        {
+          "text": "A Capernaum",
+          "isCorrect": false
+        },
+        {
+          "text": "A Nazaret",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hallarían los dos discípulos en la aldea?",
+      "explanation": "Jesús les dijo que hallarían una asna atada, y un pollino con ella.",
+      "bibleReference": "Mateo 21:2",
+      "answers": [
+        {
+          "text": "Un caballo blanco ensillado",
+          "isCorrect": false
+        },
+        {
+          "text": "Un camello cargado de mantos",
+          "isCorrect": false
+        },
+        {
+          "text": "Una casa preparada para la pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "Una asna atada y un pollino con ella",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué aclamaban las gentes que iban delante y detrás de Jesús?",
+      "explanation": "Mateo 21:9 dice que aclamaban: \"¡Hosanna al Hijo de David! ¡Bendito el que viene en el nombre del Señor!\"",
+      "bibleReference": "Mateo 21:9",
+      "answers": [
+        {
+          "text": "¡Hosanna al Hijo de David!",
+          "isCorrect": true
+        },
+        {
+          "text": "¡Salve, Rey de los Judíos!",
+          "isCorrect": false
+        },
+        {
+          "text": "¡Grande es el profeta de Galilea!",
+          "isCorrect": false
+        },
+        {
+          "text": "¡Bendito el rey de Israel!",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando la ciudad preguntó \"¿Quién es éste?\", ¿qué respondieron las gentes?",
+      "explanation": "Las gentes decían: \"Este es Jesús, el profeta, de Nazaret de Galilea.\"",
+      "bibleReference": "Mateo 21:10-11",
+      "answers": [
+        {
+          "text": "El hijo de un sacerdote de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Un maestro de la ley de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesús, el profeta, de Nazaret de Galilea",
+          "isCorrect": true
+        },
+        {
+          "text": "Elías, que ha vuelto del cielo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿en qué habían convertido el templo los que vendían y compraban?",
+      "explanation": "Jesús dijo: \"Mi casa, casa de oración será llamada; mas vosotros cueva de ladrones la habéis hecho.\"",
+      "bibleReference": "Mateo 21:12-13",
+      "answers": [
+        {
+          "text": "En plaza de mercado",
+          "isCorrect": false
+        },
+        {
+          "text": "En casa de fiestas",
+          "isCorrect": false
+        },
+        {
+          "text": "En cueva de ladrones",
+          "isCorrect": true
+        },
+        {
+          "text": "En cárcel de pobres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué lugar salió Jesús fuera de la ciudad para posar allí?",
+      "explanation": "Mateo 21:17 dice que salió fuera de la ciudad, a Bethania, y posó allí.",
+      "bibleReference": "Mateo 21:17",
+      "answers": [
+        {
+          "text": "A Bethania",
+          "isCorrect": true
+        },
+        {
+          "text": "A Emmaús",
+          "isCorrect": false
+        },
+        {
+          "text": "A Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "A Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué halló Jesús en la higuera cerca del camino?",
+      "explanation": "Mateo 21:19 dice que no halló nada en ella, sino hojas solamente.",
+      "bibleReference": "Mateo 21:19",
+      "answers": [
+        {
+          "text": "Higos maduros",
+          "isCorrect": false
+        },
+        {
+          "text": "Solamente hojas",
+          "isCorrect": true
+        },
+        {
+          "text": "Un nido de aves",
+          "isCorrect": false
+        },
+        {
+          "text": "Higos secos y podridos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre qué preguntó Jesús a los que cuestionaban su autoridad?",
+      "explanation": "Jesús les preguntó: \"El bautismo de Juan, ¿de dónde era? ¿del cielo, ó de los hombres?\"",
+      "bibleReference": "Mateo 21:24-25",
+      "answers": [
+        {
+          "text": "Sobre la ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre el tributo a César",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre el sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre el bautismo de Juan",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En la parábola de los dos hijos, ¿cuál hizo la voluntad de su padre?",
+      "explanation": "El primero dijo \"No quiero\", pero después, arrepentido, fue; y ellos mismos respondieron que el primero hizo la voluntad del padre.",
+      "bibleReference": "Mateo 21:29-31",
+      "answers": [
+        {
+          "text": "El segundo, que dijo \"Yo, señor, voy\"",
+          "isCorrect": false
+        },
+        {
+          "text": "El primero, que dijo \"No quiero\" y después fue",
+          "isCorrect": true
+        },
+        {
+          "text": "Ninguno de los dos hizo lo que pidió",
+          "isCorrect": false
+        },
+        {
+          "text": "Los dos hicieron la voluntad del padre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la Escritura que citó Jesús, ¿en qué fue hecha la piedra que desecharon los que edificaban?",
+      "explanation": "Jesús citó: \"La piedra que desecharon los que edificaban, ésta fué hecha por cabeza de esquina.\"",
+      "bibleReference": "Mateo 21:42",
+      "answers": [
+        {
+          "text": "En altar del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En piedra de molino",
+          "isCorrect": false
+        },
+        {
+          "text": "En cabeza de esquina",
+          "isCorrect": true
+        },
+        {
+          "text": "En muro de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

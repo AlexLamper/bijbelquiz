@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 4",
+  "description": "Diez preguntas sobre Hechos 4: Pedro y Juan ante el concilio, la oración de la iglesia y la generosidad de los creyentes.",
+  "slug": "acts-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Por qué estaban resentidos los sacerdotes, el magistrado del templo y los saduceos?",
+      "explanation": "Estaban resentidos de que enseñasen al pueblo y anunciasen en Jesús la resurrección de los muertos.",
+      "bibleReference": "Hechos 4:1-2",
+      "answers": [
+        {
+          "text": "Porque no pagaban el tributo del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque comían con publicanos y pecadores",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no guardaban el ayuno de los fariseos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque anunciaban en Jesús la resurrección de los muertos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A cuántos llegó el número de los varones que creyeron?",
+      "explanation": "Muchos de los que habían oído la palabra creyeron, y el número de los varones fue como cinco mil.",
+      "bibleReference": "Hechos 4:4",
+      "answers": [
+        {
+          "text": "Como cinco mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Como tres mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Como mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Como diez mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién aparece como príncipe de los sacerdotes en la reunión del día siguiente?",
+      "explanation": "Se juntaron, entre otros, Anás, príncipe de los sacerdotes, y Caifás, Juan y Alejandro.",
+      "bibleReference": "Hechos 4:6",
+      "answers": [
+        {
+          "text": "Gamaliel",
+          "isCorrect": false
+        },
+        {
+          "text": "Nicodemo",
+          "isCorrect": false
+        },
+        {
+          "text": "Anás",
+          "isCorrect": true
+        },
+        {
+          "text": "Zacarías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llama Pedro a Jesús ante los edificadores?",
+      "explanation": "Pedro dice que Jesús es la piedra reprobada por los edificadores, puesta por cabeza del ángulo.",
+      "bibleReference": "Hechos 4:10-11",
+      "answers": [
+        {
+          "text": "El cordero sin mancha del sacrificio",
+          "isCorrect": false
+        },
+        {
+          "text": "La piedra reprobada, puesta por cabeza del ángulo",
+          "isCorrect": true
+        },
+        {
+          "text": "La lámpara encendida en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "El pastor que busca la oveja perdida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué sabían los del concilio de Pedro y Juan, y que les hacía maravillarse de su constancia?",
+      "explanation": "Viendo su constancia y sabiendo que eran hombres sin letras e ignorantes, se maravillaban.",
+      "bibleReference": "Hechos 4:13",
+      "answers": [
+        {
+          "text": "Que eran sacerdotes del linaje de Aarón",
+          "isCorrect": false
+        },
+        {
+          "text": "Que eran discípulos de Gamaliel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que eran hombres sin letras e ignorantes",
+          "isCorrect": true
+        },
+        {
+          "text": "Que eran ricos mercaderes de Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondieron Pedro y Juan cuando les prohibieron hablar en el nombre de Jesús?",
+      "explanation": "Respondieron que juzgaran si era justo obedecerles antes a ellos que a Dios, porque no podían dejar de decir lo que habían visto y oído.",
+      "bibleReference": "Hechos 4:18-20",
+      "answers": [
+        {
+          "text": "Que callarían hasta que pasara la fiesta",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no podían dejar de decir lo que habían visto y oído",
+          "isCorrect": true
+        },
+        {
+          "text": "Que irían a predicar solo a los gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pedirían permiso al gobernador romano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué edad tenía el hombre en quien se hizo el milagro de sanidad?",
+      "explanation": "El texto dice que el hombre sanado era de más de cuarenta años.",
+      "bibleReference": "Hechos 4:22",
+      "answers": [
+        {
+          "text": "Unos doce años",
+          "isCorrect": false
+        },
+        {
+          "text": "Más de ochenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "Treinta años justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Más de cuarenta años",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ocurrió en el lugar donde estaban congregados después de orar?",
+      "explanation": "Como hubieron orado, el lugar tembló y todos fueron llenos del Espíritu Santo.",
+      "bibleReference": "Hechos 4:31",
+      "answers": [
+        {
+          "text": "El lugar tembló",
+          "isCorrect": true
+        },
+        {
+          "text": "Se apagaron las lámparas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cayó fuego del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Se abrieron las puertas solas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué significa el sobrenombre Bernabé, según el texto?",
+      "explanation": "José fue llamado por los apóstoles Bernabé, que se interpreta Hijo de consolación.",
+      "bibleReference": "Hechos 4:36",
+      "answers": [
+        {
+          "text": "Hijo de consolación",
+          "isCorrect": true
+        },
+        {
+          "text": "Hijo del trueno",
+          "isCorrect": false
+        },
+        {
+          "text": "Hijo de la paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Hijo de la promesa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde ponían los creyentes el precio de las heredades y casas que vendían?",
+      "explanation": "Traían el precio de lo vendido y lo ponían a los pies de los apóstoles, y se repartía a cada uno según su necesidad.",
+      "bibleReference": "Hechos 4:34-35",
+      "answers": [
+        {
+          "text": "En el arca del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En manos de los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "A los pies de los apóstoles",
+          "isCorrect": true
+        },
+        {
+          "text": "En una bolsa que guardaba Juan",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

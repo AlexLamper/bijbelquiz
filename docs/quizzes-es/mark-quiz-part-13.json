@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 13",
+  "description": "Diez preguntas sobre Marcos 13: las piedras del templo, las señales del fin, la abominación de asolamiento, la higuera y el llamado a velar.",
+  "slug": "mark-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué dijo Jesús de los grandes edificios del templo?",
+      "explanation": "Jesús dijo que no quedaría piedra sobre piedra que no fuese derribada.",
+      "bibleReference": "Marcos 13:2",
+      "answers": [
+        {
+          "text": "Que permanecerían para siempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no quedaría piedra sobre piedra",
+          "isCorrect": true
+        },
+        {
+          "text": "Que serían dados a los gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Que serían llenos de gloria en aquellos días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes le preguntaron aparte en el monte de las Olivas cuándo serían estas cosas?",
+      "explanation": "Sentado en el monte de las Olivas, delante del templo, le preguntaron aparte Pedro, Jacobo, Juan y Andrés.",
+      "bibleReference": "Marcos 13:3-4",
+      "answers": [
+        {
+          "text": "Pedro, Felipe, Tomás y Mateo",
+          "isCorrect": false
+        },
+        {
+          "text": "Jacobo, Juan, Judas y Simón",
+          "isCorrect": false
+        },
+        {
+          "text": "Andrés, Bartolomé, Felipe y Tomás",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro, Jacobo, Juan y Andrés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llama Jesús a los terremotos, las hambres y los alborotos?",
+      "explanation": "Jesús dice que con estas cosas aún no será el fin, y que serán principios de dolores.",
+      "bibleReference": "Marcos 13:7-8",
+      "answers": [
+        {
+          "text": "El fin de todas las cosas",
+          "isCorrect": false
+        },
+        {
+          "text": "Principios de dolores",
+          "isCorrect": true
+        },
+        {
+          "text": "Señales de paz para Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "El día del Hijo del hombre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes conviene que el evangelio sea predicado antes?",
+      "explanation": "Jesús dice que a todas las gentes conviene que el evangelio sea predicado antes.",
+      "bibleReference": "Marcos 13:10",
+      "answers": [
+        {
+          "text": "A todas las gentes",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo a los de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo a los presidentes y reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo a los que están en las sinagogas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando los discípulos fueran entregados, ¿quién hablaría por medio de ellos?",
+      "explanation": "Jesús les dice que no premediten qué decir, porque no son ellos los que hablan, sino el Espíritu Santo.",
+      "bibleReference": "Marcos 13:11",
+      "answers": [
+        {
+          "text": "Los ángeles del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "El profeta Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "Los presidentes de los concilios",
+          "isCorrect": false
+        },
+        {
+          "text": "El Espíritu Santo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué deben hacer los que estén en Judea cuando vean la abominación de asolamiento?",
+      "explanation": "Jesús dice que entonces los que estén en Judea huyan a los montes.",
+      "bibleReference": "Marcos 13:14",
+      "answers": [
+        {
+          "text": "Refugiarse en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Esconderse dentro de sus casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Reunirse en las sinagogas",
+          "isCorrect": false
+        },
+        {
+          "text": "Huir a los montes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Después de aquella aflicción, ¿qué pasará con la luna?",
+      "explanation": "Jesús dice que el sol se oscurecerá y la luna no dará su resplandor.",
+      "bibleReference": "Marcos 13:24",
+      "answers": [
+        {
+          "text": "Brillará como el sol",
+          "isCorrect": false
+        },
+        {
+          "text": "No dará su resplandor",
+          "isCorrect": true
+        },
+        {
+          "text": "Caerá sobre la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Se partirá en dos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la semejanza de la higuera, ¿qué se conoce cuando su rama se enternece y brota hojas?",
+      "explanation": "Jesús enseña que cuando la rama de la higuera se enternece y brota hojas, se conoce que el verano está cerca.",
+      "bibleReference": "Marcos 13:28",
+      "answers": [
+        {
+          "text": "Que el invierno ha llegado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el tiempo de la siega ha pasado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el verano está cerca",
+          "isCorrect": true
+        },
+        {
+          "text": "Que el árbol será cortado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién sabe del día y de la hora, según Jesús?",
+      "explanation": "Jesús dice que de aquel día y hora nadie sabe, ni los ángeles del cielo ni el Hijo, sino el Padre.",
+      "bibleReference": "Marcos 13:32",
+      "answers": [
+        {
+          "text": "Solo el Padre",
+          "isCorrect": true
+        },
+        {
+          "text": "Los ángeles que están en el cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "El Hijo del hombre",
+          "isCorrect": false
+        },
+        {
+          "text": "Los escogidos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la comparación del hombre que se fue lejos, ¿qué mandó al portero?",
+      "explanation": "El hombre dejó su casa, dio a cada siervo su obra y al portero le mandó que velase.",
+      "bibleReference": "Marcos 13:34",
+      "answers": [
+        {
+          "text": "Que cerrase la casa con llave",
+          "isCorrect": false
+        },
+        {
+          "text": "Que cuidase la viña",
+          "isCorrect": false
+        },
+        {
+          "text": "Que velase",
+          "isCorrect": true
+        },
+        {
+          "text": "Que repartiese el dinero a los siervos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

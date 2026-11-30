@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 8",
+  "description": "Diez preguntas sobre Mateo 8: el leproso, el centurión, la suegra de Pedro, la tempestad calmada y los endemoniados de los Gergesenos.",
+  "slug": "matthew-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué le mandó Jesús al leproso después de limpiarlo?",
+      "explanation": "Jesús le dijo que no lo dijera a nadie, sino que fuera, se mostrara al sacerdote y ofreciera el presente que mandó Moisés.",
+      "bibleReference": "Mateo 8:4",
+      "answers": [
+        {
+          "text": "Mostrarse al sacerdote y ofrecer el presente",
+          "isCorrect": true
+        },
+        {
+          "text": "Contarlo en todas las ciudades",
+          "isCorrect": false
+        },
+        {
+          "text": "Lavarse siete veces en el Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Quedarse con él como discípulo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pasaba al mozo del centurión?",
+      "explanation": "El centurión dijo: Señor, mi mozo yace en casa paralítico, gravemente atormentado.",
+      "bibleReference": "Mateo 8:6",
+      "answers": [
+        {
+          "text": "Estaba ciego de nacimiento",
+          "isCorrect": false
+        },
+        {
+          "text": "Tenía lepra en todo el cuerpo",
+          "isCorrect": false
+        },
+        {
+          "text": "Yacía en casa paralítico",
+          "isCorrect": true
+        },
+        {
+          "text": "Estaba muerto desde hacía días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En vez de que Jesús entrara en su casa, ¿qué le pidió el centurión?",
+      "explanation": "El centurión dijo que no era digno de que Jesús entrara bajo su techado, y le pidió: solamente di la palabra, y mi mozo sanará.",
+      "bibleReference": "Mateo 8:8",
+      "answers": [
+        {
+          "text": "Que enviara a uno de sus discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que solamente dijera la palabra",
+          "isCorrect": true
+        },
+        {
+          "text": "Que le diera un poco de su manto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que orara por él en la sinagoga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo estaba la suegra de Pedro cuando Jesús llegó a la casa?",
+      "explanation": "Jesús vio a la suegra de Pedro echada en cama, y con fiebre.",
+      "bibleReference": "Mateo 8:14",
+      "answers": [
+        {
+          "text": "Ciega y sin poder andar",
+          "isCorrect": false
+        },
+        {
+          "text": "Llorando por un hijo muerto",
+          "isCorrect": false
+        },
+        {
+          "text": "Atormentada de un demonio",
+          "isCorrect": false
+        },
+        {
+          "text": "Echada en cama, con fiebre",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué tienen las zorras?",
+      "explanation": "Jesús dijo: Las zorras tienen cavernas, y las aves del cielo nidos; mas el Hijo del hombre no tiene donde recueste su cabeza.",
+      "bibleReference": "Mateo 8:20",
+      "answers": [
+        {
+          "text": "Cavernas",
+          "isCorrect": true
+        },
+        {
+          "text": "Graneros",
+          "isCorrect": false
+        },
+        {
+          "text": "Casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Campos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué quería hacer primero el discípulo antes de seguir a Jesús?",
+      "explanation": "Otro discípulo le pidió licencia para ir primero y enterrar a su padre.",
+      "bibleReference": "Mateo 8:21",
+      "answers": [
+        {
+          "text": "Despedirse de su esposa",
+          "isCorrect": false
+        },
+        {
+          "text": "Enterrar a su padre",
+          "isCorrect": true
+        },
+        {
+          "text": "Vender sus bienes",
+          "isCorrect": false
+        },
+        {
+          "text": "Terminar su cosecha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacía Jesús mientras el barco se cubría de las ondas?",
+      "explanation": "El texto dice que hubo en la mar un gran movimiento, que el barco se cubría de las ondas; mas él dormía.",
+      "bibleReference": "Mateo 8:24",
+      "answers": [
+        {
+          "text": "Remaba",
+          "isCorrect": false
+        },
+        {
+          "text": "Oraba",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormía",
+          "isCorrect": true
+        },
+        {
+          "text": "Enseñaba",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué país llegó Jesús en la otra ribera?",
+      "explanation": "Mateo 8:28 dice que llegó en la otra ribera al país de los Gergesenos.",
+      "bibleReference": "Mateo 8:28",
+      "answers": [
+        {
+          "text": "A la tierra de Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "A la tierra de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "Al país de los Filisteos",
+          "isCorrect": false
+        },
+        {
+          "text": "Al país de los Gergesenos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde pidieron los demonios que se les permitiera ir?",
+      "explanation": "Los demonios rogaron: Si nos echas, permítenos ir a aquel hato de puercos.",
+      "bibleReference": "Mateo 8:31",
+      "answers": [
+        {
+          "text": "A los sepulcros de la ribera",
+          "isCorrect": false
+        },
+        {
+          "text": "A aquel hato de puercos",
+          "isCorrect": true
+        },
+        {
+          "text": "Al desierto más apartado",
+          "isCorrect": false
+        },
+        {
+          "text": "Al fondo de la mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le rogaba la gente de la ciudad a Jesús cuando lo vio?",
+      "explanation": "Toda la ciudad salió a encontrar a Jesús, y le rogaban que saliese de sus términos.",
+      "bibleReference": "Mateo 8:34",
+      "answers": [
+        {
+          "text": "Que saliese de sus términos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se quedara con ellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sanara a sus enfermos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que les devolviera sus puercos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

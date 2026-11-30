@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre Marcos 5: el endemoniado gadareno y los puercos, la mujer con flujo de sangre y la hija de Jairo, a quien Jesús dice: Talitha cumi.",
+  "slug": "mark-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A qué provincia llegaron al otro lado de la mar?",
+      "explanation": "Marcos 5:1 dice que vinieron de la otra parte de la mar a la provincia de los Gadarenos.",
+      "bibleReference": "Marcos 5:1",
+      "answers": [
+        {
+          "text": "A la de los Samaritanos",
+          "isCorrect": false
+        },
+        {
+          "text": "A la de Idumea",
+          "isCorrect": false
+        },
+        {
+          "text": "A la de los Gadarenos",
+          "isCorrect": true
+        },
+        {
+          "text": "A la de los Tirios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde tenía su morada el hombre con espíritu inmundo?",
+      "explanation": "El hombre tenía su domicilio en los sepulcros, y nadie lo podía atar ni aun con cadenas.",
+      "bibleReference": "Marcos 5:2-3",
+      "answers": [
+        {
+          "text": "En los sepulcros",
+          "isCorrect": true
+        },
+        {
+          "text": "En una cueva del monte",
+          "isCorrect": false
+        },
+        {
+          "text": "En el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En casa de su padre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué nombre dio el espíritu cuando Jesús le preguntó cómo se llamaba?",
+      "explanation": "Respondió: Legión me llamo; porque somos muchos.",
+      "bibleReference": "Marcos 5:9",
+      "answers": [
+        {
+          "text": "Beelzebub",
+          "isCorrect": false
+        },
+        {
+          "text": "Satanás",
+          "isCorrect": false
+        },
+        {
+          "text": "Abaddón",
+          "isCorrect": false
+        },
+        {
+          "text": "Legión",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos eran aproximadamente los puercos que se ahogaron en la mar?",
+      "explanation": "La manada cayó por un despeñadero en la mar; eran como dos mil, y se ahogaron.",
+      "bibleReference": "Marcos 5:13",
+      "answers": [
+        {
+          "text": "Como quinientos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como dos mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Como cinco mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Como cien",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo encontró la gente al que había tenido la legión?",
+      "explanation": "Vieron al que había sido atormentado del demonio sentado, vestido y en su juicio cabal, y tuvieron miedo.",
+      "bibleReference": "Marcos 5:15",
+      "answers": [
+        {
+          "text": "Sentado, vestido y en su juicio cabal",
+          "isCorrect": true
+        },
+        {
+          "text": "Atado con grillos y cadenas",
+          "isCorrect": false
+        },
+        {
+          "text": "Gritando todavía en los montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormido entre los sepulcros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde comenzó a publicar el hombre sanado lo que Jesús había hecho con él?",
+      "explanation": "Se fue y comenzó a publicar en Decápolis cuán grandes cosas Jesús había hecho con él.",
+      "bibleReference": "Marcos 5:20",
+      "answers": [
+        {
+          "text": "En Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "En Capernaum",
+          "isCorrect": false
+        },
+        {
+          "text": "En Decápolis",
+          "isCorrect": true
+        },
+        {
+          "text": "En Nazaret",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién era Jairo?",
+      "explanation": "Marcos 5:22 dice que vino uno de los príncipes de la sinagoga, llamado Jairo, y se postró a sus pies.",
+      "bibleReference": "Marcos 5:22",
+      "answers": [
+        {
+          "text": "Un centurión del ejército romano",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno de los príncipes de la sinagoga",
+          "isCorrect": true
+        },
+        {
+          "text": "Un publicano de la ciudad de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno de los escribas de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tocó la mujer que tenía flujo de sangre?",
+      "explanation": "Llegó por detrás entre la gente y tocó su vestido, porque decía: Si tocare tan solamente su vestido, seré salva.",
+      "bibleReference": "Marcos 5:27-28",
+      "answers": [
+        {
+          "text": "La mano de Jesús",
+          "isCorrect": false
+        },
+        {
+          "text": "Los pies de Jesús",
+          "isCorrect": false
+        },
+        {
+          "text": "El cabello de Jesús",
+          "isCorrect": false
+        },
+        {
+          "text": "El vestido de Jesús",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Camino de la casa del príncipe de la sinagoga, ¿a quiénes permitió Jesús que lo siguieran?",
+      "explanation": "No permitió que nadie lo siguiera sino Pedro, Jacobo y Juan, hermano de Jacobo.",
+      "bibleReference": "Marcos 5:37",
+      "answers": [
+        {
+          "text": "A Andrés, Felipe y Tomás",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pedro, Jacobo y Juan",
+          "isCorrect": true
+        },
+        {
+          "text": "A todos los doce",
+          "isCorrect": false
+        },
+        {
+          "text": "A Mateo y a Bartolomé",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué palabras dijo Jesús al tomar la mano de la muchacha?",
+      "explanation": "Le dijo: Talitha cumi, que significa: Muchacha, a ti digo, levántate.",
+      "bibleReference": "Marcos 5:41",
+      "answers": [
+        {
+          "text": "Ephphatha",
+          "isCorrect": false
+        },
+        {
+          "text": "Hosanna en las alturas",
+          "isCorrect": false
+        },
+        {
+          "text": "Corbán",
+          "isCorrect": false
+        },
+        {
+          "text": "Talitha cumi",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

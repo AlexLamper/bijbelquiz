@@ -14,11 +14,11 @@
       "bibleReference": "Ezequiel 2:1",
       "answers": [
         {
-          "text": "Que se ponga sobre sus pies",
+          "text": "Que se quite el calzado",
           "isCorrect": false
         },
         {
-          "text": "Que se quite el calzado",
+          "text": "Que se ponga sobre sus pies",
           "isCorrect": true
         },
         {
@@ -46,11 +46,11 @@
         },
         {
           "text": "Espíritu",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Un gran temor",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -88,11 +88,11 @@
         },
         {
           "text": "De duro rostro y de empedernido corazón",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "De labios inmundos y oídos sordos",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "De lengua mentirosa y manos violentas",
@@ -106,12 +106,8 @@
       "bibleReference": "Ezequiel 2:5",
       "answers": [
         {
-          "text": "Que hubo profeta entre ellos",
-          "isCorrect": false
-        },
-        {
           "text": "Que el rey los ha abandonado",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Que su castigo ha terminado",
@@ -120,6 +116,10 @@
         {
           "text": "Que el templo será reedificado",
           "isCorrect": false
+        },
+        {
+          "text": "Que hubo profeta entre ellos",
+          "isCorrect": true
         }
       ]
     },
@@ -147,7 +147,7 @@
       ]
     },
     {
-      "text": "¿Bajo qué condición debía hablarles las palabras de Jehová?",
+      "text": "¿En qué caso debía decirles las palabras de Jehová?",
       "explanation": "El versículo 7 dice: Les hablarás pues mis palabras, escuchen o dejen de escuchar.",
       "bibleReference": "Ezequiel 2:7",
       "answers": [
@@ -161,11 +161,11 @@
         },
         {
           "text": "Escuchen o dejen de escuchar",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Solo si primero se arrepienten",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -180,11 +180,11 @@
         },
         {
           "text": "Abrirla y comer lo que le da",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Cerrarla y callar",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Lavarla con agua limpia",
@@ -198,12 +198,8 @@
       "bibleReference": "Ezequiel 2:9",
       "answers": [
         {
-          "text": "Un rollo de libro",
-          "isCorrect": false
-        },
-        {
           "text": "Una brasa de fuego",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Una caña de medir",
@@ -212,6 +208,10 @@
         {
           "text": "Un cántaro de agua",
           "isCorrect": false
+        },
+        {
+          "text": "Un rollo de libro",
+          "isCorrect": true
         }
       ]
     },

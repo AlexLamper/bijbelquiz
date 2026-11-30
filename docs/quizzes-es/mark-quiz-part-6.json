@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 6",
+  "description": "Diez preguntas sobre Marcos 6: el rechazo en su tierra, el envío de los doce, la muerte de Juan Bautista, la alimentación de los cinco mil y Jesús andando sobre la mar.",
+  "slug": "mark-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué oficio atribuían a Jesús los de su tierra?",
+      "explanation": "Decían: ¿No es éste el carpintero, hijo de María, hermano de Jacobo, José, Judas y Simón?",
+      "bibleReference": "Marcos 6:3",
+      "answers": [
+        {
+          "text": "Pescador",
+          "isCorrect": false
+        },
+        {
+          "text": "Pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Alfarero",
+          "isCorrect": false
+        },
+        {
+          "text": "Carpintero",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde dijo Jesús que un profeta es deshonrado?",
+      "explanation": "Jesús dijo que no hay profeta deshonrado sino en su tierra, entre sus parientes y en su casa.",
+      "bibleReference": "Marcos 6:4",
+      "answers": [
+        {
+          "text": "En su tierra y entre sus parientes",
+          "isCorrect": true
+        },
+        {
+          "text": "En Jerusalem y en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre los Gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "En las ciudades de Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo envió Jesús a los doce?",
+      "explanation": "Llamó a los doce y comenzó a enviarlos de dos en dos, dándoles potestad sobre los espíritus inmundos.",
+      "bibleReference": "Marcos 6:7",
+      "answers": [
+        {
+          "text": "Uno por uno",
+          "isCorrect": false
+        },
+        {
+          "text": "De tres en tres",
+          "isCorrect": false
+        },
+        {
+          "text": "De dos en dos",
+          "isCorrect": true
+        },
+        {
+          "text": "Todos juntos en un grupo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué era lo único que podían llevar para el camino?",
+      "explanation": "Les mandó que no llevasen nada para el camino sino solamente báculo; ni alforja, ni pan, ni dinero.",
+      "bibleReference": "Marcos 6:8",
+      "answers": [
+        {
+          "text": "Una alforja",
+          "isCorrect": false
+        },
+        {
+          "text": "Un báculo",
+          "isCorrect": true
+        },
+        {
+          "text": "Pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Dinero en la bolsa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué ungían los doce a muchos enfermos?",
+      "explanation": "Echaban fuera muchos demonios, ungían con aceite a muchos enfermos y sanaban.",
+      "bibleReference": "Marcos 6:13",
+      "answers": [
+        {
+          "text": "Con vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Con lodo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Con aceite",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por causa de quién había encarcelado Herodes a Juan?",
+      "explanation": "Herodes lo había aprisionado a causa de Herodías, mujer de Felipe su hermano.",
+      "bibleReference": "Marcos 6:17",
+      "answers": [
+        {
+          "text": "De su propia madre",
+          "isCorrect": false
+        },
+        {
+          "text": "De Herodías, mujer de Felipe",
+          "isCorrect": true
+        },
+        {
+          "text": "De Juana, mujer de Chuza",
+          "isCorrect": false
+        },
+        {
+          "text": "De la reina de Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta dónde juró Herodes dar a la muchacha que danzó?",
+      "explanation": "Le juró: Todo lo que me pidieres te daré, hasta la mitad de mi reino.",
+      "bibleReference": "Marcos 6:22-23",
+      "answers": [
+        {
+          "text": "Hasta la mitad de su reino",
+          "isCorrect": true
+        },
+        {
+          "text": "Hasta su corona de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta su palacio entero",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta todo su tesoro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenían los discípulos cuando Jesús les preguntó cuántos panes había?",
+      "explanation": "Fueron a ver y dijeron: Cinco, y dos peces.",
+      "bibleReference": "Marcos 6:38",
+      "answers": [
+        {
+          "text": "Siete panes y unos pececillos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce panes y tres peces",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco panes y dos peces",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos panes y cinco peces",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos hombres comieron de los panes?",
+      "explanation": "Marcos 6:44 dice que los que comieron eran cinco mil hombres.",
+      "bibleReference": "Marcos 6:44",
+      "answers": [
+        {
+          "text": "Cinco mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuatro mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pensaron los discípulos al ver a Jesús andar sobre la mar?",
+      "explanation": "Viéndole andar sobre la mar, pensaron que era fantasma y dieron voces.",
+      "bibleReference": "Marcos 6:49",
+      "answers": [
+        {
+          "text": "Que era Elías",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era un ángel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era un fantasma",
+          "isCorrect": true
+        },
+        {
+          "text": "Que era Juan resucitado",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

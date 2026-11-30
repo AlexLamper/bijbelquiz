@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 8",
+  "description": "Diez preguntas sobre Lucas 8: las mujeres que servían a Jesús, la parábola del sembrador, la tempestad calmada, Legión y la hija de Jairo.",
+  "slug": "luke-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el texto, ¿cuántos demonios habían salido de María, llamada Magdalena?",
+      "explanation": "Lucas 8:2 dice que de María, que se llamaba Magdalena, habían salido siete demonios.",
+      "bibleReference": "Lucas 8:2",
+      "answers": [
+        {
+          "text": "Tres",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete",
+          "isCorrect": true
+        },
+        {
+          "text": "Doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién era mujer Juana, una de las que servían a Jesús?",
+      "explanation": "Lucas 8:3 menciona a Juana, mujer de Chuza, procurador de Herodes.",
+      "bibleReference": "Lucas 8:3",
+      "answers": [
+        {
+          "text": "De Chuza, procurador de Herodes",
+          "isCorrect": true
+        },
+        {
+          "text": "De Jairo, príncipe de la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "De Simón, el fariseo de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "De Zebedeo, el pescador de Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la parábola, ¿por qué se secó la semilla que cayó sobre la piedra?",
+      "explanation": "Lucas 8:6 dice que la parte que cayó sobre la piedra se secó después de nacer, porque no tenía humedad.",
+      "bibleReference": "Lucas 8:6",
+      "answers": [
+        {
+          "text": "Porque la comieron las aves",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque la ahogaron las espinas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque la arrancó el viento",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no tenía humedad",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según la explicación de Jesús, ¿qué representa la semilla?",
+      "explanation": "Lucas 8:11 dice: La simiente es la palabra de Dios.",
+      "bibleReference": "Lucas 8:11",
+      "answers": [
+        {
+          "text": "El reino de los cielos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los hijos del reino",
+          "isCorrect": false
+        },
+        {
+          "text": "La palabra de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "La fe de los discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando le avisaron que su madre y sus hermanos querían verle, ¿quiénes dijo Jesús que eran su madre y sus hermanos?",
+      "explanation": "Lucas 8:21 dice que Jesús respondió que su madre y sus hermanos son los que oyen la palabra de Dios y la ejecutan.",
+      "bibleReference": "Lucas 8:21",
+      "answers": [
+        {
+          "text": "Los que oyen la palabra de Dios y la ejecutan",
+          "isCorrect": true
+        },
+        {
+          "text": "Los que comen y beben con él cada día",
+          "isCorrect": false
+        },
+        {
+          "text": "Los que dejan su casa y venden sus bienes",
+          "isCorrect": false
+        },
+        {
+          "text": "Los doce que caminan siempre con él",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Jesús cuando los discípulos lo despertaron en medio de la tempestad?",
+      "explanation": "Lucas 8:24 dice que, despertado, increpó al viento y a la tempestad del agua, y cesaron y hubo bonanza.",
+      "bibleReference": "Lucas 8:24",
+      "answers": [
+        {
+          "text": "Mandó echar la carga al agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Increpó al viento y a la tempestad",
+          "isCorrect": true
+        },
+        {
+          "text": "Ordenó remar de vuelta a la orilla",
+          "isCorrect": false
+        },
+        {
+          "text": "Se fue caminando sobre el lago",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué nombre dijo tener el hombre endemoniado de la tierra de los Gadarenos?",
+      "explanation": "Lucas 8:30 dice que, cuando Jesús le preguntó su nombre, él dijo: Legión, porque muchos demonios habían entrado en él.",
+      "bibleReference": "Lucas 8:30",
+      "answers": [
+        {
+          "text": "Belcebú",
+          "isCorrect": false
+        },
+        {
+          "text": "Abaddón",
+          "isCorrect": false
+        },
+        {
+          "text": "Satanás",
+          "isCorrect": false
+        },
+        {
+          "text": "Legión",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué cargo tenía Jairo, que cayó a los pies de Jesús?",
+      "explanation": "Lucas 8:41 dice que Jairo era príncipe de la sinagoga.",
+      "bibleReference": "Lucas 8:41",
+      "answers": [
+        {
+          "text": "Era procurador de Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Era centurión de Capernaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Era príncipe de la sinagoga",
+          "isCorrect": true
+        },
+        {
+          "text": "Era escriba del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tocó la mujer que tenía flujo de sangre?",
+      "explanation": "Lucas 8:44 dice que, llegándose por las espaldas, tocó el borde de su vestido, y luego se estancó el flujo de su sangre.",
+      "bibleReference": "Lucas 8:44",
+      "answers": [
+        {
+          "text": "El borde de su vestido",
+          "isCorrect": true
+        },
+        {
+          "text": "La mano de Jesús",
+          "isCorrect": false
+        },
+        {
+          "text": "Los pies de Jesús",
+          "isCorrect": false
+        },
+        {
+          "text": "El manto de Pedro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Después de que la muchacha se levantó, ¿qué mandó Jesús?",
+      "explanation": "Lucas 8:55 dice que su espíritu volvió, se levantó luego, y él mandó que le diesen de comer.",
+      "bibleReference": "Lucas 8:55",
+      "answers": [
+        {
+          "text": "Que la llevasen al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le diesen de comer",
+          "isCorrect": true
+        },
+        {
+          "text": "Que la lavasen con agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Que llamasen a los vecinos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

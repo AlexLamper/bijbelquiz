@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 18",
+  "description": "Diez preguntas sobre Juan 18: el prendimiento de Jesús en el huerto, las negaciones de Pedro y Jesús ante Pilato.",
+  "slug": "john-quiz-part-18",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Tras qué arroyo estaba el huerto donde entró Jesús con sus discípulos?",
+      "explanation": "Juan 18:1 dice que Jesús salió con sus discípulos tras el arroyo de Cedrón, donde estaba un huerto.",
+      "bibleReference": "Juan 18:1",
+      "answers": [
+        {
+          "text": "El río Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "El arroyo de Siloé",
+          "isCorrect": false
+        },
+        {
+          "text": "El arroyo de Cedrón",
+          "isCorrect": true
+        },
+        {
+          "text": "El torrente de Ephraim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué vino Judas al huerto junto con la compañía?",
+      "explanation": "Juan 18:3 dice que vino allí con linternas y antorchas, y con armas.",
+      "bibleReference": "Juan 18:3",
+      "answers": [
+        {
+          "text": "Con linternas, antorchas y armas",
+          "isCorrect": true
+        },
+        {
+          "text": "Con ramos de palmas",
+          "isCorrect": false
+        },
+        {
+          "text": "Con cuerdas y un carro",
+          "isCorrect": false
+        },
+        {
+          "text": "Con trompetas y tambores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué les pasó a los que buscaban a Jesús cuando él dijo \"Yo soy\"?",
+      "explanation": "Juan 18:6 dice que volvieron atrás y cayeron en tierra.",
+      "bibleReference": "Juan 18:6",
+      "answers": [
+        {
+          "text": "Huyeron corriendo a la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Se arrodillaron y le adoraron",
+          "isCorrect": false
+        },
+        {
+          "text": "Le ataron en seguida las manos",
+          "isCorrect": false
+        },
+        {
+          "text": "Volvieron atrás y cayeron en tierra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba el siervo del pontífice al que Pedro cortó la oreja derecha?",
+      "explanation": "Juan 18:10 dice que el siervo se llamaba Malco.",
+      "bibleReference": "Juan 18:10",
+      "answers": [
+        {
+          "text": "Barrabás",
+          "isCorrect": false
+        },
+        {
+          "text": "Malco",
+          "isCorrect": true
+        },
+        {
+          "text": "Anás",
+          "isCorrect": false
+        },
+        {
+          "text": "Cleofas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién llevaron a Jesús primeramente, y por qué?",
+      "explanation": "Juan 18:13 dice que le llevaron primeramente a Anás, porque era suegro de Caifás.",
+      "bibleReference": "Juan 18:13",
+      "answers": [
+        {
+          "text": "A Pilato, el gobernador",
+          "isCorrect": false
+        },
+        {
+          "text": "A Herodes, el rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Al tribuno de la compañía",
+          "isCorrect": false
+        },
+        {
+          "text": "A Anás, suegro de Caifás",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién hizo que Pedro entrara en el atrio del pontífice?",
+      "explanation": "Juan 18:16 dice que el otro discípulo, conocido del pontífice, habló a la portera y metió dentro a Pedro.",
+      "bibleReference": "Juan 18:15-16",
+      "answers": [
+        {
+          "text": "La criada portera por sí misma",
+          "isCorrect": false
+        },
+        {
+          "text": "Malco, el siervo",
+          "isCorrect": false
+        },
+        {
+          "text": "El otro discípulo, conocido del pontífice",
+          "isCorrect": true
+        },
+        {
+          "text": "Judas, el que le entregaba",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se calentaban los siervos y los ministros junto a las ascuas?",
+      "explanation": "Juan 18:18 dice que habían allegado las ascuas porque hacía frío.",
+      "bibleReference": "Juan 18:18",
+      "answers": [
+        {
+          "text": "Porque iban a asar carne",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque hacía frío",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque llovía mucho",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque era la fiesta de la dedicación",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no entraron los Judíos en el pretorio?",
+      "explanation": "Juan 18:28 dice que no entraron por no ser contaminados, sino para comer la pascua.",
+      "bibleReference": "Juan 18:28",
+      "answers": [
+        {
+          "text": "Por no ser contaminados, para comer la pascua",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque los soldados se lo prohibieron",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque era de noche y estaba cerrado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Pilato no estaba allí aquel día",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús a Pilato sobre su reino?",
+      "explanation": "En Juan 18:36 Jesús dice: \"Mi reino no es de este mundo\".",
+      "bibleReference": "Juan 18:36",
+      "answers": [
+        {
+          "text": "Que está en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que vendrá después de la Pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no es de este mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que es el reino de David",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién pidieron los Judíos que Pilato les soltara en la Pascua?",
+      "explanation": "Juan 18:40 dice que dieron voces: \"No á éste, sino á Barrabás\", y Barrabás era ladrón.",
+      "bibleReference": "Juan 18:39-40",
+      "answers": [
+        {
+          "text": "A Barrabás",
+          "isCorrect": true
+        },
+        {
+          "text": "A Malco",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "A Lázaro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

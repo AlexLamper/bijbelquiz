@@ -1,0 +1,242 @@
+{
+  "title": "Nahúm Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Nahúm 1: la carga de Nínive, el poder de Jehová sobre la naturaleza y los pies del que trae buenas nuevas.",
+  "slug": "nahum-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Sobre qué ciudad es la carga con la que comienza el libro?",
+      "explanation": "Nahúm 1:1 dice: Carga de Nínive. Libro de la visión de Nahum de El-kosh.",
+      "bibleReference": "Nahúm 1:1",
+      "answers": [
+        {
+          "text": "Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Nínive",
+          "isCorrect": true
+        },
+        {
+          "text": "Damasco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De dónde era Nahum, según el primer versículo?",
+      "explanation": "Nahúm 1:1 habla del libro de la visión de Nahum de El-kosh.",
+      "bibleReference": "Nahúm 1:1",
+      "answers": [
+        {
+          "text": "De Bethel",
+          "isCorrect": false
+        },
+        {
+          "text": "De El-kosh",
+          "isCorrect": true
+        },
+        {
+          "text": "De Hebrón",
+          "isCorrect": false
+        },
+        {
+          "text": "De Gilgal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 3, ¿qué son las nubes?",
+      "explanation": "Nahúm 1:3 dice que Jehová marcha entre la tempestad y turbión, y las nubes son el polvo de sus pies.",
+      "bibleReference": "Nahúm 1:3",
+      "answers": [
+        {
+          "text": "Su carro de guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "El manto que lo cubre",
+          "isCorrect": false
+        },
+        {
+          "text": "El trono donde se sienta",
+          "isCorrect": false
+        },
+        {
+          "text": "El polvo de sus pies",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué lugares menciona el versículo 4 como destruidos?",
+      "explanation": "Nahúm 1:4 dice: Basán fue destruido, y el Carmelo, y la flor del Líbano fue destruida.",
+      "bibleReference": "Nahúm 1:4",
+      "answers": [
+        {
+          "text": "Basán, el Carmelo y la flor del Líbano",
+          "isCorrect": true
+        },
+        {
+          "text": "Sodoma, Gomorra y la ciudad de Zoar",
+          "isCorrect": false
+        },
+        {
+          "text": "Moab, Edom y la tierra de Ammón",
+          "isCorrect": false
+        },
+        {
+          "text": "Sarón, Jericó y los montes de Galaad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Como qué se derrama la ira de Jehová, según el versículo 6?",
+      "explanation": "Nahúm 1:6 dice: Su ira se derrama como fuego, y por él se hienden las peñas.",
+      "bibleReference": "Nahúm 1:6",
+      "answers": [
+        {
+          "text": "Como lluvia",
+          "isCorrect": false
+        },
+        {
+          "text": "Como viento",
+          "isCorrect": false
+        },
+        {
+          "text": "Como un río",
+          "isCorrect": false
+        },
+        {
+          "text": "Como fuego",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué es bueno Jehová, según el versículo 7?",
+      "explanation": "Nahúm 1:7 dice: Bueno es Jehová para fortaleza en el día de la angustia; y conoce a los que en él confían.",
+      "bibleReference": "Nahúm 1:7",
+      "answers": [
+        {
+          "text": "Para dar riquezas en tiempo de paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Para dar consejo en la corte del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Para fortaleza en el día de la angustia",
+          "isCorrect": true
+        },
+        {
+          "text": "Para alimentar en tiempo de hambre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el versículo 9 acerca de la tribulación?",
+      "explanation": "Nahúm 1:9 dice: El hará consumación: la tribulación no se levantará dos veces.",
+      "bibleReference": "Nahúm 1:9",
+      "answers": [
+        {
+          "text": "Que no se levantará dos veces",
+          "isCorrect": true
+        },
+        {
+          "text": "Que durará siete años",
+          "isCorrect": false
+        },
+        {
+          "text": "Que vendrá sobre toda la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que caerá solo sobre Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Como qué serán consumidos los que son como espinas entretejidas?",
+      "explanation": "Nahúm 1:10 dice que serán consumidos como las estopas llenas de sequedad.",
+      "bibleReference": "Nahúm 1:10",
+      "answers": [
+        {
+          "text": "Como la cera delante del fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Como las estopas llenas de sequedad",
+          "isCorrect": true
+        },
+        {
+          "text": "Como la nieve bajo el sol",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el humo en el viento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué promete Jehová quebrar en el versículo 13?",
+      "explanation": "Nahúm 1:13 dice: ahora quebraré su yugo de sobre ti, y romperé tus coyundas.",
+      "bibleReference": "Nahúm 1:13",
+      "answers": [
+        {
+          "text": "Las puertas de bronce",
+          "isCorrect": false
+        },
+        {
+          "text": "Los arcos de los valientes",
+          "isCorrect": false
+        },
+        {
+          "text": "Su yugo de sobre ti",
+          "isCorrect": true
+        },
+        {
+          "text": "Los muros de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se ve sobre los montes en el último versículo?",
+      "explanation": "Nahúm 1:15 dice: He aquí sobre los montes los pies del que trae buenas nuevas, del que pregona la paz.",
+      "bibleReference": "Nahúm 1:15",
+      "answers": [
+        {
+          "text": "Los pies del que trae buenas nuevas",
+          "isCorrect": true
+        },
+        {
+          "text": "Un ejército de caldeos",
+          "isCorrect": false
+        },
+        {
+          "text": "Fuego y columnas de humo",
+          "isCorrect": false
+        },
+        {
+          "text": "Los carros del enemigo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

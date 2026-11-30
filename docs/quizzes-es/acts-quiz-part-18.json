@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 18",
+  "description": "Diez preguntas sobre Hechos 18: Pablo en Corinto con Aquila y Priscila, Galión el procónsul y Apolos en Efeso.",
+  "slug": "acts-quiz-part-18",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De dónde era natural el Judío Aquila, a quien Pablo halló en Corinto?",
+      "explanation": "Hechos 18:2 dice que Aquila era natural del Ponto y que hacía poco había venido de Italia con Priscila su mujer.",
+      "bibleReference": "Hechos 18:1-2",
+      "answers": [
+        {
+          "text": "De Alejandría",
+          "isCorrect": false
+        },
+        {
+          "text": "Del Ponto",
+          "isCorrect": true
+        },
+        {
+          "text": "De Tarso",
+          "isCorrect": false
+        },
+        {
+          "text": "De Cirene",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál era el oficio de Aquila y Priscila, que también tenía Pablo?",
+      "explanation": "Hechos 18:3 dice que, porque era de su oficio, posó con ellos y trabajaba, porque el oficio de ellos era hacer tiendas.",
+      "bibleReference": "Hechos 18:3",
+      "answers": [
+        {
+          "text": "Pescar",
+          "isCorrect": false
+        },
+        {
+          "text": "Curtir pieles",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacer tiendas",
+          "isCorrect": true
+        },
+        {
+          "text": "Vender púrpura",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién, prepósito de la sinagoga, creyó al Señor con toda su casa?",
+      "explanation": "Hechos 18:8 dice que Crispo, el prepósito de la sinagoga, creyó al Señor con toda su casa.",
+      "bibleReference": "Hechos 18:8",
+      "answers": [
+        {
+          "text": "Crispo",
+          "isCorrect": true
+        },
+        {
+          "text": "Sóstenes",
+          "isCorrect": false
+        },
+        {
+          "text": "Justo",
+          "isCorrect": false
+        },
+        {
+          "text": "Jasón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo el Señor a Pablo en visión de noche?",
+      "explanation": "Hechos 18:9-10 dice que el Señor le dijo: \"No temas, sino habla, y no calles\", porque estaba con él y tenía mucho pueblo en esa ciudad.",
+      "bibleReference": "Hechos 18:9-10",
+      "answers": [
+        {
+          "text": "\"Sal pronto de esta ciudad\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Vuelve a Jerusalem\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Calla, y espera mi hora\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"No temas, sino habla, y no calles\"",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo se detuvo Pablo en Corinto enseñando la palabra de Dios?",
+      "explanation": "Hechos 18:11 dice que se detuvo allí un año y seis meses, enseñándoles la palabra de Dios.",
+      "bibleReference": "Hechos 18:11",
+      "answers": [
+        {
+          "text": "Dos años y tres meses",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres meses y medio",
+          "isCorrect": false
+        },
+        {
+          "text": "Un año y seis meses",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuarenta días en total",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Galión a los Judíos que acusaban a Pablo?",
+      "explanation": "Hechos 18:15 dice que Galión les dijo que, si eran cuestiones de palabras, de nombres y de su ley, lo vieran ellos, porque no quería ser juez de estas cosas.",
+      "bibleReference": "Hechos 18:14-15",
+      "answers": [
+        {
+          "text": "Que no quería juzgar cuestiones de su ley",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Pablo debía ser azotado y echado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que enviaría a Pablo a César",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Pablo debía salir de Acaya",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién golpearon los Griegos delante del tribunal?",
+      "explanation": "Hechos 18:17 dice que todos los Griegos tomaron a Sóstenes, prepósito de la sinagoga, y le herían delante del tribunal.",
+      "bibleReference": "Hechos 18:17",
+      "answers": [
+        {
+          "text": "A Aquila",
+          "isCorrect": false
+        },
+        {
+          "text": "A Sóstenes",
+          "isCorrect": true
+        },
+        {
+          "text": "A Timoteo",
+          "isCorrect": false
+        },
+        {
+          "text": "A Galión",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se trasquiló Pablo la cabeza en Cencreas?",
+      "explanation": "Hechos 18:18 dice que Pablo se trasquiló la cabeza en Cencreas porque tenía voto.",
+      "bibleReference": "Hechos 18:18",
+      "answers": [
+        {
+          "text": "Porque estaba enfermo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque se lo mandó Galión",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque iba a ser sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tenía voto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De dónde era natural Apolos?",
+      "explanation": "Hechos 18:24 dice que Apolos era un Judío natural de Alejandría, varón elocuente, poderoso en las Escrituras.",
+      "bibleReference": "Hechos 18:24",
+      "answers": [
+        {
+          "text": "De Corinto",
+          "isCorrect": false
+        },
+        {
+          "text": "De Alejandría",
+          "isCorrect": true
+        },
+        {
+          "text": "De Antioquía",
+          "isCorrect": false
+        },
+        {
+          "text": "De Roma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron Priscila y Aquila cuando oyeron a Apolos en la sinagoga?",
+      "explanation": "Hechos 18:26 dice que lo tomaron y le declararon más particularmente el camino de Dios.",
+      "bibleReference": "Hechos 18:26",
+      "answers": [
+        {
+          "text": "Lo echaron de la sinagoga de Efeso",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo acusaron ante los príncipes",
+          "isCorrect": false
+        },
+        {
+          "text": "Le declararon mejor el camino de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo enviaron de vuelta a Alejandría",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

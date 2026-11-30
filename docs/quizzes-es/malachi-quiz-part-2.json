@@ -1,0 +1,242 @@
+{
+  "title": "Malaquías Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Malaquías 2: el pacto con Leví, la deslealtad de Judá y la mujer de la mocedad.",
+  "slug": "malachi-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué dice Jehová que esparcirá sobre los rostros de los sacerdotes?",
+      "explanation": "Malaquías 2:3 dice: esparciré el estiércol sobre vuestros rostros, el estiércol de vuestras solemnidades.",
+      "bibleReference": "Malaquías 2:3",
+      "answers": [
+        {
+          "text": "La ceniza de sus altares",
+          "isCorrect": false
+        },
+        {
+          "text": "El aceite de la unción santa",
+          "isCorrect": false
+        },
+        {
+          "text": "El polvo de los caminos",
+          "isCorrect": false
+        },
+        {
+          "text": "El estiércol de sus solemnidades",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De qué fue el pacto de Jehová con Leví?",
+      "explanation": "Malaquías 2:5 dice: mi pacto fue con él de vida y de paz.",
+      "bibleReference": "Malaquías 2:5",
+      "answers": [
+        {
+          "text": "De tierra y de riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "De vida y de paz",
+          "isCorrect": true
+        },
+        {
+          "text": "De guerra y de victoria",
+          "isCorrect": false
+        },
+        {
+          "text": "De reino y de corona",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué estuvo en la boca de Leví?",
+      "explanation": "Malaquías 2:6 dice: la ley de verdad estuvo en su boca, e iniquidad no fue hallada en sus labios.",
+      "bibleReference": "Malaquías 2:6",
+      "answers": [
+        {
+          "text": "Un cántico nuevo",
+          "isCorrect": false
+        },
+        {
+          "text": "Palabras de engaño",
+          "isCorrect": false
+        },
+        {
+          "text": "La ley de verdad",
+          "isCorrect": true
+        },
+        {
+          "text": "Una profecía oscura",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué han de guardar los labios de los sacerdotes?",
+      "explanation": "Malaquías 2:7 dice que los labios de los sacerdotes han de guardar la sabiduría, porque es mensajero de Jehová de los ejércitos.",
+      "bibleReference": "Malaquías 2:7",
+      "answers": [
+        {
+          "text": "La sabiduría",
+          "isCorrect": true
+        },
+        {
+          "text": "El silencio",
+          "isCorrect": false
+        },
+        {
+          "text": "Los secretos del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Las riquezas del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 10, ¿qué tenemos todos?",
+      "explanation": "Malaquías 2:10 pregunta: ¿No tenemos todos un mismo padre? ¿No nos ha criado un mismo Dios?",
+      "bibleReference": "Malaquías 2:10",
+      "answers": [
+        {
+          "text": "Una misma tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Un mismo rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Un mismo padre",
+          "isCorrect": true
+        },
+        {
+          "text": "Una misma lengua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con quién se ha casado Judá?",
+      "explanation": "Malaquías 2:11 dice que Judá ha profanado la santidad de Jehová y se ha casado con hija de dios extraño.",
+      "bibleReference": "Malaquías 2:11",
+      "answers": [
+        {
+          "text": "Con hija de un sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Con hija del rey de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una viuda de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Con hija de dios extraño",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De qué hacen cubrir el altar de Jehová?",
+      "explanation": "Malaquías 2:13 dice: haréis cubrir el altar de Jehová de lágrimas, de llanto, y de clamor.",
+      "bibleReference": "Malaquías 2:13",
+      "answers": [
+        {
+          "text": "De sangre y de grosura de carneros",
+          "isCorrect": false
+        },
+        {
+          "text": "De lágrimas, de llanto y de clamor",
+          "isCorrect": true
+        },
+        {
+          "text": "De flores y de ramas verdes",
+          "isCorrect": false
+        },
+        {
+          "text": "De oro y de plata fina",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Contra quién ha sido desleal el hombre, según el versículo 14?",
+      "explanation": "Malaquías 2:14 dice que Jehová ha atestiguado entre ti y la mujer de tu mocedad, contra la cual tú has sido desleal.",
+      "bibleReference": "Malaquías 2:14",
+      "answers": [
+        {
+          "text": "Contra la mujer de su mocedad",
+          "isCorrect": true
+        },
+        {
+          "text": "Contra su hermano mayor",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra el rey de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra su vecino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jehová Dios de Israel que aborrece?",
+      "explanation": "Malaquías 2:16 dice que Jehová Dios de Israel ha dicho que él aborrece que sea repudiada.",
+      "bibleReference": "Malaquías 2:16",
+      "answers": [
+        {
+          "text": "Que se ofrezca incienso",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se celebren las fiestas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se canten salmos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sea repudiada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué han hecho cansar a Jehová?",
+      "explanation": "Malaquías 2:17 dice: habéis hecho cansar a Jehová con vuestras palabras.",
+      "bibleReference": "Malaquías 2:17",
+      "answers": [
+        {
+          "text": "Con sus sacrificios",
+          "isCorrect": false
+        },
+        {
+          "text": "Con sus ayunos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con sus palabras",
+          "isCorrect": true
+        },
+        {
+          "text": "Con sus viajes",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

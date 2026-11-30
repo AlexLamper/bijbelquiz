@@ -1,0 +1,242 @@
+{
+  "title": "Sofonías Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Sofonías 2: el llamado a buscar a Jehová y el juicio sobre los Palestinos, Moab, Ammón, Etiopía y Nínive.",
+  "slug": "zephaniah-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Quiénes son llamados a buscar a Jehová en el versículo 3?",
+      "explanation": "Sofonías 2:3 dice: Buscad a Jehová todos los humildes de la tierra, que pusisteis en obra su juicio.",
+      "bibleReference": "Sofonías 2:3",
+      "answers": [
+        {
+          "text": "Los reyes de las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ricos de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Los sacerdotes del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos los humildes de la tierra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Además de a Jehová, ¿qué se manda buscar en el versículo 3?",
+      "explanation": "Sofonías 2:3 dice: buscad justicia, buscad mansedumbre: quizás seréis guardados en el día del enojo de Jehová.",
+      "bibleReference": "Sofonías 2:3",
+      "answers": [
+        {
+          "text": "Justicia y mansedumbre",
+          "isCorrect": true
+        },
+        {
+          "text": "Riquezas y honra",
+          "isCorrect": false
+        },
+        {
+          "text": "Sabiduría y fuerza",
+          "isCorrect": false
+        },
+        {
+          "text": "Paz y descanso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ciudad será desamparada, según el versículo 4?",
+      "explanation": "Sofonías 2:4 dice: Porque Gaza será desamparada, y Ascalón asolada.",
+      "bibleReference": "Sofonías 2:4",
+      "answers": [
+        {
+          "text": "Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Sidón",
+          "isCorrect": false
+        },
+        {
+          "text": "Gaza",
+          "isCorrect": true
+        },
+        {
+          "text": "Damasco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo saquearán a Asdod?",
+      "explanation": "Sofonías 2:4 dice: saquearán a Asdod en el medio día.",
+      "bibleReference": "Sofonías 2:4",
+      "answers": [
+        {
+          "text": "De noche",
+          "isCorrect": false
+        },
+        {
+          "text": "En el medio día",
+          "isCorrect": true
+        },
+        {
+          "text": "Al amanecer",
+          "isCorrect": false
+        },
+        {
+          "text": "En día de reposo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué se convertirá la parte de la mar, según el versículo 6?",
+      "explanation": "Sofonías 2:6 dice que la parte de la mar será por moradas de cabañas de pastores, y corrales de ovejas.",
+      "bibleReference": "Sofonías 2:6",
+      "answers": [
+        {
+          "text": "En cabañas de pastores y corrales de ovejas",
+          "isCorrect": true
+        },
+        {
+          "text": "En puertos para las naves de la mar",
+          "isCorrect": false
+        },
+        {
+          "text": "En ciudades fuertes con muros altos",
+          "isCorrect": false
+        },
+        {
+          "text": "En viñas, huertos y olivares",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién son las afrentas que Jehová dice haber oído, junto con los denuestos de los hijos de Ammón?",
+      "explanation": "Sofonías 2:8 dice: Yo he oído las afrentas de Moab, y los denuestos de los hijos de Ammón.",
+      "bibleReference": "Sofonías 2:8",
+      "answers": [
+        {
+          "text": "De Edom",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moab",
+          "isCorrect": true
+        },
+        {
+          "text": "De Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "De Siria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Como qué ciudad será Moab, según el versículo 9?",
+      "explanation": "Sofonías 2:9 dice que Moab será como Sodoma, y los hijos de Ammón como Gomorra.",
+      "bibleReference": "Sofonías 2:9",
+      "answers": [
+        {
+          "text": "Como Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Como Hai",
+          "isCorrect": false
+        },
+        {
+          "text": "Como Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Como Sodoma",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes se dice: seréis muertos con mi espada?",
+      "explanation": "Sofonías 2:12 dice: Vosotros también los de Etiopía seréis muertos con mi espada.",
+      "bibleReference": "Sofonías 2:12",
+      "answers": [
+        {
+          "text": "A los de Persia",
+          "isCorrect": false
+        },
+        {
+          "text": "A los de Media",
+          "isCorrect": false
+        },
+        {
+          "text": "A los de Etiopía",
+          "isCorrect": true
+        },
+        {
+          "text": "A los de Grecia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ciudad será puesta en asolamiento, en secadal como un desierto?",
+      "explanation": "Sofonías 2:13 dice que pondrá a Nínive en asolamiento, y en secadal como un desierto.",
+      "bibleReference": "Sofonías 2:13",
+      "answers": [
+        {
+          "text": "Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Bethel",
+          "isCorrect": false
+        },
+        {
+          "text": "Nínive",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decía en su corazón la ciudad alegre que estaba confiada?",
+      "explanation": "Sofonías 2:15 dice que la ciudad decía en su corazón: Yo, y no más.",
+      "bibleReference": "Sofonías 2:15",
+      "answers": [
+        {
+          "text": "Nadie me verá",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo, y no más",
+          "isCorrect": true
+        },
+        {
+          "text": "No hay Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Mañana caeré",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

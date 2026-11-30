@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 16",
+  "description": "Diez preguntas sobre Lucas 16: el mayordomo infiel, los dos señores, los Fariseos avaros y el rico y Lázaro.",
+  "slug": "luke-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué dijo el mayordomo dentro de sí cuando su señor le quitaba la mayordomía?",
+      "explanation": "Lucas 16:3 dice que el mayordomo dijo: Cavar, no puedo; mendigar, tengo vergüenza.",
+      "bibleReference": "Lucas 16:3",
+      "answers": [
+        {
+          "text": "Iré a mi señor y le pediré perdón",
+          "isCorrect": false
+        },
+        {
+          "text": "Me iré lejos a una provincia apartada",
+          "isCorrect": false
+        },
+        {
+          "text": "Cavar, no puedo; mendigar, tengo vergüenza",
+          "isCorrect": true
+        },
+        {
+          "text": "Venderé mis bienes y pagaré la deuda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "El deudor que debía cien barriles de aceite, ¿cuánto escribió por orden del mayordomo?",
+      "explanation": "Lucas 16:6 dice que el mayordomo le dijo: Toma tu obligación, y siéntate presto, y escribe cincuenta.",
+      "bibleReference": "Lucas 16:6",
+      "answers": [
+        {
+          "text": "Setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Veinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Noventa",
+          "isCorrect": false
+        },
+        {
+          "text": "Cincuenta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿a qué dos señores no se puede servir a la vez?",
+      "explanation": "Lucas 16:13 dice: No podéis servir á Dios y á las riquezas.",
+      "bibleReference": "Lucas 16:13",
+      "answers": [
+        {
+          "text": "A Dios y a las riquezas",
+          "isCorrect": true
+        },
+        {
+          "text": "Al rey y al sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "A la ley y a los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Al padre y a la madre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo describe el texto a los Fariseos que oían estas cosas y se burlaban de Jesús?",
+      "explanation": "Lucas 16:14 dice que los Fariseos, los cuales eran avaros, oían estas cosas y se burlaban de él.",
+      "bibleReference": "Lucas 16:14",
+      "answers": [
+        {
+          "text": "Eran pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Eran avaros",
+          "isCorrect": true
+        },
+        {
+          "text": "Eran ciegos",
+          "isCorrect": false
+        },
+        {
+          "text": "Eran extranjeros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué se vestía el hombre rico?",
+      "explanation": "Lucas 16:19 dice que el rico se vestía de púrpura y de lino fino, y hacía cada día banquete con esplendidez.",
+      "bibleReference": "Lucas 16:19",
+      "answers": [
+        {
+          "text": "De cilicio y ceniza",
+          "isCorrect": false
+        },
+        {
+          "text": "De púrpura y de lino fino",
+          "isCorrect": true
+        },
+        {
+          "text": "De pieles de camello",
+          "isCorrect": false
+        },
+        {
+          "text": "De lana y algodón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba el mendigo que estaba echado a la puerta del rico?",
+      "explanation": "Lucas 16:20 dice que había un mendigo llamado Lázaro, echado a la puerta del rico, lleno de llagas.",
+      "bibleReference": "Lucas 16:20",
+      "answers": [
+        {
+          "text": "Bartimeo",
+          "isCorrect": false
+        },
+        {
+          "text": "Zaqueo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lázaro",
+          "isCorrect": true
+        },
+        {
+          "text": "Simón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A dónde fue llevado el mendigo cuando murió?",
+      "explanation": "Lucas 16:22 dice que murió el mendigo y fue llevado por los ángeles al seno de Abraham.",
+      "bibleReference": "Lucas 16:22",
+      "answers": [
+        {
+          "text": "Al seno de Abraham",
+          "isCorrect": true
+        },
+        {
+          "text": "A la casa de su padre",
+          "isCorrect": false
+        },
+        {
+          "text": "Al templo de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "A la puerta del cielo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pidió el rico en el tormento que hiciera Lázaro?",
+      "explanation": "Lucas 16:24 dice que pidió que Lázaro mojara la punta de su dedo en agua y le refrescara la lengua.",
+      "bibleReference": "Lucas 16:24",
+      "answers": [
+        {
+          "text": "Que le trajera pan de la mesa de Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le abriera la puerta para pasar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que orara por él delante de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Que mojara su dedo en agua y le refrescara la lengua",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos hermanos dijo tener el rico?",
+      "explanation": "Lucas 16:28 dice que el rico dijo: tengo cinco hermanos.",
+      "bibleReference": "Lucas 16:28",
+      "answers": [
+        {
+          "text": "Tres",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Abraham sobre los hermanos del rico?",
+      "explanation": "Lucas 16:29 dice que Abraham respondió: A Moisés y á los profetas tienen: óiganlos.",
+      "bibleReference": "Lucas 16:29",
+      "answers": [
+        {
+          "text": "Que tienen a Moisés y a los profetas",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ya era demasiado tarde para ellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que un ángel iría a avisarles",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Lázaro iría a la casa de su padre",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

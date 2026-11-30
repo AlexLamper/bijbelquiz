@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 13",
+  "description": "Diez preguntas sobre Juan 13: Jesús lava los pies de los discípulos, anuncia la entrega de Judas y da un mandamiento nuevo.",
+  "slug": "john-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Con qué se ciñó Jesús antes de lavar los pies de los discípulos?",
+      "explanation": "Juan 13:4 dice que se levantó de la cena, se quitó su ropa y, tomando una toalla, se ciñó.",
+      "bibleReference": "Juan 13:4",
+      "answers": [
+        {
+          "text": "Con un cinto de cuero",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una toalla",
+          "isCorrect": true
+        },
+        {
+          "text": "Con un manto de púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una sábana de lino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde puso Jesús el agua para lavar los pies?",
+      "explanation": "Juan 13:5 dice que puso agua en un lebrillo y comenzó a lavar los pies de los discípulos.",
+      "bibleReference": "Juan 13:5",
+      "answers": [
+        {
+          "text": "En una tinaja de piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "En un cántaro",
+          "isCorrect": false
+        },
+        {
+          "text": "En una copa",
+          "isCorrect": false
+        },
+        {
+          "text": "En un lebrillo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Jesús cuando Pedro dijo: \"No me lavarás los pies jamás\"?",
+      "explanation": "En Juan 13:8 Jesús le respondió: \"Si no te lavare, no tendrás parte conmigo\".",
+      "bibleReference": "Juan 13:8",
+      "answers": [
+        {
+          "text": "Si no te lavare, no tendrás parte conmigo",
+          "isCorrect": true
+        },
+        {
+          "text": "Lávate tú mismo los pies",
+          "isCorrect": false
+        },
+        {
+          "text": "El que está lavado no necesita nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Ve y lávate en el estanque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pidió entonces Simón Pedro que le lavara también?",
+      "explanation": "En Juan 13:9 Pedro dijo: \"Señor, no sólo mis pies, mas aun las manos y la cabeza\".",
+      "bibleReference": "Juan 13:9",
+      "answers": [
+        {
+          "text": "Solo el rostro y el cuello",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ojos y los oídos",
+          "isCorrect": false
+        },
+        {
+          "text": "Las manos y la cabeza",
+          "isCorrect": true
+        },
+        {
+          "text": "La espalda y los hombros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué deben hacer los discípulos después de que él les lavó los pies?",
+      "explanation": "Juan 13:14 dice que ellos también deben lavarse los pies los unos a los otros.",
+      "bibleReference": "Juan 13:14-15",
+      "answers": [
+        {
+          "text": "Lavarse los pies los unos a los otros",
+          "isCorrect": true
+        },
+        {
+          "text": "Ayunar antes de la fiesta",
+          "isCorrect": false
+        },
+        {
+          "text": "Lavar los pies de los Fariseos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofrecer un sacrificio en el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde estaba recostado el discípulo al cual Jesús amaba?",
+      "explanation": "Juan 13:23 dice que estaba recostado en el seno de Jesús.",
+      "bibleReference": "Juan 13:23",
+      "answers": [
+        {
+          "text": "A la puerta de la sala",
+          "isCorrect": false
+        },
+        {
+          "text": "En el seno de Jesús",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto a Judas",
+          "isCorrect": false
+        },
+        {
+          "text": "Al otro extremo de la mesa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo señaló Jesús quién le había de entregar?",
+      "explanation": "Juan 13:26 dice que era aquel a quien diera el pan mojado, y lo dio a Judas Iscariote, hijo de Simón.",
+      "bibleReference": "Juan 13:26",
+      "answers": [
+        {
+          "text": "Señalándole con el dedo",
+          "isCorrect": false
+        },
+        {
+          "text": "Diciendo su nombre en voz alta",
+          "isCorrect": false
+        },
+        {
+          "text": "Dándole el pan mojado",
+          "isCorrect": true
+        },
+        {
+          "text": "Lavándole los pies el último",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pensaban algunos que Jesús había mandado a Judas, ya que tenía la bolsa?",
+      "explanation": "Juan 13:29 dice que pensaban que le decía que comprara lo necesario para la fiesta, o que diera algo a los pobres.",
+      "bibleReference": "Juan 13:28-29",
+      "answers": [
+        {
+          "text": "Preparar el sepulcro nuevo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir a llamar a Lázaro a Bethania",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagar el tributo a César en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Comprar lo necesario para la fiesta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué momento del día era cuando Judas salió?",
+      "explanation": "Juan 13:30 dice que, habiendo tomado el bocado, salió luego, y era ya noche.",
+      "bibleReference": "Juan 13:30",
+      "answers": [
+        {
+          "text": "Era el alba",
+          "isCorrect": false
+        },
+        {
+          "text": "Era ya noche",
+          "isCorrect": true
+        },
+        {
+          "text": "Era mediodía",
+          "isCorrect": false
+        },
+        {
+          "text": "Era la hora tercera",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo Jesús a Pedro que pasaría antes de que cantara el gallo?",
+      "explanation": "En Juan 13:38 Jesús dice que no cantará el gallo sin que Pedro le haya negado tres veces.",
+      "bibleReference": "Juan 13:37-38",
+      "answers": [
+        {
+          "text": "Que pondría su alma por él",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le seguiría a donde iba",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se dormiría tres veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le habría negado tres veces",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

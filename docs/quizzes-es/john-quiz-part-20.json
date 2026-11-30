@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 20",
+  "description": "Diez preguntas sobre Juan 20: el sepulcro vacío, la aparición de Jesús a María Magdalena y a los discípulos, y la confesión de Tomás.",
+  "slug": "john-quiz-part-20",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cuándo fue María Magdalena al sepulcro?",
+      "explanation": "Juan 20:1 dice que el primer día de la semana María Magdalena vino de mañana al sepulcro, siendo aún oscuro, y vio la piedra quitada.",
+      "bibleReference": "Juan 20:1",
+      "answers": [
+        {
+          "text": "El sábado al mediodía, con las otras mujeres",
+          "isCorrect": false
+        },
+        {
+          "text": "El primer día de la semana, de mañana",
+          "isCorrect": true
+        },
+        {
+          "text": "La noche de la Pascua, con lámparas",
+          "isCorrect": false
+        },
+        {
+          "text": "Al atardecer del séptimo día de la fiesta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando Pedro y el otro discípulo corrían juntos hacia el sepulcro, ¿quién llegó primero?",
+      "explanation": "El otro discípulo corrió más rápido que Pedro y llegó primero al sepulcro, aunque no entró en seguida.",
+      "bibleReference": "Juan 20:4-5",
+      "answers": [
+        {
+          "text": "El otro discípulo",
+          "isCorrect": true
+        },
+        {
+          "text": "Simón Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Llegaron los dos a la vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Tomás",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde estaba el sudario que había estado sobre la cabeza de Jesús?",
+      "explanation": "Pedro vio que el sudario no estaba puesto con los lienzos, sino envuelto en un lugar aparte.",
+      "bibleReference": "Juan 20:6-7",
+      "answers": [
+        {
+          "text": "Puesto junto con los lienzos",
+          "isCorrect": false
+        },
+        {
+          "text": "Fuera, sobre la piedra quitada",
+          "isCorrect": false
+        },
+        {
+          "text": "En las manos de un ángel",
+          "isCorrect": false
+        },
+        {
+          "text": "Envuelto en un lugar aparte",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde estaban sentados los dos ángeles en ropas blancas que vio María?",
+      "explanation": "Vio dos ángeles sentados, uno a la cabecera y otro a los pies, donde había sido puesto el cuerpo de Jesús.",
+      "bibleReference": "Juan 20:12",
+      "answers": [
+        {
+          "text": "Los dos sobre la piedra quitada",
+          "isCorrect": false
+        },
+        {
+          "text": "Los dos a la puerta del sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno a la cabecera y otro a los pies",
+          "isCorrect": true
+        },
+        {
+          "text": "Uno a cada lado del camino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién pensó María que era Jesús cuando le habló junto al sepulcro?",
+      "explanation": "Pensando que era el hortelano, ella le pidió que le dijera dónde había puesto al Señor.",
+      "bibleReference": "Juan 20:15",
+      "answers": [
+        {
+          "text": "El hortelano",
+          "isCorrect": true
+        },
+        {
+          "text": "Un soldado de la guardia",
+          "isCorrect": false
+        },
+        {
+          "text": "Un sacerdote del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno de los discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el texto, ¿qué quiere decir «Rabboni»?",
+      "explanation": "Cuando Jesús la llamó por su nombre, María le dijo «¡Rabboni!», que quiere decir Maestro.",
+      "bibleReference": "Juan 20:16",
+      "answers": [
+        {
+          "text": "Señor mío",
+          "isCorrect": false
+        },
+        {
+          "text": "Maestro",
+          "isCorrect": true
+        },
+        {
+          "text": "Hijo de David",
+          "isCorrect": false
+        },
+        {
+          "text": "Salvador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué estaban cerradas las puertas donde se reunían los discípulos aquella tarde?",
+      "explanation": "Los discípulos estaban juntos con las puertas cerradas por miedo de los judíos cuando Jesús vino y se puso en medio.",
+      "bibleReference": "Juan 20:19",
+      "answers": [
+        {
+          "text": "Porque era de noche",
+          "isCorrect": false
+        },
+        {
+          "text": "Para orar sin ser molestados",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque lo había mandado Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Por miedo de los Judíos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús a los discípulos después de soplar sobre ellos?",
+      "explanation": "Jesús sopló y les dijo: «Tomad el Espíritu Santo».",
+      "bibleReference": "Juan 20:22",
+      "answers": [
+        {
+          "text": "«Id y bautizad a las naciones»",
+          "isCorrect": false
+        },
+        {
+          "text": "«Velad y orad»",
+          "isCorrect": false
+        },
+        {
+          "text": "«Tomad el Espíritu Santo»",
+          "isCorrect": true
+        },
+        {
+          "text": "«Haced esto en memoria de mí»",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos días después volvió Jesús a aparecer a los discípulos estando Tomás con ellos?",
+      "explanation": "Ocho días después, estando Tomás con ellos y las puertas cerradas, Jesús vino y se puso en medio.",
+      "bibleReference": "Juan 20:26",
+      "answers": [
+        {
+          "text": "Tres días después",
+          "isCorrect": false
+        },
+        {
+          "text": "Ocho días después",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuarenta días después",
+          "isCorrect": false
+        },
+        {
+          "text": "Al día siguiente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué exclamó Tomás cuando Jesús le invitó a meter el dedo en sus manos?",
+      "explanation": "Tomás respondió: «¡Señor mío, y Dios mío!».",
+      "bibleReference": "Juan 20:27-28",
+      "answers": [
+        {
+          "text": "«¡Señor mío, y Dios mío!»",
+          "isCorrect": true
+        },
+        {
+          "text": "«¡Hosanna al Hijo de David!»",
+          "isCorrect": false
+        },
+        {
+          "text": "«¡Apártate de mí, que soy pecador!»",
+          "isCorrect": false
+        },
+        {
+          "text": "«¡Ahora sé que vives!»",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

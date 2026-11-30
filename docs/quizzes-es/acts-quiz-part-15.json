@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 15",
+  "description": "Diez preguntas sobre Hechos 15: la cuestión de la circuncisión, el concilio en Jerusalem, la carta a los Gentiles y la separación de Pablo y Bernabé.",
+  "slug": "acts-quiz-part-15",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué enseñaban algunos que venían de Judea a los hermanos?",
+      "explanation": "Hechos 15:1 dice que enseñaban que, si no se circuncidaban conforme al rito de Moisés, no podían ser salvos.",
+      "bibleReference": "Hechos 15:1",
+      "answers": [
+        {
+          "text": "Que no debían comer con los Judíos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sin circuncidarse no podían ser salvos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que debían ir todos a vivir a Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sólo los apóstoles podían bautizar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué regiones pasaron Pablo y Bernabé camino de Jerusalem, contando la conversión de los Gentiles?",
+      "explanation": "Hechos 15:3 dice que pasaron por la Fenicia y Samaria, contando la conversión de los Gentiles.",
+      "bibleReference": "Hechos 15:3",
+      "answers": [
+        {
+          "text": "Por la Fenicia y Samaria",
+          "isCorrect": true
+        },
+        {
+          "text": "Por Galacia y Phrygia",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Macedonia y Acaya",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Egipto y Arabia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué imagen describe Pedro la carga que no debían imponer a los discípulos?",
+      "explanation": "Hechos 15:10 dice que Pedro habló de poner sobre la cerviz de los discípulos un yugo que ni sus padres ni ellos habían podido llevar.",
+      "bibleReference": "Hechos 15:10",
+      "answers": [
+        {
+          "text": "Una piedra de molino atada al cuello",
+          "isCorrect": false
+        },
+        {
+          "text": "Un muro alto que nadie puede saltar",
+          "isCorrect": false
+        },
+        {
+          "text": "Un yugo que ni los padres ni ellos pudieron llevar",
+          "isCorrect": true
+        },
+        {
+          "text": "Una red de la que nadie puede salir",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién respondió a la asamblea después de que Bernabé y Pablo callaron?",
+      "explanation": "Hechos 15:13 dice que, después que callaron, Jacobo respondió: \"Varones hermanos, oidme\".",
+      "bibleReference": "Hechos 15:13",
+      "answers": [
+        {
+          "text": "Juan",
+          "isCorrect": false
+        },
+        {
+          "text": "Silas",
+          "isCorrect": false
+        },
+        {
+          "text": "Judas",
+          "isCorrect": false
+        },
+        {
+          "text": "Jacobo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De qué cosas propuso Jacobo que se apartaran los Gentiles convertidos?",
+      "explanation": "Hechos 15:20 dice que propuso escribirles que se apartaran de las contaminaciones de los ídolos, de fornicación, de ahogado y de sangre.",
+      "bibleReference": "Hechos 15:19-20",
+      "answers": [
+        {
+          "text": "Del vino, de la carne de cerdo y de todo trabajo en sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "De las contaminaciones de los ídolos, fornicación, ahogado y sangre",
+          "isCorrect": true
+        },
+        {
+          "text": "De todo trato y comida con los Judíos y con los Griegos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los mercados, de los teatros y de las fiestas de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué sobrenombre tenía Judas, enviado a Antioquía con Silas?",
+      "explanation": "Hechos 15:22 dice que eligieron a Judas que tenía por sobrenombre Barsabas, y a Silas.",
+      "bibleReference": "Hechos 15:22",
+      "answers": [
+        {
+          "text": "Iscariote",
+          "isCorrect": false
+        },
+        {
+          "text": "Marcos",
+          "isCorrect": false
+        },
+        {
+          "text": "Barsabas",
+          "isCorrect": true
+        },
+        {
+          "text": "Niger",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A los hermanos de qué lugares iba dirigida la carta de los apóstoles y ancianos?",
+      "explanation": "Hechos 15:23 dice que la carta era para los hermanos de los Gentiles que estaban en Antioquía, en Siria y en Cilicia.",
+      "bibleReference": "Hechos 15:23",
+      "answers": [
+        {
+          "text": "Antioquía, Siria y Cilicia",
+          "isCorrect": true
+        },
+        {
+          "text": "Roma, Corinto y Éfeso",
+          "isCorrect": false
+        },
+        {
+          "text": "Galacia, Asia y Bithynia",
+          "isCorrect": false
+        },
+        {
+          "text": "Judea, Galilea y Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué eran Judas y Silas, según el texto, que les permitió consolar a los hermanos?",
+      "explanation": "Hechos 15:32 dice que Judas y Silas, como también eran profetas, consolaron y confirmaron a los hermanos con abundancia de palabra.",
+      "bibleReference": "Hechos 15:32",
+      "answers": [
+        {
+          "text": "Sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ancianos de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Escribas de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Profetas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no quería Pablo llevar consigo a Juan Marcos?",
+      "explanation": "Hechos 15:38 dice que a Pablo no le parecía bien llevar al que se había apartado de ellos desde Pamphylia y no había ido con ellos a la obra.",
+      "bibleReference": "Hechos 15:37-38",
+      "answers": [
+        {
+          "text": "Por haberse apartado desde Pamphylia",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque no estaba circuncidado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque había negado al Señor",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estaba enfermo en Perge",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Tras la contención, ¿qué hicieron Bernabé y Pablo?",
+      "explanation": "Hechos 15:39-40 dice que Bernabé tomó a Marcos y navegó a Cipro, y Pablo escogió a Silas y partió.",
+      "bibleReference": "Hechos 15:39-40",
+      "answers": [
+        {
+          "text": "Los dos volvieron juntos a Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Bernabé fue a Tarso con Silas, y Pablo a Cipro con Marcos",
+          "isCorrect": false
+        },
+        {
+          "text": "Bernabé navegó a Cipro con Marcos, y Pablo partió con Silas",
+          "isCorrect": true
+        },
+        {
+          "text": "Los dos se quedaron en Antioquía enseñando",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

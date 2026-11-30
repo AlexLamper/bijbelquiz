@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 6",
+  "description": "Diez preguntas sobre Romanos 6: muertos al pecado y vivos para Dios, el bautismo en la muerte de Cristo y la dádiva de la vida eterna.",
+  "slug": "romans-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué responde Pablo a la pregunta de si perseveraremos en pecado para que la gracia crezca?",
+      "explanation": "Pablo responde: En ninguna manera; porque los que somos muertos al pecado, ¿cómo viviremos aún en él?",
+      "bibleReference": "Romanos 6:1-2",
+      "answers": [
+        {
+          "text": "Sí, para que la gracia de Dios abunde mucho más",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo si después guardamos toda la ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "En ninguna manera, porque estamos muertos al pecado",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo hasta que seamos bautizados en su nombre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué son bautizados los que son bautizados en Cristo Jesús?",
+      "explanation": "Todos los que somos bautizados en Cristo Jesús, somos bautizados en su muerte.",
+      "bibleReference": "Romanos 6:3",
+      "answers": [
+        {
+          "text": "En el río Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "En la ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "En el nombre de Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "En su muerte",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Así como Cristo resucitó, ¿cómo debemos andar nosotros?",
+      "explanation": "Somos sepultados con él por el bautismo, para que, como Cristo resucitó, también nosotros andemos en novedad de vida.",
+      "bibleReference": "Romanos 6:4",
+      "answers": [
+        {
+          "text": "Conforme a la tradición de los padres",
+          "isCorrect": false
+        },
+        {
+          "text": "En novedad de vida",
+          "isCorrect": true
+        },
+        {
+          "text": "Bajo el yugo de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Según la carne",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fue crucificado juntamente con Cristo?",
+      "explanation": "Nuestro viejo hombre fue crucificado juntamente con él, para que el cuerpo del pecado sea deshecho.",
+      "bibleReference": "Romanos 6:6",
+      "answers": [
+        {
+          "text": "Nuestro viejo hombre",
+          "isCorrect": true
+        },
+        {
+          "text": "La ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "El templo de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "El nombre de Adam",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el versículo 9 de Cristo resucitado?",
+      "explanation": "Cristo, habiendo resucitado de entre los muertos, ya no muere: la muerte no se enseñoreará más de él.",
+      "bibleReference": "Romanos 6:9",
+      "answers": [
+        {
+          "text": "Que volverá a morir",
+          "isCorrect": false
+        },
+        {
+          "text": "Que resucitó solo en espíritu",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ya no muere",
+          "isCorrect": true
+        },
+        {
+          "text": "Que aún duerme",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo debemos presentar nuestros miembros a Dios?",
+      "explanation": "No presentéis vuestros miembros al pecado, sino a Dios por instrumentos de justicia.",
+      "bibleReference": "Romanos 6:13",
+      "answers": [
+        {
+          "text": "Por instrumentos de iniquidad",
+          "isCorrect": false
+        },
+        {
+          "text": "Por instrumentos de justicia",
+          "isCorrect": true
+        },
+        {
+          "text": "Como ofrenda de paz en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como siervos de la ley",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no se enseñoreará el pecado de los creyentes?",
+      "explanation": "El pecado no se enseñoreará de vosotros, pues no estáis bajo la ley, sino bajo la gracia.",
+      "bibleReference": "Romanos 6:14",
+      "answers": [
+        {
+          "text": "Porque guardan toda la ley sin faltar en nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque fueron circuncidados en la carne",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque nunca han pecado desde su niñez",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no están bajo la ley, sino bajo la gracia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Libertados del pecado, ¿de qué son hechos siervos?",
+      "explanation": "Libertados del pecado, sois hechos siervos de la justicia.",
+      "bibleReference": "Romanos 6:18",
+      "answers": [
+        {
+          "text": "De la justicia",
+          "isCorrect": true
+        },
+        {
+          "text": "De la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "De los hombres",
+          "isCorrect": false
+        },
+        {
+          "text": "Del temor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 22, ¿qué tienen por fruto los que son hechos siervos de Dios?",
+      "explanation": "Librados del pecado y hechos siervos de Dios, tienen por su fruto la santificación, y por fin la vida eterna.",
+      "bibleReference": "Romanos 6:22",
+      "answers": [
+        {
+          "text": "La riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "La sabiduría",
+          "isCorrect": false
+        },
+        {
+          "text": "La santificación",
+          "isCorrect": true
+        },
+        {
+          "text": "La circuncisión",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál es la paga del pecado?",
+      "explanation": "La paga del pecado es muerte; mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.",
+      "bibleReference": "Romanos 6:23",
+      "answers": [
+        {
+          "text": "Muerte",
+          "isCorrect": true
+        },
+        {
+          "text": "Enfermedad",
+          "isCorrect": false
+        },
+        {
+          "text": "Pobreza",
+          "isCorrect": false
+        },
+        {
+          "text": "Tristeza",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

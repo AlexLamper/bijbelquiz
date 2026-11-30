@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Mateo 1: la generación de Jesucristo desde Abraham y el nacimiento anunciado a José en sueños.",
+  "slug": "matthew-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el primer versículo, ¿de quién es hijo Jesucristo?",
+      "explanation": "Mateo 1:1 dice: Libro de la generación de Jesucristo, hijo de David, hijo de Abraham.",
+      "bibleReference": "Mateo 1:1",
+      "answers": [
+        {
+          "text": "De Moisés, hijo de Leví",
+          "isCorrect": false
+        },
+        {
+          "text": "De Salomón, hijo de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "De David, hijo de Abraham",
+          "isCorrect": true
+        },
+        {
+          "text": "De Noé, hijo de Sem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién engendró Judas a Phares y a Zara?",
+      "explanation": "Mateo 1:3 dice: Judas engendró de Thamar a Phares y a Zara.",
+      "bibleReference": "Mateo 1:3",
+      "answers": [
+        {
+          "text": "De Thamar",
+          "isCorrect": true
+        },
+        {
+          "text": "De Rachâb",
+          "isCorrect": false
+        },
+        {
+          "text": "De Ruth",
+          "isCorrect": false
+        },
+        {
+          "text": "De Lea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién engendró Booz a Obed?",
+      "explanation": "Mateo 1:5 dice: Booz engendró de Ruth a Obed.",
+      "bibleReference": "Mateo 1:5",
+      "answers": [
+        {
+          "text": "De Rachâb",
+          "isCorrect": false
+        },
+        {
+          "text": "De Ruth",
+          "isCorrect": true
+        },
+        {
+          "text": "De Thamar",
+          "isCorrect": false
+        },
+        {
+          "text": "De Noemí",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién engendró el rey David a Salomón?",
+      "explanation": "Mateo 1:6 dice: el rey David engendró a Salomón de la que fue mujer de Urías.",
+      "bibleReference": "Mateo 1:6",
+      "answers": [
+        {
+          "text": "De la hija de Faraón",
+          "isCorrect": false
+        },
+        {
+          "text": "De Abigail la de Carmel",
+          "isCorrect": false
+        },
+        {
+          "text": "De la hija de Saúl",
+          "isCorrect": false
+        },
+        {
+          "text": "De la que fue mujer de Urías",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué tiempo engendró Josías a Jechônías y a sus hermanos?",
+      "explanation": "Mateo 1:11 dice: Josías engendró a Jechônías y a sus hermanos, en la transmigración de Babilonia.",
+      "bibleReference": "Mateo 1:11",
+      "answers": [
+        {
+          "text": "En la salida de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "En la transmigración de Babilonia",
+          "isCorrect": true
+        },
+        {
+          "text": "En el reinado de Salomón",
+          "isCorrect": false
+        },
+        {
+          "text": "En los días de los jueces",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas generaciones hay desde Abraham hasta David?",
+      "explanation": "Mateo 1:17 dice que todas las generaciones desde Abraham hasta David son catorce generaciones.",
+      "bibleReference": "Mateo 1:17",
+      "answers": [
+        {
+          "text": "Doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete",
+          "isCorrect": false
+        },
+        {
+          "text": "Catorce",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuarenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué quiso hacer José, como era justo y no quería infamar a María?",
+      "explanation": "Mateo 1:19 dice que José, como era justo y no quisiese infamarla, quiso dejarla secretamente.",
+      "bibleReference": "Mateo 1:19",
+      "answers": [
+        {
+          "text": "Dejarla secretamente",
+          "isCorrect": true
+        },
+        {
+          "text": "Llevarla ante los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviarla a casa de su padre",
+          "isCorrect": false
+        },
+        {
+          "text": "Casarse con ella enseguida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se le apareció el ángel del Señor a José?",
+      "explanation": "Mateo 1:20 dice: he aquí el ángel del Señor le aparece en sueños.",
+      "bibleReference": "Mateo 1:20",
+      "answers": [
+        {
+          "text": "En el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En el campo a mediodía",
+          "isCorrect": false
+        },
+        {
+          "text": "En una zarza ardiendo",
+          "isCorrect": false
+        },
+        {
+          "text": "En sueños",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué debía llamar su nombre JESUS?",
+      "explanation": "Mateo 1:21 dice: llamarás su nombre JESUS, porque él salvará a su pueblo de sus pecados.",
+      "bibleReference": "Mateo 1:21",
+      "answers": [
+        {
+          "text": "Porque reinará sobre la casa de David",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque nacerá en Bethlehem",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque salvará a su pueblo de sus pecados",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque será grande delante del Señor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué significa el nombre Emmanuel?",
+      "explanation": "Mateo 1:23 dice: llamarás su nombre Emmanuel, que declarado, es: Con nosotros Dios.",
+      "bibleReference": "Mateo 1:23",
+      "answers": [
+        {
+          "text": "Dios salva",
+          "isCorrect": false
+        },
+        {
+          "text": "Con nosotros Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Príncipe de paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Hijo del Altísimo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

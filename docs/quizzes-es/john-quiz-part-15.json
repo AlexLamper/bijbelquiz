@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 15",
+  "description": "Diez preguntas sobre Juan 15: la vid verdadera y los pámpanos, el mandamiento del amor y el aborrecimiento del mundo.",
+  "slug": "john-quiz-part-15",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según Juan 15:1, ¿quién es el labrador?",
+      "explanation": "Jesús dice: \"Yo soy la vid verdadera, y mi Padre es el labrador\".",
+      "bibleReference": "Juan 15:1",
+      "answers": [
+        {
+          "text": "Los discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "El Consolador",
+          "isCorrect": false
+        },
+        {
+          "text": "El Padre",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hace el Padre con el pámpano que lleva fruto?",
+      "explanation": "Juan 15:2 dice que lo limpiará, para que lleve más fruto.",
+      "bibleReference": "Juan 15:2",
+      "answers": [
+        {
+          "text": "Lo corta y lo echa al fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo limpia para que lleve más fruto",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo deja tal como está",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo trasplanta a otra viña",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué son ya limpios los discípulos?",
+      "explanation": "Juan 15:3 dice: \"Ya vosotros sois limpios por la palabra que os he hablado\".",
+      "bibleReference": "Juan 15:3",
+      "answers": [
+        {
+          "text": "Por haberse lavado los pies",
+          "isCorrect": false
+        },
+        {
+          "text": "Por guardar el sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la palabra que Jesús les ha hablado",
+          "isCorrect": true
+        },
+        {
+          "text": "Por sus sacrificios en el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pasa con el que no está en Jesús?",
+      "explanation": "Juan 15:6 dice que será echado fuera como mal pámpano y se secará, y los echan en el fuego y arden.",
+      "bibleReference": "Juan 15:6",
+      "answers": [
+        {
+          "text": "Es echado fuera como mal pámpano y se seca",
+          "isCorrect": true
+        },
+        {
+          "text": "Lleva mucho fruto de sí mismo",
+          "isCorrect": false
+        },
+        {
+          "text": "Es injertado en otra vid más fuerte",
+          "isCorrect": false
+        },
+        {
+          "text": "Se queda en la casa del Padre para siempre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué es glorificado el Padre, según Juan 15:8?",
+      "explanation": "Juan 15:8 dice que el Padre es glorificado en que lleven mucho fruto y sean así discípulos de Jesús.",
+      "bibleReference": "Juan 15:8",
+      "answers": [
+        {
+          "text": "En que ayunen con frecuencia",
+          "isCorrect": false
+        },
+        {
+          "text": "En que edifiquen un templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En que lleven mucho fruto",
+          "isCorrect": true
+        },
+        {
+          "text": "En que guarden silencio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿cuál es el mayor amor?",
+      "explanation": "Juan 15:13 dice que nadie tiene mayor amor que el de poner alguno su vida por sus amigos.",
+      "bibleReference": "Juan 15:13",
+      "answers": [
+        {
+          "text": "Dar todos los bienes a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Perdonar siete veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Amar al prójimo como a uno mismo",
+          "isCorrect": false
+        },
+        {
+          "text": "Poner la vida por los amigos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué ya no llama Jesús siervos a los discípulos?",
+      "explanation": "Juan 15:15 dice que el siervo no sabe lo que hace su señor, mas a ellos los llamó amigos, porque les hizo notorio todo lo que oyó del Padre.",
+      "bibleReference": "Juan 15:15",
+      "answers": [
+        {
+          "text": "Porque les ha hecho notorio lo que oyó del Padre",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque han dejado de trabajar",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ya son mayores que su señor",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque le eligieron a él primero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién eligió a quién, según Juan 15:16?",
+      "explanation": "Jesús dice: \"No me elegisteis vosotros á mí, mas yo os elegí á vosotros\".",
+      "bibleReference": "Juan 15:16",
+      "answers": [
+        {
+          "text": "Los discípulos eligieron a Jesús",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesús eligió a los discípulos",
+          "isCorrect": true
+        },
+        {
+          "text": "El mundo eligió a los discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los discípulos se eligieron entre sí",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué dice Jesús que el mundo aborrece a los discípulos?",
+      "explanation": "Juan 15:19 dice que el mundo los aborrece porque no son del mundo, sino que Jesús los eligió del mundo.",
+      "bibleReference": "Juan 15:19",
+      "answers": [
+        {
+          "text": "Porque son ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no guardan la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque hablan otras lenguas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no son del mundo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice la palabra escrita en la ley que cita Jesús en Juan 15:25?",
+      "explanation": "Juan 15:25 cita la palabra escrita en su ley: \"Que sin causa me aborrecieron\".",
+      "bibleReference": "Juan 15:25",
+      "answers": [
+        {
+          "text": "Que el siervo no es mayor que su señor",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sin causa me aborrecieron",
+          "isCorrect": true
+        },
+        {
+          "text": "Que el que come pan conmigo levantó su calcañar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el celo de tu casa me comió",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

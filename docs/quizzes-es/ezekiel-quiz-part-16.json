@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 16",
+  "description": "Diez preguntas sobre Ezequiel 16: Jerusalem como niña abandonada, adornada por Jehová y luego infiel, sus hermanas Samaria y Sodoma, y el pacto sempiterno.",
+  "slug": "ezekiel-quiz-part-16",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el versículo 3, ¿quiénes eran el padre y la madre de Jerusalem?",
+      "explanation": "El versículo 3 dice: \"tu padre Amorrheo, y tu madre Hethea\".",
+      "bibleReference": "Ezequiel 16:3",
+      "answers": [
+        {
+          "text": "Su padre egipcio y su madre filistea",
+          "isCorrect": false
+        },
+        {
+          "text": "Su padre Amorrheo y su madre Hethea",
+          "isCorrect": true
+        },
+        {
+          "text": "Su padre edomita y su madre moabita",
+          "isCorrect": false
+        },
+        {
+          "text": "Su padre caldeo y su madre siria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo Jehová al verla sucia en sus sangres?",
+      "explanation": "El versículo 6 dice que Jehová le dijo: \"En tus sangres, vive\".",
+      "bibleReference": "Ezequiel 16:6",
+      "answers": [
+        {
+          "text": "\"En tus sangres, vive\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Levántate y anda\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Vete en paz\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Lávate y sé limpia\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué extendió Jehová sobre ella cuando llegó su tiempo de amores?",
+      "explanation": "El versículo 8 dice que extendió su manto sobre ella y cubrió su desnudez.",
+      "bibleReference": "Ezequiel 16:8",
+      "answers": [
+        {
+          "text": "Sus alas",
+          "isCorrect": false
+        },
+        {
+          "text": "Su tienda",
+          "isCorrect": false
+        },
+        {
+          "text": "Un velo de púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "Su manto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De qué la calzó Jehová, según el versículo 10?",
+      "explanation": "El versículo 10 dice: \"te calcé de tejón\".",
+      "bibleReference": "Ezequiel 16:10",
+      "answers": [
+        {
+          "text": "De bronce",
+          "isCorrect": false
+        },
+        {
+          "text": "De tejón",
+          "isCorrect": true
+        },
+        {
+          "text": "De piel de cabra",
+          "isCorrect": false
+        },
+        {
+          "text": "De cuero de buey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué comió ella cuando fue adornada de oro y plata?",
+      "explanation": "El versículo 13 dice que comió flor de harina de trigo, miel y aceite.",
+      "bibleReference": "Ezequiel 16:13",
+      "answers": [
+        {
+          "text": "Maná, codornices y agua de la peña",
+          "isCorrect": false
+        },
+        {
+          "text": "Pan de cebada, leche y pasas",
+          "isCorrect": false
+        },
+        {
+          "text": "Flor de harina de trigo, miel y aceite",
+          "isCorrect": true
+        },
+        {
+          "text": "Carne de cordero, vino e higos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo con sus hijos y sus hijas, según el versículo 20?",
+      "explanation": "El versículo 20 dice que tomó sus hijos y sus hijas y los sacrificó a las imágenes.",
+      "bibleReference": "Ezequiel 16:20",
+      "answers": [
+        {
+          "text": "Los envió a Egipto como esclavos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los sacrificó a las imágenes",
+          "isCorrect": true
+        },
+        {
+          "text": "Los dedicó al servicio del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Los entregó a sus hermanas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué proverbio dirá de ella todo proverbista?",
+      "explanation": "El versículo 44 dice que todo proverbista dirá: \"Como la madre, tal su hija\".",
+      "bibleReference": "Ezequiel 16:44",
+      "answers": [
+        {
+          "text": "\"Como la madre, tal su hija\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Como el padre, tal el hijo\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Cual el pastor, tal el rebaño\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Lo que se siembra, se siega\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién es la hermana mayor de Jerusalem, que habita a su mano izquierda?",
+      "explanation": "El versículo 46 dice que su hermana mayor es Samaria con sus hijas, que habita a su mano izquierda.",
+      "bibleReference": "Ezequiel 16:46",
+      "answers": [
+        {
+          "text": "Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Samaria",
+          "isCorrect": true
+        },
+        {
+          "text": "Edom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál fue la maldad de Sodoma, según el versículo 49?",
+      "explanation": "El versículo 49 dice que fue soberbia, hartura de pan y abundancia de ociosidad, y que no ayudó al afligido y menesteroso.",
+      "bibleReference": "Ezequiel 16:49",
+      "answers": [
+        {
+          "text": "Robo, mentira y falso testimonio contra el prójimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Hechicería, guerra y traición a sus aliados",
+          "isCorrect": false
+        },
+        {
+          "text": "Avaricia, usura y pesas falsas en el mercado",
+          "isCorrect": false
+        },
+        {
+          "text": "Soberbia, hartura de pan y abundancia de ociosidad",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué promete Jehová confirmarle al final del capítulo?",
+      "explanation": "El versículo 60 dice que tendrá memoria de su pacto y le confirmará un pacto sempiterno.",
+      "bibleReference": "Ezequiel 16:60",
+      "answers": [
+        {
+          "text": "Un pacto sempiterno",
+          "isCorrect": true
+        },
+        {
+          "text": "Un reino sobre las gentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Una ciudad de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Un rey de su linaje en Egipto",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

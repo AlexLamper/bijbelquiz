@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 11",
+  "description": "Diez preguntas sobre Hechos 11: Pedro explica la visión en Jerusalem, Bernabé y Saulo en Antioquía y la profecía de Agabo.",
+  "slug": "acts-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué le reprochaban a Pedro los de la circuncisión cuando subió a Jerusalem?",
+      "explanation": "Hechos 11:2-3 dice que los de la circuncisión contendían contra Pedro, preguntándole por qué había entrado a hombres incircuncisos y había comido con ellos.",
+      "bibleReference": "Hechos 11:2-3",
+      "answers": [
+        {
+          "text": "Que había sanado a un enfermo en sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que había entrado a hombres incircuncisos y comido con ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que había vendido una heredad sin permiso",
+          "isCorrect": false
+        },
+        {
+          "text": "Que había predicado en el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué ciudad estaba Pedro orando cuando vio la visión?",
+      "explanation": "Pedro cuenta que estaba en la ciudad de Joppe orando y vio en rapto de entendimiento una visión.",
+      "bibleReference": "Hechos 11:5",
+      "answers": [
+        {
+          "text": "En Cesarea",
+          "isCorrect": false
+        },
+        {
+          "text": "En Antioquía",
+          "isCorrect": false
+        },
+        {
+          "text": "En Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "En Joppe",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le respondió la voz del cielo la segunda vez a Pedro?",
+      "explanation": "Hechos 11:9 dice que la voz respondió del cielo segunda vez: \"Lo que Dios limpió, no lo llames tú común\".",
+      "bibleReference": "Hechos 11:9",
+      "answers": [
+        {
+          "text": "\"Lo que Dios limpió, no lo llames tú común\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"No toques nada inmundo\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Come sólo de las aves del cielo\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Guarda la ley de tus padres\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos hermanos fueron con Pedro a la casa del varón?",
+      "explanation": "Pedro dice que vinieron también con él estos seis hermanos y entraron en casa de un varón.",
+      "bibleReference": "Hechos 11:12",
+      "answers": [
+        {
+          "text": "Dos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué conclusión llegaron los de Jerusalem tras oír a Pedro?",
+      "explanation": "Hechos 11:18 dice que callaron y glorificaron a Dios, diciendo que también a los Gentiles había dado Dios arrepentimiento para vida.",
+      "bibleReference": "Hechos 11:18",
+      "answers": [
+        {
+          "text": "Que Pedro debía ser apartado de los apóstoles",
+          "isCorrect": false
+        },
+        {
+          "text": "Que también a los Gentiles Dios había dado arrepentimiento para vida",
+          "isCorrect": true
+        },
+        {
+          "text": "Que los Gentiles debían circuncidarse primero",
+          "isCorrect": false
+        },
+        {
+          "text": "Que la visión había sido un sueño sin sentido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo describe el texto a Bernabé?",
+      "explanation": "Hechos 11:24 dice que Bernabé era varón bueno, y lleno de Espíritu Santo y de fe.",
+      "bibleReference": "Hechos 11:24",
+      "answers": [
+        {
+          "text": "Como varón bueno, lleno de Espíritu Santo y de fe",
+          "isCorrect": true
+        },
+        {
+          "text": "Como doctor de la ley honrado por todo el pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como hombre rico en tierras y ganado",
+          "isCorrect": false
+        },
+        {
+          "text": "Como un soldado de la compañía Italiana",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde fue Bernabé a buscar a Saulo?",
+      "explanation": "Hechos 11:25 dice que Bernabé partió a Tarso a buscar a Saulo y, hallado, lo trajo a Antioquía.",
+      "bibleReference": "Hechos 11:25",
+      "answers": [
+        {
+          "text": "A Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "A Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "A Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "A Tarso",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde fueron llamados los discípulos \"Cristianos\" por primera vez?",
+      "explanation": "Hechos 11:26 dice que los discípulos fueron llamados Cristianos primeramente en Antioquía.",
+      "bibleReference": "Hechos 11:26",
+      "answers": [
+        {
+          "text": "En Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "En Joppe",
+          "isCorrect": false
+        },
+        {
+          "text": "En Antioquía",
+          "isCorrect": true
+        },
+        {
+          "text": "En Roma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué anunció el profeta Agabo por el Espíritu?",
+      "explanation": "Hechos 11:28 dice que Agabo daba a entender que habría una grande hambre en toda la tierra habitada, la cual hubo en tiempo de Claudio.",
+      "bibleReference": "Hechos 11:28",
+      "answers": [
+        {
+          "text": "Una grande hambre en toda la tierra habitada",
+          "isCorrect": true
+        },
+        {
+          "text": "Un gran terremoto en Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "La caída del templo de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Una guerra contra los Romanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por mano de quiénes enviaron los discípulos su ayuda a los ancianos de Judea?",
+      "explanation": "Hechos 11:29-30 dice que los discípulos enviaron subsidio a los hermanos de Judea, a los ancianos, por mano de Bernabé y de Saulo.",
+      "bibleReference": "Hechos 11:29-30",
+      "answers": [
+        {
+          "text": "De Pedro y de Juan",
+          "isCorrect": false
+        },
+        {
+          "text": "De Agabo y de Silas",
+          "isCorrect": false
+        },
+        {
+          "text": "De Felipe y de Esteban",
+          "isCorrect": false
+        },
+        {
+          "text": "De Bernabé y de Saulo",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

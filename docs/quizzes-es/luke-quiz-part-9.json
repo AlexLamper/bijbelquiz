@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 9",
+  "description": "Diez preguntas sobre Lucas 9: el envío de los doce, los cinco panes, la confesión de Pedro, la transfiguración y lo que cuesta seguir a Jesús.",
+  "slug": "luke-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué debían hacer los doce al salir de una ciudad que no los recibiera?",
+      "explanation": "Lucas 9:5 dice que, saliendo de aquella ciudad, debían sacudir aun el polvo de sus pies en testimonio contra ellos.",
+      "bibleReference": "Lucas 9:5",
+      "answers": [
+        {
+          "text": "Pedir fuego del cielo sobre ella",
+          "isCorrect": false
+        },
+        {
+          "text": "Escribir su nombre en la puerta",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacudir el polvo de sus pies",
+          "isCorrect": true
+        },
+        {
+          "text": "Volver a ella al día siguiente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Herodes que él mismo había hecho con Juan?",
+      "explanation": "Lucas 9:9 dice que Herodes dijo: A Juan yo degollé.",
+      "bibleReference": "Lucas 9:9",
+      "answers": [
+        {
+          "text": "Que lo había degollado",
+          "isCorrect": true
+        },
+        {
+          "text": "Que lo había desterrado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lo había soltado de la cárcel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lo había hecho su consejero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué comida dijeron los discípulos que tenían para la multitud?",
+      "explanation": "Lucas 9:13 dice que respondieron: No tenemos más que cinco panes y dos pescados.",
+      "bibleReference": "Lucas 9:13",
+      "answers": [
+        {
+          "text": "Siete panes y unos pocos peces",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco panes y dos pescados",
+          "isCorrect": true
+        },
+        {
+          "text": "Doce panes y un cántaro de vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres panes y un pescado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto alzaron de lo que sobró después de que todos comieron?",
+      "explanation": "Lucas 9:17 dice que alzaron lo que les sobró, doce cestos de pedazos.",
+      "bibleReference": "Lucas 9:17",
+      "answers": [
+        {
+          "text": "Siete espuertas llenas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco cestos de panes",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres canastas de peces",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce cestos de pedazos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Simón Pedro cuando Jesús preguntó: «¿Y vosotros, quién decís que soy?»?",
+      "explanation": "Lucas 9:20 dice que Simón Pedro respondió: El Cristo de Dios.",
+      "bibleReference": "Lucas 9:20",
+      "answers": [
+        {
+          "text": "Juan el Bautista",
+          "isCorrect": false
+        },
+        {
+          "text": "El Cristo de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Elías que ha aparecido",
+          "isCorrect": false
+        },
+        {
+          "text": "Un profeta de los antiguos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes eran los dos varones que hablaban con Jesús en el monte?",
+      "explanation": "Lucas 9:30 dice que dos varones hablaban con él, los cuales eran Moisés y Elías.",
+      "bibleReference": "Lucas 9:30",
+      "answers": [
+        {
+          "text": "Abraham e Isaac",
+          "isCorrect": false
+        },
+        {
+          "text": "David y Salomón",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés y Elías",
+          "isCorrect": true
+        },
+        {
+          "text": "Isaías y Jeremías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo la voz que vino de la nube?",
+      "explanation": "Lucas 9:35 dice que vino una voz de la nube, que decía: Este es mi Hijo amado; á él oid.",
+      "bibleReference": "Lucas 9:35",
+      "answers": [
+        {
+          "text": "Este es mi Hijo amado; á él oid",
+          "isCorrect": true
+        },
+        {
+          "text": "Este es el Rey de Israel; seguidle",
+          "isCorrect": false
+        },
+        {
+          "text": "Este es mi siervo; temedle",
+          "isCorrect": false
+        },
+        {
+          "text": "Este es el profeta; creedle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando los discípulos discutían cuál de ellos sería el mayor, ¿qué puso Jesús junto a sí?",
+      "explanation": "Lucas 9:47 dice que Jesús tomó un niño y lo puso junto a sí.",
+      "bibleReference": "Lucas 9:47",
+      "answers": [
+        {
+          "text": "Un cordero",
+          "isCorrect": false
+        },
+        {
+          "text": "Una lámpara",
+          "isCorrect": false
+        },
+        {
+          "text": "Un pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Un niño",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué discípulos propusieron mandar que descendiera fuego del cielo sobre los Samaritanos?",
+      "explanation": "Lucas 9:54 dice que sus discípulos Jacobo y Juan dijeron: Señor, ¿quieres que mandemos que descienda fuego del cielo, y los consuma?",
+      "bibleReference": "Lucas 9:54",
+      "answers": [
+        {
+          "text": "Jacobo y Juan",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedro y Andrés",
+          "isCorrect": false
+        },
+        {
+          "text": "Felipe y Tomás",
+          "isCorrect": false
+        },
+        {
+          "text": "Mateo y Simón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿quién no es apto para el reino de Dios?",
+      "explanation": "Lucas 9:62 dice: Ninguno que poniendo su mano al arado mira atrás, es apto para el reino de Dios.",
+      "bibleReference": "Lucas 9:62",
+      "answers": [
+        {
+          "text": "El que vende todo lo que tiene",
+          "isCorrect": false
+        },
+        {
+          "text": "El que pone la mano al arado y mira atrás",
+          "isCorrect": true
+        },
+        {
+          "text": "El que no tiene casa propia",
+          "isCorrect": false
+        },
+        {
+          "text": "El que trabaja el campo con bueyes",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

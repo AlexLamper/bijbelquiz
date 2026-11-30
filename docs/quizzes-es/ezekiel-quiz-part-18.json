@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 18",
+  "description": "Diez preguntas sobre Ezequiel 18: el refrán del agraz, el alma que pecare morirá, el justo, el impío que se convierte y el llamado a un corazón nuevo.",
+  "slug": "ezekiel-quiz-part-18",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el refrán que se usaba en Israel, ¿qué comieron los padres?",
+      "explanation": "El versículo 2 cita el refrán: \"Los padres comieron el agraz, y los dientes de los hijos tienen la dentera\".",
+      "bibleReference": "Ezequiel 18:2",
+      "answers": [
+        {
+          "text": "La miel",
+          "isCorrect": false
+        },
+        {
+          "text": "El pan sin levadura",
+          "isCorrect": false
+        },
+        {
+          "text": "Los higos",
+          "isCorrect": false
+        },
+        {
+          "text": "El agraz",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué alma morirá, según el versículo 4?",
+      "explanation": "El versículo 4 dice que todas las almas son de Jehová, y que \"el alma que pecare, esa morirá\".",
+      "bibleReference": "Ezequiel 18:4",
+      "answers": [
+        {
+          "text": "El alma del padre del pecador",
+          "isCorrect": false
+        },
+        {
+          "text": "Toda alma de la casa de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "El alma que pecare",
+          "isCorrect": true
+        },
+        {
+          "text": "El alma del hijo mayor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hace el hombre justo con el hambriento y el desnudo?",
+      "explanation": "El versículo 7 dice que da de su pan al hambriento y cubre al desnudo con vestido.",
+      "bibleReference": "Ezequiel 18:7",
+      "answers": [
+        {
+          "text": "Los envía a pedir a los sacerdotes del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Da de su pan al hambriento y viste al desnudo",
+          "isCorrect": true
+        },
+        {
+          "text": "Les presta dinero y les cobra usura",
+          "isCorrect": false
+        },
+        {
+          "text": "Los echa de su casa sin darles nada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el versículo 8 del justo en cuanto al préstamo?",
+      "explanation": "El versículo 8 dice que el justo no da a logro ni recibe aumento.",
+      "bibleReference": "Ezequiel 18:8",
+      "answers": [
+        {
+          "text": "No da a logro ni recibe aumento",
+          "isCorrect": true
+        },
+        {
+          "text": "Presta solo a los extranjeros",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobra el doble a los ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Exige una prenda a cada deudor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se dice del hijo violento que da a usura y hace abominaciones?",
+      "explanation": "El versículo 13 dice que no vivirá, de cierto morirá, y su sangre será sobre él.",
+      "bibleReference": "Ezequiel 18:13",
+      "answers": [
+        {
+          "text": "Su sangre será sobre su padre",
+          "isCorrect": false
+        },
+        {
+          "text": "Será perdonado por la justicia de su padre",
+          "isCorrect": false
+        },
+        {
+          "text": "Será llevado cautivo a Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Su sangre será sobre él",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pasará al hijo que ve los pecados de su padre y no hace según ellos?",
+      "explanation": "El versículo 17 dice que no morirá por la maldad de su padre; de cierto vivirá.",
+      "bibleReference": "Ezequiel 18:17",
+      "answers": [
+        {
+          "text": "Morirá junto con su padre",
+          "isCorrect": false
+        },
+        {
+          "text": "No morirá por la maldad de su padre",
+          "isCorrect": true
+        },
+        {
+          "text": "Llevará la mitad del castigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Será desterrado de su tierra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Si el impío se aparta de sus pecados, ¿qué pasará con sus rebeliones?",
+      "explanation": "El versículo 22 dice que todas sus rebeliones no le serán recordadas.",
+      "bibleReference": "Ezequiel 18:22",
+      "answers": [
+        {
+          "text": "No le serán recordadas",
+          "isCorrect": true
+        },
+        {
+          "text": "Pasarán a sus hijos",
+          "isCorrect": false
+        },
+        {
+          "text": "Serán pagadas con ofrendas",
+          "isCorrect": false
+        },
+        {
+          "text": "Se le contarán el día de su muerte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pasa con las justicias del justo que se aparta de su justicia y comete maldad?",
+      "explanation": "El versículo 24 dice que todas las justicias que hizo no vendrán en memoria.",
+      "bibleReference": "Ezequiel 18:24",
+      "answers": [
+        {
+          "text": "Lo salvarán de la muerte",
+          "isCorrect": false
+        },
+        {
+          "text": "Se pesarán contra sus pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "No vendrán en memoria",
+          "isCorrect": true
+        },
+        {
+          "text": "Se contarán a favor de sus hijos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decía la casa de Israel sobre el camino del Señor?",
+      "explanation": "El versículo 25 cita lo que decían: \"No es derecho el camino del Señor\".",
+      "bibleReference": "Ezequiel 18:25",
+      "answers": [
+        {
+          "text": "Que era demasiado largo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no era derecho",
+          "isCorrect": true
+        },
+        {
+          "text": "Que solo era para los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se había olvidado de ellos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué manda Jehová que se hagan los de la casa de Israel en el versículo 31?",
+      "explanation": "El versículo 31 dice: \"haceos corazón nuevo y espíritu nuevo\".",
+      "bibleReference": "Ezequiel 18:31",
+      "answers": [
+        {
+          "text": "Un altar nuevo y vestiduras nuevas",
+          "isCorrect": false
+        },
+        {
+          "text": "Casas nuevas en la tierra de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Corazón nuevo y espíritu nuevo",
+          "isCorrect": true
+        },
+        {
+          "text": "Ídolos nuevos de madera",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

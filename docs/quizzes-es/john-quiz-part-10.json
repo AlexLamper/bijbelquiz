@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 10",
+  "description": "Diez preguntas sobre Juan 10: el buen pastor, la puerta de las ovejas y la fiesta de la dedicación en Jerusalem.",
+  "slug": "john-quiz-part-10",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo llama Jesús al que no entra por la puerta en el corral, sino que sube por otra parte?",
+      "explanation": "Juan 10:1 dice que el tal es ladrón y robador.",
+      "bibleReference": "Juan 10:1",
+      "answers": [
+        {
+          "text": "Asalariado",
+          "isCorrect": false
+        },
+        {
+          "text": "Portero",
+          "isCorrect": false
+        },
+        {
+          "text": "Ladrón y robador",
+          "isCorrect": true
+        },
+        {
+          "text": "Extraño perdido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué siguen las ovejas a su pastor?",
+      "explanation": "Juan 10:4 dice que las ovejas le siguen porque conocen su voz.",
+      "bibleReference": "Juan 10:4",
+      "answers": [
+        {
+          "text": "Porque conocen su voz",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque les da de comer",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tienen miedo del lobo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el portero las empuja",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Además del buen pastor, ¿qué dice Jesús que es en Juan 10:7 y 10:9?",
+      "explanation": "Jesús dice: \"Yo soy la puerta de las ovejas\" y \"Yo soy la puerta\".",
+      "bibleReference": "Juan 10:7-9",
+      "answers": [
+        {
+          "text": "El portero",
+          "isCorrect": false
+        },
+        {
+          "text": "El redil",
+          "isCorrect": false
+        },
+        {
+          "text": "El labrador",
+          "isCorrect": false
+        },
+        {
+          "text": "La puerta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿para qué viene el ladrón?",
+      "explanation": "Juan 10:10 dice que el ladrón no viene sino para hurtar, y matar, y destruir.",
+      "bibleReference": "Juan 10:10",
+      "answers": [
+        {
+          "text": "Para llamar a las ovejas por nombre",
+          "isCorrect": false
+        },
+        {
+          "text": "Para hurtar, matar y destruir",
+          "isCorrect": true
+        },
+        {
+          "text": "Para buscar pastos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para cuidar el corral",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hace el asalariado cuando ve venir al lobo?",
+      "explanation": "Juan 10:12 dice que el asalariado deja las ovejas y huye.",
+      "bibleReference": "Juan 10:12-13",
+      "answers": [
+        {
+          "text": "Da su vida por las ovejas",
+          "isCorrect": false
+        },
+        {
+          "text": "Llama al portero",
+          "isCorrect": false
+        },
+        {
+          "text": "Encierra las ovejas en el redil",
+          "isCorrect": false
+        },
+        {
+          "text": "Deja las ovejas y huye",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jesús de las otras ovejas que no son de este redil?",
+      "explanation": "En Juan 10:16 dice que también le conviene traerlas, que oirán su voz y que habrá un rebaño y un pastor.",
+      "bibleReference": "Juan 10:16",
+      "answers": [
+        {
+          "text": "Que nunca oirán su voz",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pertenecen al asalariado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que también le conviene traerlas",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se quedarán fuera",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fiesta se celebraba en Jerusalem y en qué estación del año?",
+      "explanation": "Juan 10:22 dice que se hacía la fiesta de la dedicación en Jerusalem y era invierno.",
+      "bibleReference": "Juan 10:22",
+      "answers": [
+        {
+          "text": "La Pascua, en primavera",
+          "isCorrect": false
+        },
+        {
+          "text": "La dedicación, en invierno",
+          "isCorrect": true
+        },
+        {
+          "text": "Los tabernáculos, en otoño",
+          "isCorrect": false
+        },
+        {
+          "text": "Pentecostés, en verano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por dónde andaba Jesús en el templo cuando le rodearon los Judíos?",
+      "explanation": "Juan 10:23 dice que Jesús andaba en el templo por el portal de Salomón.",
+      "bibleReference": "Juan 10:23",
+      "answers": [
+        {
+          "text": "Por el portal de Salomón",
+          "isCorrect": true
+        },
+        {
+          "text": "Por el lugar de las limosnas",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la puerta de las ovejas",
+          "isCorrect": false
+        },
+        {
+          "text": "Por el atrio de los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué decían los Judíos que querían apedrear a Jesús?",
+      "explanation": "En Juan 10:33 dijeron que no era por buena obra, sino por la blasfemia, y porque siendo hombre se hacía Dios.",
+      "bibleReference": "Juan 10:31-33",
+      "answers": [
+        {
+          "text": "Por haber sanado en sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Por haber tocado a un leproso",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la blasfemia",
+          "isCorrect": true
+        },
+        {
+          "text": "Por haber volcado las mesas del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A dónde se fue Jesús al final del capítulo?",
+      "explanation": "Juan 10:40 dice que se volvió tras el Jordán, al lugar donde primero había estado bautizando Juan.",
+      "bibleReference": "Juan 10:40",
+      "answers": [
+        {
+          "text": "Tras el Jordán",
+          "isCorrect": true
+        },
+        {
+          "text": "A Bethania",
+          "isCorrect": false
+        },
+        {
+          "text": "A Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "A Samaria",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

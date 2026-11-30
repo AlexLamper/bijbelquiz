@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 11",
+  "description": "Diez preguntas sobre Juan 11: la muerte de Lázaro en Bethania, Marta y María, y el consejo de Caifás.",
+  "slug": "john-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De qué aldea era Lázaro?",
+      "explanation": "Juan 11:1 dice que Lázaro era de Bethania, la aldea de María y de Marta su hermana.",
+      "bibleReference": "Juan 11:1",
+      "answers": [
+        {
+          "text": "De Caná",
+          "isCorrect": false
+        },
+        {
+          "text": "De Nazaret",
+          "isCorrect": false
+        },
+        {
+          "text": "De Bethsaida",
+          "isCorrect": false
+        },
+        {
+          "text": "De Bethania",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos días se quedó Jesús donde estaba después de oír que Lázaro estaba enfermo?",
+      "explanation": "Juan 11:6 dice que se quedó aún dos días en aquel lugar donde estaba.",
+      "bibleReference": "Juan 11:6",
+      "answers": [
+        {
+          "text": "Tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos días",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Un día",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Tomás, llamado el Dídimo, a sus condiscípulos?",
+      "explanation": "En Juan 11:16 Tomás dijo: \"Vamos también nosotros, para que muramos con él\".",
+      "bibleReference": "Juan 11:16",
+      "answers": [
+        {
+          "text": "Señor, si duerme, salvo estará",
+          "isCorrect": false
+        },
+        {
+          "text": "Rabbí, no vayas a Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "Vamos también nosotros, para que muramos con él",
+          "isCorrect": true
+        },
+        {
+          "text": "Quedémonos aquí hasta que pase el peligro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo llevaba Lázaro en el sepulcro cuando llegó Jesús?",
+      "explanation": "Juan 11:17 dice que había ya cuatro días que estaba en el sepulcro.",
+      "bibleReference": "Juan 11:17",
+      "answers": [
+        {
+          "text": "Cuatro días",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos días",
+          "isCorrect": false
+        },
+        {
+          "text": "Una semana",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Marta al oír que Jesús venía?",
+      "explanation": "Juan 11:20 dice que Marta salió a encontrarle, mas María se quedó en casa.",
+      "bibleReference": "Juan 11:20",
+      "answers": [
+        {
+          "text": "Se quedó en casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Fue al sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "Salió a encontrarle",
+          "isCorrect": true
+        },
+        {
+          "text": "Envió a buscar a los discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús de sí mismo a Marta?",
+      "explanation": "En Juan 11:25 Jesús dice: \"Yo soy la resurrección y la vida\".",
+      "bibleReference": "Juan 11:25",
+      "answers": [
+        {
+          "text": "Yo soy el buen pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy la luz del mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy el pan de vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy la resurrección y la vida",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Jesús según Juan 11:35?",
+      "explanation": "Juan 11:35 dice simplemente: \"Y lloró Jesús\".",
+      "bibleReference": "Juan 11:35",
+      "answers": [
+        {
+          "text": "Lloró",
+          "isCorrect": true
+        },
+        {
+          "text": "Oró en silencio",
+          "isCorrect": false
+        },
+        {
+          "text": "Se retiró al monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Reprendió a los Judíos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo era el sepulcro de Lázaro?",
+      "explanation": "Juan 11:38 dice que era una cueva, la cual tenía una piedra encima.",
+      "bibleReference": "Juan 11:38",
+      "answers": [
+        {
+          "text": "Una fosa cubierta de tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Una cueva con una piedra encima",
+          "isCorrect": true
+        },
+        {
+          "text": "Un sepulcro nuevo en un huerto",
+          "isCorrect": false
+        },
+        {
+          "text": "Una torre de piedra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo salió Lázaro del sepulcro?",
+      "explanation": "Juan 11:44 dice que salió atadas las manos y los pies con vendas, y su rostro envuelto en un sudario.",
+      "bibleReference": "Juan 11:44",
+      "answers": [
+        {
+          "text": "Vestido de ropas blancas",
+          "isCorrect": false
+        },
+        {
+          "text": "Llevado en brazos por sus hermanas",
+          "isCorrect": false
+        },
+        {
+          "text": "Apoyado en un bordón",
+          "isCorrect": false
+        },
+        {
+          "text": "Atado de manos y pies con vendas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién dijo que convenía que un hombre muriera por el pueblo?",
+      "explanation": "Juan 11:49-50 dice que Caifás, sumo pontífice de aquel año, dijo que convenía que un hombre muriera por el pueblo.",
+      "bibleReference": "Juan 11:49-50",
+      "answers": [
+        {
+          "text": "Nicodemo",
+          "isCorrect": false
+        },
+        {
+          "text": "Caifás",
+          "isCorrect": true
+        },
+        {
+          "text": "Tomás",
+          "isCorrect": false
+        },
+        {
+          "text": "Marta",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

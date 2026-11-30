@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 28",
+  "description": "Diez preguntas sobre Mateo 28: las mujeres en el sepulcro, el ángel sobre la piedra, el soborno de los guardas y el mandato de Jesús a los once en Galilea.",
+  "slug": "matthew-quiz-part-28",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Quiénes fueron a ver el sepulcro al amanecer del primer día de la semana?",
+      "explanation": "Mateo 28:1 dice que vinieron María Magdalena y la otra María a ver el sepulcro.",
+      "bibleReference": "Mateo 28:1",
+      "answers": [
+        {
+          "text": "Marta y su hermana de Betania",
+          "isCorrect": false
+        },
+        {
+          "text": "María Magdalena y la otra María",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedro y Juan, los discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Juana y Susana con otras mujeres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ocurrió cuando el ángel del Señor descendió del cielo y removió la piedra?",
+      "explanation": "El texto dice que fue hecho un gran terremoto, porque el ángel del Señor había removido la piedra y estaba sentado sobre ella.",
+      "bibleReference": "Mateo 28:2",
+      "answers": [
+        {
+          "text": "Hubo un gran terremoto",
+          "isCorrect": true
+        },
+        {
+          "text": "El sol se oscureció",
+          "isCorrect": false
+        },
+        {
+          "text": "Cayó fuego del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Se oyó un sonido de trompeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué se compara el vestido del ángel?",
+      "explanation": "Su aspecto era como un relámpago, y su vestido blanco como la nieve.",
+      "bibleReference": "Mateo 28:3",
+      "answers": [
+        {
+          "text": "A la lana",
+          "isCorrect": false
+        },
+        {
+          "text": "A la leche",
+          "isCorrect": false
+        },
+        {
+          "text": "A la luz del sol",
+          "isCorrect": false
+        },
+        {
+          "text": "A la nieve",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo reaccionaron los guardas por miedo al ángel?",
+      "explanation": "De miedo de él los guardas se asombraron y quedaron como muertos.",
+      "bibleReference": "Mateo 28:4",
+      "answers": [
+        {
+          "text": "Atacaron al ángel con sus espadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Se arrodillaron y lo adoraron",
+          "isCorrect": false
+        },
+        {
+          "text": "Quedaron como muertos",
+          "isCorrect": true
+        },
+        {
+          "text": "Se quedaron dormidos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el ángel, ¿adónde iba Jesús delante de los discípulos para que allí lo vieran?",
+      "explanation": "El ángel mandó decir a los discípulos que Jesús iba delante de ellos a Galilea, y que allí lo verían.",
+      "bibleReference": "Mateo 28:7",
+      "answers": [
+        {
+          "text": "A Galilea",
+          "isCorrect": true
+        },
+        {
+          "text": "A Betania",
+          "isCorrect": false
+        },
+        {
+          "text": "A Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "A Emaús",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron las mujeres cuando Jesús les salió al encuentro?",
+      "explanation": "Ellas se acercaron, abrazaron sus pies y lo adoraron.",
+      "bibleReference": "Mateo 28:9",
+      "answers": [
+        {
+          "text": "Huyeron llenas de miedo",
+          "isCorrect": false
+        },
+        {
+          "text": "Abrazaron sus pies y lo adoraron",
+          "isCorrect": true
+        },
+        {
+          "text": "Le ofrecieron especias aromáticas",
+          "isCorrect": false
+        },
+        {
+          "text": "Le preguntaron dónde estaba el cuerpo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debían decir los soldados después de recibir mucho dinero?",
+      "explanation": "Los sacerdotes y ancianos les dijeron que dijeran: Sus discípulos vinieron de noche y lo hurtaron mientras ellos dormían.",
+      "bibleReference": "Mateo 28:12-13",
+      "answers": [
+        {
+          "text": "Que un ángel se llevó el cuerpo de noche",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el sepulcro nunca había sido sellado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jesús no había muerto en la cruz",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los discípulos lo hurtaron mientras ellos dormían",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Ante quién prometieron los príncipes de los sacerdotes interceder por los soldados si se oía el asunto?",
+      "explanation": "Dijeron que, si esto llegaba a oídos del presidente, ellos lo persuadirían y harían seguros a los soldados.",
+      "bibleReference": "Mateo 28:14",
+      "answers": [
+        {
+          "text": "Ante el rey Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ante el César",
+          "isCorrect": false
+        },
+        {
+          "text": "Ante el presidente",
+          "isCorrect": true
+        },
+        {
+          "text": "Ante el sumo sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos discípulos fueron a Galilea, al monte que Jesús les había indicado?",
+      "explanation": "Mateo 28:16 dice que los once discípulos se fueron a Galilea, al monte donde Jesús les había ordenado.",
+      "bibleReference": "Mateo 28:16",
+      "answers": [
+        {
+          "text": "Doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Once",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta cuándo prometió Jesús estar con sus discípulos?",
+      "explanation": "Jesús dijo: he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo.",
+      "bibleReference": "Mateo 28:20",
+      "answers": [
+        {
+          "text": "Hasta el fin del mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "Hasta que volvieran a Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta el día de Pentecostés",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta que terminaran de bautizar",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

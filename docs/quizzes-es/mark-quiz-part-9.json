@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 9",
+  "description": "Diez preguntas sobre Marcos 9: la transfiguración en el monte alto, el muchacho con espíritu mudo, la disputa sobre quién es el mayor y las palabras de Jesús sobre la sal.",
+  "slug": "mark-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quiénes tomó Jesús seis días después para llevarlos a un monte alto?",
+      "explanation": "Seis días después tomó Jesús a Pedro, a Jacobo y a Juan, y los llevó aparte a un monte alto, donde fue transfigurado.",
+      "bibleReference": "Marcos 9:2",
+      "answers": [
+        {
+          "text": "A Andrés, Felipe y Tomás",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pedro, Jacobo y Juan",
+          "isCorrect": true
+        },
+        {
+          "text": "A Mateo, Tadeo y Simón",
+          "isCorrect": false
+        },
+        {
+          "text": "A todos los doce apóstoles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes aparecieron hablando con Jesús en el monte?",
+      "explanation": "Les apareció Elías con Moisés, que hablaban con Jesús.",
+      "bibleReference": "Marcos 9:4",
+      "answers": [
+        {
+          "text": "Abraham e Isaac",
+          "isCorrect": false
+        },
+        {
+          "text": "David y Salomón",
+          "isCorrect": false
+        },
+        {
+          "text": "Elías y Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Isaías y Jeremías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué propuso Pedro hacer en el monte?",
+      "explanation": "Pedro dijo que sería bueno quedarse allí y hacer tres pabellones: uno para Jesús, otro para Moisés y otro para Elías.",
+      "bibleReference": "Marcos 9:5",
+      "answers": [
+        {
+          "text": "Hacer tres pabellones",
+          "isCorrect": true
+        },
+        {
+          "text": "Edificar un altar de piedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Bajar a llamar a los demás",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofrecer un sacrificio a Dios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo la voz que salió de la nube?",
+      "explanation": "Una voz de la nube decía: Este es mi Hijo amado: a él oíd.",
+      "bibleReference": "Marcos 9:7",
+      "answers": [
+        {
+          "text": "Bajad del monte y no temáis",
+          "isCorrect": false
+        },
+        {
+          "text": "Hoy se ha cumplido la escritura",
+          "isCorrect": false
+        },
+        {
+          "text": "Preparad el camino del Señor",
+          "isCorrect": false
+        },
+        {
+          "text": "Este es mi Hijo amado: a él oíd",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Desde cuándo le ocurría aquello al muchacho del espíritu mudo, según su padre?",
+      "explanation": "Jesús preguntó al padre cuánto tiempo hacía que le sucedía esto, y él dijo: Desde niño.",
+      "bibleReference": "Marcos 9:21",
+      "answers": [
+        {
+          "text": "Desde hacía doce años",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde niño",
+          "isCorrect": true
+        },
+        {
+          "text": "Desde hacía tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde el último sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo clamando el padre del muchacho?",
+      "explanation": "El padre del muchacho dijo clamando: Creo, ayuda mi incredulidad.",
+      "bibleReference": "Marcos 9:24",
+      "answers": [
+        {
+          "text": "Señor, no soy digno",
+          "isCorrect": false
+        },
+        {
+          "text": "Maestro, ten paciencia",
+          "isCorrect": false
+        },
+        {
+          "text": "Señor, acuérdate de mí",
+          "isCorrect": false
+        },
+        {
+          "text": "Creo, ayuda mi incredulidad",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿con qué solamente puede salir este género de espíritu?",
+      "explanation": "Jesús dijo a sus discípulos: Este género con nada puede salir, sino con oración y ayuno.",
+      "bibleReference": "Marcos 9:28-29",
+      "answers": [
+        {
+          "text": "Con oración y ayuno",
+          "isCorrect": true
+        },
+        {
+          "text": "Con aceite y agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Con sacrificios en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la imposición de los doce",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué habían disputado los discípulos en el camino?",
+      "explanation": "Callaron, porque en el camino habían disputado entre sí quién había de ser el mayor.",
+      "bibleReference": "Marcos 9:33-34",
+      "answers": [
+        {
+          "text": "Quién debía llevar la bolsa",
+          "isCorrect": false
+        },
+        {
+          "text": "Dónde iban a comer pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Quién había de ser el mayor",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuándo vendría Elías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué no perderá quien dé a los discípulos un vaso de agua en nombre de Jesús?",
+      "explanation": "Jesús dijo que cualquiera que os diere un vaso de agua en mi nombre, porque sois de Cristo, no perderá su recompensa.",
+      "bibleReference": "Marcos 9:41",
+      "answers": [
+        {
+          "text": "Su casa ni sus bienes",
+          "isCorrect": false
+        },
+        {
+          "text": "Su recompensa",
+          "isCorrect": true
+        },
+        {
+          "text": "Su salud",
+          "isCorrect": false
+        },
+        {
+          "text": "Su herencia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué manda Jesús que tengan los discípulos en sí mismos al final del capítulo?",
+      "explanation": "Jesús dijo: Tened en vosotros mismos sal; y tened paz los unos con los otros.",
+      "bibleReference": "Marcos 9:50",
+      "answers": [
+        {
+          "text": "Sal",
+          "isCorrect": true
+        },
+        {
+          "text": "Luz",
+          "isCorrect": false
+        },
+        {
+          "text": "Aceite",
+          "isCorrect": false
+        },
+        {
+          "text": "Levadura",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

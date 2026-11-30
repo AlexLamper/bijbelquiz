@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 7",
+  "description": "Diez preguntas sobre Hechos 7: el discurso de Esteban sobre Abraham, José y Moisés, y su muerte a pedradas.",
+  "slug": "acts-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Dónde estaba Abraham cuando se le apareció el Dios de la gloria, según Esteban?",
+      "explanation": "Esteban dice que Dios apareció a Abraham estando en Mesopotamia, antes que morase en Chârán.",
+      "bibleReference": "Hechos 7:2",
+      "answers": [
+        {
+          "text": "En Mesopotamia",
+          "isCorrect": true
+        },
+        {
+          "text": "En Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "En la tierra de Madián",
+          "isCorrect": false
+        },
+        {
+          "text": "En el monte Sina",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por cuántos años dijo Dios que la simiente de Abraham sería reducida a servidumbre?",
+      "explanation": "Dios dijo que su simiente sería extranjera en tierra ajena y que la maltratarían por cuatrocientos años.",
+      "bibleReference": "Hechos 7:6",
+      "answers": [
+        {
+          "text": "Cuarenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "Cien años",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuatrocientos años",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas personas eran Jacob y su parentela cuando José les hizo venir?",
+      "explanation": "José hizo venir a su padre Jacob y a toda su parentela, en número de setenta y cinco personas.",
+      "bibleReference": "Hechos 7:14",
+      "answers": [
+        {
+          "text": "Ciento veinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta y cinco",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuarenta y dos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo fue criado Moisés en casa de su padre?",
+      "explanation": "Moisés nació en aquel tiempo y fue criado tres meses en casa de su padre.",
+      "bibleReference": "Hechos 7:20",
+      "answers": [
+        {
+          "text": "Tres años",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres meses",
+          "isCorrect": true
+        },
+        {
+          "text": "Un año",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué fue enseñado Moisés, según Esteban?",
+      "explanation": "Moisés fue enseñado en toda la sabiduría de los egipcios y era poderoso en sus dichos y hechos.",
+      "bibleReference": "Hechos 7:22",
+      "answers": [
+        {
+          "text": "En la ley de los sacerdotes de Leví",
+          "isCorrect": false
+        },
+        {
+          "text": "En toda la sabiduría de los egipcios",
+          "isCorrect": true
+        },
+        {
+          "text": "En el arte de la guerra de Faraón",
+          "isCorrect": false
+        },
+        {
+          "text": "En la lengua de los caldeos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué tierra huyó Moisés después de que le reprocharan la muerte del egipcio?",
+      "explanation": "A esa palabra Moisés huyó y se hizo extranjero en tierra de Madián, donde engendró dos hijos.",
+      "bibleReference": "Hechos 7:28-29",
+      "answers": [
+        {
+          "text": "A la tierra de Madián",
+          "isCorrect": true
+        },
+        {
+          "text": "A la tierra de Canaán",
+          "isCorrect": false
+        },
+        {
+          "text": "A la ciudad de Sichêm",
+          "isCorrect": false
+        },
+        {
+          "text": "A Mesopotamia otra vez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le mandó el Señor a Moisés junto a la zarza?",
+      "explanation": "El Señor le dijo: «Quita los zapatos de tus pies, porque el lugar en que estás es tierra santa».",
+      "bibleReference": "Hechos 7:33",
+      "answers": [
+        {
+          "text": "Que arrojara su vara al suelo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que cubriera su rostro con el manto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ofreciera un cordero sobre el monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se quitara los zapatos, porque era tierra santa",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron los padres cuando no sabían qué le había acontecido a Moisés?",
+      "explanation": "Pidieron a Aarón que les hiciera dioses; hicieron un becerro y ofrecieron sacrificio al ídolo.",
+      "bibleReference": "Hechos 7:40-41",
+      "answers": [
+        {
+          "text": "Volvieron todos juntos a la tierra de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Eligieron a Josué para que los guiara",
+          "isCorrect": false
+        },
+        {
+          "text": "Hicieron un becerro y le ofrecieron sacrificio",
+          "isCorrect": true
+        },
+        {
+          "text": "Subieron al monte Sina a buscarle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A los pies de quién pusieron los testigos sus vestidos?",
+      "explanation": "Los testigos pusieron sus vestidos a los pies de un mancebo que se llamaba Saulo.",
+      "bibleReference": "Hechos 7:58",
+      "answers": [
+        {
+          "text": "De un mancebo llamado Saulo",
+          "isCorrect": true
+        },
+        {
+          "text": "Del príncipe de los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "De Gamaliel",
+          "isCorrect": false
+        },
+        {
+          "text": "De un soldado romano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué clamó Esteban a gran voz puesto de rodillas?",
+      "explanation": "Puesto de rodillas, clamó: «Señor, no les imputes este pecado», y habiendo dicho esto, durmió.",
+      "bibleReference": "Hechos 7:60",
+      "answers": [
+        {
+          "text": "«Dios mío, ¿por qué me has desamparado?»",
+          "isCorrect": false
+        },
+        {
+          "text": "«Señor, no les imputes este pecado»",
+          "isCorrect": true
+        },
+        {
+          "text": "«Juzga, Señor, a mis enemigos»",
+          "isCorrect": false
+        },
+        {
+          "text": "«Consumado es»",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

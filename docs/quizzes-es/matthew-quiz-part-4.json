@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 4",
+  "description": "Diez preguntas sobre Mateo 4: la tentación en el desierto, Jesús en Capernaum y el llamamiento de los primeros discípulos.",
+  "slug": "matthew-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Para qué fue llevado Jesús por el Espíritu al desierto?",
+      "explanation": "Mateo 4:1 dice que Jesús fue llevado del Espíritu al desierto para ser tentado del diablo.",
+      "bibleReference": "Mateo 4:1",
+      "answers": [
+        {
+          "text": "Para bautizar a las multitudes",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ser tentado del diablo",
+          "isCorrect": true
+        },
+        {
+          "text": "Para esconderse de Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Para escoger a sus discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo ayunó Jesús antes de tener hambre?",
+      "explanation": "El texto dice que, habiendo ayunado cuarenta días y cuarenta noches, después tuvo hambre.",
+      "bibleReference": "Mateo 4:2",
+      "answers": [
+        {
+          "text": "Siete días y siete noches",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres días y tres noches",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce días y doce noches",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días y cuarenta noches",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pidió el tentador a Jesús que dijera a las piedras?",
+      "explanation": "El tentador le dijo: Si eres Hijo de Dios, di que estas piedras se hagan pan.",
+      "bibleReference": "Mateo 4:3",
+      "answers": [
+        {
+          "text": "Que se hicieran pan",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se hicieran oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que brotara agua de ellas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que las lanzara al templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde puso el diablo a Jesús en la santa ciudad?",
+      "explanation": "El diablo lo pasó a la santa ciudad y lo puso sobre las almenas del templo.",
+      "bibleReference": "Mateo 4:5",
+      "answers": [
+        {
+          "text": "Sobre la puerta de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "En medio de la plaza",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre las almenas del templo",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre el techo de una sinagoga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le ofreció el diablo a Jesús desde un monte muy alto si se postraba y lo adoraba?",
+      "explanation": "Le mostró todos los reinos del mundo y su gloria, y le dijo: Todo esto te daré, si postrado me adorares.",
+      "bibleReference": "Mateo 4:8-9",
+      "answers": [
+        {
+          "text": "Una legión de ángeles a su servicio",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos los reinos del mundo y su gloria",
+          "isCorrect": true
+        },
+        {
+          "text": "Pan para todos los días de su vida",
+          "isCorrect": false
+        },
+        {
+          "text": "El trono de David en Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Al dejar Nazaret, ¿en qué ciudad fue a vivir Jesús?",
+      "explanation": "Mateo 4:13 dice que, dejando a Nazaret, vino y habitó en Capernaum, ciudad marítima.",
+      "bibleReference": "Mateo 4:13",
+      "answers": [
+        {
+          "text": "En Capernaum",
+          "isCorrect": true
+        },
+        {
+          "text": "En Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "En Bethsaida",
+          "isCorrect": false
+        },
+        {
+          "text": "En Caná",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por medio de qué profeta se dice que se cumplió lo de la tierra de Zabulón y de Nephtalim?",
+      "explanation": "El texto dice que así se cumplió lo dicho por el profeta Isaías sobre la tierra de Zabulón y de Nephtalim.",
+      "bibleReference": "Mateo 4:14-15",
+      "answers": [
+        {
+          "text": "Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "Elías",
+          "isCorrect": false
+        },
+        {
+          "text": "Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaías",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué prometió Jesús hacer de Simón Pedro y de Andrés si lo seguían?",
+      "explanation": "Jesús les dijo: Venid en pos de mí, y os haré pescadores de hombres.",
+      "bibleReference": "Mateo 4:18-19",
+      "answers": [
+        {
+          "text": "Reyes sobre Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Jueces de las tribus",
+          "isCorrect": false
+        },
+        {
+          "text": "Pescadores de hombres",
+          "isCorrect": true
+        },
+        {
+          "text": "Maestros de la ley",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué estaban haciendo Jacobo y Juan en el barco con Zebedeo, su padre, cuando Jesús los llamó?",
+      "explanation": "Jesús vio a Jacobo y a Juan en el barco con Zebedeo, su padre, que remendaban sus redes, y los llamó.",
+      "bibleReference": "Mateo 4:21",
+      "answers": [
+        {
+          "text": "Remendaban sus redes",
+          "isCorrect": true
+        },
+        {
+          "text": "Contaban los peces",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormían después de pescar",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendían su pesca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por dónde corría la fama de Jesús, según Mateo 4:24?",
+      "explanation": "El versículo dice que su fama corría por toda la Siria.",
+      "bibleReference": "Mateo 4:24",
+      "answers": [
+        {
+          "text": "Por todo Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Por toda la Siria",
+          "isCorrect": true
+        },
+        {
+          "text": "Por toda Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Por toda Grecia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

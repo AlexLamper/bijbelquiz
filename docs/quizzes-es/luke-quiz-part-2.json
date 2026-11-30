@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Lucas 2: el nacimiento de Jesús en Bethlehem, los pastores y los ángeles, Simeón y Ana en el templo, y el niño Jesús a los doce años.",
+  "slug": "luke-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De parte de quién salió el edicto para que toda la tierra fuese empadronada?",
+      "explanation": "El edicto salió de parte de Augusto César, para que toda la tierra fuese empadronada.",
+      "bibleReference": "Lucas 2:1",
+      "answers": [
+        {
+          "text": "De Augusto César",
+          "isCorrect": true
+        },
+        {
+          "text": "De Herodes, rey de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "De Pilato",
+          "isCorrect": false
+        },
+        {
+          "text": "De Tiberio César",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué ciudad subió José desde Nazaret para ser empadronado?",
+      "explanation": "José subió de Nazaret a Judea, a la ciudad de David, que se llama Bethlehem, porque era de la casa y familia de David.",
+      "bibleReference": "Lucas 2:4",
+      "answers": [
+        {
+          "text": "A Jerusalem, donde estaba el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A Capernaum de Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "A Bethlehem, la ciudad de David",
+          "isCorrect": true
+        },
+        {
+          "text": "A Jericó, junto al Jordán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué acostó María a su hijo en un pesebre?",
+      "explanation": "Lo envolvió en pañales y lo acostó en un pesebre porque no había lugar para ellos en el mesón.",
+      "bibleReference": "Lucas 2:7",
+      "answers": [
+        {
+          "text": "Porque los pastores se lo pidieron",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no había lugar para ellos en el mesón",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque el ángel se lo había mandado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estaban de camino hacia Egipto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decía la multitud de los ejércitos celestiales que alababa a Dios?",
+      "explanation": "Decían: \"Gloria en las alturas á Dios, y en la tierra paz, buena voluntad para con los hombres\".",
+      "bibleReference": "Lucas 2:13-14",
+      "answers": [
+        {
+          "text": "Gloria en las alturas a Dios, y en la tierra paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Santo, santo, santo es el Señor",
+          "isCorrect": false
+        },
+        {
+          "text": "Hosanna al hijo de David, bendito el que viene",
+          "isCorrect": false
+        },
+        {
+          "text": "Aparejad el camino del Señor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ofrenda llevaron al presentar al niño, conforme a la ley del Señor?",
+      "explanation": "La ofrenda, conforme a la ley del Señor, era un par de tórtolas o dos palominos.",
+      "bibleReference": "Lucas 2:24",
+      "answers": [
+        {
+          "text": "Un cordero de un año sin defecto",
+          "isCorrect": false
+        },
+        {
+          "text": "Un par de tórtolas o dos palominos",
+          "isCorrect": true
+        },
+        {
+          "text": "Un becerro y un carnero",
+          "isCorrect": false
+        },
+        {
+          "text": "La décima parte de su trigo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le había revelado el Espíritu Santo a Simeón?",
+      "explanation": "Simeón había recibido respuesta del Espíritu Santo de que no vería la muerte antes de ver al Cristo del Señor.",
+      "bibleReference": "Lucas 2:26",
+      "answers": [
+        {
+          "text": "Que sería sumo sacerdote en el templo de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que viviría hasta los ochenta y cuatro años",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no vería la muerte antes de ver al Cristo del Señor",
+          "isCorrect": true
+        },
+        {
+          "text": "Que el niño nacería en el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué tribu era la profetisa Ana, hija de Phanuel?",
+      "explanation": "Ana, profetisa, hija de Phanuel, era de la tribu de Aser.",
+      "bibleReference": "Lucas 2:36",
+      "answers": [
+        {
+          "text": "De la tribu de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tribu de Leví",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tribu de Benjamín",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tribu de Aser",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué edad tenía Jesús cuando subieron a Jerusalem y se quedó allí sin que lo supieran sus padres?",
+      "explanation": "Cuando fue de doce años subieron a Jerusalem; al volver, el niño Jesús se quedó en Jerusalem sin saberlo José y su madre.",
+      "bibleReference": "Lucas 2:42-43",
+      "answers": [
+        {
+          "text": "Ocho años",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete años",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce años",
+          "isCorrect": true
+        },
+        {
+          "text": "Treinta años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde hallaron sus padres a Jesús tres días después?",
+      "explanation": "Le hallaron en el templo, sentado en medio de los doctores, oyéndoles y preguntándoles.",
+      "bibleReference": "Lucas 2:46",
+      "answers": [
+        {
+          "text": "Entre los parientes y conocidos, en el camino de vuelta",
+          "isCorrect": false
+        },
+        {
+          "text": "En casa de Simeón en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "En el mesón de Bethlehem",
+          "isCorrect": false
+        },
+        {
+          "text": "En el templo, sentado en medio de los doctores",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Jesús cuando su madre le dijo que le habían buscado con dolor?",
+      "explanation": "Jesús les dijo: \"¿No sabíais que en los negocios de mi Padre me conviene estar?\"",
+      "bibleReference": "Lucas 2:48-49",
+      "answers": [
+        {
+          "text": "Que había venido a ofrecer un sacrificio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se había perdido entre la compañía de los parientes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los doctores no le dejaban salir",
+          "isCorrect": false
+        },
+        {
+          "text": "Que en los negocios de su Padre le convenía estar",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

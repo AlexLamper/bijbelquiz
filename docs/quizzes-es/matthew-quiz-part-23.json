@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 23",
+  "description": "Diez preguntas sobre Mateo 23: los ayes contra los escribas y fariseos hipócritas y el lamento de Jesús sobre Jerusalem.",
+  "slug": "matthew-quiz-part-23",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Sobre qué cátedra dijo Jesús que se sentaron los escribas y los Fariseos?",
+      "explanation": "Mateo 23:2 dice: \"Sobre la cátedra de Moisés se sentaron los escribas y los Fariseos.\"",
+      "bibleReference": "Mateo 23:2",
+      "answers": [
+        {
+          "text": "Sobre la cátedra de Aarón",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre la cátedra de David",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre la cátedra de Salomón",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre la cátedra de Moisés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ensanchan los escribas y Fariseos para ser mirados de los hombres?",
+      "explanation": "Jesús dijo que ensanchan sus filacterias y extienden los flecos de sus mantos.",
+      "bibleReference": "Mateo 23:5",
+      "answers": [
+        {
+          "text": "Sus sinagogas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus filacterias",
+          "isCorrect": true
+        },
+        {
+          "text": "Sus graneros",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus sepulcros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo les gusta a los escribas y Fariseos ser llamados de los hombres?",
+      "explanation": "Mateo 23:7 dice que aman ser llamados de los hombres \"Rabbí, Rabbí\".",
+      "bibleReference": "Mateo 23:7",
+      "answers": [
+        {
+          "text": "Profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Señor",
+          "isCorrect": false
+        },
+        {
+          "text": "Rabbí",
+          "isCorrect": true
+        },
+        {
+          "text": "Rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué le pasará al que se ensalzare?",
+      "explanation": "Mateo 23:12 dice: \"el que se ensalzare, será humillado; y el que se humillare, será ensalzado.\"",
+      "bibleReference": "Mateo 23:12",
+      "answers": [
+        {
+          "text": "Será humillado",
+          "isCorrect": true
+        },
+        {
+          "text": "Será ensalzado",
+          "isCorrect": false
+        },
+        {
+          "text": "Será perdonado",
+          "isCorrect": false
+        },
+        {
+          "text": "Será enriquecido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué rodean la mar y la tierra los escribas y Fariseos?",
+      "explanation": "Jesús dijo que rodean la mar y la tierra por hacer un prosélito.",
+      "bibleReference": "Mateo 23:15",
+      "answers": [
+        {
+          "text": "Para cobrar los diezmos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para hacer un prosélito",
+          "isCorrect": true
+        },
+        {
+          "text": "Para comprar ofrendas",
+          "isCorrect": false
+        },
+        {
+          "text": "Para buscar a los profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué plantas diezman los escribas y Fariseos, mientras dejan lo más grave de la ley?",
+      "explanation": "Mateo 23:23 dice que diezman la menta, el eneldo y el comino, y dejan el juicio, la misericordia y la fe.",
+      "bibleReference": "Mateo 23:23",
+      "answers": [
+        {
+          "text": "El trigo, la cebada y la avena",
+          "isCorrect": false
+        },
+        {
+          "text": "La vid, el olivo y la higuera",
+          "isCorrect": false
+        },
+        {
+          "text": "El hisopo, la ruda y la mostaza",
+          "isCorrect": false
+        },
+        {
+          "text": "La menta, el eneldo y el comino",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué cuelan y qué tragan los guías ciegos?",
+      "explanation": "Jesús dijo: \"¡Guías ciegos, que coláis el mosquito, mas tragáis el camello!\"",
+      "bibleReference": "Mateo 23:24",
+      "answers": [
+        {
+          "text": "Cuelan el mosquito y tragan el camello",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuelan el vino y tragan el agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuelan la arena y tragan la piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuelan la mosca y tragan el buey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué compara Jesús a los escribas y Fariseos hipócritas?",
+      "explanation": "Jesús dijo que son semejantes a sepulcros blanqueados, hermosos por fuera y llenos de huesos de muertos por dentro.",
+      "bibleReference": "Mateo 23:27",
+      "answers": [
+        {
+          "text": "A cisternas rotas",
+          "isCorrect": false
+        },
+        {
+          "text": "A nubes sin agua",
+          "isCorrect": false
+        },
+        {
+          "text": "A sepulcros blanqueados",
+          "isCorrect": true
+        },
+        {
+          "text": "A árboles sin fruto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Desde la sangre de quién hasta la de quién dice Jesús que vendrá toda la sangre justa sobre ellos?",
+      "explanation": "Jesús habló de la sangre justa desde la sangre de Abel el justo hasta la sangre de Zacarías, hijo de Barachîas.",
+      "bibleReference": "Mateo 23:35",
+      "answers": [
+        {
+          "text": "Desde Adán hasta Juan el Bautista en el desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde Abel hasta Elías, el que había de venir",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde Abel hasta Zacarías, hijo de Barachîas",
+          "isCorrect": true
+        },
+        {
+          "text": "Desde Noé hasta Jeremías y los profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué imagen describe Jesús cómo quiso juntar a los hijos de Jerusalem?",
+      "explanation": "Jesús dijo que quiso juntar a sus hijos como la gallina junta sus pollos debajo de las alas.",
+      "bibleReference": "Mateo 23:37",
+      "answers": [
+        {
+          "text": "Como el pastor junta sus ovejas",
+          "isCorrect": false
+        },
+        {
+          "text": "Como la gallina junta sus pollos",
+          "isCorrect": true
+        },
+        {
+          "text": "Como el águila lleva a sus hijos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el pescador recoge su red",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

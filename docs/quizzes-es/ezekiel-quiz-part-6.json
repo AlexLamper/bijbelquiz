@@ -46,11 +46,11 @@
         },
         {
           "text": "Vuestros altos",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Vuestros graneros",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -61,11 +61,11 @@
       "answers": [
         {
           "text": "Las imágenes del sol",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Las imágenes de la luna",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Las imágenes de las estrellas",
@@ -88,11 +88,11 @@
         },
         {
           "text": "En derredor de sus altares",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "En el desierto",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "En las calles de la ciudad",
@@ -106,12 +106,8 @@
       "bibleReference": "Ezequiel 6:8",
       "answers": [
         {
-          "text": "Que algunos escaparán del cuchillo entre las gentes",
-          "isCorrect": false
-        },
-        {
           "text": "Que ninguno será esparcido",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Que el rey vencerá a sus enemigos",
@@ -120,6 +116,10 @@
         {
           "text": "Que los altos quedarán en pie",
           "isCorrect": false
+        },
+        {
+          "text": "Que algunos escaparán del cuchillo",
+          "isCorrect": true
         }
       ]
     },
@@ -128,10 +128,6 @@
       "explanation": "El versículo 9 dice que se acordarán de Jehová y se avergonzarán de sí mismos a causa de los males que hicieron.",
       "bibleReference": "Ezequiel 6:9",
       "answers": [
-        {
-          "text": "Se acordarán de Jehová y se avergonzarán de sí mismos",
-          "isCorrect": true
-        },
         {
           "text": "Edificarán nuevos altares",
           "isCorrect": false
@@ -143,6 +139,10 @@
         {
           "text": "Se harán señores de las naciones",
           "isCorrect": false
+        },
+        {
+          "text": "Se acordarán de Jehová",
+          "isCorrect": true
         }
       ]
     },
@@ -161,11 +161,11 @@
         },
         {
           "text": "Herir con su mano y hollar con su pie",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Rasgar sus vestidos y raparse",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -180,11 +180,11 @@
         },
         {
           "text": "De pestilencia",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Ahogado en el mar",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Devorado por las fieras",
@@ -230,11 +230,11 @@
         },
         {
           "text": "El desierto hacia Diblath",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "El desierto hacia Gaza",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     }

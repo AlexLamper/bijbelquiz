@@ -1,0 +1,242 @@
+{
+  "title": "Sofonías Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Sofonías 3: la ciudad rebelde, el labio limpio para los pueblos y el canto de alegría de la hija de Sión.",
+  "slug": "zephaniah-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Con qué se compara a los príncipes que están en medio de la ciudad?",
+      "explanation": "Sofonías 3:3 dice que sus príncipes en medio de ella son leones bramadores.",
+      "bibleReference": "Sofonías 3:3",
+      "answers": [
+        {
+          "text": "Con leones bramadores",
+          "isCorrect": true
+        },
+        {
+          "text": "Con osos hambrientos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con águilas veloces",
+          "isCorrect": false
+        },
+        {
+          "text": "Con serpientes del desierto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron los sacerdotes de la ciudad con el santuario?",
+      "explanation": "Sofonías 3:4 dice que sus sacerdotes contaminaron el santuario y falsearon la ley.",
+      "bibleReference": "Sofonías 3:4",
+      "answers": [
+        {
+          "text": "Lo reconstruyeron",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo contaminaron",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo cerraron con llave",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo abandonaron en silencio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué dice Jehová que será consumida toda la tierra?",
+      "explanation": "Sofonías 3:8 dice que del fuego del celo de Jehová será consumida toda la tierra.",
+      "bibleReference": "Sofonías 3:8",
+      "answers": [
+        {
+          "text": "Con las aguas de un diluvio",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la espada de las gentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Con el fuego de su celo",
+          "isCorrect": true
+        },
+        {
+          "text": "Con el hambre y la sequía",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué volverá Jehová a los pueblos para que todos invoquen su nombre?",
+      "explanation": "Sofonías 3:9 dice que Jehová volverá a los pueblos el labio limpio, para que todos invoquen su nombre.",
+      "bibleReference": "Sofonías 3:9",
+      "answers": [
+        {
+          "text": "Un corazón de piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Una sola ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "La vista de los ojos",
+          "isCorrect": false
+        },
+        {
+          "text": "El labio limpio",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De dónde traerán ofrenda los suplicantes de Jehová?",
+      "explanation": "Sofonías 3:10 dice que de esa parte de los ríos de Etiopía sus suplicantes le traerán ofrenda.",
+      "bibleReference": "Sofonías 3:10",
+      "answers": [
+        {
+          "text": "De las orillas del mar de Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "De esa parte de los ríos de Etiopía",
+          "isCorrect": true
+        },
+        {
+          "text": "De las ciudades de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "De los montes del Líbano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué clase de pueblo dejará Jehová en medio de la ciudad?",
+      "explanation": "Sofonías 3:12 dice que Jehová dejará en medio de ella un pueblo humilde y pobre, que esperará en su nombre.",
+      "bibleReference": "Sofonías 3:12",
+      "answers": [
+        {
+          "text": "Un pueblo humilde y pobre",
+          "isCorrect": true
+        },
+        {
+          "text": "Un pueblo rico y poderoso",
+          "isCorrect": false
+        },
+        {
+          "text": "Un pueblo numeroso y guerrero",
+          "isCorrect": false
+        },
+        {
+          "text": "Un pueblo sabio y noble",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 13, ¿qué no hará el resto de Israel?",
+      "explanation": "Sofonías 3:13 dice que el resto de Israel no hará iniquidad ni dirá mentira.",
+      "bibleReference": "Sofonías 3:13",
+      "answers": [
+        {
+          "text": "No ofrecerá sacrificios",
+          "isCorrect": false
+        },
+        {
+          "text": "No edificará casas",
+          "isCorrect": false
+        },
+        {
+          "text": "No saldrá de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "No dirá mentira",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quién se le dice: «Canta» y «da voces de júbilo»?",
+      "explanation": "Sofonías 3:14 dice: «Canta, oh hija de Sión: da voces de júbilo, oh Israel».",
+      "bibleReference": "Sofonías 3:14",
+      "answers": [
+        {
+          "text": "A la hija de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "A los hijos de Edom",
+          "isCorrect": false
+        },
+        {
+          "text": "A la hija de Sión",
+          "isCorrect": true
+        },
+        {
+          "text": "A la ciudad de Nínive",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se regocijará Jehová sobre su pueblo, según el versículo 17?",
+      "explanation": "Sofonías 3:17 dice que Jehová callará de amor y se regocijará sobre ti con cantar.",
+      "bibleReference": "Sofonías 3:17",
+      "answers": [
+        {
+          "text": "Con cantar",
+          "isCorrect": true
+        },
+        {
+          "text": "Con trompetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Con danzas",
+          "isCorrect": false
+        },
+        {
+          "text": "Con banquetes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jehová que hará con la coja?",
+      "explanation": "Sofonías 3:19 dice que Jehová salvará la coja y recogerá la descarriada.",
+      "bibleReference": "Sofonías 3:19",
+      "answers": [
+        {
+          "text": "La dejará en el camino",
+          "isCorrect": false
+        },
+        {
+          "text": "La salvará",
+          "isCorrect": true
+        },
+        {
+          "text": "La apartará del rebaño",
+          "isCorrect": false
+        },
+        {
+          "text": "La entregará a sus opresores",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

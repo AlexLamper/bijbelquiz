@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 7",
+  "description": "Diez preguntas sobre Marcos 7: la tradición de los ancianos, lo que contamina al hombre, la mujer sirofenisa y el sordo tartamudo sanado con Ephphatha.",
+  "slug": "mark-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué criticaron los Fariseos al ver comer a algunos discípulos?",
+      "explanation": "Los vieron comer pan con manos comunes, es decir, no lavadas, y los condenaban.",
+      "bibleReference": "Marcos 7:2",
+      "answers": [
+        {
+          "text": "Que comían con manos no lavadas",
+          "isCorrect": true
+        },
+        {
+          "text": "Que comían en día de ayuno",
+          "isCorrect": false
+        },
+        {
+          "text": "Que comían con publicanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que comían carne de cerdo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué profeta, según Jesús, profetizó bien de aquellos hipócritas?",
+      "explanation": "Jesús dijo que bien profetizó de ellos Isaías: Este pueblo con los labios me honra, mas su corazón lejos está de mí.",
+      "bibleReference": "Marcos 7:6",
+      "answers": [
+        {
+          "text": "Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "Elías",
+          "isCorrect": false
+        },
+        {
+          "text": "Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaías",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandamiento de Moisés citó Jesús?",
+      "explanation": "Jesús citó a Moisés: Honra a tu padre y a tu madre, y el que maldijere al padre o a la madre, morirá de muerte.",
+      "bibleReference": "Marcos 7:10",
+      "answers": [
+        {
+          "text": "No codiciarás la casa de tu prójimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Honra a tu padre y a tu madre",
+          "isCorrect": true
+        },
+        {
+          "text": "Acuérdate del día de reposo",
+          "isCorrect": false
+        },
+        {
+          "text": "No tomarás el nombre de Dios en vano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué quiere decir la palabra Corbán?",
+      "explanation": "Marcos 7:11 explica que Corbán quiere decir: don mío a Dios.",
+      "bibleReference": "Marcos 7:11",
+      "answers": [
+        {
+          "text": "Sé abierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Casa de oración",
+          "isCorrect": false
+        },
+        {
+          "text": "Don mío a Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Hijos del trueno",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué es lo que contamina al hombre?",
+      "explanation": "Nada de fuera que entra en el hombre lo puede contaminar; lo que sale de él, eso contamina al hombre.",
+      "bibleReference": "Marcos 7:15",
+      "answers": [
+        {
+          "text": "Lo que sale de él",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo que come sin lavarse",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo que toca en la plaza",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo que bebe de vasos impuros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué región fue Jesús cuando quiso que nadie supiera que estaba en casa?",
+      "explanation": "Fue a los términos de Tiro y de Sidón, y entrando en una casa quiso que nadie lo supiese, pero no pudo esconderse.",
+      "bibleReference": "Marcos 7:24",
+      "answers": [
+        {
+          "text": "A los términos de Judea y Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "A la tierra de los Gadarenos",
+          "isCorrect": false
+        },
+        {
+          "text": "A la ciudad de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "A los términos de Tiro y de Sidón",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De qué nación era la mujer que pidió por su hija?",
+      "explanation": "La mujer era Griega, Sirofenisa de nación, y le rogaba que echase al demonio de su hija.",
+      "bibleReference": "Marcos 7:26",
+      "answers": [
+        {
+          "text": "Samaritana",
+          "isCorrect": false
+        },
+        {
+          "text": "Sirofenisa",
+          "isCorrect": true
+        },
+        {
+          "text": "Egipcia",
+          "isCorrect": false
+        },
+        {
+          "text": "Romana",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió la mujer cuando Jesús habló del pan de los hijos y los perrillos?",
+      "explanation": "Ella dijo: Sí, Señor; pero aun los perrillos debajo de la mesa comen de las migajas de los hijos.",
+      "bibleReference": "Marcos 7:27-28",
+      "answers": [
+        {
+          "text": "Que ella no era digna de pedir",
+          "isCorrect": false
+        },
+        {
+          "text": "Que su hija ya estaba sana",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los perrillos comen de las migajas",
+          "isCorrect": true
+        },
+        {
+          "text": "Que volvería otro día a casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Jesús con el sordo y tartamudo después de apartarlo de la gente?",
+      "explanation": "Metió sus dedos en las orejas de él y, escupiendo, tocó su lengua.",
+      "bibleReference": "Marcos 7:32-33",
+      "answers": [
+        {
+          "text": "Le puso lodo en los ojos y lo envió a lavarse",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo mandó a mostrarse al sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo ungió con aceite en la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Metió los dedos en sus orejas y tocó su lengua",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué significa Ephphatha, la palabra que dijo Jesús mirando al cielo?",
+      "explanation": "Jesús gimió y le dijo: Ephphatha, que quiere decir: Sé abierto.",
+      "bibleReference": "Marcos 7:34",
+      "answers": [
+        {
+          "text": "Levántate",
+          "isCorrect": false
+        },
+        {
+          "text": "Sé abierto",
+          "isCorrect": true
+        },
+        {
+          "text": "Sé limpio",
+          "isCorrect": false
+        },
+        {
+          "text": "Calla, enmudece",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

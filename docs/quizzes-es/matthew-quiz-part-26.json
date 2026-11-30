@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 26",
+  "description": "Diez preguntas sobre Mateo 26: la unción en Bethania, la traición de Judas, la última cena, Gethsemaní, el arresto y las negaciones de Pedro.",
+  "slug": "matthew-quiz-part-26",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo se llamaba el pontífice en cuyo patio se juntaron los príncipes de los sacerdotes?",
+      "explanation": "Mateo 26:3 dice que se juntaron al patio del pontífice, el cual se llamaba Caifás.",
+      "bibleReference": "Mateo 26:3",
+      "answers": [
+        {
+          "text": "Anás",
+          "isCorrect": false
+        },
+        {
+          "text": "Gamaliel",
+          "isCorrect": false
+        },
+        {
+          "text": "Caifás",
+          "isCorrect": true
+        },
+        {
+          "text": "Nicodemo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué derramó una mujer sobre la cabeza de Jesús en casa de Simón el leproso?",
+      "explanation": "Mateo 26:6-7 dice que una mujer vino con un vaso de alabastro de ungüento de gran precio y lo derramó sobre su cabeza.",
+      "bibleReference": "Mateo 26:6-7",
+      "answers": [
+        {
+          "text": "Ungüento de gran precio",
+          "isCorrect": true
+        },
+        {
+          "text": "Agua del Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Vino nuevo",
+          "isCorrect": false
+        },
+        {
+          "text": "Aceite de la lámpara",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto le señalaron los príncipes de los sacerdotes a Judas Iscariote?",
+      "explanation": "Mateo 26:15 dice que le señalaron treinta piezas de plata.",
+      "bibleReference": "Mateo 26:14-15",
+      "answers": [
+        {
+          "text": "Veinte piezas de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Cien denarios de plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez talentos de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Treinta piezas de plata",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús al tomar el pan, bendecirlo y partirlo?",
+      "explanation": "Mateo 26:26 dice que lo dio a sus discípulos y dijo: \"Tomad, comed: esto es mi cuerpo.\"",
+      "bibleReference": "Mateo 26:26",
+      "answers": [
+        {
+          "text": "\"Haced esto en el templo\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Tomad, comed: esto es mi cuerpo\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Este pan es para los pobres\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Guardad este pan hasta mañana\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas veces dijo Jesús que Pedro le negaría antes que el gallo cantara?",
+      "explanation": "Jesús le dijo: \"esta noche, antes que el gallo cante, me negarás tres veces.\"",
+      "bibleReference": "Mateo 26:34",
+      "answers": [
+        {
+          "text": "Tres veces",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Una vez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba la aldea a la que llegó Jesús con sus discípulos para orar?",
+      "explanation": "Mateo 26:36 dice que llegó con ellos a la aldea que se llama Gethsemaní.",
+      "bibleReference": "Mateo 26:36",
+      "answers": [
+        {
+          "text": "Bethfagé",
+          "isCorrect": false
+        },
+        {
+          "text": "Emmaús",
+          "isCorrect": false
+        },
+        {
+          "text": "Gethsemaní",
+          "isCorrect": true
+        },
+        {
+          "text": "Gólgotha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué señal dio Judas a la gente para que supieran a quién prender?",
+      "explanation": "Judas les había dicho: \"Al que yo besare, aquél es: prendedle.\" Luego llegó a Jesús y le besó.",
+      "bibleReference": "Mateo 26:48-49",
+      "answers": [
+        {
+          "text": "Un apretón de manos",
+          "isCorrect": false
+        },
+        {
+          "text": "Un beso",
+          "isCorrect": true
+        },
+        {
+          "text": "Una antorcha encendida",
+          "isCorrect": false
+        },
+        {
+          "text": "Señalarle con el dedo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le hizo al siervo del pontífice uno de los que estaban con Jesús?",
+      "explanation": "Mateo 26:51 dice que sacó su espada, hirió a un siervo del pontífice y le quitó la oreja.",
+      "bibleReference": "Mateo 26:51",
+      "answers": [
+        {
+          "text": "Le hirió en la mano",
+          "isCorrect": false
+        },
+        {
+          "text": "Le quitó su espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Le echó por tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Le quitó la oreja",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijeron los dos testigos falsos que Jesús había dicho?",
+      "explanation": "Ellos dijeron: \"Este dijo: Puedo derribar el templo de Dios, y en tres días reedificarlo.\"",
+      "bibleReference": "Mateo 26:60-61",
+      "answers": [
+        {
+          "text": "Que no se debía pagar tributo a César en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que él mismo era el rey de los Romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que había quebrantado el sábado en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que podía derribar el templo y reedificarlo en tres días",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Pedro cuando se acordó de las palabras de Jesús, después de cantar el gallo?",
+      "explanation": "Mateo 26:75 dice que, saliéndose fuera, lloró amargamente.",
+      "bibleReference": "Mateo 26:74-75",
+      "answers": [
+        {
+          "text": "Salió fuera y lloró amargamente",
+          "isCorrect": true
+        },
+        {
+          "text": "Volvió a entrar al patio",
+          "isCorrect": false
+        },
+        {
+          "text": "Corrió a buscar a los demás",
+          "isCorrect": false
+        },
+        {
+          "text": "Se escondió en la casa",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 12",
+  "description": "Diez preguntas sobre Ezequiel 12: el profeta como señal del destierro, el príncipe llevado a Babilonia y los refranes sobre la visión.",
+  "slug": "ezekiel-quiz-part-12",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo describe Jehová a la casa rebelde en medio de la cual habita el profeta?",
+      "explanation": "El versículo 2 dice que tienen ojos para ver y no ven, oídos para oír y no oyen.",
+      "bibleReference": "Ezequiel 12:2",
+      "answers": [
+        {
+          "text": "No tienen ni ojos ni oídos",
+          "isCorrect": false
+        },
+        {
+          "text": "Tienen ojos para ver y no ven",
+          "isCorrect": true
+        },
+        {
+          "text": "Ven bien, pero no tienen boca para hablar",
+          "isCorrect": false
+        },
+        {
+          "text": "Oyen la palabra y la cumplen al instante",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debía prepararse el profeta según el versículo 3?",
+      "explanation": "El versículo 3 le manda: \"hazte aparejos de marcha\", y que parta de día delante de sus ojos.",
+      "bibleReference": "Ezequiel 12:3",
+      "answers": [
+        {
+          "text": "Armas de guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Una vasija de barro nueva",
+          "isCorrect": false
+        },
+        {
+          "text": "Un arca de madera",
+          "isCorrect": false
+        },
+        {
+          "text": "Aparejos de marcha",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por dónde debía salir el profeta delante de sus ojos?",
+      "explanation": "El versículo 5 dice: \"Delante de sus ojos horadarás la pared, y saldrás por ella\".",
+      "bibleReference": "Ezequiel 12:5",
+      "answers": [
+        {
+          "text": "Por la pared que él mismo horadaría",
+          "isCorrect": true
+        },
+        {
+          "text": "Por la puerta oriental de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Por una ventana del aposento alto",
+          "isCorrect": false
+        },
+        {
+          "text": "Por el techo de la casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Al sacar de noche sus aparejos, ¿qué debía hacer con su rostro?",
+      "explanation": "El versículo 6 le manda cubrir su rostro y no mirar la tierra.",
+      "bibleReference": "Ezequiel 12:6",
+      "answers": [
+        {
+          "text": "Volverlo hacia Jerusalem y llorar",
+          "isCorrect": false
+        },
+        {
+          "text": "Cubrirlo y no mirar la tierra",
+          "isCorrect": true
+        },
+        {
+          "text": "Ungirlo con aceite",
+          "isCorrect": false
+        },
+        {
+          "text": "Levantarlo al cielo y orar en voz alta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién se refiere esta carga, según el versículo 10?",
+      "explanation": "El versículo 10 dice que la carga es para el príncipe en Jerusalem y para toda la casa de Israel.",
+      "bibleReference": "Ezequiel 12:10",
+      "answers": [
+        {
+          "text": "Al rey de Egipto y a sus siervos",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo a los sacerdotes del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Al príncipe en Jerusalem y a la casa de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "A los Caldeos y a su ejército",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el profeta que es él para el pueblo?",
+      "explanation": "En el versículo 11 debe decir: \"Yo soy vuestra señal: como yo hice, así les harán á ellos\".",
+      "bibleReference": "Ezequiel 12:11",
+      "answers": [
+        {
+          "text": "Su rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Su juez",
+          "isCorrect": false
+        },
+        {
+          "text": "Su pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Su señal",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se dice del príncipe que será llevado a Babilonia?",
+      "explanation": "El versículo 13 dice que será llevado a Babilonia, tierra de Caldeos, pero no la verá, y allá morirá.",
+      "bibleReference": "Ezequiel 12:13",
+      "answers": [
+        {
+          "text": "Será puesto por rey sobre ella",
+          "isCorrect": false
+        },
+        {
+          "text": "No la verá, y allá morirá",
+          "isCorrect": true
+        },
+        {
+          "text": "Escapará de ella hacia Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Volverá a Jerusalem en pocos días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo debía el profeta comer su pan?",
+      "explanation": "El versículo 18 le manda comer su pan con temblor y beber su agua con estremecimiento y con anhelo.",
+      "bibleReference": "Ezequiel 12:18",
+      "answers": [
+        {
+          "text": "Con alegría",
+          "isCorrect": false
+        },
+        {
+          "text": "Mezclado con ceniza",
+          "isCorrect": false
+        },
+        {
+          "text": "Con temblor",
+          "isCorrect": true
+        },
+        {
+          "text": "A escondidas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué refrán se repetía en la tierra de Israel?",
+      "explanation": "El versículo 22 cita el refrán: \"Prolongarse han los días, y perecerá toda visión\".",
+      "bibleReference": "Ezequiel 12:22",
+      "answers": [
+        {
+          "text": "\"La ciudad no caerá jamás en manos de extraños\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Mañana llegará la lluvia y habrá abundancia\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"El profeta solo habla de sueños\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Prolongarse han los días, y perecerá toda visión\"",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decía la casa de Israel acerca de la visión que veía el profeta?",
+      "explanation": "Según el versículo 27, decían que la visión era para muchos días y que profetizaba para lejanos tiempos.",
+      "bibleReference": "Ezequiel 12:27",
+      "answers": [
+        {
+          "text": "Que era para muchos días y para tiempos lejanos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se cumpliría a la mañana siguiente",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era una visión sobre Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que la había copiado de otro profeta",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

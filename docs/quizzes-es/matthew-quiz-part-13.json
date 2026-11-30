@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 13",
+  "description": "Diez preguntas sobre Mateo 13: las parábolas del reino: el sembrador, la cizaña, la mostaza, la levadura, el tesoro, la perla y la red, y Jesús en su tierra.",
+  "slug": "matthew-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué pasó con la simiente que cayó junto al camino?",
+      "explanation": "El texto dice que parte de la simiente cayó junto al camino, y vinieron las aves y la comieron.",
+      "bibleReference": "Mateo 13:4",
+      "answers": [
+        {
+          "text": "Se quemó y se secó por el sol",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinieron las aves y la comieron",
+          "isCorrect": true
+        },
+        {
+          "text": "Las espinas crecieron y la ahogaron",
+          "isCorrect": false
+        },
+        {
+          "text": "Dio mucho fruto, a treinta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se secó la simiente que cayó en pedregales?",
+      "explanation": "Al salir el sol se quemó y se secó, porque no tenía raíz.",
+      "bibleReference": "Mateo 13:5-6",
+      "answers": [
+        {
+          "text": "Porque no tenía raíz",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque la comieron las aves",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque la pisaron los hombres",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no llovió",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la explicación de la parábola, ¿qué ahoga la palabra en el que fue sembrado en espinas?",
+      "explanation": "Jesús explica que el afán de este siglo y el engaño de las riquezas ahogan la palabra.",
+      "bibleReference": "Mateo 13:22",
+      "answers": [
+        {
+          "text": "La aflicción y la persecución por la palabra",
+          "isCorrect": false
+        },
+        {
+          "text": "El malo, que arrebata lo sembrado",
+          "isCorrect": false
+        },
+        {
+          "text": "La falta de profundidad de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "El afán de este siglo y el engaño de las riquezas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué sembró el enemigo entre el trigo mientras los hombres dormían?",
+      "explanation": "El texto dice que, durmiendo los hombres, vino su enemigo y sembró cizaña entre el trigo.",
+      "bibleReference": "Mateo 13:25",
+      "answers": [
+        {
+          "text": "Espinas",
+          "isCorrect": false
+        },
+        {
+          "text": "Mostaza",
+          "isCorrect": false
+        },
+        {
+          "text": "Cizaña",
+          "isCorrect": true
+        },
+        {
+          "text": "Cebada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se describe el grano de mostaza en comparación con las demás simientes?",
+      "explanation": "El texto dice que es la más pequeña de todas las simientes, pero cuando crece es la mayor de las hortalizas.",
+      "bibleReference": "Mateo 13:31-32",
+      "answers": [
+        {
+          "text": "Como la más grande de todas las simientes",
+          "isCorrect": false
+        },
+        {
+          "text": "Como la más pequeña de todas las simientes",
+          "isCorrect": true
+        },
+        {
+          "text": "Como la más costosa del campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como la que crece más rápido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En cuántas medidas de harina escondió la mujer la levadura?",
+      "explanation": "El reino de los cielos es semejante a la levadura que una mujer escondió en tres medidas de harina.",
+      "bibleReference": "Mateo 13:33",
+      "answers": [
+        {
+          "text": "En dos medidas",
+          "isCorrect": false
+        },
+        {
+          "text": "En siete medidas",
+          "isCorrect": false
+        },
+        {
+          "text": "En diez medidas",
+          "isCorrect": false
+        },
+        {
+          "text": "En tres medidas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En la explicación de la cizaña, ¿quiénes son los segadores?",
+      "explanation": "Jesús explica que la siega es el fin del mundo, y los segadores son los ángeles.",
+      "bibleReference": "Mateo 13:39",
+      "answers": [
+        {
+          "text": "Los ángeles",
+          "isCorrect": true
+        },
+        {
+          "text": "Los apóstoles",
+          "isCorrect": false
+        },
+        {
+          "text": "Los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué buscaba el hombre tratante de la parábola?",
+      "explanation": "El reino de los cielos es semejante al hombre tratante que busca buenas perlas; al hallar una preciosa perla, vendió todo y la compró.",
+      "bibleReference": "Mateo 13:45-46",
+      "answers": [
+        {
+          "text": "Un tesoro escondido",
+          "isCorrect": false
+        },
+        {
+          "text": "Buena simiente",
+          "isCorrect": false
+        },
+        {
+          "text": "Buenas perlas",
+          "isCorrect": true
+        },
+        {
+          "text": "Toda suerte de peces",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se referían a Jesús los de su tierra al preguntarse de dónde tenía esta sabiduría?",
+      "explanation": "Decían: ¿No es éste el hijo del carpintero? ¿no se llama su madre María?",
+      "bibleReference": "Mateo 13:54-55",
+      "answers": [
+        {
+          "text": "El hijo del sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "El hijo del pescador",
+          "isCorrect": false
+        },
+        {
+          "text": "El hijo del escriba",
+          "isCorrect": false
+        },
+        {
+          "text": "El hijo del carpintero",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no hizo Jesús muchas maravillas en su tierra?",
+      "explanation": "El texto dice que no hizo allí muchas maravillas a causa de la incredulidad de ellos.",
+      "bibleReference": "Mateo 13:58",
+      "answers": [
+        {
+          "text": "Porque era sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "A causa de la incredulidad de ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Herodes lo buscaba",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no había enfermos allí",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

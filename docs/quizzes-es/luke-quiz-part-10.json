@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 10",
+  "description": "Diez preguntas sobre Lucas 10: el envío de los setenta, el regreso con gozo, el buen Samaritano y la visita a Marta y María.",
+  "slug": "luke-quiz-part-10",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo envió el Señor a los otros setenta?",
+      "explanation": "Lucas 10:1 dice que designó otros setenta y los envió de dos en dos delante de sí.",
+      "bibleReference": "Lucas 10:1",
+      "answers": [
+        {
+          "text": "Uno por uno",
+          "isCorrect": false
+        },
+        {
+          "text": "De tres en tres",
+          "isCorrect": false
+        },
+        {
+          "text": "De diez en diez",
+          "isCorrect": false
+        },
+        {
+          "text": "De dos en dos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué imagen describió Jesús cómo los enviaba?",
+      "explanation": "Lucas 10:3 dice: He aquí yo os envío como corderos en medio de lobos.",
+      "bibleReference": "Lucas 10:3",
+      "answers": [
+        {
+          "text": "Como ovejas sin pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Como corderos en medio de lobos",
+          "isCorrect": true
+        },
+        {
+          "text": "Como palomas en medio de halcones",
+          "isCorrect": false
+        },
+        {
+          "text": "Como pescadores en medio del mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debían decir primero al entrar en cualquier casa?",
+      "explanation": "Lucas 10:5 dice que en cualquier casa donde entraran, primeramente debían decir: Paz sea á esta casa.",
+      "bibleReference": "Lucas 10:5",
+      "answers": [
+        {
+          "text": "Paz sea á esta casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Bendito el que viene",
+          "isCorrect": false
+        },
+        {
+          "text": "Arrepentíos, que el reino se acerca",
+          "isCorrect": false
+        },
+        {
+          "text": "Dios guarde a esta familia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué ciudades se habrían arrepentido en cilicio y ceniza si hubieran visto las maravillas hechas en Corazín y Bethsaida?",
+      "explanation": "Lucas 10:13 dice que si en Tiro y en Sidón se hubieran hecho esas maravillas, ya se habrían arrepentido, sentados en cilicio y ceniza.",
+      "bibleReference": "Lucas 10:13",
+      "answers": [
+        {
+          "text": "Sodoma y Gomorra",
+          "isCorrect": false
+        },
+        {
+          "text": "Jerusalem y Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiro y Sidón",
+          "isCorrect": true
+        },
+        {
+          "text": "Nínive y Babilonia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo dijo Jesús que veía caer a Satanás del cielo?",
+      "explanation": "Lucas 10:18 dice: Yo veía á Satanás, como un rayo, que caía del cielo.",
+      "bibleReference": "Lucas 10:18",
+      "answers": [
+        {
+          "text": "Como una estrella",
+          "isCorrect": false
+        },
+        {
+          "text": "Como una piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Como un rayo",
+          "isCorrect": true
+        },
+        {
+          "text": "Como una sombra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué dijo Jesús a los setenta que debían gozarse?",
+      "explanation": "Lucas 10:20 dice que no se gozaran de que los espíritus se les sujetaban, sino de que sus nombres están escritos en los cielos.",
+      "bibleReference": "Lucas 10:20",
+      "answers": [
+        {
+          "text": "De que los espíritus se les sujetan",
+          "isCorrect": false
+        },
+        {
+          "text": "De que pueden hollar serpientes y escorpiones",
+          "isCorrect": false
+        },
+        {
+          "text": "De que las ciudades los reciben con honra",
+          "isCorrect": false
+        },
+        {
+          "text": "De que sus nombres están escritos en los cielos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En la parábola, ¿entre qué ciudades viajaba el hombre que cayó en manos de ladrones?",
+      "explanation": "Lucas 10:30 dice que un hombre descendía de Jerusalem a Jericó y cayó en manos de ladrones.",
+      "bibleReference": "Lucas 10:30",
+      "answers": [
+        {
+          "text": "De Jerusalem a Jericó",
+          "isCorrect": true
+        },
+        {
+          "text": "De Jericó a Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "De Bethsaida a Capernaum",
+          "isCorrect": false
+        },
+        {
+          "text": "De Tiro a Sidón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Además del sacerdote, ¿quién vio al herido y se pasó de un lado?",
+      "explanation": "Lucas 10:32 dice que asimismo un Levita, llegando cerca y viéndole, se pasó de un lado.",
+      "bibleReference": "Lucas 10:32",
+      "answers": [
+        {
+          "text": "Un escriba",
+          "isCorrect": false
+        },
+        {
+          "text": "Un Levita",
+          "isCorrect": true
+        },
+        {
+          "text": "Un publicano",
+          "isCorrect": false
+        },
+        {
+          "text": "Un soldado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto dio el Samaritano al huésped del mesón?",
+      "explanation": "Lucas 10:35 dice que al partir sacó dos denarios y se los dio al huésped.",
+      "bibleReference": "Lucas 10:35",
+      "answers": [
+        {
+          "text": "Diez denarios",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos denarios",
+          "isCorrect": true
+        },
+        {
+          "text": "Un talento",
+          "isCorrect": false
+        },
+        {
+          "text": "Treinta piezas de plata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué había escogido María?",
+      "explanation": "Lucas 10:42 dice que María escogió la buena parte, la cual no le será quitada.",
+      "bibleReference": "Lucas 10:42",
+      "answers": [
+        {
+          "text": "La buena parte",
+          "isCorrect": true
+        },
+        {
+          "text": "El primer lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "El servicio de la mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "La parte del primogénito",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

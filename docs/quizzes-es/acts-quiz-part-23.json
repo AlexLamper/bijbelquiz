@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 23",
+  "description": "Diez preguntas sobre Hechos 23: el discurso de Pablo ante el concilio, la conjuración de los Judíos para matarle y su traslado a Cesarea ante el gobernador Félix.",
+  "slug": "acts-quiz-part-23",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Quién mandó que golpearan a Pablo en la boca cuando habló ante el concilio?",
+      "explanation": "El príncipe de los sacerdotes, Ananías, mandó a los que estaban delante de él que hirieran a Pablo en la boca.",
+      "bibleReference": "Hechos 23:1-2",
+      "answers": [
+        {
+          "text": "El tribuno de la fortaleza",
+          "isCorrect": false
+        },
+        {
+          "text": "Ananías, el príncipe de los sacerdotes",
+          "isCorrect": true
+        },
+        {
+          "text": "Félix el Presidente",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno de los escribas de los Fariseos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llamó Pablo al que mandó golpearle?",
+      "explanation": "Pablo le dijo que Dios le heriría y le llamó \"pared blanqueada\", porque le juzgaba conforme a la ley y mandaba herirle contra la ley.",
+      "bibleReference": "Hechos 23:3",
+      "answers": [
+        {
+          "text": "Sepulcro abierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Caña sacudida",
+          "isCorrect": false
+        },
+        {
+          "text": "Lobo rapaz",
+          "isCorrect": false
+        },
+        {
+          "text": "Pared blanqueada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Pablo de sí mismo al ver que el concilio estaba formado por Saduceos y Fariseos?",
+      "explanation": "Pablo clamó en el concilio que era Fariseo, hijo de Fariseo, y que era juzgado por la esperanza y la resurrección de los muertos.",
+      "bibleReference": "Hechos 23:6",
+      "answers": [
+        {
+          "text": "Que era Fariseo, hijo de Fariseo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que era Saduceo, hijo de Saduceo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era levita, hijo de sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era escriba, hijo de escriba",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el texto, ¿qué niegan los Saduceos?",
+      "explanation": "Los Saduceos dicen que no hay resurrección, ni ángel, ni espíritu, mientras que los Fariseos confiesan ambas cosas.",
+      "bibleReference": "Hechos 23:8",
+      "answers": [
+        {
+          "text": "La ley de Moisés y los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "El templo y los sacrificios",
+          "isCorrect": false
+        },
+        {
+          "text": "La resurrección, el ángel y el espíritu",
+          "isCorrect": true
+        },
+        {
+          "text": "El ayuno y las oraciones",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según lo que el Señor dijo a Pablo de noche, ¿dónde debía testificar también?",
+      "explanation": "El Señor le dijo: Confía, Pablo; como has testificado de mí en Jerusalem, así es menester que testifiques también en Roma.",
+      "bibleReference": "Hechos 23:11",
+      "answers": [
+        {
+          "text": "En Antioquía",
+          "isCorrect": false
+        },
+        {
+          "text": "En Éfeso",
+          "isCorrect": false
+        },
+        {
+          "text": "En Roma",
+          "isCorrect": true
+        },
+        {
+          "text": "En Damasco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos eran los que se habían conjurado para matar a Pablo?",
+      "explanation": "Eran más de cuarenta los que habían hecho voto bajo maldición de no comer ni beber hasta matar a Pablo.",
+      "bibleReference": "Hechos 23:12-13",
+      "answers": [
+        {
+          "text": "Más de cuarenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Más de doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Más de veinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Más de cien",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién oyó las asechanzas y avisó a Pablo en la fortaleza?",
+      "explanation": "Un hijo de la hermana de Pablo oyó las asechanzas, entró en la fortaleza y dio aviso a Pablo.",
+      "bibleReference": "Hechos 23:16",
+      "answers": [
+        {
+          "text": "Un centurión del tribuno",
+          "isCorrect": false
+        },
+        {
+          "text": "Un escriba de los Fariseos",
+          "isCorrect": false
+        },
+        {
+          "text": "Un siervo del sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Un hijo de la hermana de Pablo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos hombres de a caballo mandó preparar el tribuno para llevar a Pablo?",
+      "explanation": "El tribuno mandó preparar doscientos soldados, setenta de a caballo y doscientos lanceros para ir hasta Cesarea.",
+      "bibleReference": "Hechos 23:23",
+      "answers": [
+        {
+          "text": "Treinta",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuarenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cien",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién escribió la carta dirigida al gobernador Félix?",
+      "explanation": "La carta comenzaba: Claudio Lisias al excelentísimo gobernador Félix: Salud.",
+      "bibleReference": "Hechos 23:25-26",
+      "answers": [
+        {
+          "text": "Claudio Lisias",
+          "isCorrect": true
+        },
+        {
+          "text": "Porcio Festo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ananías",
+          "isCorrect": false
+        },
+        {
+          "text": "El rey Agripa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde mandó Félix que guardaran a Pablo hasta que vinieran sus acusadores?",
+      "explanation": "El gobernador dijo que le oiría cuando vinieran sus acusadores y mandó que le guardaran en el pretorio de Herodes.",
+      "bibleReference": "Hechos 23:35",
+      "answers": [
+        {
+          "text": "En la cárcel de Antipatris",
+          "isCorrect": false
+        },
+        {
+          "text": "En la fortaleza de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "En la casa del centurión",
+          "isCorrect": false
+        },
+        {
+          "text": "En el pretorio de Herodes",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

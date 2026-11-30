@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 14",
+  "description": "Diez preguntas sobre Juan 14: las muchas moradas, el camino, la verdad y la vida, y la promesa del Consolador.",
+  "slug": "john-quiz-part-14",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué dice Jesús que hay en la casa de su Padre?",
+      "explanation": "Juan 14:2 dice: \"En la casa de mi Padre muchas moradas hay\".",
+      "bibleReference": "Juan 14:2",
+      "answers": [
+        {
+          "text": "Doce tronos",
+          "isCorrect": false
+        },
+        {
+          "text": "Un gran banquete",
+          "isCorrect": false
+        },
+        {
+          "text": "Muchas moradas",
+          "isCorrect": true
+        },
+        {
+          "text": "Un solo aposento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué discípulo dijo: \"Señor, no sabemos á dónde vas\"?",
+      "explanation": "En Juan 14:5 es Tomás quien dice que no saben a dónde va ni pueden saber el camino.",
+      "bibleReference": "Juan 14:5",
+      "answers": [
+        {
+          "text": "Tomás",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Juan",
+          "isCorrect": false
+        },
+        {
+          "text": "Andrés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué responde Jesús en Juan 14:6?",
+      "explanation": "Jesús dice: \"Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí\".",
+      "bibleReference": "Juan 14:6",
+      "answers": [
+        {
+          "text": "Yo soy la resurrección y la vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy la luz del mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy la puerta de las ovejas",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy el camino, y la verdad, y la vida",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pidió Felipe a Jesús?",
+      "explanation": "En Juan 14:8 Felipe dijo: \"Señor, muéstranos el Padre, y nos basta\".",
+      "bibleReference": "Juan 14:8",
+      "answers": [
+        {
+          "text": "Que les enseñara a orar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que les mostrara el Padre",
+          "isCorrect": true
+        },
+        {
+          "text": "Que les diera una señal del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que les dijera quién le entregaría",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué hará el que cree en él?",
+      "explanation": "Juan 14:12 dice que el que cree en él hará las obras que él hace, y mayores que éstas, porque él va al Padre.",
+      "bibleReference": "Juan 14:12",
+      "answers": [
+        {
+          "text": "Ninguna obra, solo esperará",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo obras menores que las suyas",
+          "isCorrect": false
+        },
+        {
+          "text": "Las obras de la ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Las obras que él hace, y mayores",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llama Jesús al otro Consolador que el Padre les dará?",
+      "explanation": "Juan 14:16-17 dice que el Padre les dará otro Consolador, el Espíritu de verdad.",
+      "bibleReference": "Juan 14:16-17",
+      "answers": [
+        {
+          "text": "El ángel del Señor",
+          "isCorrect": false
+        },
+        {
+          "text": "El profeta que ha de venir",
+          "isCorrect": false
+        },
+        {
+          "text": "El Espíritu de verdad",
+          "isCorrect": true
+        },
+        {
+          "text": "El Hijo del hombre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué promete Jesús en Juan 14:18?",
+      "explanation": "Jesús dice: \"No os dejaré huérfanos: vendré á vosotros\".",
+      "bibleReference": "Juan 14:18",
+      "answers": [
+        {
+          "text": "Que les dará riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no los dejará huérfanos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que nunca morirán",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no tendrán aflicción",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué preguntó a Jesús Judas, no el Iscariote?",
+      "explanation": "En Juan 14:22 Judas, no el Iscariote, pregunta por qué Jesús se ha de manifestar a ellos y no al mundo.",
+      "bibleReference": "Juan 14:22",
+      "answers": [
+        {
+          "text": "Por qué se manifestaría a ellos y no al mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "Por qué no les mostraba al Padre ahora",
+          "isCorrect": false
+        },
+        {
+          "text": "Cómo podían ellos saber el camino",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuándo volvería con ellos a Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jesús que hará el Consolador, el Espíritu Santo?",
+      "explanation": "Juan 14:26 dice que él les enseñará todas las cosas y les recordará todo lo que Jesús les ha dicho.",
+      "bibleReference": "Juan 14:26",
+      "answers": [
+        {
+          "text": "Les dará la ley escrita en tablas",
+          "isCorrect": false
+        },
+        {
+          "text": "Juzgará a las naciones en aquel día",
+          "isCorrect": false
+        },
+        {
+          "text": "Les enseñará y les recordará todo lo que Jesús dijo",
+          "isCorrect": true
+        },
+        {
+          "text": "Les mostrará el camino a Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué les deja Jesús, según Juan 14:27?",
+      "explanation": "Jesús dice: \"La paz os dejo, mi paz os doy: no como el mundo la da, yo os la doy\".",
+      "bibleReference": "Juan 14:27",
+      "answers": [
+        {
+          "text": "Su paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Su manto",
+          "isCorrect": false
+        },
+        {
+          "text": "Su bolsa",
+          "isCorrect": false
+        },
+        {
+          "text": "Su espada",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

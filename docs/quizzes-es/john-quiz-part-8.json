@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 8",
+  "description": "Diez preguntas sobre Juan 8: la mujer tomada en adulterio, Jesús como la luz del mundo y su discusión con los Judíos sobre Abraham.",
+  "slug": "john-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quién trajeron los escribas y los Fariseos ante Jesús en el templo?",
+      "explanation": "Juan 8:3 dice que los escribas y los Fariseos le trajeron una mujer tomada en adulterio y la pusieron en medio.",
+      "bibleReference": "Juan 8:3",
+      "answers": [
+        {
+          "text": "Una mujer tomada en adulterio",
+          "isCorrect": true
+        },
+        {
+          "text": "Un hombre ciego de nacimiento",
+          "isCorrect": false
+        },
+        {
+          "text": "Un niño enfermo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un recaudador de impuestos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacía Jesús mientras le preguntaban sobre la mujer?",
+      "explanation": "Juan 8:6 dice que Jesús, inclinado hacia abajo, escribía en tierra con el dedo.",
+      "bibleReference": "Juan 8:6",
+      "answers": [
+        {
+          "text": "Leía el libro de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Oraba en voz alta",
+          "isCorrect": false
+        },
+        {
+          "text": "Escribía en tierra con el dedo",
+          "isCorrect": true
+        },
+        {
+          "text": "Se sentaba en silencio en el monte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién, según Jesús, debía arrojar la primera piedra contra la mujer?",
+      "explanation": "En Juan 8:7 Jesús dice: \"El que de vosotros esté sin pecado, arroje contra ella la piedra el primero\".",
+      "bibleReference": "Juan 8:7",
+      "answers": [
+        {
+          "text": "El más viejo de los presentes",
+          "isCorrect": false
+        },
+        {
+          "text": "El que de ellos estuviera sin pecado",
+          "isCorrect": true
+        },
+        {
+          "text": "El testigo que la había visto",
+          "isCorrect": false
+        },
+        {
+          "text": "El sumo sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué orden se fueron los acusadores de la mujer?",
+      "explanation": "Juan 8:9 dice que salían uno a uno, comenzando desde los más viejos hasta los postreros.",
+      "bibleReference": "Juan 8:9",
+      "answers": [
+        {
+          "text": "Todos juntos, a la vez y en silencio",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno a uno, comenzando por los más jóvenes",
+          "isCorrect": false
+        },
+        {
+          "text": "Primero los Fariseos y luego los escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno a uno, comenzando por los más viejos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo Jesús finalmente a la mujer?",
+      "explanation": "En Juan 8:11 Jesús le dice: \"Ni yo te condeno: vete, y no peques más\".",
+      "bibleReference": "Juan 8:11",
+      "answers": [
+        {
+          "text": "Ve y muéstrate al sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Ni yo te condeno: vete, y no peques más",
+          "isCorrect": true
+        },
+        {
+          "text": "Tu fe te ha salvado, ve en paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Ve y lávate en el estanque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jesús de sí mismo en Juan 8:12?",
+      "explanation": "Jesús dice: \"Yo soy la luz del mundo\", y añade que el que le sigue no andará en tinieblas.",
+      "bibleReference": "Juan 8:12",
+      "answers": [
+        {
+          "text": "Yo soy la luz del mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "Yo soy el pan de vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy la vid verdadera",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy la puerta de las ovejas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué lugar del templo dijo Jesús estas palabras sin que nadie le prendiera?",
+      "explanation": "Juan 8:20 dice que habló estas palabras en el lugar de las limosnas, enseñando en el templo, y nadie le prendió.",
+      "bibleReference": "Juan 8:20",
+      "answers": [
+        {
+          "text": "En el portal de Salomón",
+          "isCorrect": false
+        },
+        {
+          "text": "En el atrio de los gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto al altar",
+          "isCorrect": false
+        },
+        {
+          "text": "En el lugar de las limosnas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué hará la verdad a los que la conozcan?",
+      "explanation": "En Juan 8:32 Jesús dice: \"conoceréis la verdad, y la verdad os libertará\".",
+      "bibleReference": "Juan 8:31-32",
+      "answers": [
+        {
+          "text": "Los juzgará",
+          "isCorrect": false
+        },
+        {
+          "text": "Los hará ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los libertará",
+          "isCorrect": true
+        },
+        {
+          "text": "Los apartará del mundo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué acusaron los Judíos a Jesús en Juan 8:48?",
+      "explanation": "Los Judíos le dijeron que era Samaritano y que tenía demonio.",
+      "bibleReference": "Juan 8:48",
+      "answers": [
+        {
+          "text": "De ser Samaritano y tener demonio",
+          "isCorrect": true
+        },
+        {
+          "text": "De ser Galileo y glotón",
+          "isCorrect": false
+        },
+        {
+          "text": "De ser amigo de publicanos",
+          "isCorrect": false
+        },
+        {
+          "text": "De ser falso profeta de Egipto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijeron los Judíos sobre la edad de Jesús cuando habló de Abraham?",
+      "explanation": "En Juan 8:57 le dijeron: \"Aun no tienes cincuenta años, ¿y has visto á Abraham?\".",
+      "bibleReference": "Juan 8:57",
+      "answers": [
+        {
+          "text": "Que aún no tenía treinta años",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era más joven que sus discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que aún no tenía cincuenta años",
+          "isCorrect": true
+        },
+        {
+          "text": "Que aún no tenía cuarenta años",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

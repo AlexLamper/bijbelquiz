@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 27",
+  "description": "Diez preguntas sobre Mateo 27: Jesús ante Pilato, Barrabás, la crucifixión en Gólgotha, la muerte de Jesús y su sepultura.",
+  "slug": "matthew-quiz-part-27",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quién entregaron atado a Jesús por la mañana?",
+      "explanation": "Mateo 27:2 dice que le llevaron atado y le entregaron a Poncio Pilato presidente.",
+      "bibleReference": "Mateo 27:2",
+      "answers": [
+        {
+          "text": "A Herodes el rey de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "A César en la ciudad de Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "Al centurión de Capernaum",
+          "isCorrect": false
+        },
+        {
+          "text": "A Poncio Pilato presidente",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué compraron los príncipes de los sacerdotes con las piezas de plata que devolvió Judas?",
+      "explanation": "Mateo 27:7 dice que compraron el campo del alfarero, por sepultura para los extranjeros.",
+      "bibleReference": "Mateo 27:6-7",
+      "answers": [
+        {
+          "text": "Un cordero para la pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "El campo del alfarero",
+          "isCorrect": true
+        },
+        {
+          "text": "Un velo nuevo para el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Una casa para los pobres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba el preso famoso que tenían en aquel tiempo?",
+      "explanation": "Mateo 27:16 dice que tenían un preso famoso que se llamaba Barrabás.",
+      "bibleReference": "Mateo 27:16",
+      "answers": [
+        {
+          "text": "Simón",
+          "isCorrect": false
+        },
+        {
+          "text": "Caifás",
+          "isCorrect": false
+        },
+        {
+          "text": "Barrabás",
+          "isCorrect": true
+        },
+        {
+          "text": "José",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandó decir a Pilato su mujer mientras él estaba en el tribunal?",
+      "explanation": "Su mujer le envió a decir que no tuviera que ver con aquel justo, porque había padecido muchas cosas en sueños por causa de él.",
+      "bibleReference": "Mateo 27:19",
+      "answers": [
+        {
+          "text": "Que había padecido mucho en sueños por causa de Jesús",
+          "isCorrect": true
+        },
+        {
+          "text": "Que soltara a Barrabás enseguida al pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que llamara a los soldados del pretorio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el pueblo quería hacer rey a Jesús",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Pilato cuando vio que nada adelantaba y crecía el alboroto?",
+      "explanation": "Mateo 27:24 dice que tomó agua y se lavó las manos delante del pueblo, diciendo: \"Inocente soy yo de la sangre de este justo.\"",
+      "bibleReference": "Mateo 27:24",
+      "answers": [
+        {
+          "text": "Rasgó sus vestidos delante de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Se lavó las manos delante del pueblo",
+          "isCorrect": true
+        },
+        {
+          "text": "Se fue a su casa sin decir nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandó callar a los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién cargaron para que llevara la cruz de Jesús?",
+      "explanation": "Mateo 27:32 dice que hallaron a un Cireneo llamado Simón, y a éste cargaron para que llevase su cruz.",
+      "bibleReference": "Mateo 27:32",
+      "answers": [
+        {
+          "text": "A José de Arimatea",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "A un soldado romano",
+          "isCorrect": false
+        },
+        {
+          "text": "A Simón, un Cireneo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué significa \"Gólgotha\", según el texto?",
+      "explanation": "Mateo 27:33 dice que llegaron al lugar que se llama Gólgotha, que es dicho, El lugar de la calavera.",
+      "bibleReference": "Mateo 27:33",
+      "answers": [
+        {
+          "text": "El lugar de la calavera",
+          "isCorrect": true
+        },
+        {
+          "text": "El huerto de los olivos",
+          "isCorrect": false
+        },
+        {
+          "text": "El campo de sangre",
+          "isCorrect": false
+        },
+        {
+          "text": "La puerta de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Desde qué hora hasta qué hora hubo tinieblas sobre toda la tierra?",
+      "explanation": "Mateo 27:45 dice que desde la hora de sexta hubo tinieblas sobre toda la tierra hasta la hora de nona.",
+      "bibleReference": "Mateo 27:45",
+      "answers": [
+        {
+          "text": "Desde la tercera hasta la sexta",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde la nona hasta la noche",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde la sexta hasta la nona",
+          "isCorrect": true
+        },
+        {
+          "text": "Desde la mañana hasta el mediodía",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijeron el centurión y los que estaban con él al ver el terremoto?",
+      "explanation": "Ellos temieron en gran manera, diciendo: \"Verdaderamente Hijo de Dios era éste.\"",
+      "bibleReference": "Mateo 27:54",
+      "answers": [
+        {
+          "text": "\"Este era un hombre justo y nada más\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Elías ha venido a librarle\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Verdaderamente Hijo de Dios era éste\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Este es el Rey de Israel\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De dónde era el hombre rico llamado José que pidió el cuerpo de Jesús?",
+      "explanation": "Mateo 27:57-58 dice que vino un hombre rico de Arimatea, llamado José, y pidió a Pilato el cuerpo de Jesús.",
+      "bibleReference": "Mateo 27:57-58",
+      "answers": [
+        {
+          "text": "De Cirene",
+          "isCorrect": false
+        },
+        {
+          "text": "De Arimatea",
+          "isCorrect": true
+        },
+        {
+          "text": "De Bethania",
+          "isCorrect": false
+        },
+        {
+          "text": "De Magdala",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 15",
+  "description": "Diez preguntas sobre Marcos 15: Jesús ante Pilato, Barrabás, la corona de espinas, la crucifixión en Gólgotha, la muerte de Jesús y su sepultura.",
+  "slug": "mark-quiz-part-15",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por la mañana, después de tener consejo, ¿a quién entregaron a Jesús atado?",
+      "explanation": "Los príncipes de los sacerdotes, con los ancianos, los escribas y todo el concilio, llevaron a Jesús atado y le entregaron a Pilato.",
+      "bibleReference": "Marcos 15:1",
+      "answers": [
+        {
+          "text": "A Pilato",
+          "isCorrect": true
+        },
+        {
+          "text": "A Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Al centurión",
+          "isCorrect": false
+        },
+        {
+          "text": "A Simón Cireneo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién era Barrabás?",
+      "explanation": "Barrabás estaba preso con sus compañeros de motín, que habían hecho muerte en una revuelta.",
+      "bibleReference": "Marcos 15:7",
+      "answers": [
+        {
+          "text": "Un senador noble que esperaba el reino de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Un preso con compañeros de motín que habían matado en una revuelta",
+          "isCorrect": true
+        },
+        {
+          "text": "Un discípulo que había seguido a Jesús desde Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "Un soldado de la cohorte del Pretorio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué vistieron y coronaron los soldados a Jesús en el Pretorio?",
+      "explanation": "Los soldados le vistieron de púrpura y le pusieron una corona tejida de espinas.",
+      "bibleReference": "Marcos 15:16-17",
+      "answers": [
+        {
+          "text": "De blanco, con una corona de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "De lino, con una corona de olivo",
+          "isCorrect": false
+        },
+        {
+          "text": "De saco, con ceniza sobre la cabeza",
+          "isCorrect": false
+        },
+        {
+          "text": "De púrpura, con una corona tejida de espinas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quién cargaron para que llevase la cruz de Jesús?",
+      "explanation": "Cargaron a uno que pasaba, Simón Cireneo, padre de Alejandro y de Rufo, que venía del campo, para que llevase su cruz.",
+      "bibleReference": "Marcos 15:21",
+      "answers": [
+        {
+          "text": "A José de Arimatea",
+          "isCorrect": false
+        },
+        {
+          "text": "A Simón Cireneo",
+          "isCorrect": true
+        },
+        {
+          "text": "A Barrabás",
+          "isCorrect": false
+        },
+        {
+          "text": "A uno de los ladrones",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué quiere decir Gólgotha?",
+      "explanation": "El texto dice que Gólgotha, declarado, quiere decir \"Lugar de la Calavera\".",
+      "bibleReference": "Marcos 15:22",
+      "answers": [
+        {
+          "text": "Monte de las Olivas",
+          "isCorrect": false
+        },
+        {
+          "text": "Lugar de la Calavera",
+          "isCorrect": true
+        },
+        {
+          "text": "Casa del pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Valle de la sombra de muerte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué hora crucificaron a Jesús?",
+      "explanation": "El texto dice que era la hora de las tres cuando le crucificaron.",
+      "bibleReference": "Marcos 15:25",
+      "answers": [
+        {
+          "text": "A la hora de sexta",
+          "isCorrect": false
+        },
+        {
+          "text": "A la hora de nona",
+          "isCorrect": false
+        },
+        {
+          "text": "A la hora de las tres",
+          "isCorrect": true
+        },
+        {
+          "text": "Al canto del gallo, de madrugada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué quiere decir \"Eloi, Eloi, ¿lama sabachthani?\"?",
+      "explanation": "El texto lo declara: \"Dios mío, Dios mío, ¿por qué me has desamparado?\".",
+      "bibleReference": "Marcos 15:34",
+      "answers": [
+        {
+          "text": "Dios mío, Dios mío, ¿por qué me has desamparado?",
+          "isCorrect": true
+        },
+        {
+          "text": "Elías, Elías, ven pronto a quitarme de aquí",
+          "isCorrect": false
+        },
+        {
+          "text": "Señor, acuérdate de tu siervo en esta hora",
+          "isCorrect": false
+        },
+        {
+          "text": "Padre, sálvame de esta cruz y de esta hora",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pasó al velo del templo cuando Jesús espiró?",
+      "explanation": "Entonces el velo del templo se rasgó en dos, de alto a bajo.",
+      "bibleReference": "Marcos 15:37-38",
+      "answers": [
+        {
+          "text": "Se quemó por completo delante del pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cayó al suelo entero",
+          "isCorrect": false
+        },
+        {
+          "text": "Se rasgó en dos, de alto a bajo",
+          "isCorrect": true
+        },
+        {
+          "text": "Se cerró con un sello",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo el centurión al ver cómo había espirado Jesús?",
+      "explanation": "El centurión que estaba delante de él dijo: \"Verdaderamente este hombre era el Hijo de Dios\".",
+      "bibleReference": "Marcos 15:39",
+      "answers": [
+        {
+          "text": "A otros salvó, a sí mismo no se puede salvar",
+          "isCorrect": false
+        },
+        {
+          "text": "Veamos si vendrá Elías a quitarle",
+          "isCorrect": false
+        },
+        {
+          "text": "Si es el Rey de Israel, descienda ahora de la cruz",
+          "isCorrect": false
+        },
+        {
+          "text": "Verdaderamente este hombre era el Hijo de Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién entró a Pilato y pidió el cuerpo de Jesús?",
+      "explanation": "José de Arimatea, senador noble que también esperaba el reino de Dios, entró osadamente a Pilato y pidió el cuerpo de Jesús.",
+      "bibleReference": "Marcos 15:43",
+      "answers": [
+        {
+          "text": "Simón Cireneo",
+          "isCorrect": false
+        },
+        {
+          "text": "El centurión",
+          "isCorrect": false
+        },
+        {
+          "text": "José de Arimatea",
+          "isCorrect": true
+        },
+        {
+          "text": "María Magdalena con las otras mujeres",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 8",
+  "description": "Diez preguntas sobre Marcos 8: la alimentación de los cuatro mil, la levadura de los Fariseos, el ciego de Bethsaida, la confesión de Pedro y el llamado a tomar la cruz.",
+  "slug": "mark-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cuántos días hacía que la multitud estaba con Jesús sin tener qué comer?",
+      "explanation": "Jesús dijo: Tengo compasión de la multitud, porque ya hace tres días que están conmigo, y no tienen qué comer.",
+      "bibleReference": "Marcos 8:2",
+      "answers": [
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Un día",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres días",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos panes tenían los discípulos cuando Jesús les preguntó?",
+      "explanation": "Jesús les preguntó cuántos panes tenían, y ellos dijeron: Siete.",
+      "bibleReference": "Marcos 8:5",
+      "answers": [
+        {
+          "text": "Doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos eran, aproximadamente, los que comieron?",
+      "explanation": "Marcos 8:9 dice que los que comieron eran como cuatro mil, y los despidió.",
+      "bibleReference": "Marcos 8:9",
+      "answers": [
+        {
+          "text": "Como dos mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Como diez mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Como mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Como cuatro mil",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A qué lugar llegó Jesús en el barco después de despedir a la multitud?",
+      "explanation": "Entrando en el barco con sus discípulos, vino a las partes de Dalmanutha.",
+      "bibleReference": "Marcos 8:10",
+      "answers": [
+        {
+          "text": "A las partes de Dalmanutha",
+          "isCorrect": true
+        },
+        {
+          "text": "A la tierra de Genezaret",
+          "isCorrect": false
+        },
+        {
+          "text": "A los términos de Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "A la aldea de Bethphagé",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué levadura mandó Jesús a sus discípulos que se guardaran?",
+      "explanation": "Les dijo: Mirad, guardaos de la levadura de los Fariseos, y de la levadura de Herodes.",
+      "bibleReference": "Marcos 8:15",
+      "answers": [
+        {
+          "text": "De la de los publicanos y pecadores",
+          "isCorrect": false
+        },
+        {
+          "text": "De la de los Gentiles y Samaritanos",
+          "isCorrect": false
+        },
+        {
+          "text": "De la del pan que compraron en el camino",
+          "isCorrect": false
+        },
+        {
+          "text": "De la de los Fariseos y la de Herodes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo el ciego de Bethsaida la primera vez que Jesús le puso las manos?",
+      "explanation": "El ciego miró y dijo: Veo los hombres, pues veo que andan como árboles.",
+      "bibleReference": "Marcos 8:22-24",
+      "answers": [
+        {
+          "text": "Que veía todo claramente y de lejos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que veía a los hombres como árboles que andaban",
+          "isCorrect": true
+        },
+        {
+          "text": "Que solo veía una luz muy fuerte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no veía absolutamente nada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué región caminaba Jesús cuando preguntó quién decían los hombres que era él?",
+      "explanation": "Salió Jesús con sus discípulos por las aldeas de Cesarea de Filipo, y en el camino les preguntó quién decían los hombres que era.",
+      "bibleReference": "Marcos 8:27",
+      "answers": [
+        {
+          "text": "Por los términos de Decápolis",
+          "isCorrect": false
+        },
+        {
+          "text": "Por las calles de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Por las aldeas de Cesarea de Filipo",
+          "isCorrect": true
+        },
+        {
+          "text": "Por los campos de Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Pedro cuando Jesús preguntó: Y vosotros, quién decís que soy yo?",
+      "explanation": "Respondiendo Pedro, le dijo: Tú eres el Cristo.",
+      "bibleReference": "Marcos 8:29",
+      "answers": [
+        {
+          "text": "Tú eres el Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Tú eres Elías",
+          "isCorrect": false
+        },
+        {
+          "text": "Tú eres Juan Bautista",
+          "isCorrect": false
+        },
+        {
+          "text": "Tú eres uno de los profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús a Pedro cuando éste comenzó a reprenderle?",
+      "explanation": "Jesús riñó a Pedro diciendo: Apártate de mí, Satanás; porque no sabes las cosas que son de Dios, sino las de los hombres.",
+      "bibleReference": "Marcos 8:32-33",
+      "answers": [
+        {
+          "text": "Bienaventurado eres, Simón",
+          "isCorrect": false
+        },
+        {
+          "text": "Apacienta mis ovejas",
+          "isCorrect": false
+        },
+        {
+          "text": "Apártate de mí, Satanás",
+          "isCorrect": true
+        },
+        {
+          "text": "Ve en paz, tu fe te ha salvado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debe hacer el que quiera venir en pos de Jesús?",
+      "explanation": "Jesús dijo: Cualquiera que quisiere venir en pos de mí, niéguese a sí mismo, y tome su cruz, y sígame.",
+      "bibleReference": "Marcos 8:34",
+      "answers": [
+        {
+          "text": "Vender sus tierras y dar el dinero al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Negarse a sí mismo, tomar su cruz y seguirle",
+          "isCorrect": true
+        },
+        {
+          "text": "Ayunar dos veces por semana sin falta",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar la tradición de los ancianos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

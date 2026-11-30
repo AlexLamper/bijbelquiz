@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Romanos 1: el saludo de Pablo a los de Roma, el evangelio como potencia de Dios y la ira de Dios contra la impiedad de los hombres.",
+  "slug": "romans-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo se presenta Pablo al comienzo de la carta?",
+      "explanation": "Pablo se presenta como siervo de Jesucristo, llamado a ser apóstol, apartado para el evangelio de Dios.",
+      "bibleReference": "Romanos 1:1",
+      "answers": [
+        {
+          "text": "Como sacerdote del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como siervo de Jesucristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Como profeta de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Como anciano de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la carne, ¿de qué simiente fue hecho el Hijo de Dios?",
+      "explanation": "El Hijo fue hecho de la simiente de David según la carne.",
+      "bibleReference": "Romanos 1:3",
+      "answers": [
+        {
+          "text": "De la simiente de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De la simiente de Aarón",
+          "isCorrect": false
+        },
+        {
+          "text": "De la simiente de Elías",
+          "isCorrect": false
+        },
+        {
+          "text": "De la simiente de David",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por medio de qué fue declarado Hijo de Dios con potencia?",
+      "explanation": "Fue declarado Hijo de Dios con potencia, según el espíritu de santidad, por la resurrección de los muertos.",
+      "bibleReference": "Romanos 1:4",
+      "answers": [
+        {
+          "text": "Por la resurrección de los muertos",
+          "isCorrect": true
+        },
+        {
+          "text": "Por las obras de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la voz de los ángeles",
+          "isCorrect": false
+        },
+        {
+          "text": "Por el bautismo en el Jordán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes dirige Pablo esta carta?",
+      "explanation": "Pablo escribe a todos los que están en Roma, amados de Dios, llamados santos.",
+      "bibleReference": "Romanos 1:7",
+      "answers": [
+        {
+          "text": "A los que están en Corinto",
+          "isCorrect": false
+        },
+        {
+          "text": "A los Judíos de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "A todos los que están en Roma",
+          "isCorrect": true
+        },
+        {
+          "text": "A las iglesias de Galacia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué da gracias Pablo a Dios por los creyentes de Roma?",
+      "explanation": "Pablo da gracias porque la fe de ellos es predicada en todo el mundo.",
+      "bibleReference": "Romanos 1:8",
+      "answers": [
+        {
+          "text": "Porque le enviaron una ofrenda",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque le visitaron en la cárcel",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque su fe es predicada en todo el mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque guardaban toda la ley",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes dice Pablo que es deudor?",
+      "explanation": "Pablo dice que es deudor a Griegos y a bárbaros, a sabios y a no sabios.",
+      "bibleReference": "Romanos 1:14",
+      "answers": [
+        {
+          "text": "A Griegos y bárbaros, a sabios y no sabios",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo a los Judíos que viven en Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "A los reyes y gobernadores de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "A los ancianos y sacerdotes de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué es el evangelio, según el versículo 16?",
+      "explanation": "Pablo no se avergüenza del evangelio, porque es potencia de Dios para salud a todo aquel que cree.",
+      "bibleReference": "Romanos 1:16",
+      "answers": [
+        {
+          "text": "Una nueva ley dada solo para los Gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Sabiduría de los Griegos y de los sabios",
+          "isCorrect": false
+        },
+        {
+          "text": "Una tradición de los padres de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Potencia de Dios para salud a todo aquel que cree",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué frase cita Pablo como \"está escrito\" en el versículo 17?",
+      "explanation": "Pablo dice que en el evangelio la justicia de Dios se descubre de fe en fe, como está escrito: Mas el justo vivirá por la fe.",
+      "bibleReference": "Romanos 1:17",
+      "answers": [
+        {
+          "text": "El justo será guardado por la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Mas el justo vivirá por la fe",
+          "isCorrect": true
+        },
+        {
+          "text": "Bienaventurado el que guarda la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "El temor de Dios es el principio de la sabiduría",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En semejanza de qué trocaron los hombres la gloria del Dios incorruptible?",
+      "explanation": "Trocaron la gloria del Dios incorruptible en semejanza de imagen de hombre corruptible, de aves, de animales de cuatro pies y de serpientes.",
+      "bibleReference": "Romanos 1:23",
+      "answers": [
+        {
+          "text": "De hombre corruptible, aves, animales de cuatro pies y serpientes",
+          "isCorrect": true
+        },
+        {
+          "text": "Del sol, de la luna, de las estrellas y del mar",
+          "isCorrect": false
+        },
+        {
+          "text": "De montes, de ríos, de árboles y de fuentes",
+          "isCorrect": false
+        },
+        {
+          "text": "De ángeles, de querubines, de serafines y de reyes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué mudaron la verdad de Dios?",
+      "explanation": "Mudaron la verdad de Dios en mentira, honrando y sirviendo a las criaturas antes que al Criador.",
+      "bibleReference": "Romanos 1:25",
+      "answers": [
+        {
+          "text": "En tradición",
+          "isCorrect": false
+        },
+        {
+          "text": "En sabiduría",
+          "isCorrect": false
+        },
+        {
+          "text": "En ley",
+          "isCorrect": false
+        },
+        {
+          "text": "En mentira",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

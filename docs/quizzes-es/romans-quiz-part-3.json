@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Romanos 3: la ventaja del Judío, todos debajo de pecado y la justicia de Dios por la fe de Jesucristo.",
+  "slug": "romans-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cuál es la primera ventaja del Judío que menciona Pablo?",
+      "explanation": "Pablo dice que lo primero es que la palabra de Dios les ha sido confiada.",
+      "bibleReference": "Romanos 3:1-2",
+      "answers": [
+        {
+          "text": "Que la palabra de Dios les ha sido confiada",
+          "isCorrect": true
+        },
+        {
+          "text": "Que viven en la tierra prometida",
+          "isCorrect": false
+        },
+        {
+          "text": "Que son más numerosos que los Gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Que nunca han sido incrédulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Pablo de Dios y de todo hombre en el versículo 4?",
+      "explanation": "Pablo dice: sea Dios verdadero, mas todo hombre mentiroso.",
+      "bibleReference": "Romanos 3:4",
+      "answers": [
+        {
+          "text": "Que Dios y el hombre son iguales en verdad",
+          "isCorrect": false
+        },
+        {
+          "text": "Que todo hombre es justo ante Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Dios sea verdadero y todo hombre mentiroso",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Dios cambia según los hombres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué frase decían algunos, calumniosamente, que Pablo y los suyos enseñaban?",
+      "explanation": "Algunos decían que ellos enseñaban: Hagamos males para que vengan bienes; la condenación de los tales es justa.",
+      "bibleReference": "Romanos 3:8",
+      "answers": [
+        {
+          "text": "Comamos y bebamos, que mañana moriremos",
+          "isCorrect": false
+        },
+        {
+          "text": "Hagamos males para que vengan bienes",
+          "isCorrect": true
+        },
+        {
+          "text": "Guardemos la ley para ser salvos",
+          "isCorrect": false
+        },
+        {
+          "text": "Circuncidemos a todos los Gentiles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué está escrito acerca del justo en el versículo 10?",
+      "explanation": "Como está escrito: No hay justo, ni aun uno.",
+      "bibleReference": "Romanos 3:10",
+      "answers": [
+        {
+          "text": "Hay muchos justos en Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo hay justos entre los Judíos",
+          "isCorrect": false
+        },
+        {
+          "text": "El justo es librado de todo mal",
+          "isCorrect": false
+        },
+        {
+          "text": "No hay justo, ni aun uno",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 13, ¿qué es la garganta de ellos?",
+      "explanation": "El texto dice: Sepulcro abierto es su garganta; con sus lenguas tratan engañosamente.",
+      "bibleReference": "Romanos 3:13",
+      "answers": [
+        {
+          "text": "Un horno encendido",
+          "isCorrect": false
+        },
+        {
+          "text": "Un sepulcro abierto",
+          "isCorrect": true
+        },
+        {
+          "text": "Un pozo profundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Una red tendida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué viene por la ley, según el versículo 20?",
+      "explanation": "Por las obras de la ley ninguna carne se justificará delante de él, porque por la ley es el conocimiento del pecado.",
+      "bibleReference": "Romanos 3:20",
+      "answers": [
+        {
+          "text": "El conocimiento del pecado",
+          "isCorrect": true
+        },
+        {
+          "text": "La justificación de toda carne",
+          "isCorrect": false
+        },
+        {
+          "text": "El perdón de los pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "La vida eterna",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no hay diferencia entre los que creen?",
+      "explanation": "No hay diferencia, por cuanto todos pecaron y están destituidos de la gloria de Dios.",
+      "bibleReference": "Romanos 3:22-23",
+      "answers": [
+        {
+          "text": "Porque todos guardaron la ley de Moisés sin falta",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque todos son hijos de Abraham según la carne",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque todos pecaron y están destituidos de la gloria de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque todos fueron circuncidados al octavo día",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué concluye Pablo en el versículo 28?",
+      "explanation": "Pablo concluye que el hombre es justificado por fe sin las obras de la ley.",
+      "bibleReference": "Romanos 3:28",
+      "answers": [
+        {
+          "text": "Que el hombre es justificado por la circuncisión",
+          "isCorrect": false
+        },
+        {
+          "text": "Que la fe sin obras de la ley no justifica",
+          "isCorrect": false
+        },
+        {
+          "text": "Que solo los Judíos pueden ser justificados",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el hombre es justificado por fe sin las obras de la ley",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 29, ¿de quiénes es Dios además de los Judíos?",
+      "explanation": "Pablo pregunta si Dios es solamente Dios de los Judíos y responde: también de los Gentiles.",
+      "bibleReference": "Romanos 3:29",
+      "answers": [
+        {
+          "text": "De los Gentiles",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo de los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "De los ángeles solamente",
+          "isCorrect": false
+        },
+        {
+          "text": "De ninguno más",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacemos con la ley por la fe, según el versículo 31?",
+      "explanation": "¿Luego deshacemos la ley por la fe? En ninguna manera; antes establecemos la ley.",
+      "bibleReference": "Romanos 3:31",
+      "answers": [
+        {
+          "text": "La deshacemos",
+          "isCorrect": false
+        },
+        {
+          "text": "La establecemos",
+          "isCorrect": true
+        },
+        {
+          "text": "La olvidamos",
+          "isCorrect": false
+        },
+        {
+          "text": "La cambiamos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

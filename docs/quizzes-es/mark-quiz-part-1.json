@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Marcos 1: la predicación de Juan en el desierto, el bautismo y la tentación de Jesús, los primeros discípulos y las sanidades en Capernaum.",
+  "slug": "mark-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿En qué profeta está escrito, según este capítulo, que Dios enviaría a su mensajero?",
+      "explanation": "Marcos 1:2 dice: como está escrito en Isaías el profeta: He aquí yo envío a mi mensajero delante de tu faz.",
+      "bibleReference": "Marcos 1:2",
+      "answers": [
+        {
+          "text": "En Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "En Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "En Isaías",
+          "isCorrect": true
+        },
+        {
+          "text": "En Ezequiel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué comía Juan en el desierto?",
+      "explanation": "Juan andaba vestido de pelos de camello, con un cinto de cuero, y comía langostas y miel silvestre.",
+      "bibleReference": "Marcos 1:6",
+      "answers": [
+        {
+          "text": "Langostas y miel silvestre",
+          "isCorrect": true
+        },
+        {
+          "text": "Pan de cebada y pescado seco",
+          "isCorrect": false
+        },
+        {
+          "text": "Higos, dátiles y leche de cabra",
+          "isCorrect": false
+        },
+        {
+          "text": "Maná y codornices del desierto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Juan, ¿con qué bautizaría el que venía tras él?",
+      "explanation": "Juan dijo que él había bautizado con agua, pero que el que venía tras él bautizaría con Espíritu Santo.",
+      "bibleReference": "Marcos 1:8",
+      "answers": [
+        {
+          "text": "Con agua del Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Con Espíritu Santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Con aceite de la unción",
+          "isCorrect": false
+        },
+        {
+          "text": "Con sangre de corderos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué vio Jesús descender sobre él al subir del agua?",
+      "explanation": "Al subir del agua vio abrirse los cielos y al Espíritu como paloma que descendía sobre él.",
+      "bibleReference": "Marcos 1:10",
+      "answers": [
+        {
+          "text": "Una nube resplandeciente",
+          "isCorrect": false
+        },
+        {
+          "text": "Una lengua de fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Un ángel con una espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Al Espíritu como paloma",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos días estuvo Jesús en el desierto, tentado por Satanás?",
+      "explanation": "Estuvo allí en el desierto cuarenta días, tentado por Satanás; estaba con las fieras y los ángeles le servían.",
+      "bibleReference": "Marcos 1:13",
+      "answers": [
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": true
+        },
+        {
+          "text": "Tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué prometió Jesús a Simón y a Andrés cuando los llamó?",
+      "explanation": "Jesús les dijo: Venid en pos de mí, y haré que seáis pescadores de hombres.",
+      "bibleReference": "Marcos 1:16-17",
+      "answers": [
+        {
+          "text": "Que se sentarían en tronos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que nunca les faltaría pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Que serían pescadores de hombres",
+          "isCorrect": true
+        },
+        {
+          "text": "Que tendrían barcos más grandes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién dejaron Jacobo y Juan en el barco para seguir a Jesús?",
+      "explanation": "Dejaron a su padre Zebedeo en el barco con los jornaleros y fueron en pos de él.",
+      "bibleReference": "Marcos 1:19-20",
+      "answers": [
+        {
+          "text": "A su padre Zebedeo con los jornaleros",
+          "isCorrect": true
+        },
+        {
+          "text": "A su madre y a sus hermanas",
+          "isCorrect": false
+        },
+        {
+          "text": "A Simón y a Andrés",
+          "isCorrect": false
+        },
+        {
+          "text": "A los escribas de Capernaum",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se admiraban de la enseñanza de Jesús en la sinagoga de Capernaum?",
+      "explanation": "Se admiraban porque les enseñaba como quien tiene potestad, y no como los escribas.",
+      "bibleReference": "Marcos 1:21-22",
+      "answers": [
+        {
+          "text": "Porque leía la ley en voz muy alta",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque citaba a todos los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque enseñaba solo a los niños pequeños",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque enseñaba con potestad, no como los escribas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mal tenía la suegra de Simón?",
+      "explanation": "La suegra de Simón estaba acostada con calentura; Jesús la tomó de la mano, la levantó y la calentura la dejó.",
+      "bibleReference": "Marcos 1:30-31",
+      "answers": [
+        {
+          "text": "Lepra",
+          "isCorrect": false
+        },
+        {
+          "text": "Parálisis",
+          "isCorrect": false
+        },
+        {
+          "text": "Ceguera",
+          "isCorrect": false
+        },
+        {
+          "text": "Calentura",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quién mandó Jesús que se mostrara el leproso que había sido limpiado?",
+      "explanation": "Jesús le dijo que no dijera nada a nadie, sino que fuera, se mostrara al sacerdote y ofreciera lo que Moisés mandó.",
+      "bibleReference": "Marcos 1:44",
+      "answers": [
+        {
+          "text": "Al sacerdote",
+          "isCorrect": true
+        },
+        {
+          "text": "A los escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "A su familia",
+          "isCorrect": false
+        },
+        {
+          "text": "Al príncipe de la sinagoga",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

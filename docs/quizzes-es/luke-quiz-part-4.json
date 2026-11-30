@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 4",
+  "description": "Diez preguntas sobre Lucas 4: las tentaciones en el desierto, Jesús en la sinagoga de Nazaret, el rechazo de su tierra y las sanidades en Capernaum.",
+  "slug": "luke-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cuántos días fue tentado Jesús por el diablo en el desierto?",
+      "explanation": "Jesús fue llevado por el Espíritu al desierto por cuarenta días, y era tentado del diablo.",
+      "bibleReference": "Lucas 4:1-2",
+      "answers": [
+        {
+          "text": "Cuarenta días",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete días con sus noches",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Jesús cuando el diablo le dijo que mandase a una piedra hacerse pan?",
+      "explanation": "Jesús respondió: \"Escrito está: Que no con pan solo vivirá el hombre, mas con toda palabra de Dios\".",
+      "bibleReference": "Lucas 4:3-4",
+      "answers": [
+        {
+          "text": "Que no tenía hambre después de cuarenta días",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el pan solo se da a los hijos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que primero debía ir a la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no solo de pan vivirá el hombre, sino de toda palabra de Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde puso el diablo a Jesús cuando le dijo que se echase abajo?",
+      "explanation": "El diablo le llevó a Jerusalem, le puso sobre las almenas del templo y le dijo que se echase abajo.",
+      "bibleReference": "Lucas 4:9",
+      "answers": [
+        {
+          "text": "Sobre las almenas del templo, en Jerusalem",
+          "isCorrect": true
+        },
+        {
+          "text": "En la cumbre de un monte alto, junto a Nazaret",
+          "isCorrect": false
+        },
+        {
+          "text": "En la orilla del Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "En el tejado de la sinagoga de Capernaum",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué libro le dieron a Jesús en la sinagoga de Nazaret?",
+      "explanation": "Le fue dado el libro del profeta Isaías, y al abrirlo halló el lugar donde estaba escrito.",
+      "bibleReference": "Lucas 4:16-17",
+      "answers": [
+        {
+          "text": "El libro de la ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "El libro del profeta Isaías",
+          "isCorrect": true
+        },
+        {
+          "text": "El libro de los Salmos",
+          "isCorrect": false
+        },
+        {
+          "text": "El libro del profeta Elías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús después de leer el libro y sentarse?",
+      "explanation": "Comenzó a decirles: \"Hoy se ha cumplido esta Escritura en vuestros oídos\".",
+      "bibleReference": "Lucas 4:20-21",
+      "answers": [
+        {
+          "text": "Id y mostraos a los sacerdotes de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Esta Escritura se cumplirá dentro de muchos años",
+          "isCorrect": false
+        },
+        {
+          "text": "Hoy se ha cumplido esta Escritura en vuestros oídos",
+          "isCorrect": true
+        },
+        {
+          "text": "Nadie entiende esta Escritura sino los doctores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿a quién fue enviado Elías en tiempo de la gran hambre?",
+      "explanation": "Jesús dice que a ninguna viuda de Israel fue enviado Elías, sino a una mujer viuda en Sarepta de Sidón.",
+      "bibleReference": "Lucas 4:25-26",
+      "answers": [
+        {
+          "text": "A Naamán el Siro",
+          "isCorrect": false
+        },
+        {
+          "text": "A una viuda de Capernaum, ciudad de Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "A los leprosos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "A una mujer viuda en Sarepta de Sidón",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué leproso fue limpio en tiempo del profeta Eliseo?",
+      "explanation": "Jesús dice que había muchos leprosos en Israel, pero ninguno fue limpio sino Naamán el Siro.",
+      "bibleReference": "Lucas 4:27",
+      "answers": [
+        {
+          "text": "Naamán el Siro",
+          "isCorrect": true
+        },
+        {
+          "text": "Un levita de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Un siervo de Sidón",
+          "isCorrect": false
+        },
+        {
+          "text": "Un hombre de Nazaret",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué intentaron hacer con Jesús los de la sinagoga de Nazaret, llenos de ira?",
+      "explanation": "Le echaron fuera de la ciudad y le llevaron hasta la cumbre del monte donde estaba edificada la ciudad para despeñarle.",
+      "bibleReference": "Lucas 4:28-29",
+      "answers": [
+        {
+          "text": "Apedrearle en la plaza",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregarle a los sumos sacerdotes de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Despeñarle desde la cumbre del monte",
+          "isCorrect": true
+        },
+        {
+          "text": "Encerrarle en la cárcel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le sucedía a la suegra de Simón cuando Jesús entró en su casa?",
+      "explanation": "La suegra de Simón estaba con una grande fiebre, y le rogaron por ella; Jesús riñó a la fiebre y la fiebre la dejó.",
+      "bibleReference": "Lucas 4:38-39",
+      "answers": [
+        {
+          "text": "Tenía un espíritu inmundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Estaba con una grande fiebre",
+          "isCorrect": true
+        },
+        {
+          "text": "Estaba ciega desde su nacimiento",
+          "isCorrect": false
+        },
+        {
+          "text": "Era leprosa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no se quedó Jesús con las gentes que querían detenerle?",
+      "explanation": "Jesús les dijo que también a otras ciudades era necesario que anunciase el evangelio del reino de Dios, porque para esto era enviado.",
+      "bibleReference": "Lucas 4:42-43",
+      "answers": [
+        {
+          "text": "Porque los de Capernaum querían despeñarle",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el diablo volvió a tentarle en el desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque debía anunciar el evangelio también a otras ciudades",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque debía volver al Jordán a bautizar con Juan",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

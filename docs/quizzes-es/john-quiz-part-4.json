@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 4",
+  "description": "Diez preguntas sobre Juan 4: Jesús y la mujer Samaritana junto a la fuente de Jacob, el agua viva, los Samaritanos que creyeron y la sanidad del hijo de uno del rey.",
+  "slug": "john-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo se llamaba la ciudad de Samaria adonde llegó Jesús?",
+      "explanation": "Vino a una ciudad de Samaria que se llamaba Sichâr, junto a la heredad que Jacob dio a José su hijo.",
+      "bibleReference": "Juan 4:5",
+      "answers": [
+        {
+          "text": "Sichâr",
+          "isCorrect": true
+        },
+        {
+          "text": "Salim",
+          "isCorrect": false
+        },
+        {
+          "text": "Bethsaida",
+          "isCorrect": false
+        },
+        {
+          "text": "Emmaús",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde se sentó Jesús, cansado del camino?",
+      "explanation": "Estaba allí la fuente de Jacob, y Jesús, cansado del camino, se sentó a la fuente.",
+      "bibleReference": "Juan 4:6",
+      "answers": [
+        {
+          "text": "A la sombra de una higuera",
+          "isCorrect": false
+        },
+        {
+          "text": "En la puerta de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto a la fuente de Jacob",
+          "isCorrect": true
+        },
+        {
+          "text": "En la sinagoga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se extrañó la mujer de que Jesús le pidiera de beber?",
+      "explanation": "Ella dijo: ¿Cómo tú, siendo Judío, me pides a mí de beber, que soy mujer Samaritana? porque los Judíos no se tratan con los Samaritanos.",
+      "bibleReference": "Juan 4:9",
+      "answers": [
+        {
+          "text": "Porque el pozo estaba seco desde hacía días",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque los Judíos no se tratan con los Samaritanos",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ella no tenía cántaro para sacar agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque era sábado y no se podía sacar agua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué será el agua que él da en el que la bebe?",
+      "explanation": "Dijo que el agua que él le daría será en él una fuente de agua que salte para vida eterna.",
+      "bibleReference": "Juan 4:14",
+      "answers": [
+        {
+          "text": "Un río que riega todos los campos",
+          "isCorrect": false
+        },
+        {
+          "text": "Un pozo más hondo que el de Jacob",
+          "isCorrect": false
+        },
+        {
+          "text": "Agua para lavar los pies cansados",
+          "isCorrect": false
+        },
+        {
+          "text": "Una fuente de agua que salte para vida eterna",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos maridos dijo Jesús que había tenido la mujer?",
+      "explanation": "Jesús le dijo: cinco maridos has tenido, y el que ahora tienes no es tu marido.",
+      "bibleReference": "Juan 4:18",
+      "answers": [
+        {
+          "text": "Tres",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo dice Jesús que es necesario que adoren a Dios los que le adoran?",
+      "explanation": "Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.",
+      "bibleReference": "Juan 4:24",
+      "answers": [
+        {
+          "text": "En espíritu y en verdad",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "En aquel monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Con sacrificios y ofrendas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dejó la mujer antes de ir a la ciudad?",
+      "explanation": "La mujer dejó su cántaro, fue a la ciudad y habló a aquellos hombres.",
+      "bibleReference": "Juan 4:28",
+      "answers": [
+        {
+          "text": "Su manto",
+          "isCorrect": false
+        },
+        {
+          "text": "Su lecho",
+          "isCorrect": false
+        },
+        {
+          "text": "Su bolsa",
+          "isCorrect": false
+        },
+        {
+          "text": "Su cántaro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo se quedó Jesús con los Samaritanos que le rogaron que se quedara?",
+      "explanation": "Los Samaritanos le rogaron que se quedase allí, y se quedó allí dos días.",
+      "bibleReference": "Juan 4:40",
+      "answers": [
+        {
+          "text": "Una semana",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuatro meses",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos días",
+          "isCorrect": true
+        },
+        {
+          "text": "Tres días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién rogó a Jesús en Caná que descendiera a sanar a su hijo?",
+      "explanation": "Había en Capernaum uno del rey, cuyo hijo estaba enfermo; fue a Jesús y le rogaba que descendiese y sanase a su hijo.",
+      "bibleReference": "Juan 4:46-47",
+      "answers": [
+        {
+          "text": "Uno del rey que vivía en Capernaum",
+          "isCorrect": true
+        },
+        {
+          "text": "Un centurión de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Un principal de la sinagoga de Sichâr",
+          "isCorrect": false
+        },
+        {
+          "text": "Un fariseo de Judea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué hora dijeron los siervos que la fiebre dejó al hijo?",
+      "explanation": "Los siervos le dijeron: Ayer a las siete le dejó la fiebre.",
+      "bibleReference": "Juan 4:52",
+      "answers": [
+        {
+          "text": "Al amanecer de ese día",
+          "isCorrect": false
+        },
+        {
+          "text": "A la hora de sexta",
+          "isCorrect": false
+        },
+        {
+          "text": "Ayer a las siete",
+          "isCorrect": true
+        },
+        {
+          "text": "A medianoche",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

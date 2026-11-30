@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Marcos 3: el hombre de la mano seca, la elección de los doce, la acusación de Beelzebub y la verdadera familia de Jesús.",
+  "slug": "mark-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué problema tenía el hombre que estaba en la sinagoga?",
+      "explanation": "Marcos 3:1 dice que había allí un hombre que tenía una mano seca.",
+      "bibleReference": "Marcos 3:1",
+      "answers": [
+        {
+          "text": "Tenía una mano seca",
+          "isCorrect": true
+        },
+        {
+          "text": "Era ciego de nacimiento",
+          "isCorrect": false
+        },
+        {
+          "text": "Era sordo y mudo",
+          "isCorrect": false
+        },
+        {
+          "text": "Tenía lepra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué sentimiento miró Jesús alrededor a los que callaban?",
+      "explanation": "Jesús los miró alrededor con enojo, condoliéndose de la ceguera de su corazón.",
+      "bibleReference": "Marcos 3:5",
+      "answers": [
+        {
+          "text": "Con alegría",
+          "isCorrect": false
+        },
+        {
+          "text": "Con temor",
+          "isCorrect": false
+        },
+        {
+          "text": "Con enojo",
+          "isCorrect": true
+        },
+        {
+          "text": "Con indiferencia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con quiénes tomaron consejo los Fariseos para matar a Jesús?",
+      "explanation": "Saliendo los Fariseos, tomaron consejo con los Herodianos contra él, para matarle.",
+      "bibleReference": "Marcos 3:6",
+      "answers": [
+        {
+          "text": "Con los Saduceos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los Herodianos",
+          "isCorrect": true
+        },
+        {
+          "text": "Con los soldados romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los Samaritanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos estableció Jesús para que estuvieran con él y para enviarlos a predicar?",
+      "explanation": "Marcos 3:14 dice que estableció doce, para que estuviesen con él y para enviarlos a predicar.",
+      "bibleReference": "Marcos 3:14",
+      "answers": [
+        {
+          "text": "Setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué nombre puso Jesús a Simón?",
+      "explanation": "Marcos 3:16 dice: A Simón, al cual puso por nombre Pedro.",
+      "bibleReference": "Marcos 3:16",
+      "answers": [
+        {
+          "text": "Pedro",
+          "isCorrect": true
+        },
+        {
+          "text": "Tadeo",
+          "isCorrect": false
+        },
+        {
+          "text": "Bartolomé",
+          "isCorrect": false
+        },
+        {
+          "text": "Boanerges",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué significa Boanerges, el nombre que dio a Jacobo y a Juan?",
+      "explanation": "Les apellidó Boanerges, que es, Hijos del trueno.",
+      "bibleReference": "Marcos 3:17",
+      "answers": [
+        {
+          "text": "Hijos de la luz",
+          "isCorrect": false
+        },
+        {
+          "text": "Hijos del trueno",
+          "isCorrect": true
+        },
+        {
+          "text": "Pescadores de hombres",
+          "isCorrect": false
+        },
+        {
+          "text": "Hijos del consuelo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían los suyos cuando vinieron para prenderle?",
+      "explanation": "Los suyos vinieron para prenderle, porque decían: Está fuera de sí.",
+      "bibleReference": "Marcos 3:21",
+      "answers": [
+        {
+          "text": "Tiene a Beelzebub",
+          "isCorrect": false
+        },
+        {
+          "text": "Es el Hijo de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Está fuera de sí",
+          "isCorrect": true
+        },
+        {
+          "text": "Es un profeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían de Jesús los escribas que habían venido de Jerusalem?",
+      "explanation": "Decían que tenía a Beelzebub, y que por el príncipe de los demonios echaba fuera los demonios.",
+      "bibleReference": "Marcos 3:22",
+      "answers": [
+        {
+          "text": "Que era Juan resucitado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que comía con pecadores",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no guardaba el ayuno",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tenía a Beelzebub",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pecado, según Jesús, no tiene jamás perdón?",
+      "explanation": "Jesús dijo que cualquiera que blasfemare contra el Espíritu Santo no tiene jamás perdón, sino que está expuesto a eterno juicio.",
+      "bibleReference": "Marcos 3:28-29",
+      "answers": [
+        {
+          "text": "Quebrantar el sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Comer sin lavarse las manos",
+          "isCorrect": false
+        },
+        {
+          "text": "Blasfemar contra el Espíritu Santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Hablar mal de los escribas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién llamó Jesús su hermano, su hermana y su madre?",
+      "explanation": "Jesús dijo: cualquiera que hiciere la voluntad de Dios, éste es mi hermano, y mi hermana, y mi madre.",
+      "bibleReference": "Marcos 3:35",
+      "answers": [
+        {
+          "text": "A cualquiera que haga la voluntad de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo a los doce apóstoles",
+          "isCorrect": false
+        },
+        {
+          "text": "A los que nacieron en Nazaret",
+          "isCorrect": false
+        },
+        {
+          "text": "A los que guardan la tradición",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 25",
+  "description": "Diez preguntas sobre Mateo 25: las diez vírgenes, los talentos y el juicio en que el Hijo del hombre separa las ovejas de los cabritos.",
+  "slug": "matthew-quiz-part-25",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quién salieron a recibir las diez vírgenes con sus lámparas?",
+      "explanation": "Mateo 25:1 dice que las diez vírgenes tomaron sus lámparas y salieron a recibir al esposo.",
+      "bibleReference": "Mateo 25:1",
+      "answers": [
+        {
+          "text": "Al rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Al esposo",
+          "isCorrect": true
+        },
+        {
+          "text": "A la esposa",
+          "isCorrect": false
+        },
+        {
+          "text": "Al padre de familia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué no tomaron consigo las vírgenes fatuas?",
+      "explanation": "Mateo 25:3 dice que las fatuas tomaron sus lámparas, pero no tomaron consigo aceite.",
+      "bibleReference": "Mateo 25:3",
+      "answers": [
+        {
+          "text": "Pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Vestidos de boda",
+          "isCorrect": false
+        },
+        {
+          "text": "Aceite",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo se oyó el clamor \"He aquí, el esposo viene\"?",
+      "explanation": "Mateo 25:6 dice que a la media noche fue oído el clamor.",
+      "bibleReference": "Mateo 25:6",
+      "answers": [
+        {
+          "text": "A la media noche",
+          "isCorrect": true
+        },
+        {
+          "text": "Al amanecer",
+          "isCorrect": false
+        },
+        {
+          "text": "Al mediodía",
+          "isCorrect": false
+        },
+        {
+          "text": "A la hora de la cena",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pasó mientras las fatuas iban a comprar aceite?",
+      "explanation": "Mientras iban a comprar, vino el esposo; las que estaban apercibidas entraron con él a las bodas, y se cerró la puerta.",
+      "bibleReference": "Mateo 25:10",
+      "answers": [
+        {
+          "text": "Las prudentes salieron a buscarlas",
+          "isCorrect": false
+        },
+        {
+          "text": "El esposo las esperó en la puerta",
+          "isCorrect": false
+        },
+        {
+          "text": "Vino el esposo y se cerró la puerta",
+          "isCorrect": true
+        },
+        {
+          "text": "Se suspendieron las bodas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la parábola de los talentos, ¿cuántos talentos recibió el segundo siervo?",
+      "explanation": "Mateo 25:15 dice que a uno dio cinco talentos, al otro dos y al otro uno.",
+      "bibleReference": "Mateo 25:15",
+      "answers": [
+        {
+          "text": "Tres",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuatro",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos",
+          "isCorrect": true
+        },
+        {
+          "text": "Seis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo con el dinero de su señor el que había recibido un talento?",
+      "explanation": "Mateo 25:18 dice que fue, cavó en la tierra y escondió el dinero de su señor.",
+      "bibleReference": "Mateo 25:18",
+      "answers": [
+        {
+          "text": "Lo escondió en la tierra",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo dio a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo gastó en una fiesta",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo prestó a un amigo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el señor, ¿qué debió hacer el siervo con su dinero?",
+      "explanation": "El señor dijo: te convenía dar mi dinero a los banqueros, y viniendo yo, hubiera recibido lo que es mío con usura.",
+      "bibleReference": "Mateo 25:27",
+      "answers": [
+        {
+          "text": "Comprar un campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Darlo a los banqueros",
+          "isCorrect": true
+        },
+        {
+          "text": "Guardarlo en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Repartirlo entre los siervos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién mandó el señor dar el talento quitado al siervo negligente?",
+      "explanation": "El señor dijo: \"Quitadle pues el talento, y dadlo al que tiene diez talentos.\"",
+      "bibleReference": "Mateo 25:28",
+      "answers": [
+        {
+          "text": "Al que tiene cuatro talentos",
+          "isCorrect": false
+        },
+        {
+          "text": "A los pobres de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "A su mayordomo",
+          "isCorrect": false
+        },
+        {
+          "text": "Al que tiene diez talentos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo separará el Hijo del hombre a las gentes reunidas delante de él?",
+      "explanation": "Mateo 25:32 dice que los apartará como aparta el pastor las ovejas de los cabritos.",
+      "bibleReference": "Mateo 25:32",
+      "answers": [
+        {
+          "text": "Como el segador aparta el trigo de la paja",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el pastor aparta las ovejas de los cabritos",
+          "isCorrect": true
+        },
+        {
+          "text": "Como el pescador aparta los peces buenos de los malos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el platero aparta la plata de la escoria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el Rey, ¿a quién se lo hicieron los que ayudaron a uno de sus hermanos pequeñitos?",
+      "explanation": "El Rey dirá: \"en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.\"",
+      "bibleReference": "Mateo 25:40",
+      "answers": [
+        {
+          "text": "A los ángeles",
+          "isCorrect": false
+        },
+        {
+          "text": "A los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Al Rey mismo",
+          "isCorrect": true
+        },
+        {
+          "text": "A los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

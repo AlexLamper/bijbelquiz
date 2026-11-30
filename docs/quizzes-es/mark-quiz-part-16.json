@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 16",
+  "description": "Diez preguntas sobre Marcos 16: las mujeres en el sepulcro vacío, las apariciones del Resucitado, el envío a predicar y la subida al cielo.",
+  "slug": "mark-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué compraron las mujeres cuando pasó el sábado?",
+      "explanation": "María Magdalena, María madre de Jacobo y Salomé compraron drogas aromáticas para venir a ungirle.",
+      "bibleReference": "Marcos 16:1",
+      "answers": [
+        {
+          "text": "Lienzos de lino para envolverle",
+          "isCorrect": false
+        },
+        {
+          "text": "Drogas aromáticas, para ungirle",
+          "isCorrect": true
+        },
+        {
+          "text": "Pan y vino para los discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Lámparas con aceite para el sepulcro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se preguntaban las mujeres camino del sepulcro?",
+      "explanation": "Decían entre sí: \"¿Quién nos revolverá la piedra de la puerta del sepulcro?\".",
+      "bibleReference": "Marcos 16:3",
+      "answers": [
+        {
+          "text": "Dónde habían puesto el cuerpo del Señor",
+          "isCorrect": false
+        },
+        {
+          "text": "Si los guardas las dejarían entrar al sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "Dónde estaban escondidos los discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quién les revolvería la piedra de la puerta del sepulcro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quién vieron las mujeres al entrar en el sepulcro?",
+      "explanation": "Vieron un mancebo sentado al lado derecho, cubierto de una larga ropa blanca, y se espantaron.",
+      "bibleReference": "Marcos 16:5",
+      "answers": [
+        {
+          "text": "A dos soldados dormidos junto a la piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pedro y a otro de los discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "A un mancebo cubierto de una larga ropa blanca",
+          "isCorrect": true
+        },
+        {
+          "text": "A Jesús de pie junto a la puerta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde dijo el mancebo que Jesús iba antes que los discípulos?",
+      "explanation": "El mancebo les mandó decir a los discípulos y a Pedro que él iba antes que ellos a Galilea, y que allí le verían.",
+      "bibleReference": "Marcos 16:7",
+      "answers": [
+        {
+          "text": "A Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "A Galilea",
+          "isCorrect": true
+        },
+        {
+          "text": "A Bethania",
+          "isCorrect": false
+        },
+        {
+          "text": "Al monte de las Olivas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién apareció Jesús primeramente después de resucitar?",
+      "explanation": "Jesús apareció primeramente a María Magdalena, de la cual había echado siete demonios.",
+      "bibleReference": "Marcos 16:9",
+      "answers": [
+        {
+          "text": "A María Magdalena",
+          "isCorrect": true
+        },
+        {
+          "text": "A Salomé, junto al sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pedro, en Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "A María madre de Jacobo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo reaccionaron los que habían estado con Jesús al oír de María Magdalena que vivía?",
+      "explanation": "Ellos, al oír que vivía y que ella le había visto, no lo creyeron.",
+      "bibleReference": "Marcos 16:10-11",
+      "answers": [
+        {
+          "text": "Fueron enseguida a Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "Corrieron todos al sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "No lo creyeron",
+          "isCorrect": true
+        },
+        {
+          "text": "Se gozaron y alabaron a Dios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando se apareció a los once sentados a la mesa, ¿qué les censuró Jesús?",
+      "explanation": "Jesús les censuró su incredulidad y dureza de corazón, porque no habían creído a los que le habían visto resucitado.",
+      "bibleReference": "Marcos 16:14",
+      "answers": [
+        {
+          "text": "Que se hubieran dormido en Gethsemaní",
+          "isCorrect": false
+        },
+        {
+          "text": "Que hubieran huido de noche",
+          "isCorrect": false
+        },
+        {
+          "text": "Su incredulidad y dureza de corazón",
+          "isCorrect": true
+        },
+        {
+          "text": "Que no hubieran ido al sepulcro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandó Jesús a los once?",
+      "explanation": "Les dijo: \"Id por todo el mundo; predicad el evangelio á toda criatura\".",
+      "bibleReference": "Marcos 16:15",
+      "answers": [
+        {
+          "text": "Quedarse en la ciudad hasta recibir nueva orden",
+          "isCorrect": false
+        },
+        {
+          "text": "Volver a sus barcas y a sus redes en el lago",
+          "isCorrect": false
+        },
+        {
+          "text": "Edificar un templo en su nombre en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir por todo el mundo y predicar el evangelio a toda criatura",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál de estas es una de las señales que seguirán a los que creyeren?",
+      "explanation": "Jesús dice que en su nombre echarán fuera demonios y hablarán nuevas lenguas, entre otras señales.",
+      "bibleReference": "Marcos 16:17",
+      "answers": [
+        {
+          "text": "Andarán sobre el mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Hablarán nuevas lenguas",
+          "isCorrect": true
+        },
+        {
+          "text": "Harán bajar fuego del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nunca tendrán hambre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué sucedió con el Señor después de hablarles?",
+      "explanation": "Después que les habló, el Señor fue recibido arriba en el cielo y se sentó a la diestra de Dios.",
+      "bibleReference": "Marcos 16:19",
+      "answers": [
+        {
+          "text": "Fue recibido arriba en el cielo",
+          "isCorrect": true
+        },
+        {
+          "text": "Se fue a orar solo a un monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Volvió a Galilea con sus discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Desapareció en el camino del campo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

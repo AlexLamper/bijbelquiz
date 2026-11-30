@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre Hechos 5: Ananías y Safira, los milagros de los apóstoles, su liberación de la cárcel y el consejo de Gamaliel.",
+  "slug": "acts-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo se llamaba la mujer de Ananías?",
+      "explanation": "Un varón llamado Ananías, con Safira su mujer, vendió una posesión.",
+      "bibleReference": "Hechos 5:1",
+      "answers": [
+        {
+          "text": "Priscila",
+          "isCorrect": false
+        },
+        {
+          "text": "Safira",
+          "isCorrect": true
+        },
+        {
+          "text": "Dorcas",
+          "isCorrect": false
+        },
+        {
+          "text": "Lidia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Pedro, ¿a quién había mentido Ananías?",
+      "explanation": "Pedro le dijo: «No has mentido a los hombres, sino a Dios».",
+      "bibleReference": "Hechos 5:4",
+      "answers": [
+        {
+          "text": "A los apóstoles y a los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo a su mujer",
+          "isCorrect": false
+        },
+        {
+          "text": "A los pobres de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "No a los hombres, sino a Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo pasó hasta que entró la mujer de Ananías?",
+      "explanation": "Pasado un espacio como de tres horas, entró su mujer sin saber lo que había acontecido.",
+      "bibleReference": "Hechos 5:7",
+      "answers": [
+        {
+          "text": "Un día entero",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Como tres horas",
+          "isCorrect": true
+        },
+        {
+          "text": "Como una hora",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué esperaban los que ponían a los enfermos por las calles cuando pasaba Pedro?",
+      "explanation": "Ponían a los enfermos en camas y lechos para que, viniendo Pedro, a lo menos su sombra tocase a alguno de ellos.",
+      "bibleReference": "Hechos 5:15",
+      "answers": [
+        {
+          "text": "Que al menos su sombra tocase a alguno de ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que les impusiera las manos uno por uno",
+          "isCorrect": false
+        },
+        {
+          "text": "Que les ungiera con aceite",
+          "isCorrect": false
+        },
+        {
+          "text": "Que orara por ellos en el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién sacó a los apóstoles de la cárcel pública?",
+      "explanation": "El ángel del Señor, abriendo de noche las puertas de la cárcel, los sacó.",
+      "bibleReference": "Hechos 5:18-19",
+      "answers": [
+        {
+          "text": "Un carcelero que creyó",
+          "isCorrect": false
+        },
+        {
+          "text": "Gamaliel",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro, rompiendo las cadenas",
+          "isCorrect": false
+        },
+        {
+          "text": "El ángel del Señor",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo hallaron la cárcel los ministros enviados a traer a los apóstoles?",
+      "explanation": "La hallaron cerrada con toda seguridad y con los guardas delante de las puertas, pero dentro no había nadie.",
+      "bibleReference": "Hechos 5:22-23",
+      "answers": [
+        {
+          "text": "Con las puertas abiertas y sin guardas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerrada y con guardas, pero sin nadie dentro",
+          "isCorrect": true
+        },
+        {
+          "text": "Destruida por un temblor",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los apóstoles dormidos dentro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondieron Pedro y los apóstoles ante el concilio?",
+      "explanation": "Dijeron: «Es menester obedecer a Dios antes que a los hombres».",
+      "bibleReference": "Hechos 5:29",
+      "answers": [
+        {
+          "text": "Que hay que obedecer a Dios antes que a los hombres",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se callarían para evitar problemas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que solo obedecían al César",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el concilio no tenía autoridad sobre Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién era Gamaliel?",
+      "explanation": "Gamaliel era un fariseo, doctor de la ley, venerable a todo el pueblo.",
+      "bibleReference": "Hechos 5:34",
+      "answers": [
+        {
+          "text": "Un saduceo, magistrado del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un centurión romano",
+          "isCorrect": false
+        },
+        {
+          "text": "Un fariseo, doctor de la ley",
+          "isCorrect": true
+        },
+        {
+          "text": "Un escriba de Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Gamaliel, ¿cuántos hombres se habían agregado a Teudas?",
+      "explanation": "Gamaliel recordó que a Teudas se le agregaron como cuatrocientos hombres, y fue muerto.",
+      "bibleReference": "Hechos 5:36",
+      "answers": [
+        {
+          "text": "Como cuatrocientos",
+          "isCorrect": true
+        },
+        {
+          "text": "Como cuatro mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Como setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Como mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo salieron los apóstoles del concilio después de ser azotados?",
+      "explanation": "Partieron gozosos de que fuesen tenidos por dignos de padecer afrenta por el Nombre.",
+      "bibleReference": "Hechos 5:40-41",
+      "answers": [
+        {
+          "text": "Tristes y avergonzados",
+          "isCorrect": false
+        },
+        {
+          "text": "Llenos de ira contra el concilio",
+          "isCorrect": false
+        },
+        {
+          "text": "Decididos a dejar Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Gozosos de padecer afrenta por el Nombre",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

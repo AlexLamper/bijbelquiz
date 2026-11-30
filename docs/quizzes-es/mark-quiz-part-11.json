@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 11",
+  "description": "Diez preguntas sobre Marcos 11: la entrada en Jerusalem sobre un pollino, la higuera sin fruto, la purificación del templo y la pregunta sobre el bautismo de Juan.",
+  "slug": "mark-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué debían hallar los dos discípulos en el lugar que estaba delante de ellos?",
+      "explanation": "Jesús les dijo que hallarían un pollino atado, sobre el cual ningún hombre había subido, y que lo desataran y lo trajeran.",
+      "bibleReference": "Marcos 11:1-2",
+      "answers": [
+        {
+          "text": "Un pollino atado que nadie había montado",
+          "isCorrect": true
+        },
+        {
+          "text": "Un hombre con un cántaro de agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Un aposento alto ya preparado",
+          "isCorrect": false
+        },
+        {
+          "text": "Una higuera llena de fruto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debían responder si alguien les preguntaba por qué desataban el pollino?",
+      "explanation": "Jesús les mandó decir que el Señor lo ha menester, y que luego lo enviaría acá.",
+      "bibleReference": "Marcos 11:3",
+      "answers": [
+        {
+          "text": "Que pagarían por él al volver",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lo devolverían al día siguiente",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el Señor lo ha menester",
+          "isCorrect": true
+        },
+        {
+          "text": "Que era una orden de los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tendían algunos por el camino, además de sus vestidos?",
+      "explanation": "Muchos tendían sus vestidos por el camino, y otros cortaban hojas de los árboles y las tendían por el camino.",
+      "bibleReference": "Marcos 11:8",
+      "answers": [
+        {
+          "text": "Flores del campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Alfombras de lana",
+          "isCorrect": false
+        },
+        {
+          "text": "Mantos de púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "Hojas de los árboles",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué gritaban los que iban delante y los que iban detrás?",
+      "explanation": "Daban voces diciendo: ¡Hosanna! Bendito el que viene en el nombre del Señor.",
+      "bibleReference": "Marcos 11:9",
+      "answers": [
+        {
+          "text": "¡Crucifícale! No tenemos rey sino a César",
+          "isCorrect": false
+        },
+        {
+          "text": "¡Hosanna! Bendito el que viene en el nombre del Señor",
+          "isCorrect": true
+        },
+        {
+          "text": "Santo, santo, santo es el Señor de los ejércitos",
+          "isCorrect": false
+        },
+        {
+          "text": "Gloria a Dios en las alturas y en la tierra paz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde salió Jesús con los doce al final del día en que entró en Jerusalem?",
+      "explanation": "Entró en Jerusalem y en el templo, y siendo ya tarde, salió a Bethania con los doce.",
+      "bibleReference": "Marcos 11:11",
+      "answers": [
+        {
+          "text": "A Bethphagé",
+          "isCorrect": false
+        },
+        {
+          "text": "A Bethania",
+          "isCorrect": true
+        },
+        {
+          "text": "A Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "A Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no halló Jesús nada en la higuera sino hojas?",
+      "explanation": "Se acercó a la higuera, pero nada halló sino hojas, porque no era tiempo de higos.",
+      "bibleReference": "Marcos 11:13",
+      "answers": [
+        {
+          "text": "Porque no era tiempo de higos",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque los pájaros se los habían comido",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque la higuera estaba seca",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque otros ya los habían cortado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué trastornó Jesús en el templo?",
+      "explanation": "Trastornó las mesas de los cambistas y las sillas de los que vendían palomas.",
+      "bibleReference": "Marcos 11:15",
+      "answers": [
+        {
+          "text": "El altar de los holocaustos",
+          "isCorrect": false
+        },
+        {
+          "text": "El candelero de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Los libros de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Las mesas de los cambistas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué dijo Jesús que habían convertido la casa de oración?",
+      "explanation": "Jesús enseñaba: mi casa, casa de oración será llamada por todas las gentes; mas vosotros la habéis hecho cueva de ladrones.",
+      "bibleReference": "Marcos 11:17",
+      "answers": [
+        {
+          "text": "En plaza de mercaderes",
+          "isCorrect": false
+        },
+        {
+          "text": "En casa de banquetes",
+          "isCorrect": false
+        },
+        {
+          "text": "En cueva de ladrones",
+          "isCorrect": true
+        },
+        {
+          "text": "En cárcel de pobres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué le pasará al que diga a este monte que se quite y se eche en la mar, sin dudar en su corazón?",
+      "explanation": "Jesús dijo que, si no duda en su corazón sino que cree que será hecho lo que dice, lo que dijere le será hecho.",
+      "bibleReference": "Marcos 11:23",
+      "answers": [
+        {
+          "text": "Lo que diga le será hecho",
+          "isCorrect": true
+        },
+        {
+          "text": "Será juzgado por soberbio",
+          "isCorrect": false
+        },
+        {
+          "text": "El monte temblará pero quedará",
+          "isCorrect": false
+        },
+        {
+          "text": "Tendrá que orar siete días más",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué preguntó Jesús a los príncipes de los sacerdotes, escribas y ancianos?",
+      "explanation": "Jesús les preguntó: El bautismo de Juan, ¿era del cielo, o de los hombres?",
+      "bibleReference": "Marcos 11:27-30",
+      "answers": [
+        {
+          "text": "Quién había escrito los libros de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De quién era la imagen de la moneda",
+          "isCorrect": false
+        },
+        {
+          "text": "Por qué no ayunaban sus discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Si el bautismo de Juan era del cielo o de hombres",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

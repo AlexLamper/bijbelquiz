@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 14",
+  "description": "Diez preguntas sobre Hechos 14: Iconio, el cojo de Listra, Bernabé y Pablo tomados por dioses, Pablo apedreado y el regreso a Antioquía.",
+  "slug": "acts-quiz-part-14",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Listra y Derbe, adonde huyeron Pablo y Bernabé, ¿de qué región eran ciudades?",
+      "explanation": "Hechos 14:6 dice que huyeron a Listra y Derbe, ciudades de Licaonia.",
+      "bibleReference": "Hechos 14:5-6",
+      "answers": [
+        {
+          "text": "De Galacia",
+          "isCorrect": false
+        },
+        {
+          "text": "De Cilicia",
+          "isCorrect": false
+        },
+        {
+          "text": "De Macedonia",
+          "isCorrect": false
+        },
+        {
+          "text": "De Licaonia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se dice del hombre de Listra que estaba sentado?",
+      "explanation": "Hechos 14:8 dice que era impotente de los pies, cojo desde el vientre de su madre, y que jamás había andado.",
+      "bibleReference": "Hechos 14:8",
+      "answers": [
+        {
+          "text": "Que era ciego de nacimiento",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era cojo desde el vientre de su madre",
+          "isCorrect": true
+        },
+        {
+          "text": "Que era leproso desde su juventud",
+          "isCorrect": false
+        },
+        {
+          "text": "Que estaba endemoniado desde niño",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo Pablo a gran voz al cojo?",
+      "explanation": "Hechos 14:10 dice que Pablo le dijo: \"Levántate derecho sobre tus pies\", y él saltó y anduvo.",
+      "bibleReference": "Hechos 14:9-10",
+      "answers": [
+        {
+          "text": "\"Levántate derecho sobre tus pies\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Tus pecados te son perdonados\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Ve y lávate en el estanque\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Toma tu lecho y vete a tu casa\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llamaba la gente de Listra a Bernabé y a Pablo?",
+      "explanation": "Hechos 14:12 dice que a Bernabé llamaban Júpiter, y a Pablo, Mercurio, porque era el que llevaba la palabra.",
+      "bibleReference": "Hechos 14:12",
+      "answers": [
+        {
+          "text": "A Bernabé, Mercurio; a Pablo, Júpiter",
+          "isCorrect": false
+        },
+        {
+          "text": "A los dos los llamaban Diana",
+          "isCorrect": false
+        },
+        {
+          "text": "A Bernabé, Júpiter; a Pablo, Mercurio",
+          "isCorrect": true
+        },
+        {
+          "text": "A Bernabé, Marte; a Pablo, Apolo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué trajo el sacerdote de Júpiter delante de las puertas?",
+      "explanation": "Hechos 14:13 dice que el sacerdote de Júpiter trajo toros y guirnaldas, y quería sacrificar con el pueblo.",
+      "bibleReference": "Hechos 14:13",
+      "answers": [
+        {
+          "text": "Toros y guirnaldas",
+          "isCorrect": true
+        },
+        {
+          "text": "Ovejas y pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Incienso y oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Palomas y aceite",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron Bernabé y Pablo al oír que querían ofrecerles sacrificio?",
+      "explanation": "Hechos 14:14 dice que, rotas sus ropas, se lanzaron al gentío dando voces.",
+      "bibleReference": "Hechos 14:14",
+      "answers": [
+        {
+          "text": "Se escondieron en la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Aceptaron los toros y los dieron a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Huyeron de noche a Derbe",
+          "isCorrect": false
+        },
+        {
+          "text": "Rasgaron sus ropas y se lanzaron al gentío",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron con Pablo los Judíos venidos de Antioquía y de Iconio, junto con la multitud?",
+      "explanation": "Hechos 14:19 dice que, habiendo apedreado a Pablo, lo sacaron fuera de la ciudad, pensando que estaba muerto.",
+      "bibleReference": "Hechos 14:19",
+      "answers": [
+        {
+          "text": "Lo azotaron y lo metieron en la cárcel",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo apedrearon, creyéndolo muerto",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo llevaron ante el procónsul",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo echaron al río desde el puente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué enseñaban Pablo y Bernabé a los discípulos al confirmar sus ánimos?",
+      "explanation": "Hechos 14:22 dice que los exhortaban a permanecer en la fe, y que es menester que por muchas tribulaciones entremos en el reino de Dios.",
+      "bibleReference": "Hechos 14:22",
+      "answers": [
+        {
+          "text": "Que debían vender todos sus bienes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que debían guardar la ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Que hay que pasar muchas tribulaciones",
+          "isCorrect": true
+        },
+        {
+          "text": "Que pronto volverían todos a Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué constituyeron Pablo y Bernabé en cada una de las iglesias?",
+      "explanation": "Hechos 14:23 dice que les constituyeron ancianos en cada una de las iglesias y, habiendo orado con ayunos, los encomendaron al Señor.",
+      "bibleReference": "Hechos 14:23",
+      "answers": [
+        {
+          "text": "Diáconos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ancianos",
+          "isCorrect": true
+        },
+        {
+          "text": "Sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Escribas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Al volver a Antioquía, ¿qué contaron que Dios había abierto a los Gentiles?",
+      "explanation": "Hechos 14:27 dice que relataron cuán grandes cosas había hecho Dios con ellos, y cómo había abierto a los Gentiles la puerta de la fe.",
+      "bibleReference": "Hechos 14:26-27",
+      "answers": [
+        {
+          "text": "El camino del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Los libros de los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Las puertas de la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "La puerta de la fe",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

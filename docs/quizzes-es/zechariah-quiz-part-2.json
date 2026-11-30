@@ -1,0 +1,242 @@
+{
+  "title": "Zacarías Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Zacarías 2: el varón con el cordel de medir, Jerusalem sin muros y Jehová como muro de fuego.",
+  "slug": "zechariah-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué tenía en su mano el varón que vio Zacarías?",
+      "explanation": "Zacarías 2:1 dice que el varón tenía en su mano un cordel de medir.",
+      "bibleReference": "Zacarías 2:1",
+      "answers": [
+        {
+          "text": "Un cordel de medir",
+          "isCorrect": true
+        },
+        {
+          "text": "Una espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Una vara de almendro",
+          "isCorrect": false
+        },
+        {
+          "text": "Un rollo escrito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A dónde dijo el varón que iba?",
+      "explanation": "Zacarías 2:2 dice que iba a medir a Jerusalem, para ver cuánta era su anchura y su longitud.",
+      "bibleReference": "Zacarías 2:2",
+      "answers": [
+        {
+          "text": "A visitar Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "A medir a Jerusalem",
+          "isCorrect": true
+        },
+        {
+          "text": "A recorrer el desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "A llamar a los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo será habitada Jerusalem a causa de la multitud de hombres y bestias?",
+      "explanation": "Zacarías 2:4 dice: «Sin muros será habitada Jerusalem».",
+      "bibleReference": "Zacarías 2:4",
+      "answers": [
+        {
+          "text": "Con murallas dobles",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo por los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Sin muros",
+          "isCorrect": true
+        },
+        {
+          "text": "Con torres de guardia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué será Jehová para Jerusalem en derredor?",
+      "explanation": "Zacarías 2:5 dice que Jehová será para ella muro de fuego en derredor.",
+      "bibleReference": "Zacarías 2:5",
+      "answers": [
+        {
+          "text": "Un foso de agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Un escudo de bronce",
+          "isCorrect": false
+        },
+        {
+          "text": "Una nube de humo",
+          "isCorrect": false
+        },
+        {
+          "text": "Muro de fuego",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De qué tierra se manda huir en el versículo 6?",
+      "explanation": "Zacarías 2:6 dice: «huid de la tierra del aquilón».",
+      "bibleReference": "Zacarías 2:6",
+      "answers": [
+        {
+          "text": "De la tierra de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tierra del aquilón",
+          "isCorrect": true
+        },
+        {
+          "text": "De la tierra de los Filisteos",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tierra de Moab",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con quién moraba Sión, a la que se manda escapar?",
+      "explanation": "Zacarías 2:7 dice: «Oh Sión, la que moras con la hija de Babilonia, escápate».",
+      "bibleReference": "Zacarías 2:7",
+      "answers": [
+        {
+          "text": "Con la hija de Babilonia",
+          "isCorrect": true
+        },
+        {
+          "text": "Con la hija de Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los hijos de Edom",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los reyes de Asiria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 8, ¿qué toca el que toca al pueblo?",
+      "explanation": "Zacarías 2:8 dice que el que os toca, toca a la niña de su ojo.",
+      "bibleReference": "Zacarías 2:8",
+      "answers": [
+        {
+          "text": "El borde de su manto",
+          "isCorrect": false
+        },
+        {
+          "text": "Su corona",
+          "isCorrect": false
+        },
+        {
+          "text": "Su santo monte",
+          "isCorrect": false
+        },
+        {
+          "text": "La niña de su ojo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué debe cantar y alegrarse la hija de Sión?",
+      "explanation": "Zacarías 2:10 dice que debe cantar porque Jehová viene y morará en medio de ella.",
+      "bibleReference": "Zacarías 2:10",
+      "answers": [
+        {
+          "text": "Porque sus enemigos huyeron al mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque la cosecha fue abundante",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Jehová viene a morar en medio de ella",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque el templo ya está terminado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién poseerá Jehová como su heredad en la tierra santa?",
+      "explanation": "Zacarías 2:12 dice que Jehová poseerá a Judá su heredad en la tierra santa.",
+      "bibleReference": "Zacarías 2:12",
+      "answers": [
+        {
+          "text": "A Judá",
+          "isCorrect": true
+        },
+        {
+          "text": "A Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "A Moab",
+          "isCorrect": false
+        },
+        {
+          "text": "A Edom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se pide a toda carne en el último versículo?",
+      "explanation": "Zacarías 2:13 dice: «Calle toda carne delante de Jehová».",
+      "bibleReference": "Zacarías 2:13",
+      "answers": [
+        {
+          "text": "Que cante con alegría",
+          "isCorrect": false
+        },
+        {
+          "text": "Que calle delante de Jehová",
+          "isCorrect": true
+        },
+        {
+          "text": "Que traiga ofrendas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que huya a los montes",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

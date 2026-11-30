@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre Mateo 5: el sermón del monte: las bienaventuranzas, la sal y la luz, la ley cumplida y el amor a los enemigos.",
+  "slug": "matthew-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Adónde subió Jesús al ver a las gentes?",
+      "explanation": "Mateo 5:1 dice que, viendo las gentes, subió al monte, y se le acercaron sus discípulos.",
+      "bibleReference": "Mateo 5:1",
+      "answers": [
+        {
+          "text": "Al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A un barco",
+          "isCorrect": false
+        },
+        {
+          "text": "Al monte",
+          "isCorrect": true
+        },
+        {
+          "text": "A una casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según las bienaventuranzas, ¿qué recibirán los mansos?",
+      "explanation": "El texto dice: Bienaventurados los mansos, porque ellos recibirán la tierra por heredad.",
+      "bibleReference": "Mateo 5:5",
+      "answers": [
+        {
+          "text": "La tierra por heredad",
+          "isCorrect": true
+        },
+        {
+          "text": "Una corona de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Riquezas en esta vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Un lugar en el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué serán llamados los pacificadores?",
+      "explanation": "Jesús dice: Bienaventurados los pacificadores, porque ellos serán llamados hijos de Dios.",
+      "bibleReference": "Mateo 5:9",
+      "answers": [
+        {
+          "text": "Siervos del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Hijos de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Amigos de los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Maestros de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué es lo que, si se desvanece, no vale más para nada sino para ser echado fuera y hollado?",
+      "explanation": "Jesús dice que si la sal se desvanece, no vale más para nada, sino para ser echada fuera y hollada de los hombres.",
+      "bibleReference": "Mateo 5:13",
+      "answers": [
+        {
+          "text": "La luz",
+          "isCorrect": false
+        },
+        {
+          "text": "El aceite",
+          "isCorrect": false
+        },
+        {
+          "text": "La levadura",
+          "isCorrect": false
+        },
+        {
+          "text": "La sal",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Debajo de qué no se pone una lámpara encendida, según Jesús?",
+      "explanation": "El texto dice que no se enciende una lámpara para ponerla debajo de un almud, sino sobre el candelero.",
+      "bibleReference": "Mateo 5:15",
+      "answers": [
+        {
+          "text": "Debajo de la mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Dentro de una vasija",
+          "isCorrect": false
+        },
+        {
+          "text": "Debajo de un almud",
+          "isCorrect": true
+        },
+        {
+          "text": "Detrás de la puerta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿La justicia de quiénes debe superar la de los discípulos para entrar en el reino de los cielos?",
+      "explanation": "Jesús dice que si su justicia no fuere mayor que la de los escribas y de los Fariseos, no entrarán en el reino de los cielos.",
+      "bibleReference": "Mateo 5:20",
+      "answers": [
+        {
+          "text": "La de los publicanos y pecadores",
+          "isCorrect": false
+        },
+        {
+          "text": "La de los escribas y de los Fariseos",
+          "isCorrect": true
+        },
+        {
+          "text": "La de los reyes de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "La de los Gentiles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Si al llevar tu presente al altar te acuerdas de que tu hermano tiene algo contra ti, ¿qué debes hacer primero?",
+      "explanation": "Jesús manda dejar allí el presente delante del altar, volver primero en amistad con el hermano y después ofrecer el presente.",
+      "bibleReference": "Mateo 5:23-24",
+      "answers": [
+        {
+          "text": "Reconciliarte con tu hermano",
+          "isCorrect": true
+        },
+        {
+          "text": "Ofrecer un presente doble",
+          "isCorrect": false
+        },
+        {
+          "text": "Hablar con el sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Ayunar un día entero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no se debe jurar por Jerusalem, según Jesús?",
+      "explanation": "Jesús dice que no se jure por Jerusalem, porque es la ciudad del gran Rey.",
+      "bibleReference": "Mateo 5:35",
+      "answers": [
+        {
+          "text": "Porque es el estrado de sus pies",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque en ella está el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque allí mataron a los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque es la ciudad del gran Rey",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Si alguien te obliga a llevar una carga por una milla, ¿qué dice Jesús que hagas?",
+      "explanation": "El texto dice: a cualquiera que te cargare por una milla, ve con él dos.",
+      "bibleReference": "Mateo 5:41",
+      "answers": [
+        {
+          "text": "Negarte a ir",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir con él dos",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedirle un pago",
+          "isCorrect": false
+        },
+        {
+          "text": "Llevarla solo la mitad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre quiénes hace el Padre que salga su sol?",
+      "explanation": "Jesús dice que el Padre que está en los cielos hace que su sol salga sobre malos y buenos, y llueve sobre justos e injustos.",
+      "bibleReference": "Mateo 5:45",
+      "answers": [
+        {
+          "text": "Solo sobre los justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo sobre Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre malos y buenos",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo sobre los que oran",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

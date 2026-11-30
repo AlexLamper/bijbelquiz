@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 4",
+  "description": "Diez preguntas sobre Marcos 4: la parábola del sembrador y su explicación, la antorcha, la semilla que crece sola, el grano de mostaza y la tempestad calmada.",
+  "slug": "mark-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Desde dónde enseñó Jesús a la multitud que estaba en tierra junto a la mar?",
+      "explanation": "Se juntó tanta gente que Jesús entró en un barco y se sentó en la mar, mientras toda la gente estaba en tierra.",
+      "bibleReference": "Marcos 4:1",
+      "answers": [
+        {
+          "text": "De pie sobre un monte alto",
+          "isCorrect": false
+        },
+        {
+          "text": "Sentado en un barco en la mar",
+          "isCorrect": true
+        },
+        {
+          "text": "Desde la puerta de una casa",
+          "isCorrect": false
+        },
+        {
+          "text": "En el atrio de la sinagoga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pasó con la parte de la semilla que cayó junto al camino?",
+      "explanation": "Vinieron las aves del cielo y la tragaron.",
+      "bibleReference": "Marcos 4:4",
+      "answers": [
+        {
+          "text": "El sol la quemó y se secó",
+          "isCorrect": false
+        },
+        {
+          "text": "Las espinas la ahogaron",
+          "isCorrect": false
+        },
+        {
+          "text": "Dio fruto a treinta por uno",
+          "isCorrect": false
+        },
+        {
+          "text": "Las aves del cielo la tragaron",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto fruto dio la semilla que cayó en buena tierra?",
+      "explanation": "La que cayó en buena tierra dio fruto, y llevó uno a treinta, otro a sesenta y otro a ciento.",
+      "bibleReference": "Marcos 4:8",
+      "answers": [
+        {
+          "text": "Uno a treinta, otro a sesenta y otro a ciento",
+          "isCorrect": true
+        },
+        {
+          "text": "Uno a diez, otro a veinte y otro a cuarenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno a siete, otro a doce y otro a setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno a cinco, otro a cincuenta y otro a mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la explicación, ¿qué sucede con los de junto al camino después de oír la palabra?",
+      "explanation": "Después que la oyen, luego viene Satanás y quita la palabra que fue sembrada en sus corazones.",
+      "bibleReference": "Marcos 4:15",
+      "answers": [
+        {
+          "text": "La reciben con gozo pero sin raíz",
+          "isCorrect": false
+        },
+        {
+          "text": "La olvidan por las riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Viene Satanás y quita la palabra",
+          "isCorrect": true
+        },
+        {
+          "text": "La guardan y dan mucho fruto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ahoga la palabra en los que son sembrados entre espinas?",
+      "explanation": "Los cuidados de este siglo, el engaño de las riquezas y las codicias de otras cosas ahogan la palabra.",
+      "bibleReference": "Marcos 4:18-19",
+      "answers": [
+        {
+          "text": "Los cuidados de este siglo y el engaño de las riquezas",
+          "isCorrect": true
+        },
+        {
+          "text": "La persecución de los príncipes de la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Las aves del cielo que vienen de noche",
+          "isCorrect": false
+        },
+        {
+          "text": "El calor del sol de mediodía sobre la tierra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde dice Jesús que se pone la antorcha?",
+      "explanation": "Jesús preguntó si la antorcha se trae para ponerla debajo del almud o de la cama, y no más bien en el candelero.",
+      "bibleReference": "Marcos 4:21",
+      "answers": [
+        {
+          "text": "Sobre la mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto a la ventana",
+          "isCorrect": false
+        },
+        {
+          "text": "En lo alto del techo",
+          "isCorrect": false
+        },
+        {
+          "text": "En el candelero",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué orden fructifica la tierra por sí misma, según la parábola?",
+      "explanation": "La tierra fructifica de suyo: primero hierba, luego espiga, después grano lleno en la espiga.",
+      "bibleReference": "Marcos 4:28",
+      "answers": [
+        {
+          "text": "Primero flor, luego hoja, después fruto",
+          "isCorrect": false
+        },
+        {
+          "text": "Primero raíz, luego tallo, después flor",
+          "isCorrect": false
+        },
+        {
+          "text": "Primero hierba, luego espiga, después grano lleno",
+          "isCorrect": true
+        },
+        {
+          "text": "Primero grano, luego espiga, después hierba",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué semilla compara Jesús el reino de Dios por ser la más pequeña al sembrarse?",
+      "explanation": "El reino de Dios es como el grano de mostaza, el más pequeño de todas las simientes, que luego se hace la mayor de todas las legumbres.",
+      "bibleReference": "Marcos 4:30-32",
+      "answers": [
+        {
+          "text": "Con el grano de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con el grano de mostaza",
+          "isCorrect": true
+        },
+        {
+          "text": "Con la semilla de cebada",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la semilla de higuera",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde estaba Jesús durante la gran tempestad?",
+      "explanation": "Jesús estaba en la popa, durmiendo sobre un cabezal, y lo despertaron.",
+      "bibleReference": "Marcos 4:37-38",
+      "answers": [
+        {
+          "text": "En la proa, orando en voz alta",
+          "isCorrect": false
+        },
+        {
+          "text": "En la orilla, despidiendo a la gente",
+          "isCorrect": false
+        },
+        {
+          "text": "En otro barquito más pequeño",
+          "isCorrect": false
+        },
+        {
+          "text": "En la popa, durmiendo sobre un cabezal",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús a la mar cuando se levantó?",
+      "explanation": "Increpó al viento y dijo a la mar: Calla, enmudece. Y cesó el viento, y fue hecha grande bonanza.",
+      "bibleReference": "Marcos 4:39",
+      "answers": [
+        {
+          "text": "Calla, enmudece",
+          "isCorrect": true
+        },
+        {
+          "text": "Apártate de nosotros",
+          "isCorrect": false
+        },
+        {
+          "text": "Sé abierta",
+          "isCorrect": false
+        },
+        {
+          "text": "Vuelve a tu lugar",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

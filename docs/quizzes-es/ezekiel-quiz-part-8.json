@@ -19,11 +19,11 @@
         },
         {
           "text": "Los ancianos de Judá",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Los sacerdotes del templo",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Sus hermanos y parientes",
@@ -38,18 +38,18 @@
       "answers": [
         {
           "text": "Por las guedejas de su cabeza",
-          "isCorrect": false
-        },
-        {
-          "text": "Por la mano derecha",
           "isCorrect": true
         },
         {
-          "text": "Por el manto",
+          "text": "Por la mano derecha",
           "isCorrect": false
         },
         {
-          "text": "Por el brazo",
+          "text": "Por el borde del manto",
+          "isCorrect": false
+        },
+        {
+          "text": "Por el brazo izquierdo",
           "isCorrect": false
         }
       ]
@@ -69,11 +69,11 @@
         },
         {
           "text": "La imagen del celo",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "La imagen de un becerro",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -106,19 +106,19 @@
       "bibleReference": "Ezequiel 8:10",
       "answers": [
         {
-          "text": "Querubines y palmas",
+          "text": "Querubines y palmas de oro",
           "isCorrect": false
         },
         {
-          "text": "Imágenes de serpientes, animales de abominación e ídolos",
-          "isCorrect": false
-        },
-        {
-          "text": "Los nombres de las tribus de Israel",
+          "text": "Imágenes de serpientes e ídolos",
           "isCorrect": true
         },
         {
-          "text": "Escenas de batallas",
+          "text": "Los nombres de las tribus de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Escenas de batallas y de reyes",
           "isCorrect": false
         }
       ]
@@ -152,12 +152,8 @@
       "bibleReference": "Ezequiel 8:12",
       "answers": [
         {
-          "text": "No nos ve Jehová; Jehová ha dejado la tierra",
-          "isCorrect": false
-        },
-        {
           "text": "Jehová está con nosotros",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Pronto volveremos a nuestra tierra",
@@ -166,6 +162,10 @@
         {
           "text": "Los profetas nos han engañado",
           "isCorrect": false
+        },
+        {
+          "text": "No nos ve Jehová; Jehová ha dejado la tierra",
+          "isCorrect": true
         }
       ]
     },
@@ -184,11 +184,11 @@
         },
         {
           "text": "A Tammuz",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "A Baal",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -197,10 +197,6 @@
       "explanation": "El versículo 16 dice que tenían sus espaldas vueltas al templo de Jehová y sus rostros al oriente, y se encorvaban al nacimiento del sol.",
       "bibleReference": "Ezequiel 8:16",
       "answers": [
-        {
-          "text": "Se encorvaban al nacimiento del sol, de espaldas al templo",
-          "isCorrect": true
-        },
         {
           "text": "Ofrecían sacrificios sobre el altar",
           "isCorrect": false
@@ -212,6 +208,10 @@
         {
           "text": "Lloraban por los pecados del pueblo",
           "isCorrect": false
+        },
+        {
+          "text": "Se encorvaban al nacimiento del sol",
+          "isCorrect": true
         }
       ]
     },
@@ -226,11 +226,11 @@
         },
         {
           "text": "No los oirá",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Los perdonará",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Les responderá con paz",

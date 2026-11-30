@@ -1,0 +1,242 @@
+{
+  "title": "Miqueas Quiz bíblico - Capítulo 6",
+  "description": "Diez preguntas sobre Miqueas 6: el pleito de Jehová con su pueblo, lo que él pide del hombre y las pesas engañosas.",
+  "slug": "micah-quiz-part-6",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quiénes se manda oír el pleito de Jehová al comienzo del capítulo?",
+      "explanation": "Miqueas 6:2 dice: Oid, montes, y fuertes fundamentos de la tierra, el pleito de Jehová.",
+      "bibleReference": "Miqueas 6:1-2",
+      "answers": [
+        {
+          "text": "A los reyes de todas las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "A los ángeles que están en el cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "A las aves del cielo y bestias del campo",
+          "isCorrect": false
+        },
+        {
+          "text": "A los montes y los fundamentos de la tierra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con quién tiene Jehová pleito según el versículo 2?",
+      "explanation": "Miqueas 6:2 dice que Jehová tiene pleito con su pueblo, y altercará con Israel.",
+      "bibleReference": "Miqueas 6:2",
+      "answers": [
+        {
+          "text": "Con Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Con su pueblo Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Con los reyes de Asiria",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los sacerdotes de Baal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes envió Jehová delante de su pueblo al sacarlo de Egipto?",
+      "explanation": "Miqueas 6:4 dice: envié delante de ti a Moisés, y a Aarón, y a María.",
+      "bibleReference": "Miqueas 6:4",
+      "answers": [
+        {
+          "text": "A Abraham, Isaac y Jacob",
+          "isCorrect": false
+        },
+        {
+          "text": "A Josué, Caleb y Gedeón",
+          "isCorrect": false
+        },
+        {
+          "text": "A Moisés, Aarón y María",
+          "isCorrect": true
+        },
+        {
+          "text": "A Samuel, Saúl y David",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué rey de Moab se menciona en el versículo 5?",
+      "explanation": "Miqueas 6:5 pide recordar qué aconsejó Balac rey de Moab, y qué le respondió Balaam, hijo de Beor.",
+      "bibleReference": "Miqueas 6:5",
+      "answers": [
+        {
+          "text": "Balac",
+          "isCorrect": true
+        },
+        {
+          "text": "Eglón",
+          "isCorrect": false
+        },
+        {
+          "text": "Mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Og",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Entre qué lugares debía recordar el pueblo lo sucedido, según el versículo 5?",
+      "explanation": "Miqueas 6:5 dice: desde Sittim hasta Gilgal, para que conozcas las justicias de Jehová.",
+      "bibleReference": "Miqueas 6:5",
+      "answers": [
+        {
+          "text": "Desde Dan hasta Beerseba",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde Sittim hasta Gilgal",
+          "isCorrect": true
+        },
+        {
+          "text": "Desde Bethel hasta Hai",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde Jericó hasta el Jordán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pregunta el que habla si debe dar por su rebelión?",
+      "explanation": "Miqueas 6:7 pregunta: ¿daré mi primogénito por mi rebelión, el fruto de mi vientre por el pecado de mi alma?",
+      "bibleReference": "Miqueas 6:7",
+      "answers": [
+        {
+          "text": "Su casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Su heredad",
+          "isCorrect": false
+        },
+        {
+          "text": "Su primogénito",
+          "isCorrect": true
+        },
+        {
+          "text": "Todo su oro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 8, ¿qué pide Jehová del hombre?",
+      "explanation": "Miqueas 6:8 dice: solamente hacer juicio, y amar misericordia, y humillarte para andar con tu Dios.",
+      "bibleReference": "Miqueas 6:8",
+      "answers": [
+        {
+          "text": "Ofrecer millares de carneros en el altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Edificar un altar de piedra en cada monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Ayunar y vestirse de saco todo el año",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacer juicio, amar misericordia y humillarse",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué pregunta el texto si alguien puede ser limpio?",
+      "explanation": "Miqueas 6:11 pregunta: ¿Seré limpio con peso falso, y con bolsa de engañosas pesas?",
+      "bibleReference": "Miqueas 6:11",
+      "answers": [
+        {
+          "text": "Con peso falso y bolsa de pesas engañosas",
+          "isCorrect": true
+        },
+        {
+          "text": "Con agua corriente del río",
+          "isCorrect": false
+        },
+        {
+          "text": "Con ceniza de becerra e hisopo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con vestidos nuevos de lino fino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 15, ¿qué le pasará al que pise aceitunas?",
+      "explanation": "Miqueas 6:15 dice: pisarás aceitunas, mas no te ungirás con el aceite.",
+      "bibleReference": "Miqueas 6:15",
+      "answers": [
+        {
+          "text": "Venderá el aceite a las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "No se ungirá con el aceite",
+          "isCorrect": true
+        },
+        {
+          "text": "Llenará todas sus vasijas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofrecerá el aceite en el altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién son los mandamientos que se han guardado, según el versículo 16?",
+      "explanation": "Miqueas 6:16 dice que los mandamientos de Omri se han guardado, y toda obra de la casa de Achâb.",
+      "bibleReference": "Miqueas 6:16",
+      "answers": [
+        {
+          "text": "De Jeroboam",
+          "isCorrect": false
+        },
+        {
+          "text": "De Salomón",
+          "isCorrect": false
+        },
+        {
+          "text": "De Omri",
+          "isCorrect": true
+        },
+        {
+          "text": "De David",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

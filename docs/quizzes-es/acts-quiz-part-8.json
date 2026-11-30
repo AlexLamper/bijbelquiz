@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 8",
+  "description": "Diez preguntas sobre Hechos 8: la persecución en Jerusalem, Felipe en Samaria, Simón el mago y el eunuco etíope.",
+  "slug": "acts-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Quiénes no fueron esparcidos en la gran persecución contra la iglesia de Jerusalem?",
+      "explanation": "Todos fueron esparcidos por Judea y Samaria, salvo los apóstoles.",
+      "bibleReference": "Hechos 8:1",
+      "answers": [
+        {
+          "text": "Las viudas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los siete servidores",
+          "isCorrect": false
+        },
+        {
+          "text": "Los apóstoles",
+          "isCorrect": true
+        },
+        {
+          "text": "Los sacerdotes que habían creído",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué ciudad descendió Felipe para predicar a Cristo?",
+      "explanation": "Felipe, descendiendo a la ciudad de Samaria, les predicaba a Cristo.",
+      "bibleReference": "Hechos 8:5",
+      "answers": [
+        {
+          "text": "A la ciudad de Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "A la ciudad de Antioquía",
+          "isCorrect": false
+        },
+        {
+          "text": "A la ciudad de Joppe",
+          "isCorrect": false
+        },
+        {
+          "text": "A la ciudad de Samaria",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A qué se había dedicado antes Simón en aquella ciudad?",
+      "explanation": "Simón había sido antes mágico en aquella ciudad y había engañado a la gente de Samaria.",
+      "bibleReference": "Hechos 8:9",
+      "answers": [
+        {
+          "text": "Había sido mágico",
+          "isCorrect": true
+        },
+        {
+          "text": "Había sido publicano",
+          "isCorrect": false
+        },
+        {
+          "text": "Había sido sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Había sido soldado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes enviaron los apóstoles de Jerusalem a Samaria?",
+      "explanation": "Al oír que Samaria había recibido la palabra de Dios, les enviaron a Pedro y a Juan.",
+      "bibleReference": "Hechos 8:14",
+      "answers": [
+        {
+          "text": "A Felipe y a Esteban",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pedro y a Juan",
+          "isCorrect": true
+        },
+        {
+          "text": "A Jacobo y a Andrés",
+          "isCorrect": false
+        },
+        {
+          "text": "A Bernabé y a Saulo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ofreció Simón a los apóstoles para recibir esa potestad?",
+      "explanation": "Viendo que por la imposición de manos se daba el Espíritu Santo, les ofreció dinero.",
+      "bibleReference": "Hechos 8:18-19",
+      "answers": [
+        {
+          "text": "Su casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus libros de magia",
+          "isCorrect": false
+        },
+        {
+          "text": "Un sacrificio",
+          "isCorrect": false
+        },
+        {
+          "text": "Dinero",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué camino mandó el ángel del Señor ir a Felipe?",
+      "explanation": "El ángel le dijo que fuera hacia el mediodía, al camino que desciende de Jerusalem a Gaza, el cual es desierto.",
+      "bibleReference": "Hechos 8:26",
+      "answers": [
+        {
+          "text": "Al camino de Jerusalem a Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Al camino que sube a Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Al camino que desciende de Jerusalem a Gaza",
+          "isCorrect": true
+        },
+        {
+          "text": "Al camino de la mar hacia Joppe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién era gobernador el eunuco etíope?",
+      "explanation": "Era un etíope, eunuco, gobernador de Candace, reina de los etíopes, puesto sobre todos sus tesoros.",
+      "bibleReference": "Hechos 8:27",
+      "answers": [
+        {
+          "text": "De Candace, reina de los Etiopes",
+          "isCorrect": true
+        },
+        {
+          "text": "De Faraón, rey de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "De Herodes, rey de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "Del César de Roma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué profeta iba leyendo el eunuco sentado en su carro?",
+      "explanation": "Se volvía sentado en su carro, leyendo el profeta Isaías.",
+      "bibleReference": "Hechos 8:28",
+      "answers": [
+        {
+          "text": "Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaías",
+          "isCorrect": true
+        },
+        {
+          "text": "Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "Joel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué compara el pasaje que leía el eunuco al que fue llevado a la muerte?",
+      "explanation": "El pasaje dice: «Como oveja a la muerte fue llevado; y como cordero mudo delante del que le trasquila».",
+      "bibleReference": "Hechos 8:32",
+      "answers": [
+        {
+          "text": "Con un león herido",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una paloma sin compañera",
+          "isCorrect": false
+        },
+        {
+          "text": "Con un ciervo sediento",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una oveja y un cordero mudo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde se halló Felipe después de que el Espíritu del Señor lo arrebató?",
+      "explanation": "Felipe se halló en Azoto, y pasando, anunciaba el evangelio hasta que llegó a Cesarea.",
+      "bibleReference": "Hechos 8:39-40",
+      "answers": [
+        {
+          "text": "En Gaza",
+          "isCorrect": false
+        },
+        {
+          "text": "En Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "En Azoto",
+          "isCorrect": true
+        },
+        {
+          "text": "En Etiopía",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

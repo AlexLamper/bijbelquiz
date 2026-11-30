@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 9",
+  "description": "Diez preguntas sobre Hechos 9: la conversión de Saulo camino de Damasco, su predicación y los milagros de Pedro en Lydda y Joppe.",
+  "slug": "acts-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Para qué ciudad pidió Saulo cartas al príncipe de los sacerdotes?",
+      "explanation": "Saulo pidió letras para Damasco, a las sinagogas, para traer presos a Jerusalem a los de esta secta.",
+      "bibleReference": "Hechos 9:1-2",
+      "answers": [
+        {
+          "text": "Para Antioquía",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Damasco",
+          "isCorrect": true
+        },
+        {
+          "text": "Para Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Cesarea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo la voz a Saulo cuando cayó en tierra?",
+      "explanation": "Oyó una voz que le decía: «Saulo, Saulo, ¿por qué me persigues?».",
+      "bibleReference": "Hechos 9:4",
+      "answers": [
+        {
+          "text": "«Saulo, Saulo, ¿por qué me persigues?»",
+          "isCorrect": true
+        },
+        {
+          "text": "«Saulo, levántate y come»",
+          "isCorrect": false
+        },
+        {
+          "text": "«Saulo, vuelve a Jerusalem»",
+          "isCorrect": false
+        },
+        {
+          "text": "«Saulo, quítate los zapatos»",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo estuvo Saulo en Damasco sin ver, sin comer ni beber?",
+      "explanation": "Estuvo tres días sin ver, y no comió ni bebió.",
+      "bibleReference": "Hechos 9:9",
+      "answers": [
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres días",
+          "isCorrect": true
+        },
+        {
+          "text": "Un día",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué calle estaba la casa donde Ananías debía buscar a Saulo?",
+      "explanation": "El Señor le dijo que fuera a la calle que se llama la Derecha y buscara en casa de Judas a Saulo de Tarso.",
+      "bibleReference": "Hechos 9:11",
+      "answers": [
+        {
+          "text": "En la calle del Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En la calle de los Curtidores",
+          "isCorrect": false
+        },
+        {
+          "text": "En la calle Hermosa",
+          "isCorrect": false
+        },
+        {
+          "text": "En la calle llamada la Derecha",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llama el Señor a Saulo cuando habla con Ananías?",
+      "explanation": "El Señor dijo que Saulo le era un instrumento escogido para llevar su nombre ante los gentiles, reyes y los hijos de Israel.",
+      "bibleReference": "Hechos 9:15",
+      "answers": [
+        {
+          "text": "Un instrumento escogido",
+          "isCorrect": true
+        },
+        {
+          "text": "Un siervo inútil",
+          "isCorrect": false
+        },
+        {
+          "text": "Un lobo arrebatador",
+          "isCorrect": false
+        },
+        {
+          "text": "Un hijo de perdición",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le cayó a Saulo de los ojos cuando Ananías le impuso las manos?",
+      "explanation": "Luego le cayeron de los ojos como escamas, y recibió al punto la vista.",
+      "bibleReference": "Hechos 9:17-18",
+      "answers": [
+        {
+          "text": "Como lágrimas de sangre",
+          "isCorrect": false
+        },
+        {
+          "text": "Como escamas",
+          "isCorrect": true
+        },
+        {
+          "text": "Como polvo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como un velo de lino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo sacaron los discípulos a Saulo de Damasco?",
+      "explanation": "Los discípulos, tomándole de noche, le bajaron por el muro en una espuerta.",
+      "bibleReference": "Hechos 9:25",
+      "answers": [
+        {
+          "text": "Le escondieron en un carro de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Le sacaron por la puerta disfrazado",
+          "isCorrect": false
+        },
+        {
+          "text": "Le llevaron en barca por el río",
+          "isCorrect": false
+        },
+        {
+          "text": "Le bajaron por el muro en una espuerta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién llevó a Saulo a los apóstoles cuando todos le tenían miedo en Jerusalem?",
+      "explanation": "Bernabé, tomándole, lo trajo a los apóstoles y les contó cómo había visto al Señor en el camino.",
+      "bibleReference": "Hechos 9:26-27",
+      "answers": [
+        {
+          "text": "Ananías",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Bernabé",
+          "isCorrect": true
+        },
+        {
+          "text": "Felipe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos años llevaba Eneas en cama, paralítico, cuando Pedro le halló en Lydda?",
+      "explanation": "Pedro halló a Eneas, que hacía ocho años que estaba en cama, paralítico.",
+      "bibleReference": "Hechos 9:33",
+      "answers": [
+        {
+          "text": "Doce años",
+          "isCorrect": false
+        },
+        {
+          "text": "Treinta y ocho años",
+          "isCorrect": false
+        },
+        {
+          "text": "Ocho años",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué quiere decir el nombre Tabita, según el texto?",
+      "explanation": "En Joppe había una discípula llamada Tabita, que quiere decir Dorcas, llena de buenas obras y limosnas.",
+      "bibleReference": "Hechos 9:36",
+      "answers": [
+        {
+          "text": "Dorcas",
+          "isCorrect": true
+        },
+        {
+          "text": "Marta",
+          "isCorrect": false
+        },
+        {
+          "text": "Lidia",
+          "isCorrect": false
+        },
+        {
+          "text": "Paloma",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

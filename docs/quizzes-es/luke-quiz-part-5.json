@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre Lucas 5: la pesca milagrosa, la limpieza de un leproso, el paralítico bajado por el tejado, el llamamiento de Leví y la parábola del vino nuevo.",
+  "slug": "luke-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Junto a qué lago estaba Jesús cuando las gentes se agolpaban para oír la palabra de Dios?",
+      "explanation": "Jesús estaba junto al lago de Genezaret, y las gentes se agolpaban sobre él para oír la palabra de Dios.",
+      "bibleReference": "Lucas 5:1",
+      "answers": [
+        {
+          "text": "Junto al río Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto al lago de Genezaret",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto al mar Grande",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto al estanque de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Simón cuando Jesús le mandó echar las redes en alta mar?",
+      "explanation": "Simón dijo que habían trabajado toda la noche sin tomar nada, pero que en su palabra echaría la red.",
+      "bibleReference": "Lucas 5:4-5",
+      "answers": [
+        {
+          "text": "Que nada habían tomado en toda la noche, pero que echaría la red",
+          "isCorrect": true
+        },
+        {
+          "text": "Que el lago estaba demasiado agitado para salir",
+          "isCorrect": false
+        },
+        {
+          "text": "Que las redes ya estaban rotas de la noche anterior",
+          "isCorrect": false
+        },
+        {
+          "text": "Que primero debían terminar de lavar las redes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Simón Pedro al derribarse de rodillas ante Jesús?",
+      "explanation": "Simón Pedro se derribó de rodillas diciendo: \"Apártate de mí, Señor, porque soy hombre pecador\".",
+      "bibleReference": "Lucas 5:8",
+      "answers": [
+        {
+          "text": "Maestro, ¿qué haremos con tanto pescado?",
+          "isCorrect": false
+        },
+        {
+          "text": "Señor, te seguiré adondequiera que vayas",
+          "isCorrect": false
+        },
+        {
+          "text": "Apártate de mí, Señor, porque soy hombre pecador",
+          "isCorrect": true
+        },
+        {
+          "text": "Señor, ayuda a nuestros compañeros del otro barco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo Jesús a Simón después de la gran pesca?",
+      "explanation": "Jesús dijo a Simón: \"No temas: desde ahora pescarás hombres\".",
+      "bibleReference": "Lucas 5:10",
+      "answers": [
+        {
+          "text": "Vuelve a tu casa y cuenta lo que has visto",
+          "isCorrect": false
+        },
+        {
+          "text": "Reparte el pescado a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Echa otra vez la red a la derecha",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde ahora pescarás hombres",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandó Jesús al hombre después de limpiarle de la lepra?",
+      "explanation": "Le mandó que no lo dijese a nadie, sino que se mostrase al sacerdote y ofreciese por su limpieza, como mandó Moisés.",
+      "bibleReference": "Lucas 5:14",
+      "answers": [
+        {
+          "text": "Que lo anunciase en todas las ciudades",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se lavase siete veces en el lago",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se mostrase al sacerdote y ofreciese por su limpieza",
+          "isCorrect": true
+        },
+        {
+          "text": "Que le siguiese como discípulo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo pusieron al paralítico delante de Jesús?",
+      "explanation": "Como no hallaban por dónde meterle a causa de la multitud, subieron encima de la casa y le bajaron con el lecho por el tejado.",
+      "bibleReference": "Lucas 5:18-19",
+      "answers": [
+        {
+          "text": "Le bajaron con el lecho por el tejado",
+          "isCorrect": true
+        },
+        {
+          "text": "Le metieron por una ventana",
+          "isCorrect": false
+        },
+        {
+          "text": "Le esperaron a la puerta de la casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Le llevaron al barco de Simón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba el publicano que estaba sentado al banco de los públicos tributos?",
+      "explanation": "Jesús vio a un publicano llamado Leví, sentado al banco de los públicos tributos, y le dijo: \"Sígueme\".",
+      "bibleReference": "Lucas 5:27",
+      "answers": [
+        {
+          "text": "Zebedeo",
+          "isCorrect": false
+        },
+        {
+          "text": "Leví",
+          "isCorrect": true
+        },
+        {
+          "text": "Zaqueo",
+          "isCorrect": false
+        },
+        {
+          "text": "Simón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Jesús a los que murmuraban porque comían con publicanos y pecadores?",
+      "explanation": "Jesús les dijo que los que están sanos no necesitan médico, sino los que están enfermos.",
+      "bibleReference": "Lucas 5:30-31",
+      "answers": [
+        {
+          "text": "Que los publicanos ya eran justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los sanos no necesitan médico, sino los enfermos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que también los Fariseos debían comer con ellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era el día de las bodas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la parábola, ¿qué pasa si se echa vino nuevo en cueros viejos?",
+      "explanation": "El vino nuevo romperá los cueros, el vino se derramará y los cueros se perderán.",
+      "bibleReference": "Lucas 5:37",
+      "answers": [
+        {
+          "text": "El vino nuevo se vuelve añejo",
+          "isCorrect": false
+        },
+        {
+          "text": "Los cueros viejos se hacen nuevos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los cueros se rompen y el vino se derrama",
+          "isCorrect": true
+        },
+        {
+          "text": "El vino se vuelve vinagre en un día",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el que ha bebido del vino añejo?",
+      "explanation": "Ninguno que bebe del añejo quiere luego el nuevo, porque dice: \"El añejo es mejor\".",
+      "bibleReference": "Lucas 5:39",
+      "answers": [
+        {
+          "text": "El nuevo es más dulce",
+          "isCorrect": false
+        },
+        {
+          "text": "Los dos son iguales",
+          "isCorrect": false
+        },
+        {
+          "text": "No quiero beber más vino",
+          "isCorrect": false
+        },
+        {
+          "text": "El añejo es mejor",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

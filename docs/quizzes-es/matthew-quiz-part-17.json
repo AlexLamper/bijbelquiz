@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 17",
+  "description": "Diez preguntas sobre Mateo 17: la transfiguración en el monte, el muchacho lunático y la moneda en la boca del pez.",
+  "slug": "matthew-quiz-part-17",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quiénes llevó Jesús aparte a un monte alto después de seis días?",
+      "explanation": "Mateo 17:1 dice que Jesús tomó a Pedro, a Jacobo y a Juan su hermano, y los llevó aparte a un monte alto.",
+      "bibleReference": "Mateo 17:1",
+      "answers": [
+        {
+          "text": "A Pedro, Andrés y Felipe",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pedro, Jacobo y Juan",
+          "isCorrect": true
+        },
+        {
+          "text": "A Jacobo, Juan y Mateo",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pedro, Tomás y Juan",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando Jesús se transfiguró, ¿cómo resplandeció su rostro?",
+      "explanation": "Su rostro resplandeció como el sol, y sus vestidos fueron blancos como la luz.",
+      "bibleReference": "Mateo 17:2",
+      "answers": [
+        {
+          "text": "Como la luna llena",
+          "isCorrect": false
+        },
+        {
+          "text": "Como un relámpago",
+          "isCorrect": false
+        },
+        {
+          "text": "Como una llama de fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el sol",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes aparecieron hablando con Jesús en el monte?",
+      "explanation": "Mateo 17:3 dice que les aparecieron Moisés y Elías, hablando con él.",
+      "bibleReference": "Mateo 17:3",
+      "answers": [
+        {
+          "text": "Moisés y Elías",
+          "isCorrect": true
+        },
+        {
+          "text": "Abraham y David",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaías y Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "Enoc y Noé",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué propuso Pedro hacer en el monte?",
+      "explanation": "Pedro dijo: \"hagamos aquí tres pabellones: para ti uno, y para Moisés otro, y otro para Elías.\"",
+      "bibleReference": "Mateo 17:4",
+      "answers": [
+        {
+          "text": "Edificar un altar de piedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofrecer un sacrificio a Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacer tres pabellones",
+          "isCorrect": true
+        },
+        {
+          "text": "Bajar enseguida a la ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo la voz que salió de la nube de luz?",
+      "explanation": "La voz dijo: \"Este es mi Hijo amado, en el cual tomo contentamiento: á él oid.\"",
+      "bibleReference": "Mateo 17:5",
+      "answers": [
+        {
+          "text": "Que bajaran del monte en silencio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Elías vendría muy pronto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jesús era su Hijo amado y que le oyeran",
+          "isCorrect": true
+        },
+        {
+          "text": "Que edificaran allí un templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando Jesús dijo que Elías ya había venido, ¿de quién entendieron los discípulos que hablaba?",
+      "explanation": "Mateo 17:13 dice que los discípulos entendieron que les habló de Juan el Bautista.",
+      "bibleReference": "Mateo 17:12-13",
+      "answers": [
+        {
+          "text": "De Juan el Bautista",
+          "isCorrect": true
+        },
+        {
+          "text": "De Moisés el profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Del profeta Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "De Simón Pedro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según su padre, ¿dónde caía muchas veces el muchacho lunático?",
+      "explanation": "El padre dijo que su hijo muchas veces caía en el fuego, y muchas en el agua.",
+      "bibleReference": "Mateo 17:15",
+      "answers": [
+        {
+          "text": "En pozos y en hoyos",
+          "isCorrect": false
+        },
+        {
+          "text": "En el fuego y en el agua",
+          "isCorrect": true
+        },
+        {
+          "text": "Desde el terrado de la casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre las piedras del camino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Jesús dijo que bastaría tener fe como ¿qué cosa para mover un monte?",
+      "explanation": "Jesús dijo que si tuvieran fe como un grano de mostaza, dirían a este monte que se pasara, y se pasaría.",
+      "bibleReference": "Mateo 17:20",
+      "answers": [
+        {
+          "text": "Un grano de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un poco de levadura",
+          "isCorrect": false
+        },
+        {
+          "text": "Una semilla de higuera",
+          "isCorrect": false
+        },
+        {
+          "text": "Un grano de mostaza",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué ciudad vinieron a Pedro los que cobraban las dos dracmas?",
+      "explanation": "Mateo 17:24 dice que, cuando llegaron a Capernaum, los que cobraban las dos dracmas vinieron a Pedro.",
+      "bibleReference": "Mateo 17:24",
+      "answers": [
+        {
+          "text": "En Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "En Capernaum",
+          "isCorrect": true
+        },
+        {
+          "text": "En Nazaret",
+          "isCorrect": false
+        },
+        {
+          "text": "En Cesarea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hallaría Pedro en la boca del primer pez que sacara?",
+      "explanation": "Jesús le dijo que abriera la boca del primer pez y hallaría un estatero, para darlo por los dos.",
+      "bibleReference": "Mateo 17:27",
+      "answers": [
+        {
+          "text": "Un denario",
+          "isCorrect": false
+        },
+        {
+          "text": "Un talento de plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Un estatero",
+          "isCorrect": true
+        },
+        {
+          "text": "Un anillo de oro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

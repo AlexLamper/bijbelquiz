@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 19",
+  "description": "Diez preguntas sobre Lucas 19: Zaqueo, la parábola de las diez minas, la entrada en Jerusalem y la purificación del templo.",
+  "slug": "luke-quiz-part-19",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué dice el texto sobre quién era Zaqueo?",
+      "explanation": "Lucas 19:2 dice que Zaqueo era el principal de los publicanos, y era rico.",
+      "bibleReference": "Lucas 19:2",
+      "answers": [
+        {
+          "text": "Un príncipe de la sinagoga de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Un pobre ciego que pedía limosna",
+          "isCorrect": false
+        },
+        {
+          "text": "El principal de los publicanos, y rico",
+          "isCorrect": true
+        },
+        {
+          "text": "Un Fariseo que había invitado a Jesús",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué árbol se subió Zaqueo para ver a Jesús?",
+      "explanation": "Lucas 19:4 dice que, corriendo delante, se subió a un árbol sicómoro para verle.",
+      "bibleReference": "Lucas 19:4",
+      "answers": [
+        {
+          "text": "A una higuera",
+          "isCorrect": false
+        },
+        {
+          "text": "A un sicómoro",
+          "isCorrect": true
+        },
+        {
+          "text": "A un olivo",
+          "isCorrect": false
+        },
+        {
+          "text": "A una palmera",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué parte de sus bienes dijo Zaqueo que daba a los pobres?",
+      "explanation": "Lucas 19:8 dice que Zaqueo dijo: He aquí, Señor, la mitad de mis bienes doy á los pobres.",
+      "bibleReference": "Lucas 19:8",
+      "answers": [
+        {
+          "text": "La décima parte",
+          "isCorrect": false
+        },
+        {
+          "text": "La cuarta parte",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos sus bienes",
+          "isCorrect": false
+        },
+        {
+          "text": "La mitad",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿a qué vino el Hijo del hombre?",
+      "explanation": "Lucas 19:10 dice: el Hijo del hombre vino á buscar y á salvar lo que se había perdido.",
+      "bibleReference": "Lucas 19:10",
+      "answers": [
+        {
+          "text": "A buscar y salvar lo que se había perdido",
+          "isCorrect": true
+        },
+        {
+          "text": "A juzgar a los publicanos y pecadores",
+          "isCorrect": false
+        },
+        {
+          "text": "A tomar el reino de Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "A enseñar la ley a los escribas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué recibió el siervo cuya mina había ganado diez minas?",
+      "explanation": "Lucas 19:17 dice que el señor le dijo: Está bien, buen siervo; tendrás potestad sobre diez ciudades.",
+      "bibleReference": "Lucas 19:17",
+      "answers": [
+        {
+          "text": "Una casa en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Potestad sobre diez ciudades",
+          "isCorrect": true
+        },
+        {
+          "text": "La mitad del reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Cien minas de plata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde había guardado su mina el siervo que no negoció?",
+      "explanation": "Lucas 19:20 dice que el siervo dijo: he aquí tu mina, la cual he tenido guardada en un pañizuelo.",
+      "bibleReference": "Lucas 19:20",
+      "answers": [
+        {
+          "text": "En el banco",
+          "isCorrect": false
+        },
+        {
+          "text": "Debajo de la cama",
+          "isCorrect": false
+        },
+        {
+          "text": "En un pañizuelo",
+          "isCorrect": true
+        },
+        {
+          "text": "En un hoyo en la tierra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandó Jesús a dos discípulos que buscaran en la aldea de enfrente?",
+      "explanation": "Lucas 19:30 dice que hallarían un pollino atado, en el que ningún hombre se había sentado jamás, y que lo desataran y lo trajeran.",
+      "bibleReference": "Lucas 19:30",
+      "answers": [
+        {
+          "text": "Un pollino atado",
+          "isCorrect": true
+        },
+        {
+          "text": "Un aposento alto",
+          "isCorrect": false
+        },
+        {
+          "text": "Un hombre con un cántaro",
+          "isCorrect": false
+        },
+        {
+          "text": "Una barca en la orilla",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Jesús a los Fariseos que le pidieron reprender a sus discípulos?",
+      "explanation": "Lucas 19:40 dice: Os digo que si éstos callaren, las piedras clamarán.",
+      "bibleReference": "Lucas 19:40",
+      "answers": [
+        {
+          "text": "Que los ángeles cantarían en su lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el cielo se abriría sobre ellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los niños tomarían su lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que si ellos callaban, las piedras clamarían",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Jesús cuando llegó cerca y vio la ciudad?",
+      "explanation": "Lucas 19:41 dice que, viendo la ciudad, lloró sobre ella.",
+      "bibleReference": "Lucas 19:41",
+      "answers": [
+        {
+          "text": "Cantó un himno",
+          "isCorrect": false
+        },
+        {
+          "text": "Lloró sobre ella",
+          "isCorrect": true
+        },
+        {
+          "text": "Sacudió el polvo de sus pies",
+          "isCorrect": false
+        },
+        {
+          "text": "Se quedó en silencio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús que habían hecho de la casa de oración?",
+      "explanation": "Lucas 19:46 dice: Mi casa, casa de oración es; mas vosotros la habéis hecho cueva de ladrones.",
+      "bibleReference": "Lucas 19:46",
+      "answers": [
+        {
+          "text": "Casa de mercado",
+          "isCorrect": false
+        },
+        {
+          "text": "Lugar de banquetes",
+          "isCorrect": false
+        },
+        {
+          "text": "Cueva de ladrones",
+          "isCorrect": true
+        },
+        {
+          "text": "Plaza de cambistas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

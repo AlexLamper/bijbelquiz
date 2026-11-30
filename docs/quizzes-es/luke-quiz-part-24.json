@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 24",
+  "description": "Diez preguntas sobre Lucas 24: el sepulcro vacío, los dos varones con vestiduras resplandecientes, el camino a Emmaús, la aparición a los once y la despedida en Bethania.",
+  "slug": "luke-quiz-part-24",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué hallaron las mujeres al llegar al sepulcro el primer día de la semana?",
+      "explanation": "Hallaron la piedra revuelta del sepulcro, y al entrar no hallaron el cuerpo del Señor Jesús.",
+      "bibleReference": "Lucas 24:2-3",
+      "answers": [
+        {
+          "text": "La piedra revuelta del sepulcro",
+          "isCorrect": true
+        },
+        {
+          "text": "Soldados guardando la puerta",
+          "isCorrect": false
+        },
+        {
+          "text": "El sepulcro sellado",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pedro esperándolas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes se pararon junto a las mujeres en el sepulcro?",
+      "explanation": "Se pararon junto a ellas dos varones con vestiduras resplandecientes.",
+      "bibleReference": "Lucas 24:4",
+      "answers": [
+        {
+          "text": "Un jardinero y un siervo del sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos de los apóstoles que habían corrido",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos varones con vestiduras resplandecientes",
+          "isCorrect": true
+        },
+        {
+          "text": "El centurión y un soldado de la guardia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo recibieron los apóstoles las palabras de las mujeres?",
+      "explanation": "A ellos les parecían como locura las palabras de ellas, y no las creyeron.",
+      "bibleReference": "Lucas 24:11",
+      "answers": [
+        {
+          "text": "Las creyeron enseguida y fueron a Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "Les parecían como locura y no las creyeron",
+          "isCorrect": true
+        },
+        {
+          "text": "Las escribieron en un libro para el pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Salieron todos juntos a cantar al templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál de estas mujeres se nombra entre las que dijeron estas cosas a los apóstoles?",
+      "explanation": "El texto nombra a María Magdalena, a Juana y a María madre de Jacobo, y a las demás con ellas.",
+      "bibleReference": "Lucas 24:10",
+      "answers": [
+        {
+          "text": "Marta",
+          "isCorrect": false
+        },
+        {
+          "text": "Salomé",
+          "isCorrect": false
+        },
+        {
+          "text": "Elisabet",
+          "isCorrect": false
+        },
+        {
+          "text": "Juana",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba la aldea adonde iban los dos discípulos?",
+      "explanation": "Iban a una aldea que estaba de Jerusalem sesenta estadios, llamada Emmaús.",
+      "bibleReference": "Lucas 24:13",
+      "answers": [
+        {
+          "text": "Bethania",
+          "isCorrect": false
+        },
+        {
+          "text": "Emmaús",
+          "isCorrect": true
+        },
+        {
+          "text": "Betábara",
+          "isCorrect": false
+        },
+        {
+          "text": "Nazaret",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba uno de los dos que iban por el camino?",
+      "explanation": "El uno, que se llamaba Cleofas, le dijo: ¿Tú solo peregrino eres en Jerusalem?",
+      "bibleReference": "Lucas 24:18",
+      "answers": [
+        {
+          "text": "Cleofas",
+          "isCorrect": true
+        },
+        {
+          "text": "Simón",
+          "isCorrect": false
+        },
+        {
+          "text": "Andrés",
+          "isCorrect": false
+        },
+        {
+          "text": "Natanael",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo fueron abiertos los ojos de los dos y le conocieron?",
+      "explanation": "Sentado a la mesa, tomó el pan, lo bendijo, lo partió y se lo dio; entonces le conocieron.",
+      "bibleReference": "Lucas 24:30-31",
+      "answers": [
+        {
+          "text": "Cuando les mostró sus manos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuando los llamó por su nombre",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuando entró en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuando tomó el pan, lo bendijo y lo partió",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué le pidieron que se quedara con ellos?",
+      "explanation": "Le dijeron: Quédate con nosotros, porque se hace tarde, y el día ya ha declinado.",
+      "bibleReference": "Lucas 24:29",
+      "answers": [
+        {
+          "text": "Porque venía una tormenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque había peligro de ladrones",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque se hacía tarde y el día había declinado",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque querían darle de comer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le presentaron los discípulos cuando preguntó si tenían algo de comer?",
+      "explanation": "Le presentaron parte de un pez asado y un panal de miel, y él comió delante de ellos.",
+      "bibleReference": "Lucas 24:42-43",
+      "answers": [
+        {
+          "text": "Parte de un pez asado y un panal de miel",
+          "isCorrect": true
+        },
+        {
+          "text": "Pan sin levadura y un vaso de vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Higos secos y un racimo de uvas",
+          "isCorrect": false
+        },
+        {
+          "text": "Un cordero asado con hierbas amargas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta dónde los sacó Jesús antes de bendecirlos y ser llevado al cielo?",
+      "explanation": "Los sacó fuera hasta Bethania y, alzando sus manos, los bendijo.",
+      "bibleReference": "Lucas 24:50-51",
+      "answers": [
+        {
+          "text": "Hasta Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta el Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta Bethania",
+          "isCorrect": true
+        },
+        {
+          "text": "Hasta el templo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

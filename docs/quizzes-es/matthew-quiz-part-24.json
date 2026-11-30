@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 24",
+  "description": "Diez preguntas sobre Mateo 24: la destrucción del templo, las señales del fin, la venida del Hijo del hombre y el siervo fiel.",
+  "slug": "matthew-quiz-part-24",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué dijo Jesús acerca de los edificios del templo?",
+      "explanation": "Jesús dijo que no sería dejada allí piedra sobre piedra que no fuese destruida.",
+      "bibleReference": "Mateo 24:1-2",
+      "answers": [
+        {
+          "text": "Que no quedaría piedra sobre piedra",
+          "isCorrect": true
+        },
+        {
+          "text": "Que serían agrandados por el rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Que durarían para siempre jamás",
+          "isCorrect": false
+        },
+        {
+          "text": "Que serían cubiertos de oro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde estaba sentado Jesús cuando los discípulos le preguntaron por las señales de su venida?",
+      "explanation": "Mateo 24:3 dice que estaba sentado en el monte de las Olivas.",
+      "bibleReference": "Mateo 24:3",
+      "answers": [
+        {
+          "text": "En el pórtico del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En una barca en el lago",
+          "isCorrect": false
+        },
+        {
+          "text": "En el monte de las Olivas",
+          "isCorrect": true
+        },
+        {
+          "text": "En casa de Pedro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué pasará con la caridad de muchos por haberse multiplicado la maldad?",
+      "explanation": "Mateo 24:12 dice que, por haberse multiplicado la maldad, la caridad de muchos se resfriará.",
+      "bibleReference": "Mateo 24:12",
+      "answers": [
+        {
+          "text": "Aumentará",
+          "isCorrect": false
+        },
+        {
+          "text": "Se resfriará",
+          "isCorrect": true
+        },
+        {
+          "text": "Será recompensada",
+          "isCorrect": false
+        },
+        {
+          "text": "Se volverá en ira",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué profeta fue dicha la \"abominación del asolamiento\"?",
+      "explanation": "Mateo 24:15 dice que la abominación del asolamiento fue dicha por Daniel profeta.",
+      "bibleReference": "Mateo 24:15",
+      "answers": [
+        {
+          "text": "Por Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Ezequiel",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Jonás",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Daniel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandó Jesús que oraran acerca de su huida?",
+      "explanation": "Jesús dijo: \"Orad, pues, que vuestra huída no sea en invierno ni en sábado.\"",
+      "bibleReference": "Mateo 24:20",
+      "answers": [
+        {
+          "text": "Que no fuera de noche ni de madrugada",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no fuera en invierno ni en sábado",
+          "isCorrect": true
+        },
+        {
+          "text": "Que no fuera en verano ni en la pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no fuera con hambre ni con sed",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué compara Jesús la venida del Hijo del hombre, que sale del oriente y se muestra hasta el occidente?",
+      "explanation": "Mateo 24:27 dice que como el relámpago que sale del oriente y se muestra hasta el occidente, así será la venida del Hijo del hombre.",
+      "bibleReference": "Mateo 24:27",
+      "answers": [
+        {
+          "text": "Con el relámpago",
+          "isCorrect": true
+        },
+        {
+          "text": "Con el sol de la mañana",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una estrella nueva",
+          "isCorrect": false
+        },
+        {
+          "text": "Con el viento del desierto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la parábola de la higuera, ¿qué se sabe cuando su rama se enternece y las hojas brotan?",
+      "explanation": "Jesús dijo que, cuando la rama se enternece y brotan las hojas, sabéis que el verano está cerca.",
+      "bibleReference": "Mateo 24:32",
+      "answers": [
+        {
+          "text": "Que la cosecha ha terminado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que llega el invierno",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el árbol está enfermo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el verano está cerca",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién sabe el día y la hora, según Jesús?",
+      "explanation": "Jesús dijo que del día y hora nadie sabe, ni aun los ángeles de los cielos, sino su Padre solo.",
+      "bibleReference": "Mateo 24:36",
+      "answers": [
+        {
+          "text": "Los ángeles de los cielos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo el Padre",
+          "isCorrect": true
+        },
+        {
+          "text": "Los doce discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué días compara Jesús la venida del Hijo del hombre?",
+      "explanation": "Jesús dijo que como los días de Noé, así será la venida del Hijo del hombre; comían y bebían hasta el día que Noé entró en el arca.",
+      "bibleReference": "Mateo 24:37-38",
+      "answers": [
+        {
+          "text": "A los días de Noé",
+          "isCorrect": true
+        },
+        {
+          "text": "A los días de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "A los días de David",
+          "isCorrect": false
+        },
+        {
+          "text": "A los días de Elías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hará el señor con el siervo fiel y prudente que halle haciendo así?",
+      "explanation": "Jesús dijo que sobre todos sus bienes le pondrá.",
+      "bibleReference": "Mateo 24:45-47",
+      "answers": [
+        {
+          "text": "Le dará libertad y lo despedirá",
+          "isCorrect": false
+        },
+        {
+          "text": "Le pondrá sobre todos sus bienes",
+          "isCorrect": true
+        },
+        {
+          "text": "Le hará sentarse a su mesa un día",
+          "isCorrect": false
+        },
+        {
+          "text": "Le dará una casa en la ciudad",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

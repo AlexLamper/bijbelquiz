@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 13",
+  "description": "Diez preguntas sobre Hechos 13: Bernabé y Saulo son enviados, Elimas queda ciego y Pablo predica en Antioquía de Pisidia.",
+  "slug": "acts-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué sobrenombre tenía Simón, uno de los profetas y doctores de Antioquía?",
+      "explanation": "Hechos 13:1 menciona a Simón, el que se llamaba Niger, entre los profetas y doctores de la iglesia en Antioquía.",
+      "bibleReference": "Hechos 13:1",
+      "answers": [
+        {
+          "text": "Niger",
+          "isCorrect": true
+        },
+        {
+          "text": "Cireneo",
+          "isCorrect": false
+        },
+        {
+          "text": "Barsabas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo el Espíritu Santo mientras ministraban al Señor y ayunaban?",
+      "explanation": "Hechos 13:2 dice que el Espíritu Santo dijo: \"Apartadme a Bernabé y a Saulo para la obra para la cual los he llamado\".",
+      "bibleReference": "Hechos 13:2",
+      "answers": [
+        {
+          "text": "Que todos volvieran a Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que eligieran un nuevo apóstol por suerte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le apartaran a Bernabé y a Saulo para la obra",
+          "isCorrect": true
+        },
+        {
+          "text": "Que dejaran de predicar a los Gentiles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba el procónsul que deseaba oír la palabra de Dios?",
+      "explanation": "Hechos 13:7 dice que el mago estaba con el procónsul Sergio Paulo, varón prudente, que deseaba oír la palabra de Dios.",
+      "bibleReference": "Hechos 13:7",
+      "answers": [
+        {
+          "text": "Galión",
+          "isCorrect": false
+        },
+        {
+          "text": "Sergio Paulo",
+          "isCorrect": true
+        },
+        {
+          "text": "Claudio Lisias",
+          "isCorrect": false
+        },
+        {
+          "text": "Cornelio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se interpreta el nombre Elimas, según el texto?",
+      "explanation": "Hechos 13:8 habla de Elimas el encantador, \"que así se interpreta su nombre\".",
+      "bibleReference": "Hechos 13:8",
+      "answers": [
+        {
+          "text": "El profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "El hombre sabio",
+          "isCorrect": false
+        },
+        {
+          "text": "El extranjero",
+          "isCorrect": false
+        },
+        {
+          "text": "El encantador",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué castigo anunció Pablo al mago?",
+      "explanation": "Hechos 13:11 dice que sería ciego, sin ver el sol por tiempo, y luego cayeron en él obscuridad y tinieblas.",
+      "bibleReference": "Hechos 13:11",
+      "answers": [
+        {
+          "text": "Que quedaría mudo hasta el fin de su vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sería echado de la isla",
+          "isCorrect": false
+        },
+        {
+          "text": "Que quedaría ciego por un tiempo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que caería muerto a sus pies",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Juan cuando llegaron a Perge de Pamphylia?",
+      "explanation": "Hechos 13:13 dice que Juan, apartándose de ellos, se volvió a Jerusalem.",
+      "bibleReference": "Hechos 13:13",
+      "answers": [
+        {
+          "text": "Se apartó de ellos y volvió a Jerusalem",
+          "isCorrect": true
+        },
+        {
+          "text": "Se quedó a predicar en Perge",
+          "isCorrect": false
+        },
+        {
+          "text": "Navegó solo hacia Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "Fue a buscar a Pedro a Joppe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Pablo, ¿de qué tribu era Saúl, hijo de Cis?",
+      "explanation": "Hechos 13:21 dice que Dios les dio a Saúl, hijo de Cis, varón de la tribu de Benjamín, por cuarenta años.",
+      "bibleReference": "Hechos 13:21",
+      "answers": [
+        {
+          "text": "De la tribu de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tribu de Leví",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tribu de Efraín",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tribu de Benjamín",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué salmo dice Pablo que está escrito \"Mi hijo eres tú, yo te he engendrado hoy\"?",
+      "explanation": "Hechos 13:33 dice que así está escrito en el salmo segundo.",
+      "bibleReference": "Hechos 13:33",
+      "answers": [
+        {
+          "text": "En el salmo primero",
+          "isCorrect": false
+        },
+        {
+          "text": "En el salmo segundo",
+          "isCorrect": true
+        },
+        {
+          "text": "En el salmo veintidós",
+          "isCorrect": false
+        },
+        {
+          "text": "En el salmo ciento diez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué anunciaron Pablo y Bernabé a los Judíos que desechaban la palabra?",
+      "explanation": "Hechos 13:46 dice que, pues la desechaban y se juzgaban indignos de la vida eterna, les dijeron: \"nos volvemos a los Gentiles\".",
+      "bibleReference": "Hechos 13:46",
+      "answers": [
+        {
+          "text": "Que regresaban a Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no volverían a hablar en público",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los entregarían al procónsul",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se volvían a los Gentiles",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron Pablo y Bernabé al ser echados de aquella región?",
+      "explanation": "Hechos 13:51 dice que, sacudiendo en ellos el polvo de sus pies, vinieron a Iconio.",
+      "bibleReference": "Hechos 13:50-51",
+      "answers": [
+        {
+          "text": "Sacudieron el polvo de sus pies y fueron a Iconio",
+          "isCorrect": true
+        },
+        {
+          "text": "Rasgaron sus ropas y volvieron a Cipro",
+          "isCorrect": false
+        },
+        {
+          "text": "Se escondieron en una casa de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Pidieron ayuda a los magistrados romanos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

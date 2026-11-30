@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 12",
+  "description": "Diez preguntas sobre Mateo 12: el Señor del sábado, la mano seca sanada, la acusación de Beelzebub, la señal de Jonás y la verdadera familia de Jesús.",
+  "slug": "matthew-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué comenzaron a hacer los discípulos al pasar por los sembrados en sábado?",
+      "explanation": "Los discípulos tenían hambre y comenzaron a coger espigas y a comer.",
+      "bibleReference": "Mateo 12:1",
+      "answers": [
+        {
+          "text": "A sembrar trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "A coger espigas y a comer",
+          "isCorrect": true
+        },
+        {
+          "text": "A sacar agua de un pozo",
+          "isCorrect": false
+        },
+        {
+          "text": "A pescar en la mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué comió David en la casa de Dios, que solo era lícito comer a los sacerdotes?",
+      "explanation": "Jesús recuerda que David entró en la casa de Dios y comió los panes de la proposición.",
+      "bibleReference": "Mateo 12:3-4",
+      "answers": [
+        {
+          "text": "La carne de los sacrificios",
+          "isCorrect": false
+        },
+        {
+          "text": "Las primicias del campo",
+          "isCorrect": false
+        },
+        {
+          "text": "El maná guardado",
+          "isCorrect": false
+        },
+        {
+          "text": "Los panes de la proposición",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De qué es Señor el Hijo del hombre, según Mateo 12:8?",
+      "explanation": "Jesús dijo: Porque Señor es del sábado el Hijo del hombre.",
+      "bibleReference": "Mateo 12:8",
+      "answers": [
+        {
+          "text": "Del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "De la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Del sábado",
+          "isCorrect": true
+        },
+        {
+          "text": "De la pascua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenía el hombre que estaba en la sinagoga?",
+      "explanation": "El texto dice que había allí uno que tenía una mano seca.",
+      "bibleReference": "Mateo 12:10",
+      "answers": [
+        {
+          "text": "Una mano seca",
+          "isCorrect": true
+        },
+        {
+          "text": "Lepra en la piel",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ojos ciegos",
+          "isCorrect": false
+        },
+        {
+          "text": "Un pie cojo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por quién decían los Fariseos que Jesús echaba fuera los demonios?",
+      "explanation": "Los Fariseos decían: Este no echa fuera los demonios, sino por Beelzebub, príncipe de los demonios.",
+      "bibleReference": "Mateo 12:24",
+      "answers": [
+        {
+          "text": "Por el poder de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Beelzebub, príncipe de los demonios",
+          "isCorrect": true
+        },
+        {
+          "text": "Por los ángeles del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la ley de los profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿de la abundancia de qué habla la boca?",
+      "explanation": "Jesús dijo: de la abundancia del corazón habla la boca.",
+      "bibleReference": "Mateo 12:34",
+      "answers": [
+        {
+          "text": "De la mente",
+          "isCorrect": false
+        },
+        {
+          "text": "Del estómago",
+          "isCorrect": false
+        },
+        {
+          "text": "Del corazón",
+          "isCorrect": true
+        },
+        {
+          "text": "De los ojos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué señal dice Jesús que se dará a la generación mala y adulterina?",
+      "explanation": "Jesús dijo que señal no le será dada, sino la señal de Jonás profeta.",
+      "bibleReference": "Mateo 12:39",
+      "answers": [
+        {
+          "text": "Fuego que descienda del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Una estrella en el oriente",
+          "isCorrect": false
+        },
+        {
+          "text": "La vara de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "La señal de Jonás profeta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quién vino a oír la reina del Austro desde los fines de la tierra?",
+      "explanation": "El texto dice que la reina del Austro vino de los fines de la tierra para oír la sabiduría de Salomón.",
+      "bibleReference": "Mateo 12:42",
+      "answers": [
+        {
+          "text": "A Salomón",
+          "isCorrect": true
+        },
+        {
+          "text": "A Jonás",
+          "isCorrect": false
+        },
+        {
+          "text": "A David",
+          "isCorrect": false
+        },
+        {
+          "text": "A Elías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes toma consigo el espíritu inmundo al volver a la casa de donde salió?",
+      "explanation": "El espíritu inmundo toma consigo otros siete espíritus peores que él, y moran allí.",
+      "bibleReference": "Mateo 12:45",
+      "answers": [
+        {
+          "text": "Una legión de ángeles",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos espíritus más débiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Otros siete espíritus peores que él",
+          "isCorrect": true
+        },
+        {
+          "text": "Los ladrones de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hacia quiénes extendió Jesús la mano al decir: He aquí mi madre y mis hermanos?",
+      "explanation": "Jesús, extendiendo su mano hacia sus discípulos, dijo: He aquí mi madre y mis hermanos.",
+      "bibleReference": "Mateo 12:49",
+      "answers": [
+        {
+          "text": "Hacia los Fariseos",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacia sus discípulos",
+          "isCorrect": true
+        },
+        {
+          "text": "Hacia los niños",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacia la multitud de enfermos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

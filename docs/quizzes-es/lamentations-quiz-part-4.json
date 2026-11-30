@@ -92,11 +92,11 @@
         },
         {
           "text": "No hubo quien se lo partiese",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Les dieron pan los extranjeros",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -183,11 +183,11 @@
           "isCorrect": false
         },
         {
-          "text": "De sus profetas y sus sacerdotes",
+          "text": "De sus reyes y sus príncipes",
           "isCorrect": false
         },
         {
-          "text": "De sus reyes y sus príncipes",
+          "text": "De sus profetas y sus sacerdotes",
           "isCorrect": true
         }
       ]
@@ -216,7 +216,7 @@
       ]
     },
     {
-      "text": "¿A quién se le dice \"Gózate y alégrate\", la que habita en tierra de Hus?",
+      "text": "Según el versículo 21, ¿quién habita en tierra de Hus y oye \"Gózate y alégrate\"?",
       "explanation": "El versículo 21 se dirige a la hija de Edom, que habita en tierra de Hus, y le anuncia que también a ella pasará el cáliz.",
       "bibleReference": "Lamentaciones 4:21",
       "answers": [
@@ -225,16 +225,16 @@
           "isCorrect": false
         },
         {
-          "text": "A la hija de Edom",
-          "isCorrect": false
-        },
-        {
           "text": "A la hija de Babilonia",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "A la hija de Tiro",
           "isCorrect": false
+        },
+        {
+          "text": "A la hija de Edom",
+          "isCorrect": true
         }
       ]
     }

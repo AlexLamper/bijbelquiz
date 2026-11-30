@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 14",
+  "description": "Diez preguntas sobre Lucas 14: la sanidad en casa de un Fariseo, el último lugar en las bodas, la gran cena y el costo de ser discípulo.",
+  "slug": "luke-quiz-part-14",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué hombre estaba delante de Jesús en casa del príncipe de los Fariseos?",
+      "explanation": "Lucas 14:2 dice: Y he aquí un hombre hidrópico estaba delante de él.",
+      "bibleReference": "Lucas 14:2",
+      "answers": [
+        {
+          "text": "Un hombre leproso",
+          "isCorrect": false
+        },
+        {
+          "text": "Un hombre ciego",
+          "isCorrect": false
+        },
+        {
+          "text": "Un hombre paralítico",
+          "isCorrect": false
+        },
+        {
+          "text": "Un hombre hidrópico",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué animales usó Jesús como ejemplo de algo que se saca de un pozo aun en sábado?",
+      "explanation": "Lucas 14:5 pregunta: ¿El asno ó el buey de cuál de vosotros caerá en algún pozo, y no lo sacará luego en día de sábado?",
+      "bibleReference": "Lucas 14:5",
+      "answers": [
+        {
+          "text": "El asno o el buey",
+          "isCorrect": true
+        },
+        {
+          "text": "La oveja o la cabra",
+          "isCorrect": false
+        },
+        {
+          "text": "El camello o el caballo",
+          "isCorrect": false
+        },
+        {
+          "text": "El becerro o el cordero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la parábola, ¿dónde debe sentarse el que es convidado a bodas?",
+      "explanation": "Lucas 14:10 dice: cuando fueres convidado, ve, y siéntate en el postrer lugar.",
+      "bibleReference": "Lucas 14:10",
+      "answers": [
+        {
+          "text": "En el primer lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto al que lo convidó",
+          "isCorrect": false
+        },
+        {
+          "text": "En el postrer lugar",
+          "isCorrect": true
+        },
+        {
+          "text": "Cerca de la puerta de la sala",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes dijo Jesús que se debe llamar cuando se hace banquete?",
+      "explanation": "Lucas 14:13 dice: llama á los pobres, los mancos, los cojos, los ciegos.",
+      "bibleReference": "Lucas 14:13",
+      "answers": [
+        {
+          "text": "A los amigos, los hermanos y los parientes",
+          "isCorrect": false
+        },
+        {
+          "text": "A los pobres, los mancos, los cojos y los ciegos",
+          "isCorrect": true
+        },
+        {
+          "text": "A los vecinos ricos y a los príncipes",
+          "isCorrect": false
+        },
+        {
+          "text": "A los doctores de la ley y a los Fariseos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué excusa dio el primer convidado a la grande cena?",
+      "explanation": "Lucas 14:18 dice que el primero dijo: He comprado una hacienda, y necesito salir y verla.",
+      "bibleReference": "Lucas 14:18",
+      "answers": [
+        {
+          "text": "Que había comprado una hacienda y debía ir a verla",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se acababa de casar y no podía ir",
+          "isCorrect": false
+        },
+        {
+          "text": "Que estaba enfermo en su casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tenía que enterrar a su padre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué había comprado el segundo convidado, según su excusa?",
+      "explanation": "Lucas 14:19 dice que el otro dijo: He comprado cinco yuntas de bueyes, y voy á probarlos.",
+      "bibleReference": "Lucas 14:19",
+      "answers": [
+        {
+          "text": "Diez ovejas del desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Una viña junto al camino",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos asnos para la carga",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco yuntas de bueyes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Cuando aún había lugar, ¿por dónde mandó el señor al siervo a buscar más gente?",
+      "explanation": "Lucas 14:23 dice que el señor mandó al siervo ir por los caminos y por los vallados y forzarlos a entrar, para que se llenara su casa.",
+      "bibleReference": "Lucas 14:23",
+      "answers": [
+        {
+          "text": "Por las sinagogas de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Por las casas de sus parientes",
+          "isCorrect": false
+        },
+        {
+          "text": "Por los caminos y los vallados",
+          "isCorrect": true
+        },
+        {
+          "text": "Por los montes y los desiertos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hace primero el que quiere edificar una torre, según Jesús?",
+      "explanation": "Lucas 14:28 dice que se sienta primero y cuenta los gastos, si tiene lo que necesita para acabarla.",
+      "bibleReference": "Lucas 14:28",
+      "answers": [
+        {
+          "text": "Busca el mejor arquitecto",
+          "isCorrect": false
+        },
+        {
+          "text": "Se sienta y cuenta los gastos",
+          "isCorrect": true
+        },
+        {
+          "text": "Pide permiso al rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Reúne a sus vecinos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En el ejemplo del rey que va a la guerra, ¿con cuántos hombres viene el otro rey contra él, que tiene diez mil?",
+      "explanation": "Lucas 14:31 dice que consulta si puede salir al encuentro con diez mil al que viene contra él con veinte mil.",
+      "bibleReference": "Lucas 14:31",
+      "answers": [
+        {
+          "text": "Con treinta mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Con cincuenta mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Con cien mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Con veinte mil",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se hace con la sal que se ha desvanecido?",
+      "explanation": "Lucas 14:34-35 dice que no es buena ni para la tierra ni para el muladar; fuera la arrojan.",
+      "bibleReference": "Lucas 14:34-35",
+      "answers": [
+        {
+          "text": "Se mezcla con tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Se guarda en el alfolí",
+          "isCorrect": false
+        },
+        {
+          "text": "Se arroja fuera",
+          "isCorrect": true
+        },
+        {
+          "text": "Se vende a bajo precio",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

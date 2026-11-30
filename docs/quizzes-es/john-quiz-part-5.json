@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre Juan 5: el enfermo del estanque de Bethesda, la sanidad en sábado y el testimonio del Padre, de Juan, de las obras y de las Escrituras.",
+  "slug": "john-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo se llamaba en hebraico el estanque junto a la puerta del ganado?",
+      "explanation": "Hay en Jerusalem, a la puerta del ganado, un estanque que en hebraico es llamado Bethesda, el cual tiene cinco portales.",
+      "bibleReference": "Juan 5:2",
+      "answers": [
+        {
+          "text": "Siloé",
+          "isCorrect": false
+        },
+        {
+          "text": "Bethesda",
+          "isCorrect": true
+        },
+        {
+          "text": "Enón",
+          "isCorrect": false
+        },
+        {
+          "text": "Salim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo hacía que estaba enfermo el hombre al que Jesús habló?",
+      "explanation": "Estaba allí un hombre que había treinta y ocho años que estaba enfermo.",
+      "bibleReference": "Juan 5:5",
+      "answers": [
+        {
+          "text": "Doce años",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "Dieciocho años",
+          "isCorrect": false
+        },
+        {
+          "text": "Treinta y ocho años",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no podía el enfermo llegar al agua a tiempo?",
+      "explanation": "El enfermo dijo: no tengo hombre que me meta en el estanque cuando el agua fuere revuelta.",
+      "bibleReference": "Juan 5:7",
+      "answers": [
+        {
+          "text": "Porque no tenía quien lo metiera en el estanque",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque los sacerdotes se lo prohibían",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estaba ciego y no veía el agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el ángel no venía en aquel tiempo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué reprendieron los Judíos al hombre sanado?",
+      "explanation": "Le dijeron: Sábado es, no te es lícito llevar tu lecho.",
+      "bibleReference": "Juan 5:9-10",
+      "answers": [
+        {
+          "text": "Porque no fue al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no se lavó",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque llevaba su lecho en sábado",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque habló con un Samaritano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo Jesús al hombre cuando lo halló después en el templo?",
+      "explanation": "Jesús le dijo: He aquí, has sido sanado; no peques más, porque no te venga alguna cosa peor.",
+      "bibleReference": "Juan 5:14",
+      "answers": [
+        {
+          "text": "No peques más",
+          "isCorrect": true
+        },
+        {
+          "text": "Ve y muéstrate al sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Sígueme",
+          "isCorrect": false
+        },
+        {
+          "text": "No lo digas a nadie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 18, ¿por qué procuraban aún más los Judíos matar a Jesús?",
+      "explanation": "No solo quebrantaba el sábado, sino que también llamaba a Dios su Padre, haciéndose igual a Dios.",
+      "bibleReference": "Juan 5:18",
+      "answers": [
+        {
+          "text": "Porque había hablado contra el templo de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque llamaba a Dios su Padre, haciéndose igual a Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque no quería pagar el tributo a César",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque comía con pecadores y publicanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién dio el Padre todo el juicio?",
+      "explanation": "El Padre a nadie juzga, mas todo el juicio dio al Hijo.",
+      "bibleReference": "Juan 5:22",
+      "answers": [
+        {
+          "text": "A Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "A los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Al Hijo",
+          "isCorrect": true
+        },
+        {
+          "text": "A los ángeles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo describe Jesús a Juan en el versículo 35?",
+      "explanation": "Jesús dice que Juan era antorcha que ardía y alumbraba.",
+      "bibleReference": "Juan 5:35",
+      "answers": [
+        {
+          "text": "Como piedra angular del edificio",
+          "isCorrect": false
+        },
+        {
+          "text": "Como pastor que cuida sus ovejas",
+          "isCorrect": false
+        },
+        {
+          "text": "Como voz de trompeta en el monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Como antorcha que ardía y alumbraba",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jesús de las Escrituras que ellos escudriñaban?",
+      "explanation": "Les dice: Escudriñad las Escrituras, porque os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí.",
+      "bibleReference": "Juan 5:39",
+      "answers": [
+        {
+          "text": "Que ya no tienen valor",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ellas dan testimonio de él",
+          "isCorrect": true
+        },
+        {
+          "text": "Que solo hablan de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fueron escritas por los Fariseos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién dijo Jesús que los acusaría delante del Padre?",
+      "explanation": "Jesús dice: hay quien os acusa, Moisés, en quien vosotros esperáis.",
+      "bibleReference": "Juan 5:45",
+      "answers": [
+        {
+          "text": "Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Juan",
+          "isCorrect": false
+        },
+        {
+          "text": "Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "Elías",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

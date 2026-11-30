@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 18",
+  "description": "Diez preguntas sobre Mateo 18: el mayor en el reino, la oveja descarriada, la corrección del hermano y el siervo que no perdonó.",
+  "slug": "matthew-quiz-part-18",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué preguntaron los discípulos a Jesús al comienzo del capítulo?",
+      "explanation": "Mateo 18:1 dice que los discípulos preguntaron: \"¿Quién es el mayor en el reino de los cielos?\"",
+      "bibleReference": "Mateo 18:1",
+      "answers": [
+        {
+          "text": "Cuándo vendría el fin del mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuántas veces debían ayunar",
+          "isCorrect": false
+        },
+        {
+          "text": "Quién es el mayor en el reino de los cielos",
+          "isCorrect": true
+        },
+        {
+          "text": "Si era lícito pagar tributo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién llamó Jesús y puso en medio de los discípulos?",
+      "explanation": "Jesús llamó a un niño y le puso en medio de ellos.",
+      "bibleReference": "Mateo 18:2",
+      "answers": [
+        {
+          "text": "A un niño",
+          "isCorrect": true
+        },
+        {
+          "text": "A un publicano",
+          "isCorrect": false
+        },
+        {
+          "text": "A un ciego",
+          "isCorrect": false
+        },
+        {
+          "text": "A un leproso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para el que escandaliza a uno de estos pequeños, ¿qué le sería mejor según Jesús?",
+      "explanation": "Jesús dijo que mejor le fuera que se le colgase al cuello una piedra de molino de asno y se le anegase en el profundo de la mar.",
+      "bibleReference": "Mateo 18:6",
+      "answers": [
+        {
+          "text": "Ser expulsado para siempre de la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagar el doble de todo lo que debía",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser echado en la cárcel hasta que pagase",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser echado al mar con una piedra de molino al cuello",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En la parábola, ¿cuántas ovejas deja el hombre en los montes para buscar la descarriada?",
+      "explanation": "El hombre que tiene cien ovejas deja las noventa y nueve y va a buscar la que se había descarriado.",
+      "bibleReference": "Mateo 18:12",
+      "answers": [
+        {
+          "text": "Cincuenta y nueve",
+          "isCorrect": false
+        },
+        {
+          "text": "Noventa y nueve",
+          "isCorrect": true
+        },
+        {
+          "text": "Setenta y siete",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta y cinco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Si tu hermano no te oye cuando le reprendes a solas, ¿qué debes hacer después?",
+      "explanation": "Jesús dijo: toma aún contigo uno o dos, para que en boca de dos o de tres testigos conste toda palabra.",
+      "bibleReference": "Mateo 18:16",
+      "answers": [
+        {
+          "text": "Tomar contigo a uno o dos más",
+          "isCorrect": true
+        },
+        {
+          "text": "Llevarlo ante el sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Dejar de hablarle para siempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Escribirle una carta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Si el hermano tampoco oye a la iglesia, ¿cómo se le debe tener?",
+      "explanation": "Jesús dijo: si no oyere a la iglesia, tenle por étnico y publicano.",
+      "bibleReference": "Mateo 18:17",
+      "answers": [
+        {
+          "text": "Por profeta falso",
+          "isCorrect": false
+        },
+        {
+          "text": "Por siervo de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Por étnico y publicano",
+          "isCorrect": true
+        },
+        {
+          "text": "Por hijo del reino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué prometió Jesús donde están dos o tres congregados en su nombre?",
+      "explanation": "Jesús dijo: \"donde están dos ó tres congregados en mi nombre, allí estoy en medio de ellos.\"",
+      "bibleReference": "Mateo 18:20",
+      "answers": [
+        {
+          "text": "Que recibirán doce tronos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que él está en medio de ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que nunca tendrán hambre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que verán a Elías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta cuántas veces dijo Jesús a Pedro que debía perdonar a su hermano?",
+      "explanation": "Jesús le dijo: \"No te digo hasta siete, mas aun hasta setenta veces siete.\"",
+      "bibleReference": "Mateo 18:21-22",
+      "answers": [
+        {
+          "text": "Hasta siete veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta doce veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta tres veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta setenta veces siete",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto le debía al siervo perdonado su consiervo?",
+      "explanation": "Mateo 18:28 dice que el siervo halló a uno de sus consiervos que le debía cien denarios.",
+      "bibleReference": "Mateo 18:28",
+      "answers": [
+        {
+          "text": "Diez mil talentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cincuenta denarios",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil talentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cien denarios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes entregó el señor, enojado, al siervo malvado?",
+      "explanation": "Mateo 18:34 dice que su señor, enojado, le entregó a los verdugos hasta que pagase todo lo que le debía.",
+      "bibleReference": "Mateo 18:34",
+      "answers": [
+        {
+          "text": "A los verdugos",
+          "isCorrect": true
+        },
+        {
+          "text": "A los soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "A los jueces del pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "A los publicanos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

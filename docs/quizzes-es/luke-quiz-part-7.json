@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 7",
+  "description": "Diez preguntas sobre Lucas 7: el siervo del centurión, el hijo de la viuda de Naín, los mensajeros de Juan el Bautista y la mujer pecadora en casa del Fariseo.",
+  "slug": "luke-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué razón dieron los ancianos de los Judíos para que Jesús ayudase al centurión?",
+      "explanation": "Dijeron que era digno, porque amaba su nación y les había edificado una sinagoga.",
+      "bibleReference": "Lucas 7:3-5",
+      "answers": [
+        {
+          "text": "Que era pariente del rey Herodes de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "Que amaba su nación y les había edificado una sinagoga",
+          "isCorrect": true
+        },
+        {
+          "text": "Que había dado mucho dinero a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Que había sido bautizado por Juan en el Jordán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús a las gentes, maravillado del centurión?",
+      "explanation": "Jesús se maravilló y dijo: \"Os digo que ni aun en Israel he hallado tanta fe\".",
+      "bibleReference": "Lucas 7:9",
+      "answers": [
+        {
+          "text": "Este hombre no está lejos del reino de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Ve, y haz tú lo mismo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ni aun en Israel he hallado tanta fe",
+          "isCorrect": true
+        },
+        {
+          "text": "Ningún profeta es acepto en su tierra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué ciudad iba Jesús cuando sacaban fuera a un difunto?",
+      "explanation": "Jesús iba a la ciudad llamada Naín, y cerca de la puerta sacaban a un difunto, hijo único de una viuda.",
+      "bibleReference": "Lucas 7:11-12",
+      "answers": [
+        {
+          "text": "A Capernaum",
+          "isCorrect": false
+        },
+        {
+          "text": "A Naín",
+          "isCorrect": true
+        },
+        {
+          "text": "A Nazaret",
+          "isCorrect": false
+        },
+        {
+          "text": "A Bethania",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús al tocar el féretro?",
+      "explanation": "Jesús tocó el féretro, los que lo llevaban se pararon, y dijo: \"Mancebo, á ti digo, levántate\".",
+      "bibleReference": "Lucas 7:14",
+      "answers": [
+        {
+          "text": "Mancebo, a ti digo, levántate",
+          "isCorrect": true
+        },
+        {
+          "text": "Sal fuera del sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ve en paz con tu madre",
+          "isCorrect": false
+        },
+        {
+          "text": "No está muerto, sino que duerme",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pregunta mandó hacer Juan a Jesús por medio de dos de sus discípulos?",
+      "explanation": "Juan envió a preguntar: \"¿Eres tú aquél que había de venir, ó esperaremos á otro?\"",
+      "bibleReference": "Lucas 7:18-19",
+      "answers": [
+        {
+          "text": "¿Por qué no ayunan tus discípulos como los nuestros?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿Eres tú aquel que había de venir, o esperaremos a otro?",
+          "isCorrect": true
+        },
+        {
+          "text": "¿Con qué potestad haces estas cosas en sábado?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿Cuál es el primer mandamiento de la ley?",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús de Juan el Bautista ante las gentes?",
+      "explanation": "Jesús dijo que entre los nacidos de mujeres no hay mayor profeta que Juan el Bautista.",
+      "bibleReference": "Lucas 7:28",
+      "answers": [
+        {
+          "text": "Que era una caña agitada por el viento",
+          "isCorrect": false
+        },
+        {
+          "text": "Que vivía en los palacios de los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que entre los nacidos de mujeres no hay mayor profeta que él",
+          "isCorrect": true
+        },
+        {
+          "text": "Que no era profeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían de Juan el Bautista, que ni comía pan ni bebía vino?",
+      "explanation": "Jesús dice que vino Juan el Bautista, que ni comía pan ni bebía vino, y decían: \"Demonio tiene\".",
+      "bibleReference": "Lucas 7:33",
+      "answers": [
+        {
+          "text": "Que era comilón y bebedor de vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era amigo de publicanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era un gran profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tenía demonio",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué limpiaba la mujer pecadora los pies de Jesús?",
+      "explanation": "La mujer regaba con lágrimas los pies de Jesús y los limpiaba con los cabellos de su cabeza.",
+      "bibleReference": "Lucas 7:37-38",
+      "answers": [
+        {
+          "text": "Con un paño de lino fino que traía",
+          "isCorrect": false
+        },
+        {
+          "text": "Con agua de un cántaro",
+          "isCorrect": false
+        },
+        {
+          "text": "Con su manto",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los cabellos de su cabeza",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En la parábola que Jesús contó a Simón, ¿cuánto debían los dos deudores?",
+      "explanation": "Un acreedor tenía dos deudores: el uno le debía quinientos denarios, y el otro cincuenta.",
+      "bibleReference": "Lucas 7:41",
+      "answers": [
+        {
+          "text": "Quinientos denarios uno y cincuenta el otro",
+          "isCorrect": true
+        },
+        {
+          "text": "Cien denarios uno y diez el otro",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil denarios uno y cien el otro",
+          "isCorrect": false
+        },
+        {
+          "text": "Trescientos denarios uno y treinta el otro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo finalmente Jesús a la mujer?",
+      "explanation": "Jesús dijo a la mujer: \"Tu fe te ha salvado, ve en paz\".",
+      "bibleReference": "Lucas 7:50",
+      "answers": [
+        {
+          "text": "Tu fe te ha salvado, ve en paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Vete, y desde ahora no peques más",
+          "isCorrect": false
+        },
+        {
+          "text": "Levántate y anda",
+          "isCorrect": false
+        },
+        {
+          "text": "Muéstrate al sacerdote",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

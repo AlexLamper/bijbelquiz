@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 6",
+  "description": "Diez preguntas sobre Juan 6: la multiplicación de los cinco panes de cebada, Jesús andando sobre la mar, el pan de vida y la confesión de Simón Pedro.",
+  "slug": "john-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A cuál de sus discípulos preguntó Jesús de dónde comprarían pan para la multitud?",
+      "explanation": "Jesús dijo a Felipe: ¿De dónde compraremos pan para que coman éstos? Lo decía para probarle.",
+      "bibleReference": "Juan 6:5-6",
+      "answers": [
+        {
+          "text": "A Andrés",
+          "isCorrect": false
+        },
+        {
+          "text": "A Tomás",
+          "isCorrect": false
+        },
+        {
+          "text": "A Felipe",
+          "isCorrect": true
+        },
+        {
+          "text": "A Juan",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto pan dijo Felipe que no bastaría para que cada uno tomara un poco?",
+      "explanation": "Felipe respondió: Doscientos denarios de pan no les bastarán, para que cada uno de ellos tome un poco.",
+      "bibleReference": "Juan 6:7",
+      "answers": [
+        {
+          "text": "Doscientos denarios de pan",
+          "isCorrect": true
+        },
+        {
+          "text": "Cien denarios de pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Treinta piezas de plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil panes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenía el muchacho del que habló Andrés?",
+      "explanation": "Andrés dijo: Un muchacho está aquí que tiene cinco panes de cebada y dos pececillos.",
+      "bibleReference": "Juan 6:8-9",
+      "answers": [
+        {
+          "text": "Siete panes de trigo y unos peces",
+          "isCorrect": false
+        },
+        {
+          "text": "Un cántaro de vino y unos higos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos panes de trigo y cinco peces",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco panes de cebada y dos pececillos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Como cuántos varones se recostaron sobre la hierba?",
+      "explanation": "Había mucha hierba en aquel lugar, y se recostaron como número de cinco mil varones.",
+      "bibleReference": "Juan 6:10",
+      "answers": [
+        {
+          "text": "Como cuatro mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Como cinco mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Como mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Como diez mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas cestas llenaron con los pedazos que sobraron?",
+      "explanation": "Hinchieron doce cestas de pedazos de los cinco panes de cebada.",
+      "bibleReference": "Juan 6:13",
+      "answers": [
+        {
+          "text": "Siete",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se retiró Jesús al monte él solo después de la señal?",
+      "explanation": "Entendió que habían de venir para arrebatarle y hacerle rey, y volvió a retirarse al monte, él solo.",
+      "bibleReference": "Juan 6:15",
+      "answers": [
+        {
+          "text": "Porque estaba enfermo y cansado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque los Fariseos le buscaban para prenderle",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque querían arrebatarle y hacerle rey",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque quería ir a pescar él solo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué vieron los discípulos después de navegar como veinticinco o treinta estadios?",
+      "explanation": "Vieron a Jesús que andaba sobre la mar y se acercaba al barco, y tuvieron miedo.",
+      "bibleReference": "Juan 6:19",
+      "answers": [
+        {
+          "text": "A Jesús andando sobre la mar",
+          "isCorrect": true
+        },
+        {
+          "text": "Una nube de fuego sobre el agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Un barco hundido por el viento",
+          "isCorrect": false
+        },
+        {
+          "text": "Una gran pesca junto a la orilla",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús de sí mismo en el versículo 35?",
+      "explanation": "Jesús dijo: Yo soy el pan de vida; el que a mí viene nunca tendrá hambre.",
+      "bibleReference": "Juan 6:35",
+      "answers": [
+        {
+          "text": "Yo soy la puerta",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy el pan de vida",
+          "isCorrect": true
+        },
+        {
+          "text": "Yo soy la vid verdadera",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy el buen pastor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Simón Pedro cuando Jesús preguntó a los doce si también querían irse?",
+      "explanation": "Simón Pedro le respondió: Señor, ¿a quién iremos? tú tienes palabras de vida eterna.",
+      "bibleReference": "Juan 6:67-68",
+      "answers": [
+        {
+          "text": "Iremos contigo aun a la muerte",
+          "isCorrect": false
+        },
+        {
+          "text": "Danos siempre este pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Señor, ¿a quién iremos?",
+          "isCorrect": true
+        },
+        {
+          "text": "Muéstranos al Padre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién hablaba Jesús cuando dijo que uno de los doce era diablo?",
+      "explanation": "Hablaba de Judas Iscariote, hijo de Simón, porque éste era el que le había de entregar.",
+      "bibleReference": "Juan 6:70-71",
+      "answers": [
+        {
+          "text": "De Judas Iscariote",
+          "isCorrect": true
+        },
+        {
+          "text": "De Simón Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "De Andrés, hermano de Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "De Felipe, el discípulo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -14,15 +14,15 @@
       "bibleReference": "Lamentaciones 5:1",
       "answers": [
         {
-          "text": "Que se acuerde de lo que les ha sucedido y mire su oprobio",
+          "text": "Que se acuerde de ellos y mire su oprobio",
           "isCorrect": true
         },
         {
-          "text": "Que destruya a sus enemigos",
+          "text": "Que destruya pronto a sus enemigos",
           "isCorrect": false
         },
         {
-          "text": "Que reconstruya el templo",
+          "text": "Que reconstruya el templo y la ciudad",
           "isCorrect": false
         },
         {
@@ -42,11 +42,11 @@
         },
         {
           "text": "Las pagan con dinero",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Las reciben gratis de los extranjeros",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Las traen los sacerdotes",
@@ -61,11 +61,11 @@
       "answers": [
         {
           "text": "Al Egipcio y al Asirio",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Al Caldeo y al Moabita",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Al Filisteo y al Edomita",
@@ -91,12 +91,12 @@
           "isCorrect": false
         },
         {
-          "text": "Que pecaron, murieron, y ellos llevan sus castigos",
-          "isCorrect": false
+          "text": "Que pecaron y ellos llevan sus castigos",
+          "isCorrect": true
         },
         {
           "text": "Que fueron fieles hasta la muerte",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -129,12 +129,8 @@
       "bibleReference": "Lamentaciones 5:13",
       "answers": [
         {
-          "text": "A moler",
-          "isCorrect": false
-        },
-        {
           "text": "A la guerra",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "A apacentar ovejas",
@@ -143,6 +139,10 @@
         {
           "text": "A edificar muros",
           "isCorrect": false
+        },
+        {
+          "text": "A moler",
+          "isCorrect": true
         }
       ]
     },
@@ -161,11 +161,11 @@
         },
         {
           "text": "La corona",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "El yelmo",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -180,11 +180,11 @@
         },
         {
           "text": "Zorras",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Leones",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Avestruces",
@@ -198,10 +198,6 @@
       "bibleReference": "Lamentaciones 5:19",
       "answers": [
         {
-          "text": "Que permanece para siempre y su trono de generación en generación",
-          "isCorrect": true
-        },
-        {
           "text": "Que ha dejado su trono en Sión",
           "isCorrect": false
         },
@@ -212,6 +208,10 @@
         {
           "text": "Que se ha ido a otra tierra",
           "isCorrect": false
+        },
+        {
+          "text": "Que permanecerá para siempre",
+          "isCorrect": true
         }
       ]
     },
@@ -226,11 +226,11 @@
         },
         {
           "text": "Sus días, como al principio",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Los muros de la ciudad",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "El altar del santuario",

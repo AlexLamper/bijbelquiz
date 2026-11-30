@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 19",
+  "description": "Diez preguntas sobre Hechos 19: los discípulos de Efeso, los hijos de Sceva, los libros quemados y el alboroto de Demetrio por la diosa Diana.",
+  "slug": "acts-quiz-part-19",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué respondieron los discípulos de Efeso cuando Pablo les preguntó si habían recibido el Espíritu Santo?",
+      "explanation": "Hechos 19:2 dice que respondieron: \"Antes ni aun hemos oído si hay Espíritu Santo\".",
+      "bibleReference": "Hechos 19:1-2",
+      "answers": [
+        {
+          "text": "Que ni siquiera habían oído si hay Espíritu Santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que lo habían recibido en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Apolos se lo había dado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lo recibirían al ser circuncidados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué sucedió cuando Pablo impuso las manos a aquellos discípulos?",
+      "explanation": "Hechos 19:6 dice que vino sobre ellos el Espíritu Santo, y hablaban en lenguas, y profetizaban.",
+      "bibleReference": "Hechos 19:6",
+      "answers": [
+        {
+          "text": "Fueron sanados de sus enfermedades",
+          "isCorrect": false
+        },
+        {
+          "text": "Vieron una luz del cielo y cayeron en tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Quedaron mudos por tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Hablaban en lenguas y profetizaban",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué lugar disputaba Pablo cada día tras apartarse de la sinagoga?",
+      "explanation": "Hechos 19:9 dice que Pablo separó a los discípulos, disputando cada día en la escuela de un cierto Tyranno.",
+      "bibleReference": "Hechos 19:9",
+      "answers": [
+        {
+          "text": "En el teatro grande de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "En la escuela de un cierto Tyranno",
+          "isCorrect": true
+        },
+        {
+          "text": "En la casa de Aquila y Priscila",
+          "isCorrect": false
+        },
+        {
+          "text": "En el templo de la diosa Diana",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se llevaba sobre los enfermos para que fueran sanados?",
+      "explanation": "Hechos 19:12 dice que se llevaban sobre los enfermos los sudarios y los pañuelos de su cuerpo, y las enfermedades se iban de ellos.",
+      "bibleReference": "Hechos 19:11-12",
+      "answers": [
+        {
+          "text": "Agua del río Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Aceite de los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los sudarios y pañuelos de Pablo",
+          "isCorrect": true
+        },
+        {
+          "text": "Panes bendecidos por Pablo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos hijos de Sceva intentaban echar espíritus malos en el nombre de Jesús?",
+      "explanation": "Hechos 19:14 dice que había siete hijos de un tal Sceva, Judío, príncipe de los sacerdotes, que hacían esto.",
+      "bibleReference": "Hechos 19:13-14",
+      "answers": [
+        {
+          "text": "Siete",
+          "isCorrect": true
+        },
+        {
+          "text": "Doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuatro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Tras decir que conocía a Jesús y sabía quién era Pablo, ¿qué les preguntó el espíritu malo a los exorcistas?",
+      "explanation": "Hechos 19:15 dice que el espíritu malo respondió: \"A Jesús conozco, y sé quién es Pablo: mas vosotros ¿quiénes sois?\".",
+      "bibleReference": "Hechos 19:15",
+      "answers": [
+        {
+          "text": "\"¿Quién os ha enviado aquí?\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"¿Por qué venís a atormentarme?\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Mas vosotros ¿quiénes sois?\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"¿Dónde está vuestro maestro?\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En cuánto se calculó el precio de los libros de vanas artes que fueron quemados?",
+      "explanation": "Hechos 19:19 dice que, echada la cuenta del precio de ellos, hallaron ser cincuenta mil denarios.",
+      "bibleReference": "Hechos 19:19",
+      "answers": [
+        {
+          "text": "Treinta piezas de plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil talentos de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco mil denarios",
+          "isCorrect": false
+        },
+        {
+          "text": "Cincuenta mil denarios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacía el platero Demetrio?",
+      "explanation": "Hechos 19:24 dice que Demetrio hacía de plata templecillos de Diana y daba a los artífices no poca ganancia.",
+      "bibleReference": "Hechos 19:24",
+      "answers": [
+        {
+          "text": "Ídolos de oro de Júpiter",
+          "isCorrect": false
+        },
+        {
+          "text": "Templecillos de plata de Diana",
+          "isCorrect": true
+        },
+        {
+          "text": "Copas para el templo de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Monedas para el procónsul",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué gritaba la multitud llena de ira?",
+      "explanation": "Hechos 19:28 dice que, llenos de ira, dieron alarido, diciendo: \"¡Grande es Diana de los Efesios!\".",
+      "bibleReference": "Hechos 19:28",
+      "answers": [
+        {
+          "text": "\"¡Grande es Diana de los Efesios!\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"¡Viva César, nuestro señor!\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"¡Fuera los Judíos de Efeso!\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"¡Grande es Júpiter de los cielos!\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes arrebató la multitud al arrojarse al teatro?",
+      "explanation": "Hechos 19:29 dice que se arrojaron al teatro, arrebatando a Gayo y a Aristarco, Macedonios, compañeros de Pablo.",
+      "bibleReference": "Hechos 19:29",
+      "answers": [
+        {
+          "text": "A Timoteo y a Erasto",
+          "isCorrect": false
+        },
+        {
+          "text": "A Aquila y a Priscila",
+          "isCorrect": false
+        },
+        {
+          "text": "A Silas y a Lucas",
+          "isCorrect": false
+        },
+        {
+          "text": "A Gayo y a Aristarco",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

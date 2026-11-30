@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 12",
+  "description": "Diez preguntas sobre Hechos 12: Herodes mata a Jacobo, un ángel libera a Pedro de la cárcel y Herodes muere comido de gusanos.",
+  "slug": "acts-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quién mató el rey Herodes a cuchillo?",
+      "explanation": "Hechos 12:2 dice que Herodes mató a cuchillo a Jacobo, hermano de Juan.",
+      "bibleReference": "Hechos 12:1-2",
+      "answers": [
+        {
+          "text": "A Juan, hermano de Jacobo",
+          "isCorrect": false
+        },
+        {
+          "text": "A Andrés, hermano de Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jacobo, hermano de Juan",
+          "isCorrect": true
+        },
+        {
+          "text": "A Felipe, el evangelista",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes fue entregado Pedro para que lo guardasen en la cárcel?",
+      "explanation": "Hechos 12:4 dice que Herodes lo puso en la cárcel, entregándolo a cuatro cuaterniones de soldados que le guardasen.",
+      "bibleReference": "Hechos 12:4",
+      "answers": [
+        {
+          "text": "A cuatro cuaterniones de soldados",
+          "isCorrect": true
+        },
+        {
+          "text": "A dos centuriones romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "A los príncipes de los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "A los guardas del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacía la iglesia mientras Pedro estaba en la cárcel?",
+      "explanation": "Hechos 12:5 dice que la iglesia hacía sin cesar oración a Dios por él.",
+      "bibleReference": "Hechos 12:5",
+      "answers": [
+        {
+          "text": "Juntaba dinero para su rescate",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviaba cartas al rey pidiendo perdón",
+          "isCorrect": false
+        },
+        {
+          "text": "Se escondía en las casas sin reunirse",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacía sin cesar oración a Dios por él",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo estaba Pedro la noche antes de que Herodes lo sacara?",
+      "explanation": "Hechos 12:6 dice que Pedro estaba durmiendo entre dos soldados, preso con dos cadenas.",
+      "bibleReference": "Hechos 12:6",
+      "answers": [
+        {
+          "text": "Orando de rodillas, solo en su celda",
+          "isCorrect": false
+        },
+        {
+          "text": "Durmiendo entre dos soldados, preso con dos cadenas",
+          "isCorrect": true
+        },
+        {
+          "text": "Cantando himnos con los demás presos",
+          "isCorrect": false
+        },
+        {
+          "text": "Despierto, hablando con el carcelero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pasó con la puerta de hierro que daba a la ciudad?",
+      "explanation": "Hechos 12:10 dice que llegaron a la puerta de hierro que va a la ciudad, la cual se les abrió de suyo.",
+      "bibleReference": "Hechos 12:10",
+      "answers": [
+        {
+          "text": "Se les abrió de suyo",
+          "isCorrect": true
+        },
+        {
+          "text": "El ángel la rompió con su mano",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro la forzó con una barra",
+          "isCorrect": false
+        },
+        {
+          "text": "Un soldado la abrió con la llave",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A casa de quién fue Pedro después de ser librado?",
+      "explanation": "Hechos 12:12 dice que Pedro llegó a casa de María, la madre de Juan, el que tenía por sobrenombre Marcos, donde muchos estaban orando.",
+      "bibleReference": "Hechos 12:12",
+      "answers": [
+        {
+          "text": "De Simón, el curtidor",
+          "isCorrect": false
+        },
+        {
+          "text": "De Lidia, la vendedora de púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "De María, la madre de Juan Marcos",
+          "isCorrect": true
+        },
+        {
+          "text": "De Cornelio, el centurión",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Rhode al conocer la voz de Pedro?",
+      "explanation": "Hechos 12:14 dice que, de gozo, no abrió el postigo, sino que corrió adentro y dio nueva de que Pedro estaba al postigo.",
+      "bibleReference": "Hechos 12:13-14",
+      "answers": [
+        {
+          "text": "Abrió enseguida y lo abrazó",
+          "isCorrect": false
+        },
+        {
+          "text": "De gozo no abrió y corrió adentro a avisar",
+          "isCorrect": true
+        },
+        {
+          "text": "Gritó pidiendo ayuda a los soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Se escondió llena de miedo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando Rhode insistía, ¿qué decían los que estaban en la casa?",
+      "explanation": "Hechos 12:15 dice que le dijeron que estaba loca y, como ella afirmaba que así era, decían: \"Su ángel es\".",
+      "bibleReference": "Hechos 12:15",
+      "answers": [
+        {
+          "text": "\"Es un fantasma\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Es Jacobo que ha vuelto\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Son los soldados de Herodes\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Su ángel es\"",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién era Blasto, a quien sobornaron los de Tiro y Sidón?",
+      "explanation": "Hechos 12:20 dice que Blasto era el camarero del rey.",
+      "bibleReference": "Hechos 12:20",
+      "answers": [
+        {
+          "text": "El capitán de la guardia",
+          "isCorrect": false
+        },
+        {
+          "text": "El sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "El camarero del rey",
+          "isCorrect": true
+        },
+        {
+          "text": "El gobernador de Cesarea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué hirió el ángel del Señor a Herodes?",
+      "explanation": "Hechos 12:22-23 dice que el pueblo aclamaba \"Voz de Dios, y no de hombre\", y el ángel lo hirió por cuanto no dio la gloria a Dios.",
+      "bibleReference": "Hechos 12:22-23",
+      "answers": [
+        {
+          "text": "Porque no dio la gloria a Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque mató a los guardas de la cárcel",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque subió los tributos de Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque profanó el templo de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

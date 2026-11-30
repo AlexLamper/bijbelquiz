@@ -14,12 +14,12 @@
       "bibleReference": "Ezequiel 10:1",
       "answers": [
         {
-          "text": "Como una piedra de zafiro, semejanza de un trono",
-          "isCorrect": false
+          "text": "Como una piedra de zafiro",
+          "isCorrect": true
         },
         {
-          "text": "Una corona de oro",
-          "isCorrect": true
+          "text": "Una corona de oro puro",
+          "isCorrect": false
         },
         {
           "text": "Una espada encendida",
@@ -41,12 +41,12 @@
           "isCorrect": false
         },
         {
-          "text": "Carbones encendidos para derramar sobre la ciudad",
-          "isCorrect": false
+          "text": "Carbones encendidos",
+          "isCorrect": true
         },
         {
           "text": "Agua para purificar la casa",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Incienso para el santuario",
@@ -92,11 +92,11 @@
         },
         {
           "text": "Hasta el atrio de afuera",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Hasta el río de Chebar",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -107,11 +107,11 @@
       "answers": [
         {
           "text": "Un querubín",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "El mismo profeta",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Uno de los ancianos",
@@ -129,20 +129,20 @@
       "bibleReference": "Ezequiel 10:9",
       "answers": [
         {
+          "text": "Piedra de esmeralda",
+          "isCorrect": false
+        },
+        {
+          "text": "Piedra de jaspe",
+          "isCorrect": false
+        },
+        {
+          "text": "Piedra de ónice",
+          "isCorrect": false
+        },
+        {
           "text": "Piedra de Tarsis",
           "isCorrect": true
-        },
-        {
-          "text": "Esmeralda",
-          "isCorrect": false
-        },
-        {
-          "text": "Jaspe",
-          "isCorrect": false
-        },
-        {
-          "text": "Ónice",
-          "isCorrect": false
         }
       ]
     },
@@ -157,11 +157,11 @@
         },
         {
           "text": "¡Rueda!",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "¡Santo!",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "¡Andad!",
@@ -184,11 +184,11 @@
         },
         {
           "text": "De querubín",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "De cordero",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -197,10 +197,6 @@
       "explanation": "El versículo 19 dice que se pararon a la entrada de la puerta oriental de la casa de Jehová.",
       "bibleReference": "Ezequiel 10:19",
       "answers": [
-        {
-          "text": "A la entrada de la puerta oriental de la casa de Jehová",
-          "isCorrect": true
-        },
         {
           "text": "A la puerta del mediodía",
           "isCorrect": false
@@ -212,6 +208,10 @@
         {
           "text": "En la puerta del valle",
           "isCorrect": false
+        },
+        {
+          "text": "A la puerta oriental",
+          "isCorrect": true
         }
       ]
     },
@@ -226,11 +226,11 @@
         },
         {
           "text": "Que eran querubines",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Que eran hombres vestidos de lienzos",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Que eran los seis varones",

@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Hechos 3: la sanidad del cojo a la puerta del templo y el discurso de Pedro en el pórtico de Salomón.",
+  "slug": "acts-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A qué hora de oración subían Pedro y Juan al templo?",
+      "explanation": "Pedro y Juan subían juntos al templo a la hora de oración, la de nona.",
+      "bibleReference": "Hechos 3:1",
+      "answers": [
+        {
+          "text": "La de tercia",
+          "isCorrect": false
+        },
+        {
+          "text": "La de nona",
+          "isCorrect": true
+        },
+        {
+          "text": "La de sexta",
+          "isCorrect": false
+        },
+        {
+          "text": "La de prima",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba la puerta del templo donde ponían al cojo?",
+      "explanation": "Lo ponían cada día a la puerta del templo que se llama la Hermosa, para pedir limosna.",
+      "bibleReference": "Hechos 3:2",
+      "answers": [
+        {
+          "text": "La de las Ovejas",
+          "isCorrect": false
+        },
+        {
+          "text": "La del Pescado",
+          "isCorrect": false
+        },
+        {
+          "text": "La Hermosa",
+          "isCorrect": true
+        },
+        {
+          "text": "La Dorada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo Pedro al cojo que no tenía?",
+      "explanation": "Pedro dijo: «Ni tengo plata ni oro; mas lo que tengo te doy».",
+      "bibleReference": "Hechos 3:6",
+      "answers": [
+        {
+          "text": "Ni plata ni oro",
+          "isCorrect": true
+        },
+        {
+          "text": "Ni pan ni vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Ni casa ni campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ni aceite ni ungüento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué mano tomó Pedro al cojo para levantarle?",
+      "explanation": "Le tomó por la mano derecha y le levantó, y luego fueron afirmados sus pies y tobillos.",
+      "bibleReference": "Hechos 3:7",
+      "answers": [
+        {
+          "text": "Por la mano izquierda",
+          "isCorrect": false
+        },
+        {
+          "text": "Por las dos manos",
+          "isCorrect": false
+        },
+        {
+          "text": "No le tocó",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la mano derecha",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo el hombre sanado después de ponerse en pie?",
+      "explanation": "Entró con ellos en el templo, andando, saltando y alabando a Dios.",
+      "bibleReference": "Hechos 3:8",
+      "answers": [
+        {
+          "text": "Se fue corriendo a su casa a contarlo",
+          "isCorrect": false
+        },
+        {
+          "text": "Se sentó otra vez a la puerta a pedir limosna",
+          "isCorrect": false
+        },
+        {
+          "text": "Fue a mostrarse a los sacerdotes del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Entró en el templo andando, saltando y alabando a Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A qué pórtico concurrió todo el pueblo atónito?",
+      "explanation": "Todo el pueblo concurrió a ellos al pórtico que se llama de Salomón.",
+      "bibleReference": "Hechos 3:11",
+      "answers": [
+        {
+          "text": "Al pórtico de Salomón",
+          "isCorrect": true
+        },
+        {
+          "text": "Al pórtico de David",
+          "isCorrect": false
+        },
+        {
+          "text": "Al pórtico de los gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Al pórtico de Herodes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Delante de quién dice Pedro que negaron a Jesús, aunque él juzgaba que debía ser suelto?",
+      "explanation": "Pedro dice que lo entregaron y negaron delante de Pilato, juzgando él que había de ser suelto.",
+      "bibleReference": "Hechos 3:13",
+      "answers": [
+        {
+          "text": "Delante de Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Delante de Caifás",
+          "isCorrect": false
+        },
+        {
+          "text": "Delante de Pilato",
+          "isCorrect": true
+        },
+        {
+          "text": "Delante de César",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pidieron que se les diera en lugar del Santo y Justo?",
+      "explanation": "Negaron al Santo y al Justo, y pidieron que se les diese un homicida.",
+      "bibleReference": "Hechos 3:14",
+      "answers": [
+        {
+          "text": "Un profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Un homicida",
+          "isCorrect": true
+        },
+        {
+          "text": "Un rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Un sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Moisés a los padres, según cita Pedro?",
+      "explanation": "Moisés dijo que el Señor les levantaría un profeta de sus hermanos, como él, y que a él oirían.",
+      "bibleReference": "Hechos 3:22",
+      "answers": [
+        {
+          "text": "Que Dios levantaría un profeta de sus hermanos, como él",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Dios daría una nueva ley escrita en piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el templo sería destruido y reedificado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el pueblo tendría que volver a Egipto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué promesa dijo Dios a Abraham, según el final del discurso?",
+      "explanation": "Dios dijo a Abraham: «En tu simiente serán benditas todas las familias de la tierra».",
+      "bibleReference": "Hechos 3:25",
+      "answers": [
+        {
+          "text": "Que sería padre de un gran ejército de reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que su nombre sería olvidado entre las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Que poseería toda Asia y toda Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "Que en su simiente serían benditas todas las familias",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

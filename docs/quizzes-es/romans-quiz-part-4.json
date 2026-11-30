@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 4",
+  "description": "Diez preguntas sobre Romanos 4: Abraham justificado por la fe antes de ser circuncidado, padre de muchas gentes y ejemplo de fe para los creyentes.",
+  "slug": "romans-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué dice la Escritura que sucedió cuando Abraham creyó a Dios?",
+      "explanation": "La Escritura dice: Y creyó Abraham a Dios, y le fue atribuido a justicia.",
+      "bibleReference": "Romanos 4:3",
+      "answers": [
+        {
+          "text": "Recibió la tierra de Canaán",
+          "isCorrect": false
+        },
+        {
+          "text": "Fue llamado profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Recibió la ley en el monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Le fue atribuido a justicia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se cuenta el salario al que obra?",
+      "explanation": "Al que obra no se le cuenta el salario por merced, sino por deuda.",
+      "bibleReference": "Romanos 4:4",
+      "answers": [
+        {
+          "text": "Por merced",
+          "isCorrect": false
+        },
+        {
+          "text": "Por deuda",
+          "isCorrect": true
+        },
+        {
+          "text": "Por herencia",
+          "isCorrect": false
+        },
+        {
+          "text": "Por fe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién cita Pablo hablando del hombre bienaventurado al cual Dios atribuye justicia sin obras?",
+      "explanation": "Pablo dice que también David llama bienaventurado al hombre al cual Dios atribuye justicia sin obras.",
+      "bibleReference": "Romanos 4:6-7",
+      "answers": [
+        {
+          "text": "A Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "A Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "A David",
+          "isCorrect": true
+        },
+        {
+          "text": "A Salomón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo le fue contada la fe por justicia a Abraham?",
+      "explanation": "Le fue contada no en la circuncisión, sino en la incircuncisión.",
+      "bibleReference": "Romanos 4:10",
+      "answers": [
+        {
+          "text": "En la incircuncisión",
+          "isCorrect": true
+        },
+        {
+          "text": "En la circuncisión",
+          "isCorrect": false
+        },
+        {
+          "text": "Después de recibir la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Al ofrecer sacrificio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fue para Abraham la circuncisión que recibió?",
+      "explanation": "Abraham recibió la circuncisión por señal, por sello de la justicia de la fe que tuvo en la incircuncisión.",
+      "bibleReference": "Romanos 4:11",
+      "answers": [
+        {
+          "text": "El medio para ser justificado",
+          "isCorrect": false
+        },
+        {
+          "text": "Un premio por guardar la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Un castigo por su incredulidad",
+          "isCorrect": false
+        },
+        {
+          "text": "Una señal y un sello de la justicia de la fe",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 15, ¿qué obra la ley?",
+      "explanation": "La ley obra ira, porque donde no hay ley, tampoco hay transgresión.",
+      "bibleReference": "Romanos 4:15",
+      "answers": [
+        {
+          "text": "Gracia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ira",
+          "isCorrect": true
+        },
+        {
+          "text": "Fe",
+          "isCorrect": false
+        },
+        {
+          "text": "Paz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué dice la Escritura que Dios puso a Abraham por padre?",
+      "explanation": "Como está escrito: Que por padre de muchas gentes te he puesto.",
+      "bibleReference": "Romanos 4:17",
+      "answers": [
+        {
+          "text": "De muchas gentes",
+          "isCorrect": true
+        },
+        {
+          "text": "De los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "De los reyes de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "De los profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De casi cuántos años era Abraham cuando no consideró su cuerpo ya muerto?",
+      "explanation": "No se enflaqueció en la fe ni consideró su cuerpo ya muerto, siendo ya de casi cien años, ni la matriz muerta de Sara.",
+      "bibleReference": "Romanos 4:19",
+      "answers": [
+        {
+          "text": "De casi setenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "De casi ochenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "De casi cien años",
+          "isCorrect": true
+        },
+        {
+          "text": "De casi ciento veinte años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué estaba plenamente convencido Abraham?",
+      "explanation": "Abraham estaba plenamente convencido de que todo lo que Dios había prometido era también poderoso para hacerlo.",
+      "bibleReference": "Romanos 4:20-21",
+      "answers": [
+        {
+          "text": "De que sus propias obras le justificarían ante Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "De que Dios era poderoso para hacer lo que había prometido",
+          "isCorrect": true
+        },
+        {
+          "text": "De que su cuerpo aún era joven y fuerte",
+          "isCorrect": false
+        },
+        {
+          "text": "De que heredaría la tierra de Egipto por la ley",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué fue resucitado Jesús, según el versículo 25?",
+      "explanation": "Fue entregado por nuestros delitos, y resucitado para nuestra justificación.",
+      "bibleReference": "Romanos 4:25",
+      "answers": [
+        {
+          "text": "Para juzgar a Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "Para establecer la circuncisión",
+          "isCorrect": false
+        },
+        {
+          "text": "Para nuestra justificación",
+          "isCorrect": true
+        },
+        {
+          "text": "Para destruir la ley",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 7",
+  "description": "Diez preguntas sobre Mateo 7: no juzgar, pedir y buscar, la puerta estrecha, los frutos y las dos casas.",
+  "slug": "matthew-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según Jesús, ¿qué hay en tu propio ojo mientras miras la mota en el ojo de tu hermano?",
+      "explanation": "Jesús pregunta por qué miras la mota en el ojo de tu hermano y no echas de ver la viga que está en tu ojo.",
+      "bibleReference": "Mateo 7:3",
+      "answers": [
+        {
+          "text": "Una viga",
+          "isCorrect": true
+        },
+        {
+          "text": "Una espina",
+          "isCorrect": false
+        },
+        {
+          "text": "Una piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Una paja",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Delante de quiénes no se deben echar las perlas?",
+      "explanation": "El texto dice: no echéis vuestras perlas delante de los puercos.",
+      "bibleReference": "Mateo 7:6",
+      "answers": [
+        {
+          "text": "Delante de los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Delante de los ladrones",
+          "isCorrect": false
+        },
+        {
+          "text": "Delante de los puercos",
+          "isCorrect": true
+        },
+        {
+          "text": "Delante de los Gentiles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dará el Padre que está en los cielos a los que le piden?",
+      "explanation": "Jesús dice que si los padres, siendo malos, saben dar buenas dádivas a sus hijos, cuánto más el Padre que está en los cielos dará buenas cosas a los que le piden.",
+      "bibleReference": "Mateo 7:9-11",
+      "answers": [
+        {
+          "text": "Solo lo que merecen",
+          "isCorrect": false
+        },
+        {
+          "text": "Una piedra en lugar de pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Nada hasta el fin del mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Buenas cosas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jesús de la regla de hacer con los demás lo que quisieras que hiciesen contigo?",
+      "explanation": "Jesús dice que hacer con los hombres lo que quisierais que hiciesen con vosotros es la ley y los profetas.",
+      "bibleReference": "Mateo 7:12",
+      "answers": [
+        {
+          "text": "Que es el primer mandamiento de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Que esta es la ley y los profetas",
+          "isCorrect": true
+        },
+        {
+          "text": "Que solo vale para los hermanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que es la tradición de los ancianos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde lleva el camino espacioso de la puerta ancha?",
+      "explanation": "El texto dice que ancha es la puerta y espacioso el camino que lleva a perdición.",
+      "bibleReference": "Mateo 7:13",
+      "answers": [
+        {
+          "text": "A perdición",
+          "isCorrect": true
+        },
+        {
+          "text": "A la vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A la ciudad santa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo vienen los falsos profetas, según Jesús?",
+      "explanation": "Jesús dice que los falsos profetas vienen con vestidos de ovejas, mas de dentro son lobos rapaces.",
+      "bibleReference": "Mateo 7:15",
+      "answers": [
+        {
+          "text": "Con ropas de reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Con espadas en la mano",
+          "isCorrect": false
+        },
+        {
+          "text": "Con vestidos de luto",
+          "isCorrect": false
+        },
+        {
+          "text": "Con vestidos de ovejas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué sucede con todo árbol que no lleva buen fruto?",
+      "explanation": "El texto dice que todo árbol que no lleva buen fruto se corta y se echa en el fuego.",
+      "bibleReference": "Mateo 7:19",
+      "answers": [
+        {
+          "text": "Se poda y se riega",
+          "isCorrect": false
+        },
+        {
+          "text": "Se trasplanta a otro campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Se corta y se echa en el fuego",
+          "isCorrect": true
+        },
+        {
+          "text": "Se deja crecer hasta la siega",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dirá Jesús a los que le digan que profetizaron en su nombre pero obraban maldad?",
+      "explanation": "Jesús dice que les protestará: Nunca os conocí; apartaos de mí, obradores de maldad.",
+      "bibleReference": "Mateo 7:22-23",
+      "answers": [
+        {
+          "text": "Entrad en mi reposo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nunca os conocí",
+          "isCorrect": true
+        },
+        {
+          "text": "Esperad un poco más",
+          "isCorrect": false
+        },
+        {
+          "text": "Id y arrepentíos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre qué edificó su casa el hombre prudente?",
+      "explanation": "Jesús compara al que oye sus palabras y las hace con un hombre prudente que edificó su casa sobre la peña.",
+      "bibleReference": "Mateo 7:24",
+      "answers": [
+        {
+          "text": "Sobre la arena",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto al río",
+          "isCorrect": false
+        },
+        {
+          "text": "En lo alto de un monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre la peña",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se admiraban las gentes de la doctrina de Jesús al final del sermón?",
+      "explanation": "El texto dice que les enseñaba como quien tiene autoridad, y no como los escribas.",
+      "bibleReference": "Mateo 7:28-29",
+      "answers": [
+        {
+          "text": "Porque enseñaba como quien tiene autoridad",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque hablaba en parábolas difíciles",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque citaba a los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque hacía señales en el cielo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

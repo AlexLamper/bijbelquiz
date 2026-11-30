@@ -23,11 +23,11 @@
         },
         {
           "text": "Dulce como miel",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Amargo como ajenjo",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -37,19 +37,19 @@
       "bibleReference": "Ezequiel 3:5",
       "answers": [
         {
-          "text": "A pueblo de habla profunda y lengua difícil",
+          "text": "A pueblo de lengua difícil",
           "isCorrect": true
         },
         {
-          "text": "A pueblo pequeño y pobre",
+          "text": "A pueblo pequeño, pobre y sin rey",
           "isCorrect": false
         },
         {
-          "text": "A pueblo de guerreros",
+          "text": "A pueblo de guerreros y de jinetes",
           "isCorrect": false
         },
         {
-          "text": "A pueblo que vive en el desierto",
+          "text": "A pueblo que habita en el desierto",
           "isCorrect": false
         }
       ]
@@ -65,11 +65,11 @@
         },
         {
           "text": "Porque no quieren oír a Jehová",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Porque el profeta es muy joven",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Porque el rey lo ha prohibido",
@@ -83,12 +83,8 @@
       "bibleReference": "Ezequiel 3:9",
       "answers": [
         {
-          "text": "Como diamante, más fuerte que pedernal",
-          "isCorrect": false
-        },
-        {
           "text": "Como bronce",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Como hierro",
@@ -97,6 +93,10 @@
         {
           "text": "Como cedro",
           "isCorrect": false
+        },
+        {
+          "text": "Como diamante",
+          "isCorrect": true
         }
       ]
     },
@@ -138,11 +138,11 @@
         },
         {
           "text": "En Telabib",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "En Ramá",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -157,11 +157,11 @@
         },
         {
           "text": "Por atalaya",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Por juez",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Por capitán",
@@ -175,12 +175,8 @@
       "bibleReference": "Ezequiel 3:18",
       "answers": [
         {
-          "text": "Que demandará su sangre de mano del profeta",
-          "isCorrect": false
-        },
-        {
           "text": "Que el impío vivirá por no haber sabido",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Que el profeta quedará sin culpa",
@@ -189,6 +185,10 @@
         {
           "text": "Que la ciudad entera será perdonada",
           "isCorrect": false
+        },
+        {
+          "text": "Que demandará su sangre de mano del profeta",
+          "isCorrect": true
         }
       ]
     },
@@ -198,16 +198,16 @@
       "bibleReference": "Ezequiel 3:23-24",
       "answers": [
         {
-          "text": "Subir a un monte alto",
+          "text": "Subir a un monte alto y orar",
           "isCorrect": false
         },
         {
           "text": "Entrar y encerrarse dentro de su casa",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
-          "text": "Ir a Jerusalem",
-          "isCorrect": true
+          "text": "Volver a Jerusalem enseguida",
+          "isCorrect": false
         },
         {
           "text": "Sentarse a la puerta de la ciudad",

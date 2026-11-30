@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Juan 2: las bodas de Caná, el agua hecha vino, la purificación del templo y la señal del templo de su cuerpo.",
+  "slug": "john-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Dónde se hicieron las bodas a las que fue llamado Jesús con sus discípulos?",
+      "explanation": "Al tercer día se hicieron unas bodas en Caná de Galilea, y estaba allí la madre de Jesús.",
+      "bibleReference": "Juan 2:1-2",
+      "answers": [
+        {
+          "text": "En Nazaret",
+          "isCorrect": false
+        },
+        {
+          "text": "En Bethsaida",
+          "isCorrect": false
+        },
+        {
+          "text": "En Caná de Galilea",
+          "isCorrect": true
+        },
+        {
+          "text": "En Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo la madre de Jesús cuando faltó el vino?",
+      "explanation": "Faltando el vino, la madre de Jesús le dijo: Vino no tienen.",
+      "bibleReference": "Juan 2:3",
+      "answers": [
+        {
+          "text": "Vino no tienen",
+          "isCorrect": true
+        },
+        {
+          "text": "Pide agua a los siervos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vámonos de aquí",
+          "isCorrect": false
+        },
+        {
+          "text": "Llama al esposo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo su madre a los que servían?",
+      "explanation": "Su madre dijo a los que servían: Haced todo lo que os dijere.",
+      "bibleReference": "Juan 2:5",
+      "answers": [
+        {
+          "text": "Traed más vino de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Llenad las copas de agua",
+          "isCorrect": false
+        },
+        {
+          "text": "No digáis nada al maestresala",
+          "isCorrect": false
+        },
+        {
+          "text": "Haced todo lo que os dijere",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas tinajuelas de piedra para agua había allí?",
+      "explanation": "Estaban allí seis tinajuelas de piedra para agua, conforme a la purificación de los Judíos.",
+      "bibleReference": "Juan 2:6",
+      "answers": [
+        {
+          "text": "Doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis",
+          "isCorrect": true
+        },
+        {
+          "text": "Tres",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo el maestresala al esposo después de probar el agua hecha vino?",
+      "explanation": "Le dijo que todo hombre pone primero el buen vino, pero que él había guardado el buen vino hasta ahora.",
+      "bibleReference": "Juan 2:9-10",
+      "answers": [
+        {
+          "text": "Que el vino estaba mezclado con agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no quedaba vino para los invitados",
+          "isCorrect": false
+        },
+        {
+          "text": "Que aquel vino venía de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "Que había guardado el buen vino hasta ahora",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde descendió Jesús después de la boda, con su madre, hermanos y discípulos?",
+      "explanation": "Después de esto descendió a Capernaum, y estuvieron allí no muchos días.",
+      "bibleReference": "Juan 2:12",
+      "answers": [
+        {
+          "text": "A Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "A Betábara",
+          "isCorrect": false
+        },
+        {
+          "text": "A Capernaum",
+          "isCorrect": true
+        },
+        {
+          "text": "A Bethania",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Jesús para echar a todos del templo?",
+      "explanation": "Hecho un azote de cuerdas, los echó a todos del templo, con las ovejas y los bueyes.",
+      "bibleReference": "Juan 2:15",
+      "answers": [
+        {
+          "text": "Hizo un azote de cuerdas",
+          "isCorrect": true
+        },
+        {
+          "text": "Llamó a los guardas del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Tocó una trompeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerró las puertas del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué Escritura recordaron sus discípulos al ver lo que hizo en el templo?",
+      "explanation": "Se acordaron de que está escrito: El celo de tu casa me comió.",
+      "bibleReference": "Juan 2:17",
+      "answers": [
+        {
+          "text": "Mi casa es casa de oración",
+          "isCorrect": false
+        },
+        {
+          "text": "El celo de tu casa me comió",
+          "isCorrect": true
+        },
+        {
+          "text": "Preparad el camino del Señor",
+          "isCorrect": false
+        },
+        {
+          "text": "No quedará piedra sobre piedra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según los Judíos, ¿en cuánto tiempo fue edificado aquel templo?",
+      "explanation": "Los Judíos dijeron: En cuarenta y seis años fue este templo edificado, ¿y tú en tres días lo levantarás?",
+      "bibleReference": "Juan 2:20",
+      "answers": [
+        {
+          "text": "En siete años",
+          "isCorrect": false
+        },
+        {
+          "text": "En cuarenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "En cuarenta y seis años",
+          "isCorrect": true
+        },
+        {
+          "text": "En setenta años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué templo hablaba Jesús cuando dijo que lo levantaría en tres días?",
+      "explanation": "El texto dice que él hablaba del templo de su cuerpo.",
+      "bibleReference": "Juan 2:19-21",
+      "answers": [
+        {
+          "text": "Del templo de su cuerpo",
+          "isCorrect": true
+        },
+        {
+          "text": "De un templo en Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "Del tabernáculo de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De una sinagoga nueva",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

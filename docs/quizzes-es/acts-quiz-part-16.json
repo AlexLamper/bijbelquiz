@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 16",
+  "description": "Diez preguntas sobre Hechos 16: Timoteo, la visión del varón Macedonio, Lidia, la muchacha adivina y el carcelero de Filipos.",
+  "slug": "acts-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué se dice de los padres de Timoteo?",
+      "explanation": "Hechos 16:1 dice que Timoteo era hijo de una mujer Judía fiel, mas de padre Griego.",
+      "bibleReference": "Hechos 16:1",
+      "answers": [
+        {
+          "text": "Sus dos padres eran Judíos de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Su madre era Griega y su padre, Romano",
+          "isCorrect": false
+        },
+        {
+          "text": "Su madre era Judía fiel y su padre, Griego",
+          "isCorrect": true
+        },
+        {
+          "text": "Su padre era sacerdote en Listra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué lugar les prohibió el Espíritu Santo hablar la palabra?",
+      "explanation": "Hechos 16:6 dice que les fue prohibido por el Espíritu Santo hablar la palabra en Asia.",
+      "bibleReference": "Hechos 16:6",
+      "answers": [
+        {
+          "text": "En Galacia",
+          "isCorrect": false
+        },
+        {
+          "text": "En Macedonia",
+          "isCorrect": false
+        },
+        {
+          "text": "En Troas",
+          "isCorrect": false
+        },
+        {
+          "text": "En Asia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pedía a Pablo el varón Macedonio de la visión?",
+      "explanation": "Hechos 16:9 dice que el varón Macedonio le rogaba: \"Pasa a Macedonia, y ayúdanos\".",
+      "bibleReference": "Hechos 16:9",
+      "answers": [
+        {
+          "text": "\"Vuelve a Jerusalem\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Pasa a Macedonia, y ayúdanos\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"No vengas a nuestra tierra\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Escríbenos una carta\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué se dedicaba Lidia y de qué ciudad era?",
+      "explanation": "Hechos 16:14 dice que Lidia vendía púrpura en la ciudad de Tiatira y era temerosa de Dios.",
+      "bibleReference": "Hechos 16:14",
+      "answers": [
+        {
+          "text": "Vendía púrpura y era de la ciudad de Tiatira",
+          "isCorrect": true
+        },
+        {
+          "text": "Hacía tiendas y era de Corinto",
+          "isCorrect": false
+        },
+        {
+          "text": "Tejía lino y era de Filipos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendía perfumes y era de Troas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo daba la muchacha del espíritu pitónico grande ganancia a sus amos?",
+      "explanation": "Hechos 16:16 dice que daba grande ganancia a sus amos adivinando.",
+      "bibleReference": "Hechos 16:16",
+      "answers": [
+        {
+          "text": "Cantando en el foro",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendiendo púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "Curando enfermos",
+          "isCorrect": false
+        },
+        {
+          "text": "Adivinando",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacían Pablo y Silas en la cárcel a media noche?",
+      "explanation": "Hechos 16:25 dice que a media noche, orando Pablo y Silas, cantaban himnos a Dios, y los presos los oían.",
+      "bibleReference": "Hechos 16:25",
+      "answers": [
+        {
+          "text": "Dormían profundamente",
+          "isCorrect": false
+        },
+        {
+          "text": "Oraban y cantaban himnos a Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Intentaban romper las cadenas",
+          "isCorrect": false
+        },
+        {
+          "text": "Discutían con el carcelero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué sucedió de repente en la cárcel?",
+      "explanation": "Hechos 16:26 dice que hubo de repente un gran terremoto, se abrieron todas las puertas y se soltaron las prisiones de todos.",
+      "bibleReference": "Hechos 16:26",
+      "answers": [
+        {
+          "text": "Un ángel se llevó a Pablo y a Silas",
+          "isCorrect": false
+        },
+        {
+          "text": "Un incendio que destruyó la cárcel",
+          "isCorrect": false
+        },
+        {
+          "text": "Un gran terremoto que abrió las puertas",
+          "isCorrect": true
+        },
+        {
+          "text": "Los soldados huyeron llenos de miedo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué iba a hacer el carcelero al ver abiertas las puertas?",
+      "explanation": "Hechos 16:27 dice que, sacando la espada, se quería matar, pensando que los presos se habían huido.",
+      "bibleReference": "Hechos 16:27",
+      "answers": [
+        {
+          "text": "Matarse con su espada",
+          "isCorrect": true
+        },
+        {
+          "text": "Avisar a los magistrados",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerrar las puertas de nuevo",
+          "isCorrect": false
+        },
+        {
+          "text": "Perseguir a los presos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondieron Pablo y Silas al carcelero que preguntó qué hacer para ser salvo?",
+      "explanation": "Hechos 16:31 dice que respondieron: \"Cree en el Señor Jesucristo, y serás salvo tú, y tu casa\".",
+      "bibleReference": "Hechos 16:30-31",
+      "answers": [
+        {
+          "text": "\"Suéltanos, y Dios te perdonará a ti y a tu casa\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Cree en el Señor Jesucristo, y serás salvo tú, y tu casa\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Circuncídate, y guarda la ley de Moisés\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Vende todo lo que tienes, y dalo a los pobres\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué tuvieron miedo los magistrados?",
+      "explanation": "Hechos 16:38 dice que tuvieron miedo al oír que Pablo y Silas eran Romanos.",
+      "bibleReference": "Hechos 16:37-38",
+      "answers": [
+        {
+          "text": "Porque hubo un terremoto",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el pueblo se alborotó",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el carcelero se había convertido",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque oyeron que eran Romanos",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

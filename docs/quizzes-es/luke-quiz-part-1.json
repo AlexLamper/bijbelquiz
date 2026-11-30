@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Lucas 1: el prólogo a Teófilo, el anuncio a Zacarías, el anuncio a María, la visita a Elisabet y el nacimiento de Juan.",
+  "slug": "luke-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quién dirige el autor su relato ordenado de las cosas?",
+      "explanation": "El autor dice que le pareció bien escribir las cosas por orden al muy buen Teófilo, para que conozca la verdad de lo que ha aprendido.",
+      "bibleReference": "Lucas 1:3-4",
+      "answers": [
+        {
+          "text": "Al sacerdote Zacarías",
+          "isCorrect": false
+        },
+        {
+          "text": "Al muy buen Teófilo",
+          "isCorrect": true
+        },
+        {
+          "text": "A Herodes, rey de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "A los hijos de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba la mujer del sacerdote Zacarías?",
+      "explanation": "Zacarías, de la suerte de Abías, tenía por mujer a una de las hijas de Aarón llamada Elisabet.",
+      "bibleReference": "Lucas 1:5",
+      "answers": [
+        {
+          "text": "María",
+          "isCorrect": false
+        },
+        {
+          "text": "Rebeca",
+          "isCorrect": false
+        },
+        {
+          "text": "Débora",
+          "isCorrect": false
+        },
+        {
+          "text": "Elisabet",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le tocó en suerte a Zacarías al entrar en el templo del Señor?",
+      "explanation": "Conforme a la costumbre del sacerdocio, le tocó en suerte poner el incienso.",
+      "bibleReference": "Lucas 1:9",
+      "answers": [
+        {
+          "text": "Sacrificar un cordero",
+          "isCorrect": false
+        },
+        {
+          "text": "Leer la ley al pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Encender las lámparas del altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Poner el incienso",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo dijo llamarse el ángel que habló con Zacarías?",
+      "explanation": "El ángel respondió: \"Yo soy Gabriel, que estoy delante de Dios\".",
+      "bibleReference": "Lucas 1:19",
+      "answers": [
+        {
+          "text": "Gabriel",
+          "isCorrect": true
+        },
+        {
+          "text": "Miguel",
+          "isCorrect": false
+        },
+        {
+          "text": "Elías",
+          "isCorrect": false
+        },
+        {
+          "text": "Abías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le sucedería a Zacarías por no creer las palabras del ángel?",
+      "explanation": "El ángel le dijo que estaría mudo y no podría hablar hasta el día en que esto se cumpliese, porque no había creído.",
+      "bibleReference": "Lucas 1:20",
+      "answers": [
+        {
+          "text": "Quedaría mudo hasta que todo se cumpliese",
+          "isCorrect": true
+        },
+        {
+          "text": "Quedaría ciego por tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Perdería su oficio de sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Moriría antes de ver al niño",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Al sexto mes, ¿a qué ciudad fue enviado el ángel Gabriel?",
+      "explanation": "Al sexto mes, el ángel Gabriel fue enviado por Dios a una ciudad de Galilea llamada Nazaret.",
+      "bibleReference": "Lucas 1:26",
+      "answers": [
+        {
+          "text": "A Nazaret, ciudad de Galilea",
+          "isCorrect": true
+        },
+        {
+          "text": "A Bethlehem, ciudad de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jerusalem, donde estaba el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jericó, junto al Jordán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pasó cuando Elisabet oyó la salutación de María?",
+      "explanation": "Cuando Elisabet oyó la salutación de María, la criatura saltó en su vientre y ella fue llena del Espíritu Santo.",
+      "bibleReference": "Lucas 1:41",
+      "answers": [
+        {
+          "text": "Se quedó sin poder hablar",
+          "isCorrect": false
+        },
+        {
+          "text": "Se encubrió por cinco meses",
+          "isCorrect": false
+        },
+        {
+          "text": "Salió a llamar a Zacarías al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "La criatura saltó en su vientre",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo se quedó María con Elisabet?",
+      "explanation": "María se quedó con ella como tres meses y después se volvió a su casa.",
+      "bibleReference": "Lucas 1:56",
+      "answers": [
+        {
+          "text": "Cinco meses",
+          "isCorrect": false
+        },
+        {
+          "text": "Como tres meses",
+          "isCorrect": true
+        },
+        {
+          "text": "Ocho días",
+          "isCorrect": false
+        },
+        {
+          "text": "Un año entero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo dio a conocer Zacarías el nombre del niño?",
+      "explanation": "Pidió una tablilla y escribió: \"Juan es su nombre\"; y todos se maravillaron.",
+      "bibleReference": "Lucas 1:63",
+      "answers": [
+        {
+          "text": "Lo dijo en voz alta en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo comunicó por medio de Elisabet en la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Escribió en una tablilla: \"Juan es su nombre\"",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo dijo de viva voz a los vecinos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde estuvo el niño Juan hasta el día en que se mostró a Israel?",
+      "explanation": "El niño crecía, se fortalecía en espíritu y estuvo en los desiertos hasta el día en que se mostró a Israel.",
+      "bibleReference": "Lucas 1:80",
+      "answers": [
+        {
+          "text": "En el templo del Señor",
+          "isCorrect": false
+        },
+        {
+          "text": "En Nazaret de Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "En los desiertos",
+          "isCorrect": true
+        },
+        {
+          "text": "En las montañas de Judea con sus vecinos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

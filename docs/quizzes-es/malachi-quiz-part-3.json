@@ -1,0 +1,242 @@
+{
+  "title": "Malaquías Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Malaquías 3: el mensajero que prepara el camino, los diezmos y el libro de memoria.",
+  "slug": "malachi-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué hará el mensajero que Jehová envía?",
+      "explanation": "Malaquías 3:1 dice: yo envío mi mensajero, el cual preparará el camino delante de mí.",
+      "bibleReference": "Malaquías 3:1",
+      "answers": [
+        {
+          "text": "Preparará el camino delante de él",
+          "isCorrect": true
+        },
+        {
+          "text": "Reconstruirá los muros",
+          "isCorrect": false
+        },
+        {
+          "text": "Juzgará a las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Ungirá a un nuevo rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Como qué es él, según el versículo 2?",
+      "explanation": "Malaquías 3:2 dice: él es como fuego purificador, y como jabón de lavadores.",
+      "bibleReference": "Malaquías 3:2",
+      "answers": [
+        {
+          "text": "Como lluvia sobre la hierba",
+          "isCorrect": false
+        },
+        {
+          "text": "Como roca en tierra sedienta",
+          "isCorrect": false
+        },
+        {
+          "text": "Como fuego purificador y jabón de lavadores",
+          "isCorrect": true
+        },
+        {
+          "text": "Como viento del desierto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes limpiará y afinará como a oro y como a plata?",
+      "explanation": "Malaquías 3:3 dice que limpiará a los hijos de Leví, y los afinará como a oro y como a plata.",
+      "bibleReference": "Malaquías 3:3",
+      "answers": [
+        {
+          "text": "A los hijos de Esaú",
+          "isCorrect": false
+        },
+        {
+          "text": "A los reyes de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "A los profetas falsos",
+          "isCorrect": false
+        },
+        {
+          "text": "A los hijos de Leví",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Contra quiénes, entre otros, será Jehová pronto testigo?",
+      "explanation": "Malaquías 3:5 dice que será pronto testigo contra los hechiceros y adúlteros, y contra los que juran mentira.",
+      "bibleReference": "Malaquías 3:5",
+      "answers": [
+        {
+          "text": "Contra los levitas y cantores",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra los hechiceros y adúlteros",
+          "isCorrect": true
+        },
+        {
+          "text": "Contra los labradores y pastores",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra los porteros del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jehová de sí mismo en el versículo 6?",
+      "explanation": "Malaquías 3:6 dice: yo Jehová, no me mudo; y así vosotros, hijos de Jacob, no habéis sido consumidos.",
+      "bibleReference": "Malaquías 3:6",
+      "answers": [
+        {
+          "text": "Que se ha cansado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se arrepiente",
+          "isCorrect": false
+        },
+        {
+          "text": "Que duerme",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no se muda",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué le han robado a Dios?",
+      "explanation": "Malaquías 3:8 dice: ¿En qué te hemos robado? Los diezmos y las primicias.",
+      "bibleReference": "Malaquías 3:8",
+      "answers": [
+        {
+          "text": "En los diezmos y las primicias",
+          "isCorrect": true
+        },
+        {
+          "text": "En el oro del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En los panes de la proposición",
+          "isCorrect": false
+        },
+        {
+          "text": "En las vestiduras sacerdotales",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Si traen todos los diezmos al alfolí, ¿qué abrirá Jehová?",
+      "explanation": "Malaquías 3:10 dice: probadme ahora en esto, si no os abriré las ventanas de los cielos.",
+      "bibleReference": "Malaquías 3:10",
+      "answers": [
+        {
+          "text": "Las puertas del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Los tesoros de los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Las ventanas de los cielos",
+          "isCorrect": true
+        },
+        {
+          "text": "Las fuentes del abismo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién increpará Jehová por ellos?",
+      "explanation": "Malaquías 3:11 dice: increparé también por vosotros al devorador, y no os corromperá el fruto de la tierra.",
+      "bibleReference": "Malaquías 3:11",
+      "answers": [
+        {
+          "text": "Al enemigo del norte",
+          "isCorrect": false
+        },
+        {
+          "text": "Al devorador",
+          "isCorrect": true
+        },
+        {
+          "text": "A los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Al rey de Asiria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fue escrito delante de Jehová para los que le temen?",
+      "explanation": "Malaquías 3:16 dice que fue escrito libro de memoria delante de él para los que temen a Jehová.",
+      "bibleReference": "Malaquías 3:16",
+      "answers": [
+        {
+          "text": "Un libro de memoria",
+          "isCorrect": true
+        },
+        {
+          "text": "Una carta de divorcio",
+          "isCorrect": false
+        },
+        {
+          "text": "Una ley nueva",
+          "isCorrect": false
+        },
+        {
+          "text": "Un cántico de victoria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué serán para Jehová los que le temen, en el día que él ha de hacer?",
+      "explanation": "Malaquías 3:17 dice: serán para mí especial tesoro, ha dicho Jehová de los ejércitos.",
+      "bibleReference": "Malaquías 3:17",
+      "answers": [
+        {
+          "text": "Siervos de la casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Jueces del pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardas del muro",
+          "isCorrect": false
+        },
+        {
+          "text": "Especial tesoro",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 6",
+  "description": "Diez preguntas sobre Hechos 6: la elección de los siete servidores y la acusación contra Esteban ante el concilio.",
+  "slug": "acts-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De qué se quejaban los griegos contra los hebreos?",
+      "explanation": "Hubo murmuración porque sus viudas eran menospreciadas en el ministerio cotidiano.",
+      "bibleReference": "Hechos 6:1",
+      "answers": [
+        {
+          "text": "De que no los dejaban entrar al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "De que les cobraban más tributo",
+          "isCorrect": false
+        },
+        {
+          "text": "De que sus viudas eran menospreciadas",
+          "isCorrect": true
+        },
+        {
+          "text": "De que no oían la palabra en su lengua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijeron los doce que no era justo que ellos hicieran?",
+      "explanation": "Dijeron que no era justo dejar la palabra de Dios para servir a las mesas.",
+      "bibleReference": "Hechos 6:2",
+      "answers": [
+        {
+          "text": "Bautizar a los griegos sin enseñarles",
+          "isCorrect": false
+        },
+        {
+          "text": "Dejar la palabra de Dios para servir a las mesas",
+          "isCorrect": true
+        },
+        {
+          "text": "Recibir dinero de los creyentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Predicar fuera de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos varones pidieron los apóstoles que buscaran para esta obra?",
+      "explanation": "Pidieron buscar siete varones de buen testimonio, llenos de Espíritu Santo y de sabiduría.",
+      "bibleReference": "Hechos 6:3",
+      "answers": [
+        {
+          "text": "Siete",
+          "isCorrect": true
+        },
+        {
+          "text": "Doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué dijeron los apóstoles que ellos persistirían?",
+      "explanation": "Dijeron: «Nosotros persistiremos en la oración, y en el ministerio de la palabra».",
+      "bibleReference": "Hechos 6:4",
+      "answers": [
+        {
+          "text": "En el ayuno y en dar limosna a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "En el servicio diario de las mesas",
+          "isCorrect": false
+        },
+        {
+          "text": "En los viajes por Judea y Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "En la oración y en el ministerio de la palabra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De dónde era Nicolás, el prosélito elegido entre los siete?",
+      "explanation": "Entre los elegidos estaba Nicolás, prosélito de Antioquía.",
+      "bibleReference": "Hechos 6:5",
+      "answers": [
+        {
+          "text": "De Antioquía",
+          "isCorrect": true
+        },
+        {
+          "text": "De Alejandría",
+          "isCorrect": false
+        },
+        {
+          "text": "De Cirene",
+          "isCorrect": false
+        },
+        {
+          "text": "De Tarso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron los apóstoles con los siete que les presentaron?",
+      "explanation": "Los apóstoles, orando, les pusieron las manos encima.",
+      "bibleReference": "Hechos 6:6",
+      "answers": [
+        {
+          "text": "Los ungieron con aceite santo",
+          "isCorrect": false
+        },
+        {
+          "text": "Les lavaron los pies uno por uno",
+          "isCorrect": false
+        },
+        {
+          "text": "Orando, les pusieron las manos encima",
+          "isCorrect": true
+        },
+        {
+          "text": "Los enviaron a predicar a Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes obedecían a la fe en gran multitud, según el versículo 7?",
+      "explanation": "El número de los discípulos se multiplicaba en Jerusalem, y una gran multitud de los sacerdotes obedecía a la fe.",
+      "bibleReference": "Hechos 6:7",
+      "answers": [
+        {
+          "text": "Los soldados romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los sacerdotes",
+          "isCorrect": true
+        },
+        {
+          "text": "Los fariseos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los samaritanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba la sinagoga de algunos que disputaban con Esteban?",
+      "explanation": "Se levantaron unos de la sinagoga que se llama de los Libertinos, y otros, disputando con Esteban.",
+      "bibleReference": "Hechos 6:9",
+      "answers": [
+        {
+          "text": "De los Nazarenos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los Esenios",
+          "isCorrect": false
+        },
+        {
+          "text": "De los Herodianos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los Libertinos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según los testigos falsos, ¿qué habían oído decir a Esteban sobre Jesús de Nazaret?",
+      "explanation": "Decían haberle oído que Jesús de Nazaret destruiría este lugar y mudaría las ordenanzas que dio Moisés.",
+      "bibleReference": "Hechos 6:13-14",
+      "answers": [
+        {
+          "text": "Que volvería a reinar en Jerusalem antes de un año",
+          "isCorrect": false
+        },
+        {
+          "text": "Que destruiría este lugar y mudaría las ordenanzas de Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Que era hijo de Abraham según la carne",
+          "isCorrect": false
+        },
+        {
+          "text": "Que haría bajar fuego sobre Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo vieron el rostro de Esteban los que estaban sentados en el concilio?",
+      "explanation": "Puestos los ojos en él, vieron su rostro como el rostro de un ángel.",
+      "bibleReference": "Hechos 6:15",
+      "answers": [
+        {
+          "text": "Como el rostro de un ángel",
+          "isCorrect": true
+        },
+        {
+          "text": "Pálido y lleno de miedo",
+          "isCorrect": false
+        },
+        {
+          "text": "Encendido de ira contra ellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cubierto con un velo blanco",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

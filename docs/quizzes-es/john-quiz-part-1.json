@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Juan 1: el Verbo hecho carne, el testimonio de Juan, el Cordero de Dios y los primeros que siguieron a Jesús: Andrés, Simón, Felipe y Natanael.",
+  "slug": "john-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el primer versículo, ¿qué era en el principio?",
+      "explanation": "El texto dice: En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.",
+      "bibleReference": "Juan 1:1",
+      "answers": [
+        {
+          "text": "La ley",
+          "isCorrect": false
+        },
+        {
+          "text": "El Verbo",
+          "isCorrect": true
+        },
+        {
+          "text": "El templo",
+          "isCorrect": false
+        },
+        {
+          "text": "El mundo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el versículo 14 que fue hecho el Verbo?",
+      "explanation": "Aquel Verbo fue hecho carne, y habitó entre nosotros, lleno de gracia y de verdad.",
+      "bibleReference": "Juan 1:14",
+      "answers": [
+        {
+          "text": "Ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Luz del sol",
+          "isCorrect": false
+        },
+        {
+          "text": "Un ángel",
+          "isCorrect": false
+        },
+        {
+          "text": "Carne",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por medio de quién fue dada la ley, según el versículo 17?",
+      "explanation": "La ley por Moisés fue dada; mas la gracia y la verdad por Jesucristo fue hecha.",
+      "bibleReference": "Juan 1:17",
+      "answers": [
+        {
+          "text": "Por Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Por Elías",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Abraham",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Juan cuando le preguntaron quién era?",
+      "explanation": "Dijo: Yo soy la voz del que clama en el desierto: Enderezad el camino del Señor.",
+      "bibleReference": "Juan 1:23",
+      "answers": [
+        {
+          "text": "El profeta que había de venir a Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Elías, que ha vuelto del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "La voz del que clama en el desierto",
+          "isCorrect": true
+        },
+        {
+          "text": "El Cristo que esperaba Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde acontecieron estas cosas, donde Juan bautizaba?",
+      "explanation": "Acontecieron en Betábara, de la otra parte del Jordán, donde Juan bautizaba.",
+      "bibleReference": "Juan 1:28",
+      "answers": [
+        {
+          "text": "En Betábara",
+          "isCorrect": true
+        },
+        {
+          "text": "En Caná",
+          "isCorrect": false
+        },
+        {
+          "text": "En Bethsaida",
+          "isCorrect": false
+        },
+        {
+          "text": "En Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llamó Juan a Jesús cuando lo vio venir hacia él?",
+      "explanation": "Juan dijo: He aquí el Cordero de Dios, que quita el pecado del mundo.",
+      "bibleReference": "Juan 1:29",
+      "answers": [
+        {
+          "text": "El Hijo de David",
+          "isCorrect": false
+        },
+        {
+          "text": "El Cordero de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "El Rey de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "El Maestro de la ley",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo vio Juan descender del cielo al Espíritu sobre Jesús?",
+      "explanation": "Juan dio testimonio: Vi al Espíritu que descendía del cielo como paloma, y reposó sobre él.",
+      "bibleReference": "Juan 1:32",
+      "answers": [
+        {
+          "text": "Como fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Como viento recio",
+          "isCorrect": false
+        },
+        {
+          "text": "Como paloma",
+          "isCorrect": true
+        },
+        {
+          "text": "Como nube",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué nombre le dio Jesús a Simón, hijo de Jonás?",
+      "explanation": "Jesús le dijo: Tú serás llamado Cephas (que quiere decir, Piedra).",
+      "bibleReference": "Juan 1:42",
+      "answers": [
+        {
+          "text": "Boanerges",
+          "isCorrect": false
+        },
+        {
+          "text": "Bar-jonás",
+          "isCorrect": false
+        },
+        {
+          "text": "Rabbí",
+          "isCorrect": false
+        },
+        {
+          "text": "Cephas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué preguntó Natanael cuando Felipe le habló de Jesús de Nazaret?",
+      "explanation": "Natanael dijo: ¿De Nazaret puede haber algo de bueno? Felipe le respondió: Ven y ve.",
+      "bibleReference": "Juan 1:45-46",
+      "answers": [
+        {
+          "text": "¿Dónde moras, Maestro, y quién eres?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿De Nazaret puede haber algo de bueno?",
+          "isCorrect": true
+        },
+        {
+          "text": "¿Eres tú Elías, el que había de venir?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿Por qué pues bautizas con agua?",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde dijo Jesús que había visto a Natanael antes de que Felipe lo llamara?",
+      "explanation": "Jesús le dijo: Antes que Felipe te llamara, cuando estabas debajo de la higuera te vi.",
+      "bibleReference": "Juan 1:48",
+      "answers": [
+        {
+          "text": "Debajo de la higuera",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto al Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "En la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "En la barca",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

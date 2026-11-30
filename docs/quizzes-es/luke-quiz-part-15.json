@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 15",
+  "description": "Diez preguntas sobre Lucas 15: la oveja perdida, la dracma perdida y el hijo que se fue lejos y volvió a casa de su padre.",
+  "slug": "luke-quiz-part-15",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De qué murmuraban los Fariseos y los escribas?",
+      "explanation": "Lucas 15:2 dice que murmuraban diciendo: Este á los pecadores recibe, y con ellos come.",
+      "bibleReference": "Lucas 15:2",
+      "answers": [
+        {
+          "text": "De que Jesús recibía a los pecadores y comía con ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "De que Jesús sanaba en día de sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "De que sus discípulos no ayunaban",
+          "isCorrect": false
+        },
+        {
+          "text": "De que Jesús no se lavaba antes de comer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la parábola, ¿dónde deja el hombre las noventa y nueve ovejas para buscar la perdida?",
+      "explanation": "Lucas 15:4 dice que deja las noventa y nueve en el desierto y va a la que se perdió hasta que la halle.",
+      "bibleReference": "Lucas 15:4",
+      "answers": [
+        {
+          "text": "En el redil",
+          "isCorrect": false
+        },
+        {
+          "text": "En el desierto",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto al río",
+          "isCorrect": false
+        },
+        {
+          "text": "En casa de un vecino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hace la mujer que pierde una de sus diez dracmas?",
+      "explanation": "Lucas 15:8 dice que enciende el candil, barre la casa y busca con diligencia hasta hallarla.",
+      "bibleReference": "Lucas 15:8",
+      "answers": [
+        {
+          "text": "Pide prestada otra a su vecina",
+          "isCorrect": false
+        },
+        {
+          "text": "Sale a buscarla al mercado",
+          "isCorrect": false
+        },
+        {
+          "text": "Espera hasta que amanezca",
+          "isCorrect": false
+        },
+        {
+          "text": "Enciende el candil y barre la casa",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿dónde hay gozo por un pecador que se arrepiente?",
+      "explanation": "Lucas 15:10 dice que hay gozo delante de los ángeles de Dios por un pecador que se arrepiente.",
+      "bibleReference": "Lucas 15:10",
+      "answers": [
+        {
+          "text": "En la sinagoga del pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre los Fariseos y escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Delante de los ángeles de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "En la casa del sumo sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué trabajo le dio al hijo menor el ciudadano de aquella tierra?",
+      "explanation": "Lucas 15:15 dice que lo envió a su hacienda para que apacentase los puercos.",
+      "bibleReference": "Lucas 15:15",
+      "answers": [
+        {
+          "text": "Cuidar las ovejas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cavar en la viña",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar la puerta",
+          "isCorrect": false
+        },
+        {
+          "text": "Apacentar los puercos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué deseaba el hijo menor llenar su vientre?",
+      "explanation": "Lucas 15:16 dice que deseaba henchir su vientre de las algarrobas que comían los puercos, mas nadie se las daba.",
+      "bibleReference": "Lucas 15:16",
+      "answers": [
+        {
+          "text": "Con las migajas de la mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Con las algarrobas de los puercos",
+          "isCorrect": true
+        },
+        {
+          "text": "Con el pan de los jornaleros",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los higos de la higuera",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo el padre cuando vio venir a su hijo de lejos?",
+      "explanation": "Lucas 15:20 dice que el padre fue movido a misericordia, corrió, se echó sobre su cuello y lo besó.",
+      "bibleReference": "Lucas 15:20",
+      "answers": [
+        {
+          "text": "Corrió, se echó sobre su cuello y lo besó",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandó cerrar la puerta de la casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperó sentado a que llegara",
+          "isCorrect": false
+        },
+        {
+          "text": "Envió a un siervo a preguntarle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandó poner el padre en la mano de su hijo?",
+      "explanation": "Lucas 15:22 dice que el padre dijo a sus siervos: poned un anillo en su mano, y zapatos en sus pies.",
+      "bibleReference": "Lucas 15:22",
+      "answers": [
+        {
+          "text": "Una bolsa de dinero",
+          "isCorrect": false
+        },
+        {
+          "text": "Un báculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un anillo",
+          "isCorrect": true
+        },
+        {
+          "text": "Una lámpara",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde estaba el hijo mayor cuando su hermano volvió?",
+      "explanation": "Lucas 15:25 dice que su hijo el mayor estaba en el campo y, al acercarse a casa, oyó la sinfonía y las danzas.",
+      "bibleReference": "Lucas 15:25",
+      "answers": [
+        {
+          "text": "En el campo",
+          "isCorrect": true
+        },
+        {
+          "text": "En la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "En el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "De viaje lejos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué reprochó el hijo mayor que su padre nunca le había dado?",
+      "explanation": "Lucas 15:29 dice que el hijo mayor dijo: nunca me has dado un cabrito para gozarme con mis amigos.",
+      "bibleReference": "Lucas 15:29",
+      "answers": [
+        {
+          "text": "El becerro grueso para una fiesta",
+          "isCorrect": false
+        },
+        {
+          "text": "Su parte de la hacienda",
+          "isCorrect": false
+        },
+        {
+          "text": "Un cabrito para gozarse con sus amigos",
+          "isCorrect": true
+        },
+        {
+          "text": "Un anillo y un vestido nuevo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

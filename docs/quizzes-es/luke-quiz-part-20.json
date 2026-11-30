@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 20",
+  "description": "Diez preguntas sobre Lucas 20: la pregunta sobre la potestad de Jesús, la parábola de los labradores, el tributo a César, los Saduceos y la advertencia contra los escribas.",
+  "slug": "luke-quiz-part-20",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué le preguntaron a Jesús los príncipes de los sacerdotes y los escribas mientras enseñaba en el templo?",
+      "explanation": "Le dijeron: Dinos, ¿con qué potestad haces estas cosas, o quién te ha dado esta potestad?",
+      "bibleReference": "Lucas 20:1-2",
+      "answers": [
+        {
+          "text": "Con qué potestad hacía estas cosas",
+          "isCorrect": true
+        },
+        {
+          "text": "Si era lícito sanar en sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Dónde iba a comer la pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "Por qué sus discípulos no ayunaban",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre qué les preguntó Jesús a ellos a su vez?",
+      "explanation": "Jesús les preguntó si el bautismo de Juan era del cielo o de los hombres.",
+      "bibleReference": "Lucas 20:3-4",
+      "answers": [
+        {
+          "text": "Sobre la ley del sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre la circuncisión",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre el bautismo de Juan",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre las ofrendas del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no se atrevieron a responder que el bautismo de Juan era de los hombres?",
+      "explanation": "Pensaban que todo el pueblo los apedrearía, porque estaban ciertos de que Juan era profeta.",
+      "bibleReference": "Lucas 20:6",
+      "answers": [
+        {
+          "text": "Temían que César los castigara",
+          "isCorrect": false
+        },
+        {
+          "text": "Temían que el pueblo los apedreara",
+          "isCorrect": true
+        },
+        {
+          "text": "Temían perder su lugar en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Temían que Juan los acusara",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la parábola, ¿a quién decidió enviar el señor de la viña después de los siervos?",
+      "explanation": "El señor de la viña dijo: Enviaré mi hijo amado; quizás cuando lo vean tendrán respeto.",
+      "bibleReference": "Lucas 20:13",
+      "answers": [
+        {
+          "text": "A sus soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "A su mayordomo",
+          "isCorrect": false
+        },
+        {
+          "text": "A otros labradores",
+          "isCorrect": false
+        },
+        {
+          "text": "A su hijo amado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice la Escritura citada por Jesús sobre la piedra que condenaron los edificadores?",
+      "explanation": "Jesús cita: La piedra que condenaron los edificadores, ésta fue por cabeza de esquina.",
+      "bibleReference": "Lucas 20:17",
+      "answers": [
+        {
+          "text": "Que fue echada al mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fue por cabeza de esquina",
+          "isCorrect": true
+        },
+        {
+          "text": "Que fue puesta en el altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fue usada para el pozo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando Jesús pidió que le mostraran la moneda, ¿de quién dijeron que eran la imagen y la inscripción?",
+      "explanation": "Le respondieron que la imagen y la inscripción eran de César.",
+      "bibleReference": "Lucas 20:24",
+      "answers": [
+        {
+          "text": "De César",
+          "isCorrect": true
+        },
+        {
+          "text": "De Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Del presidente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué negaban los Saduceos que se acercaron a Jesús?",
+      "explanation": "El texto dice que los Saduceos niegan que haya resurrección.",
+      "bibleReference": "Lucas 20:27",
+      "answers": [
+        {
+          "text": "Que haya que pagar tributo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Moisés escribiera la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Juan fuera profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Que haya resurrección",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En la pregunta de los Saduceos, ¿cuántos hermanos tuvieron a la misma mujer?",
+      "explanation": "Hablaron de siete hermanos que la tomaron uno tras otro y murieron sin hijos.",
+      "bibleReference": "Lucas 20:29-31",
+      "answers": [
+        {
+          "text": "Tres",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete",
+          "isCorrect": true
+        },
+        {
+          "text": "Doce",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿a quiénes son iguales los hijos de la resurrección?",
+      "explanation": "Jesús dice que no pueden ya morir, porque son iguales a los ángeles y son hijos de Dios.",
+      "bibleReference": "Lucas 20:36",
+      "answers": [
+        {
+          "text": "A los ángeles",
+          "isCorrect": true
+        },
+        {
+          "text": "A los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "A los patriarcas",
+          "isCorrect": false
+        },
+        {
+          "text": "A los reyes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús que aman los escribas, de los cuales sus discípulos debían guardarse?",
+      "explanation": "Dijo que los escribas aman las salutaciones en las plazas y las primeras sillas en las sinagogas.",
+      "bibleReference": "Lucas 20:46",
+      "answers": [
+        {
+          "text": "Ayunar en secreto",
+          "isCorrect": false
+        },
+        {
+          "text": "Dar limosna a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Las salutaciones en las plazas",
+          "isCorrect": true
+        },
+        {
+          "text": "Servir a las viudas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

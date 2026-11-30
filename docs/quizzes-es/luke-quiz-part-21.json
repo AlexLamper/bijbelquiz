@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 21",
+  "description": "Diez preguntas sobre Lucas 21: la ofrenda de la viuda pobre, la destrucción del templo, las señales del fin, la parábola de la higuera y el llamado a velar.",
+  "slug": "luke-quiz-part-21",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué echó la viuda pobrecilla en el gazofilacio?",
+      "explanation": "Jesús vio a una viuda pobrecilla que echaba allí dos blancas.",
+      "bibleReference": "Lucas 21:2",
+      "answers": [
+        {
+          "text": "Un denario",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos blancas",
+          "isCorrect": true
+        },
+        {
+          "text": "Una dracma",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres monedas de oro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué dijo Jesús que la viuda echó más que todos?",
+      "explanation": "Los demás echaron de lo que les sobraba, mas ella de su pobreza echó todo el sustento que tenía.",
+      "bibleReference": "Lucas 21:3-4",
+      "answers": [
+        {
+          "text": "Porque echó más dinero que los ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque lo hizo en secreto",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque lo dio a los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque echó todo el sustento que tenía",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús acerca del templo adornado de hermosas piedras?",
+      "explanation": "Dijo que vendrían días en que no quedaría piedra sobre piedra que no fuera destruida.",
+      "bibleReference": "Lucas 21:5-6",
+      "answers": [
+        {
+          "text": "Que no quedaría piedra sobre piedra",
+          "isCorrect": true
+        },
+        {
+          "text": "Que sería adornado aún más",
+          "isCorrect": false
+        },
+        {
+          "text": "Que duraría para siempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sería ampliado por los reyes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dirían los muchos que vendrían en nombre de Jesús?",
+      "explanation": "Jesús advierte que vendrán muchos en su nombre diciendo: Yo soy; y: El tiempo está cerca.",
+      "bibleReference": "Lucas 21:8",
+      "answers": [
+        {
+          "text": "Paz y seguridad para todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquí está el reino de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Yo soy, y el tiempo está cerca",
+          "isCorrect": true
+        },
+        {
+          "text": "Somos los hijos de Abraham",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A los que serían aborrecidos por causa de su nombre, ¿qué les dijo Jesús que no perecería?",
+      "explanation": "Jesús dice: Mas un pelo de vuestra cabeza no perecerá.",
+      "bibleReference": "Lucas 21:17-18",
+      "answers": [
+        {
+          "text": "Ni un pelo de su cabeza",
+          "isCorrect": true
+        },
+        {
+          "text": "Ninguna de sus casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ninguno de sus bienes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ninguno de sus parientes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué señal indicaría que la destrucción de Jerusalem había llegado?",
+      "explanation": "Jesús dice que cuando vean a Jerusalem cercada de ejércitos, sepan que su destrucción ha llegado.",
+      "bibleReference": "Lucas 21:20",
+      "answers": [
+        {
+          "text": "Un eclipse de sol",
+          "isCorrect": false
+        },
+        {
+          "text": "Verla cercada de ejércitos",
+          "isCorrect": true
+        },
+        {
+          "text": "La llegada de un profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Una gran sequía",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde debían huir los que estuvieran en Judea?",
+      "explanation": "Jesús manda que los que estén en Judea huyan a los montes.",
+      "bibleReference": "Lucas 21:21",
+      "answers": [
+        {
+          "text": "Al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Al desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "A los montes",
+          "isCorrect": true
+        },
+        {
+          "text": "A la mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la parábola de la higuera, ¿qué se entiende cuando los árboles ya brotan?",
+      "explanation": "Cuando ya brotan, entendéis que el verano está ya cerca.",
+      "bibleReference": "Lucas 21:29-30",
+      "answers": [
+        {
+          "text": "Que viene la cosecha",
+          "isCorrect": false
+        },
+        {
+          "text": "Que llega el invierno",
+          "isCorrect": false
+        },
+        {
+          "text": "Que habrá lluvia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el verano está cerca",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué es lo que no pasará aunque pasen el cielo y la tierra?",
+      "explanation": "Jesús dice: El cielo y la tierra pasarán; mas mis palabras no pasarán.",
+      "bibleReference": "Lucas 21:33",
+      "answers": [
+        {
+          "text": "El templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus palabras",
+          "isCorrect": true
+        },
+        {
+          "text": "Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Los montes de Judea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde se quedaba Jesús de noche, cuando enseñaba de día en el templo?",
+      "explanation": "De noche salía y se quedaba en el monte que se llama de las Olivas.",
+      "bibleReference": "Lucas 21:37",
+      "answers": [
+        {
+          "text": "En el monte de las Olivas",
+          "isCorrect": true
+        },
+        {
+          "text": "En casa de un fariseo",
+          "isCorrect": false
+        },
+        {
+          "text": "En una aldea de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "En una barca del lago",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 14",
+  "description": "Diez preguntas sobre Mateo 14: la muerte de Juan el Bautista, la alimentación de los cinco mil y Jesús andando sobre la mar.",
+  "slug": "matthew-quiz-part-14",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Quién dijo Herodes el tetrarca que era Jesús al oír su fama?",
+      "explanation": "Herodes dijo a sus criados: Este es Juan el Bautista: él ha resucitado de los muertos.",
+      "bibleReference": "Mateo 14:1-2",
+      "answers": [
+        {
+          "text": "Elías que había vuelto",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno de los profetas antiguos",
+          "isCorrect": false
+        },
+        {
+          "text": "Un rey de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "Juan el Bautista resucitado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De quién era mujer Herodías?",
+      "explanation": "El texto dice que Herodes prendió a Juan por causa de Herodías, mujer de Felipe su hermano.",
+      "bibleReference": "Mateo 14:3",
+      "answers": [
+        {
+          "text": "De Felipe, hermano de Herodes",
+          "isCorrect": true
+        },
+        {
+          "text": "De un sacerdote del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "De un centurión",
+          "isCorrect": false
+        },
+        {
+          "text": "De un príncipe de Siria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pidió la hija de Herodías, instruida por su madre?",
+      "explanation": "Ella dijo: Dame aquí en un plato la cabeza de Juan el Bautista.",
+      "bibleReference": "Mateo 14:8",
+      "answers": [
+        {
+          "text": "La mitad del reino de Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "La cabeza de Juan el Bautista en un plato",
+          "isCorrect": true
+        },
+        {
+          "text": "La libertad de Juan el Bautista",
+          "isCorrect": false
+        },
+        {
+          "text": "Un palacio de oro en Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenían los discípulos para dar de comer a la multitud?",
+      "explanation": "Los discípulos dijeron: No tenemos aquí sino cinco panes y dos peces.",
+      "bibleReference": "Mateo 14:17",
+      "answers": [
+        {
+          "text": "Siete panes y unos pececillos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce panes y un pez",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco panes y dos peces",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo dinero para comprar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto alzaron de los pedazos que sobraron?",
+      "explanation": "Comieron todos y se hartaron, y alzaron de los pedazos que sobraron doce cestas llenas.",
+      "bibleReference": "Mateo 14:20",
+      "answers": [
+        {
+          "text": "Siete espuertas llenas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco cestas llenas",
+          "isCorrect": false
+        },
+        {
+          "text": "Nada sobró",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce cestas llenas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A qué hora de la noche fue Jesús a sus discípulos andando sobre la mar?",
+      "explanation": "El texto dice que a la cuarta vela de la noche Jesús fue a ellos andando sobre la mar.",
+      "bibleReference": "Mateo 14:25",
+      "answers": [
+        {
+          "text": "A la primera vela de la noche",
+          "isCorrect": false
+        },
+        {
+          "text": "A la cuarta vela de la noche",
+          "isCorrect": true
+        },
+        {
+          "text": "A la medianoche exacta",
+          "isCorrect": false
+        },
+        {
+          "text": "Al amanecer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijeron los discípulos al ver a Jesús andar sobre la mar?",
+      "explanation": "Los discípulos se turbaron, diciendo: Fantasma es. Y dieron voces de miedo.",
+      "bibleReference": "Mateo 14:26",
+      "answers": [
+        {
+          "text": "Fantasma es",
+          "isCorrect": true
+        },
+        {
+          "text": "Es el Señor",
+          "isCorrect": false
+        },
+        {
+          "text": "Es un ángel",
+          "isCorrect": false
+        },
+        {
+          "text": "Es Elías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué tuvo miedo Pedro y comenzó a hundirse?",
+      "explanation": "El texto dice que Pedro, viendo el viento fuerte, tuvo miedo y comenzó a hundirse.",
+      "bibleReference": "Mateo 14:30",
+      "answers": [
+        {
+          "text": "Porque Jesús se alejó",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque la noche era oscura",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque vio el viento fuerte",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque los demás se burlaron",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué tierra llegaron al pasar a la otra parte?",
+      "explanation": "El texto dice que, llegando a la otra parte, vinieron a la tierra de Genezaret.",
+      "bibleReference": "Mateo 14:34",
+      "answers": [
+        {
+          "text": "A la tierra de Zabulón",
+          "isCorrect": false
+        },
+        {
+          "text": "A la tierra de Genezaret",
+          "isCorrect": true
+        },
+        {
+          "text": "A los términos de Magdalá",
+          "isCorrect": false
+        },
+        {
+          "text": "A la tierra de Judea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué rogaban los enfermos que se les permitiera tocar?",
+      "explanation": "Le rogaban que solamente tocasen el borde de su manto, y todos los que lo tocaron quedaron sanos.",
+      "bibleReference": "Mateo 14:36",
+      "answers": [
+        {
+          "text": "La palma de sus manos",
+          "isCorrect": false
+        },
+        {
+          "text": "El polvo de sus pies",
+          "isCorrect": false
+        },
+        {
+          "text": "La sombra de su cuerpo",
+          "isCorrect": false
+        },
+        {
+          "text": "El borde de su manto",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

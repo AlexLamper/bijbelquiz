@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 16",
+  "description": "Diez preguntas sobre Mateo 16: la señal de Jonás, la levadura de los fariseos, la confesión de Pedro y el llamado a tomar la cruz.",
+  "slug": "matthew-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Quiénes se acercaron a Jesús para tentarle, pidiéndole una señal del cielo?",
+      "explanation": "Mateo 16:1 dice que los Fariseos y los Saduceos se acercaron para tentarle y le pidieron una señal del cielo.",
+      "bibleReference": "Mateo 16:1",
+      "answers": [
+        {
+          "text": "Los Fariseos y los Saduceos",
+          "isCorrect": true
+        },
+        {
+          "text": "Los escribas y los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los Herodianos y los escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los soldados y los publicanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué señal dijo Jesús que se daría a la generación mala y adulterina?",
+      "explanation": "Jesús dijo que no se le daría otra señal sino la señal de Jonás profeta.",
+      "bibleReference": "Mateo 16:4",
+      "answers": [
+        {
+          "text": "La señal de Elías profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "La señal de Moisés en el desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "La señal de Jonás profeta",
+          "isCorrect": true
+        },
+        {
+          "text": "Una señal de fuego del cielo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Al final, ¿qué entendieron los discípulos que significaba \"la levadura\" de los Fariseos y Saduceos?",
+      "explanation": "Mateo 16:12 dice que entendieron que Jesús no hablaba de la levadura del pan, sino de la doctrina de los Fariseos y de los Saduceos.",
+      "bibleReference": "Mateo 16:12",
+      "answers": [
+        {
+          "text": "El pan que habían olvidado",
+          "isCorrect": false
+        },
+        {
+          "text": "Su doctrina",
+          "isCorrect": true
+        },
+        {
+          "text": "Sus ofrendas en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus riquezas y posesiones",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿entre cuántos hombres se repartieron los siete panes?",
+      "explanation": "Jesús les recordó los siete panes entre cuatro mil y cuántas espuertas recogieron.",
+      "bibleReference": "Mateo 16:10",
+      "answers": [
+        {
+          "text": "Entre cinco mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre tres mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre dos mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre cuatro mil",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A qué región llegó Jesús cuando preguntó: \"¿Quién dicen los hombres que es el Hijo del hombre?\"",
+      "explanation": "Mateo 16:13 dice que Jesús vino a las partes de Cesarea de Filipo y allí hizo esa pregunta a sus discípulos.",
+      "bibleReference": "Mateo 16:13",
+      "answers": [
+        {
+          "text": "Nazaret de Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "Cesarea de Filipo",
+          "isCorrect": true
+        },
+        {
+          "text": "Bethania de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "La ciudad de Jericó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según los discípulos, ¿qué profeta decían algunos que era Jesús?",
+      "explanation": "Los discípulos respondieron que unos decían Juan el Bautista, otros Elías y otros Jeremías o alguno de los profetas.",
+      "bibleReference": "Mateo 16:14",
+      "answers": [
+        {
+          "text": "Jeremías",
+          "isCorrect": true
+        },
+        {
+          "text": "Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Ezequiel",
+          "isCorrect": false
+        },
+        {
+          "text": "Samuel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Simón Pedro cuando Jesús preguntó quién decían ellos que era?",
+      "explanation": "Pedro dijo: \"Tú eres el Cristo, el Hijo del Dios viviente.\"",
+      "bibleReference": "Mateo 16:16",
+      "answers": [
+        {
+          "text": "El hijo de José, de Nazaret",
+          "isCorrect": false
+        },
+        {
+          "text": "Un gran profeta de Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "El Rey de los Judíos",
+          "isCorrect": false
+        },
+        {
+          "text": "El Cristo, el Hijo del Dios viviente",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué prometió Jesús dar a Pedro?",
+      "explanation": "Jesús dijo a Pedro: \"A ti daré las llaves del reino de los cielos.\"",
+      "bibleReference": "Mateo 16:19",
+      "answers": [
+        {
+          "text": "Una espada para defender la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Un trono para juzgar a Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Las llaves del reino de los cielos",
+          "isCorrect": true
+        },
+        {
+          "text": "El cetro de la casa de David",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando Pedro le reprendió, ¿cómo le llamó Jesús?",
+      "explanation": "Jesús se volvió y dijo a Pedro: \"Quítate de delante de mí, Satanás; me eres escándalo.\"",
+      "bibleReference": "Mateo 16:22-23",
+      "answers": [
+        {
+          "text": "Satanás",
+          "isCorrect": true
+        },
+        {
+          "text": "Hipócrita",
+          "isCorrect": false
+        },
+        {
+          "text": "Necio",
+          "isCorrect": false
+        },
+        {
+          "text": "Generación mala",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué debe hacer el que quiere venir en pos de él?",
+      "explanation": "Jesús dijo: si alguno quiere venir en pos de mí, niéguese a sí mismo, tome su cruz y sígame.",
+      "bibleReference": "Mateo 16:24",
+      "answers": [
+        {
+          "text": "Vender sus casas y repartir todo al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Negarse a sí mismo, tomar su cruz y seguirle",
+          "isCorrect": true
+        },
+        {
+          "text": "Ayunar, orar y guardar el sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir a Jerusalem y ofrecer sacrificios",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

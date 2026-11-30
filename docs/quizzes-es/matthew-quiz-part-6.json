@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 6",
+  "description": "Diez preguntas sobre Mateo 6: la limosna, la oración y el ayuno en secreto, el Padre nuestro y la confianza en el Padre celestial.",
+  "slug": "matthew-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué no se debe hacer al dar limosna, como hacen los hipócritas?",
+      "explanation": "Jesús dice que al hacer limosna no se haga tocar trompeta delante de uno, como hacen los hipócritas en las sinagogas y en las plazas.",
+      "bibleReference": "Mateo 6:2",
+      "answers": [
+        {
+          "text": "Darla solo dentro del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Darla primero a los Gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Darla solo a los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacer tocar trompeta delante de ti",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Al dar limosna, ¿qué no debe saber lo que hace tu derecha?",
+      "explanation": "El texto dice: cuando tú haces limosna, no sepa tu izquierda lo que hace tu derecha.",
+      "bibleReference": "Mateo 6:3",
+      "answers": [
+        {
+          "text": "Tu vecino",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu izquierda",
+          "isCorrect": true
+        },
+        {
+          "text": "Tu hermano",
+          "isCorrect": false
+        },
+        {
+          "text": "El sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde dice Jesús que debes entrar cuando oras?",
+      "explanation": "Jesús dice: cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora a tu Padre que está en secreto.",
+      "bibleReference": "Mateo 6:6",
+      "answers": [
+        {
+          "text": "En la sinagoga más cercana",
+          "isCorrect": false
+        },
+        {
+          "text": "En el patio del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En tu cámara, con la puerta cerrada",
+          "isCorrect": true
+        },
+        {
+          "text": "En lo alto de un monte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la oración que Jesús enseña, ¿qué se pide que se nos dé hoy?",
+      "explanation": "La oración dice: Danos hoy nuestro pan cotidiano.",
+      "bibleReference": "Mateo 6:11",
+      "answers": [
+        {
+          "text": "Nuestro pan cotidiano",
+          "isCorrect": true
+        },
+        {
+          "text": "Sabiduría y prudencia",
+          "isCorrect": false
+        },
+        {
+          "text": "Paz con nuestros enemigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Una larga vida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando ayunas, ¿qué dice Jesús que hagas?",
+      "explanation": "Jesús dice: cuando ayunas, unge tu cabeza y lava tu rostro, para no parecer a los hombres que ayunas.",
+      "bibleReference": "Mateo 6:17-18",
+      "answers": [
+        {
+          "text": "Vestirte de saco y ceniza",
+          "isCorrect": false
+        },
+        {
+          "text": "Demudar tu rostro ante los hombres",
+          "isCorrect": false
+        },
+        {
+          "text": "Avisar a todos tus amigos y vecinos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ungir tu cabeza y lavar tu rostro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué corrompe los tesoros que se hacen en la tierra?",
+      "explanation": "El texto dice que en la tierra la polilla y el orín corrompe, y los ladrones minan y hurtan.",
+      "bibleReference": "Mateo 6:19",
+      "answers": [
+        {
+          "text": "El fuego y el agua",
+          "isCorrect": false
+        },
+        {
+          "text": "El viento y la lluvia",
+          "isCorrect": false
+        },
+        {
+          "text": "La polilla y el orín",
+          "isCorrect": true
+        },
+        {
+          "text": "El sol y la sequía",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué es la lámpara del cuerpo?",
+      "explanation": "Mateo 6:22 dice: La lámpara del cuerpo es el ojo.",
+      "bibleReference": "Mateo 6:22",
+      "answers": [
+        {
+          "text": "El corazón",
+          "isCorrect": false
+        },
+        {
+          "text": "El ojo",
+          "isCorrect": true
+        },
+        {
+          "text": "La boca",
+          "isCorrect": false
+        },
+        {
+          "text": "La mente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién no se puede servir al mismo tiempo que a Dios, según Jesús?",
+      "explanation": "Jesús dice que ninguno puede servir a dos señores, y que no se puede servir a Dios y a Mammón.",
+      "bibleReference": "Mateo 6:24",
+      "answers": [
+        {
+          "text": "A Mammón",
+          "isCorrect": true
+        },
+        {
+          "text": "A César",
+          "isCorrect": false
+        },
+        {
+          "text": "A Beelzebub",
+          "isCorrect": false
+        },
+        {
+          "text": "A los Fariseos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién, con toda su gloria, no fue vestido como uno de los lirios del campo?",
+      "explanation": "Jesús dice que ni aun Salomón con toda su gloria fue vestido así como uno de los lirios del campo.",
+      "bibleReference": "Mateo 6:28-29",
+      "answers": [
+        {
+          "text": "David",
+          "isCorrect": false
+        },
+        {
+          "text": "Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Salomón",
+          "isCorrect": true
+        },
+        {
+          "text": "Faraón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Jesús que se debe buscar primeramente?",
+      "explanation": "Jesús dice: buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.",
+      "bibleReference": "Mateo 6:33",
+      "answers": [
+        {
+          "text": "La comida y el vestido",
+          "isCorrect": false
+        },
+        {
+          "text": "La honra de los hombres",
+          "isCorrect": false
+        },
+        {
+          "text": "Un tesoro en la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "El reino de Dios y su justicia",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

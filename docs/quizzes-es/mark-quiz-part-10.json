@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 10",
+  "description": "Diez preguntas sobre Marcos 10: el matrimonio y el divorcio, Jesús bendice a los niños, el joven rico, la petición de Jacobo y Juan y el ciego Bartimeo.",
+  "slug": "mark-quiz-part-10",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué respondieron los Fariseos cuando Jesús les preguntó qué les mandó Moisés?",
+      "explanation": "Dijeron: Moisés permitió escribir carta de divorcio, y repudiar.",
+      "bibleReference": "Marcos 10:3-4",
+      "answers": [
+        {
+          "text": "Que prohibió todo divorcio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que mandó apedrear a la mujer",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no dijo nada del asunto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que permitió escribir carta de divorcio",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿en qué se convierten los dos que se juntan en matrimonio?",
+      "explanation": "Jesús dijo que los que eran dos serán hechos una carne; así que no son más dos, sino una carne.",
+      "bibleReference": "Marcos 10:8",
+      "answers": [
+        {
+          "text": "En una carne",
+          "isCorrect": true
+        },
+        {
+          "text": "En un solo pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "En una sola casa",
+          "isCorrect": false
+        },
+        {
+          "text": "En un solo corazón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús, enojado, cuando los discípulos reñían a los que traían niños?",
+      "explanation": "Jesús se enojó y les dijo: Dejad los niños venir, y no se lo estorbéis; porque de los tales es el reino de Dios.",
+      "bibleReference": "Marcos 10:13-14",
+      "answers": [
+        {
+          "text": "Llevad a los niños a casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Los niños deben callar",
+          "isCorrect": false
+        },
+        {
+          "text": "Dejad los niños venir",
+          "isCorrect": true
+        },
+        {
+          "text": "Traed a los niños mañana",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué preguntó el que vino corriendo y se arrodilló delante de Jesús?",
+      "explanation": "Le preguntó: Maestro bueno, ¿qué haré para poseer la vida eterna?",
+      "bibleReference": "Marcos 10:17",
+      "answers": [
+        {
+          "text": "Cuál era el mayor mandamiento de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Qué haría para poseer la vida eterna",
+          "isCorrect": true
+        },
+        {
+          "text": "Si era lícito dar tributo al César",
+          "isCorrect": false
+        },
+        {
+          "text": "Dónde iba a comer la pascua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se fue triste aquel hombre?",
+      "explanation": "Entristecido por esta palabra, se fue triste, porque tenía muchas posesiones.",
+      "bibleReference": "Marcos 10:22",
+      "answers": [
+        {
+          "text": "Porque su padre estaba enfermo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque los discípulos lo reñían",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tenía muchas posesiones",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque no guardaba los mandamientos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué es más fácil, según Jesús, que el rico entre en el reino de Dios?",
+      "explanation": "Jesús dijo: Más fácil es pasar un camello por el ojo de una aguja, que el rico entrar en el reino de Dios.",
+      "bibleReference": "Marcos 10:25",
+      "answers": [
+        {
+          "text": "Que un monte se eche en la mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que un ciego guíe a otro ciego",
+          "isCorrect": false
+        },
+        {
+          "text": "Que un pobre llegue a ser rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Que un camello pase por el ojo de una aguja",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto recibirá ahora en este tiempo quien haya dejado casa o familia por Jesús y el evangelio?",
+      "explanation": "Jesús dijo que recibirá cien tantos ahora en este tiempo, con persecuciones, y en el siglo venidero la vida eterna.",
+      "bibleReference": "Marcos 10:29-30",
+      "answers": [
+        {
+          "text": "Cien tantos",
+          "isCorrect": true
+        },
+        {
+          "text": "El doble",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete veces más",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez veces más",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pidieron Jacobo y Juan, hijos de Zebedeo?",
+      "explanation": "Le pidieron: Danos que en tu gloria nos sentemos el uno a tu diestra, y el otro a tu siniestra.",
+      "bibleReference": "Marcos 10:35-37",
+      "answers": [
+        {
+          "text": "Ser los primeros en entrar a Jerusalem con él",
+          "isCorrect": false
+        },
+        {
+          "text": "Sentarse a su diestra y a su siniestra en su gloria",
+          "isCorrect": true
+        },
+        {
+          "text": "Que hiciera descender fuego sobre una aldea",
+          "isCorrect": false
+        },
+        {
+          "text": "Que les enseñara a orar como Juan enseñó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué vino el Hijo del hombre, según Jesús?",
+      "explanation": "El Hijo del hombre no vino para ser servido, sino para servir y dar su vida en rescate por muchos.",
+      "bibleReference": "Marcos 10:45",
+      "answers": [
+        {
+          "text": "Para ser servido por los príncipes de las gentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Para juzgar a los Fariseos y a los escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Para restaurar el reino de David en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Para servir y dar su vida en rescate por muchos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba el ciego que mendigaba junto al camino al salir de Jericó?",
+      "explanation": "Bartimeo el ciego, hijo de Timeo, estaba sentado junto al camino mendigando.",
+      "bibleReference": "Marcos 10:46",
+      "answers": [
+        {
+          "text": "Bartimeo",
+          "isCorrect": true
+        },
+        {
+          "text": "Zaqueo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lázaro",
+          "isCorrect": false
+        },
+        {
+          "text": "Nicodemo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 11",
+  "description": "Diez preguntas sobre Lucas 11: la oración que Jesús enseñó, el amigo a media noche, Beelzebub, la señal de Jonás y los ayes contra los Fariseos.",
+  "slug": "luke-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Cuando un discípulo pidió «Señor, enséñanos á orar», ¿a quién mencionó como alguien que también enseñó a orar a sus discípulos?",
+      "explanation": "Lucas 11:1 dice que uno de sus discípulos le dijo: Señor, enséñanos á orar, como también Juan enseñó á sus discípulos.",
+      "bibleReference": "Lucas 11:1",
+      "answers": [
+        {
+          "text": "A Juan",
+          "isCorrect": true
+        },
+        {
+          "text": "A Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "A Elías",
+          "isCorrect": false
+        },
+        {
+          "text": "A Salomón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En el ejemplo de Jesús, ¿qué pide el hombre a su amigo a media noche?",
+      "explanation": "Lucas 11:5 dice que el hombre va a su amigo a media noche y le dice: Amigo, préstame tres panes.",
+      "bibleReference": "Lucas 11:5",
+      "answers": [
+        {
+          "text": "Que le preste una lámpara",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le abra para dormir allí",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le preste tres panes",
+          "isCorrect": true
+        },
+        {
+          "text": "Que le preste dos denarios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la pregunta de Jesús, ¿qué pide el hijo al que ningún padre daría un escorpión?",
+      "explanation": "Lucas 11:12 pregunta: si le pidiere un huevo, ¿le dará un escorpión?",
+      "bibleReference": "Lucas 11:12",
+      "answers": [
+        {
+          "text": "Un higo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un huevo",
+          "isCorrect": true
+        },
+        {
+          "text": "Una moneda",
+          "isCorrect": false
+        },
+        {
+          "text": "Un poco de agua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús que el Padre celestial dará a los que se lo pidan?",
+      "explanation": "Lucas 11:13 dice que el Padre celestial dará el Espíritu Santo a los que lo pidieren de él.",
+      "bibleReference": "Lucas 11:13",
+      "answers": [
+        {
+          "text": "Riquezas y honra",
+          "isCorrect": false
+        },
+        {
+          "text": "Larga vida en la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Una señal del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "El Espíritu Santo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Cuando Jesús echó fuera un demonio mudo, ¿en quién decían algunos que echaba los demonios?",
+      "explanation": "Lucas 11:15 dice que algunos decían: En Beelzebub, príncipe de los demonios, echa fuera los demonios.",
+      "bibleReference": "Lucas 11:15",
+      "answers": [
+        {
+          "text": "En el nombre de Moisés, siervo de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "En Beelzebub, príncipe de los demonios",
+          "isCorrect": true
+        },
+        {
+          "text": "En el poder de Elías el profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "En el espíritu de Jonás de Nínive",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, si él echa fuera los demonios por el dedo de Dios, ¿qué significa?",
+      "explanation": "Lucas 11:20 dice: si por el dedo de Dios echo yo fuera los demonios, cierto el reino de Dios ha llegado á vosotros.",
+      "bibleReference": "Lucas 11:20",
+      "answers": [
+        {
+          "text": "Que el reino de Dios ha llegado a ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que el fin del mundo está cerca",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Satanás ya no tiene casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los Fariseos serán sus jueces",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué señal dijo Jesús que sería dada a esta generación mala?",
+      "explanation": "Lucas 11:29 dice que no le será dada señal, sino la señal de Jonás.",
+      "bibleReference": "Lucas 11:29",
+      "answers": [
+        {
+          "text": "La señal de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Una señal del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "La señal de Elías",
+          "isCorrect": false
+        },
+        {
+          "text": "La señal de Jonás",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué vino la reina del Austro de los fines de la tierra?",
+      "explanation": "Lucas 11:31 dice que vino de los fines de la tierra a oír la sabiduría de Salomón.",
+      "bibleReference": "Lucas 11:31",
+      "answers": [
+        {
+          "text": "Para ver el templo de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Para traer regalos al rey David",
+          "isCorrect": false
+        },
+        {
+          "text": "Para oír la sabiduría de Salomón",
+          "isCorrect": true
+        },
+        {
+          "text": "Para oír la predicación de Jonás",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué se maravilló el Fariseo que invitó a Jesús a comer?",
+      "explanation": "Lucas 11:38 dice que el Fariseo se maravilló de que no se lavó antes de comer.",
+      "bibleReference": "Lucas 11:38",
+      "answers": [
+        {
+          "text": "De que no se lavó antes de comer",
+          "isCorrect": true
+        },
+        {
+          "text": "De que comió con publicanos",
+          "isCorrect": false
+        },
+        {
+          "text": "De que no dio gracias por el pan",
+          "isCorrect": false
+        },
+        {
+          "text": "De que llegó con sus doce discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús que habían quitado los doctores de la ley?",
+      "explanation": "Lucas 11:52 dice: ¡Ay de vosotros, doctores de la ley! que habéis quitado la llave de la ciencia.",
+      "bibleReference": "Lucas 11:52",
+      "answers": [
+        {
+          "text": "La piedra del sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "El libro de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "La llave de la ciencia",
+          "isCorrect": true
+        },
+        {
+          "text": "Las primeras sillas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

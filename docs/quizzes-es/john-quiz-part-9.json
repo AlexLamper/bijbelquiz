@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 9",
+  "description": "Diez preguntas sobre Juan 9: el hombre ciego desde su nacimiento, el estanque de Siloé y la discusión con los Fariseos.",
+  "slug": "john-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué preguntaron los discípulos a Jesús sobre el hombre ciego?",
+      "explanation": "En Juan 9:2 los discípulos preguntaron quién pecó, él o sus padres, para que naciese ciego.",
+      "bibleReference": "Juan 9:2",
+      "answers": [
+        {
+          "text": "Cuántos años llevaba ciego",
+          "isCorrect": false
+        },
+        {
+          "text": "Quién había pecado, él o sus padres",
+          "isCorrect": true
+        },
+        {
+          "text": "Si podía ser sanado en sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Por qué mendigaba en el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué hizo Jesús el lodo que puso sobre los ojos del ciego?",
+      "explanation": "Juan 9:6 dice que escupió en tierra e hizo lodo con la saliva, y untó con él los ojos del ciego.",
+      "bibleReference": "Juan 9:6",
+      "answers": [
+        {
+          "text": "Con aceite y polvo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con agua del Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Con ceniza y vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la saliva y la tierra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde mandó Jesús al ciego que se lavara?",
+      "explanation": "En Juan 9:7 Jesús le dijo: \"Ve, lávate en el estanque de Siloé\".",
+      "bibleReference": "Juan 9:7",
+      "answers": [
+        {
+          "text": "En el estanque de Siloé",
+          "isCorrect": true
+        },
+        {
+          "text": "En el río Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "En el estanque de Bethesda",
+          "isCorrect": false
+        },
+        {
+          "text": "En el mar de Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué significa el nombre Siloé, según el texto?",
+      "explanation": "Juan 9:7 explica que Siloé significa, si se interpreta, \"Enviado\".",
+      "bibleReference": "Juan 9:7",
+      "answers": [
+        {
+          "text": "Luz",
+          "isCorrect": false
+        },
+        {
+          "text": "Salvación",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviado",
+          "isCorrect": true
+        },
+        {
+          "text": "Casa de misericordia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacía antes el ciego, según decían sus vecinos?",
+      "explanation": "En Juan 9:8 los vecinos preguntaban: \"¿No es éste el que se sentaba y mendigaba?\".",
+      "bibleReference": "Juan 9:8",
+      "answers": [
+        {
+          "text": "Se sentaba y mendigaba",
+          "isCorrect": true
+        },
+        {
+          "text": "Vendía palomas en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pescaba en el lago",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardaba ovejas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué día era cuando Jesús hizo el lodo y le abrió los ojos?",
+      "explanation": "Juan 9:14 dice que era sábado cuando Jesús hizo el lodo y le abrió los ojos.",
+      "bibleReference": "Juan 9:14",
+      "answers": [
+        {
+          "text": "El primer día de la semana",
+          "isCorrect": false
+        },
+        {
+          "text": "Sábado",
+          "isCorrect": true
+        },
+        {
+          "text": "El día de la Pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "El día de la dedicación",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió el hombre cuando le preguntaron qué decía de quien le abrió los ojos?",
+      "explanation": "En Juan 9:17 el hombre dijo de Jesús: \"Que es profeta\".",
+      "bibleReference": "Juan 9:17",
+      "answers": [
+        {
+          "text": "Que era un pecador",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era Elías",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era profeta",
+          "isCorrect": true
+        },
+        {
+          "text": "Que era un ángel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué los padres del ciego dijeron: \"Edad tiene, preguntadle á él\"?",
+      "explanation": "Juan 9:22 dice que tenían miedo de los Judíos, que habían resuelto echar de la sinagoga a quien confesase que él era el Mesías.",
+      "bibleReference": "Juan 9:22-23",
+      "answers": [
+        {
+          "text": "Porque no le conocían",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estaban enojados con su hijo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no habían estado presentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tenían miedo de los Judíos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De quién dijeron los Fariseos que eran discípulos?",
+      "explanation": "En Juan 9:28 dijeron: \"nosotros discípulos de Moisés somos\".",
+      "bibleReference": "Juan 9:28",
+      "answers": [
+        {
+          "text": "De Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "De Juan",
+          "isCorrect": false
+        },
+        {
+          "text": "De Elías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo el hombre cuando Jesús le dijo que él era el Hijo de Dios?",
+      "explanation": "Juan 9:38 dice que el hombre dijo: \"Creo, Señor\", y le adoró.",
+      "bibleReference": "Juan 9:35-38",
+      "answers": [
+        {
+          "text": "Volvió a lavarse en el estanque",
+          "isCorrect": false
+        },
+        {
+          "text": "Fue a contarlo a sus padres",
+          "isCorrect": false
+        },
+        {
+          "text": "Se fue a la sinagoga a ofrecer sacrificio",
+          "isCorrect": false
+        },
+        {
+          "text": "Dijo \"Creo, Señor\" y le adoró",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

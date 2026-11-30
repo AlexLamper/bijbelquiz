@@ -1,0 +1,242 @@
+{
+  "title": "Nahúm Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Nahúm 3: el ay sobre la ciudad de sangres, el ejemplo de No-amón y los príncipes como langostas.",
+  "slug": "nahum-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo se llama a la ciudad en el primer versículo?",
+      "explanation": "Nahúm 3:1 dice: ¡Ay de la ciudad de sangres, toda llena de mentira y de rapiña!",
+      "bibleReference": "Nahúm 3:1",
+      "answers": [
+        {
+          "text": "Ciudad de paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Ciudad de sangres",
+          "isCorrect": true
+        },
+        {
+          "text": "Ciudad santa",
+          "isCorrect": false
+        },
+        {
+          "text": "Ciudad de refugio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se describe a la ramera de hermosa gala en el versículo 4?",
+      "explanation": "Nahúm 3:4 habla de la ramera de hermosa gala, maestra de brujerías, que vende las gentes con sus fornicaciones.",
+      "bibleReference": "Nahúm 3:4",
+      "answers": [
+        {
+          "text": "Madre de reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Señora de los mares",
+          "isCorrect": false
+        },
+        {
+          "text": "Esposa de un príncipe",
+          "isCorrect": false
+        },
+        {
+          "text": "Maestra de brujerías",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dirán todos los que la vean, según el versículo 7?",
+      "explanation": "Nahúm 3:7 dice que todos los que la vieren se apartarán de ella y dirán: Nínive es asolada: ¿quién se compadecerá de ella?",
+      "bibleReference": "Nahúm 3:7",
+      "answers": [
+        {
+          "text": "Nínive es asolada",
+          "isCorrect": true
+        },
+        {
+          "text": "Nínive es invencible",
+          "isCorrect": false
+        },
+        {
+          "text": "Nínive se ha arrepentido",
+          "isCorrect": false
+        },
+        {
+          "text": "Nínive es la gloria del mundo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué ciudad, asentada entre ríos, se compara a Nínive?",
+      "explanation": "Nahúm 3:8 pregunta: ¿Eres tú mejor que No-amón, que estaba asentada entre ríos, cercada de aguas?",
+      "bibleReference": "Nahúm 3:8",
+      "answers": [
+        {
+          "text": "Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "No-amón",
+          "isCorrect": true
+        },
+        {
+          "text": "Sidón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 9, ¿quiénes fueron en ayuda de No-amón?",
+      "explanation": "Nahúm 3:9 dice: Etiopía era su fortaleza, y Egipto sin límite; Put y Libia fueron en tu ayuda.",
+      "bibleReference": "Nahúm 3:9",
+      "answers": [
+        {
+          "text": "Put y Libia",
+          "isCorrect": true
+        },
+        {
+          "text": "Moab y Ammón",
+          "isCorrect": false
+        },
+        {
+          "text": "Edom y Temán",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiro y Sidón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué se comparan las fortalezas de Nínive en el versículo 12?",
+      "explanation": "Nahúm 3:12 dice: Todas tus fortalezas cual higueras con brevas; que si las sacuden, caen en la boca del que las ha de comer.",
+      "bibleReference": "Nahúm 3:12",
+      "answers": [
+        {
+          "text": "Con vides sin fruto",
+          "isCorrect": false
+        },
+        {
+          "text": "Con cedros caídos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con torres de arena",
+          "isCorrect": false
+        },
+        {
+          "text": "Con higueras con brevas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Como qué será el pueblo de Nínive, según el versículo 13?",
+      "explanation": "Nahúm 3:13 dice: tu pueblo será como mujeres en medio de ti.",
+      "bibleReference": "Nahúm 3:13",
+      "answers": [
+        {
+          "text": "Como gigantes",
+          "isCorrect": false
+        },
+        {
+          "text": "Como mujeres",
+          "isCorrect": true
+        },
+        {
+          "text": "Como piedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Como árboles del bosque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Como qué insecto se le dice dos veces a Nínive que se multiplique en el versículo 15?",
+      "explanation": "Nahúm 3:15 dice: multiplícate como langosta, multiplícate como langosta.",
+      "bibleReference": "Nahúm 3:15",
+      "answers": [
+        {
+          "text": "La abeja",
+          "isCorrect": false
+        },
+        {
+          "text": "La hormiga",
+          "isCorrect": false
+        },
+        {
+          "text": "La langosta",
+          "isCorrect": true
+        },
+        {
+          "text": "La mosca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Más que qué cosa multiplicó Nínive sus mercaderes?",
+      "explanation": "Nahúm 3:16 dice: Multiplicaste tus mercaderes más que las estrellas del cielo.",
+      "bibleReference": "Nahúm 3:16",
+      "answers": [
+        {
+          "text": "Más que las estrellas del cielo",
+          "isCorrect": true
+        },
+        {
+          "text": "Más que la arena del mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Más que las hojas del bosque",
+          "isCorrect": false
+        },
+        {
+          "text": "Más que los peces del río",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué rey se dirige el versículo 18 al decir que durmieron sus pastores?",
+      "explanation": "Nahúm 3:18 dice: Durmieron tus pastores, oh rey de Asiria, reposaron tus valientes.",
+      "bibleReference": "Nahúm 3:18",
+      "answers": [
+        {
+          "text": "Al rey de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Al rey de Asiria",
+          "isCorrect": true
+        },
+        {
+          "text": "Al rey de Moab",
+          "isCorrect": false
+        },
+        {
+          "text": "Al rey de Persia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

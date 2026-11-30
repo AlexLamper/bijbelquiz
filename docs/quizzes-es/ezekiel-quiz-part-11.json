@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 11",
+  "description": "Diez preguntas sobre Ezequiel 11: los veinticinco varones a la puerta oriental, la muerte de Pelatías, el corazón nuevo y la gloria que sale de la ciudad.",
+  "slug": "ezekiel-quiz-part-11",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cuántos varones vio el profeta a la entrada de la puerta oriental de la casa de Jehová?",
+      "explanation": "El versículo 1 dice que a la entrada de la puerta había veinticinco varones.",
+      "bibleReference": "Ezequiel 11:1",
+      "answers": [
+        {
+          "text": "Doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Veinticinco",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuarenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 1, ¿de quién era hijo Jaazanías?",
+      "explanation": "El versículo 1 menciona a Jaazanías hijo de Azur entre los príncipes del pueblo.",
+      "bibleReference": "Ezequiel 11:1",
+      "answers": [
+        {
+          "text": "De Safán",
+          "isCorrect": false
+        },
+        {
+          "text": "De Azur",
+          "isCorrect": true
+        },
+        {
+          "text": "De Hilcías",
+          "isCorrect": false
+        },
+        {
+          "text": "De Amós",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué imagen hablaban de sí mismos esos hombres?",
+      "explanation": "En el versículo 3 decían: \"ésta será la caldera, y nosotros la carne\".",
+      "bibleReference": "Ezequiel 11:3",
+      "answers": [
+        {
+          "text": "La ciudad sería la caldera y ellos la carne",
+          "isCorrect": true
+        },
+        {
+          "text": "La ciudad sería un muro y ellos sus torres",
+          "isCorrect": false
+        },
+        {
+          "text": "La ciudad sería un redil y ellos los pastores",
+          "isCorrect": false
+        },
+        {
+          "text": "La ciudad sería una viña y ellos sus racimos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué habían llenado las calles de la ciudad?",
+      "explanation": "El versículo 6 dice que habían multiplicado sus muertos en la ciudad y henchido de muertos sus calles.",
+      "bibleReference": "Ezequiel 11:6",
+      "answers": [
+        {
+          "text": "De ídolos de madera",
+          "isCorrect": false
+        },
+        {
+          "text": "De mercaderes extranjeros",
+          "isCorrect": false
+        },
+        {
+          "text": "De muertos",
+          "isCorrect": true
+        },
+        {
+          "text": "De altares paganos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le ocurrió a Pelatías hijo de Benaías mientras el profeta profetizaba?",
+      "explanation": "El versículo 13 dice que, estando él profetizando, Pelatías hijo de Benaías murió.",
+      "bibleReference": "Ezequiel 11:13",
+      "answers": [
+        {
+          "text": "Se arrepintió en público",
+          "isCorrect": false
+        },
+        {
+          "text": "Huyó a Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Quedó ciego",
+          "isCorrect": false
+        },
+        {
+          "text": "Murió",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían los moradores de Jerusalem a los hermanos del profeta y a la casa de Israel?",
+      "explanation": "Según el versículo 15, decían: \"Alejaos de Jehová; á nosotros es dada la tierra en posesión\".",
+      "bibleReference": "Ezequiel 11:15",
+      "answers": [
+        {
+          "text": "Que se alejaran de Jehová, porque la tierra era de ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que volvieran pronto para reedificar la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se quedaran a vivir para siempre en Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que enviaran ofrendas para el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué promete ser Jehová para los esparcidos en las tierras adonde lleguen?",
+      "explanation": "El versículo 16 dice que les será por un pequeño santuario en las tierras a donde llegaren.",
+      "bibleReference": "Ezequiel 11:16",
+      "answers": [
+        {
+          "text": "Un muro de fuego alrededor",
+          "isCorrect": false
+        },
+        {
+          "text": "Una torre fuerte",
+          "isCorrect": false
+        },
+        {
+          "text": "Un gran altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Un pequeño santuario",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué cambio de corazón promete Jehová en el versículo 19?",
+      "explanation": "El versículo 19 dice que quitará el corazón de piedra de su carne y les dará corazón de carne.",
+      "bibleReference": "Ezequiel 11:19",
+      "answers": [
+        {
+          "text": "Quitar el corazón de carne y darles un corazón de bronce",
+          "isCorrect": false
+        },
+        {
+          "text": "Quitar el corazón de piedra y darles corazón de carne",
+          "isCorrect": true
+        },
+        {
+          "text": "Lavar su corazón con el agua del río cada mañana",
+          "isCorrect": false
+        },
+        {
+          "text": "Darles un corazón de león para la batalla",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde se detuvo la gloria de Jehová al salir de en medio de la ciudad?",
+      "explanation": "El versículo 23 dice que paró sobre el monte que está al oriente de la ciudad.",
+      "bibleReference": "Ezequiel 11:23",
+      "answers": [
+        {
+          "text": "Sobre el atrio de los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto al río, al norte de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "En el valle al occidente de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre el monte que está al oriente de la ciudad",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde llevó el espíritu al profeta en visión al final del capítulo?",
+      "explanation": "El versículo 24 dice que lo llevó en visión a la tierra de los Caldeos, a los trasportados.",
+      "bibleReference": "Ezequiel 11:24",
+      "answers": [
+        {
+          "text": "A la tierra de Egipto, al palacio de Faraón",
+          "isCorrect": false
+        },
+        {
+          "text": "A la tierra de los Caldeos, a los trasportados",
+          "isCorrect": true
+        },
+        {
+          "text": "Al monte de Sion, a los sacerdotes del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Al desierto, a los pastores",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

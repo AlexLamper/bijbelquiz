@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 19",
+  "description": "Diez preguntas sobre Mateo 19: el divorcio, los niños, el joven rico, el camello y el ojo de la aguja, y la recompensa de los que siguen a Jesús.",
+  "slug": "matthew-quiz-part-19",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A dónde fue Jesús al pasar de Galilea?",
+      "explanation": "Mateo 19:1 dice que se pasó de Galilea y vino a los términos de Judea, pasado el Jordán.",
+      "bibleReference": "Mateo 19:1",
+      "answers": [
+        {
+          "text": "A la región de Tiro y Sidón",
+          "isCorrect": false
+        },
+        {
+          "text": "A las ciudades de Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "A la costa del mar de Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "A los términos de Judea, pasado el Jordán",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué preguntaron los Fariseos para tentar a Jesús?",
+      "explanation": "Le preguntaron: \"¿Es lícito al hombre repudiar á su mujer por cualquiera causa?\"",
+      "bibleReference": "Mateo 19:3",
+      "answers": [
+        {
+          "text": "Si era lícito dar tributo a César o no darlo",
+          "isCorrect": false
+        },
+        {
+          "text": "Si era lícito repudiar a la mujer por cualquier causa",
+          "isCorrect": true
+        },
+        {
+          "text": "Si era lícito sanar a los enfermos en sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Si era lícito comer pan sin lavarse las manos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿por qué permitió Moisés repudiar a las mujeres?",
+      "explanation": "Jesús dijo: \"Por la dureza de vuestro corazón Moisés os permitió repudiar á vuestras mujeres.\"",
+      "bibleReference": "Mateo 19:8",
+      "answers": [
+        {
+          "text": "Porque eran pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estaban en el desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la dureza de su corazón",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque los sacerdotes lo pidieron",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron los discípulos cuando le presentaron a Jesús unos niños?",
+      "explanation": "Mateo 19:13 dice que le presentaron niños para que pusiese las manos sobre ellos y orase, y los discípulos les riñeron.",
+      "bibleReference": "Mateo 19:13",
+      "answers": [
+        {
+          "text": "Les riñeron",
+          "isCorrect": true
+        },
+        {
+          "text": "Les dieron de comer",
+          "isCorrect": false
+        },
+        {
+          "text": "Los llevaron al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Los bendijeron",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué contestó Jesús al que le llamó \"Maestro bueno\"?",
+      "explanation": "Jesús le dijo: \"¿Por qué me llamas bueno? Ninguno es bueno sino uno, es á saber, Dios.\"",
+      "bibleReference": "Mateo 19:16-17",
+      "answers": [
+        {
+          "text": "Que todos los maestros son buenos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ninguno es bueno sino uno, Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Que solo Moisés fue bueno",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los niños son los únicos buenos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo Jesús al mancebo que hiciera si quería ser perfecto?",
+      "explanation": "Jesús le dijo: anda, vende lo que tienes y dalo a los pobres, y tendrás tesoro en el cielo; y ven, sígueme.",
+      "bibleReference": "Mateo 19:21",
+      "answers": [
+        {
+          "text": "Ofrecer un sacrificio en el templo de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Ayunar cuarenta días en el desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Bautizarse en el río Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Vender lo que tenía y darlo a los pobres",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se fue triste el mancebo?",
+      "explanation": "Mateo 19:22 dice que se fue triste porque tenía muchas posesiones.",
+      "bibleReference": "Mateo 19:22",
+      "answers": [
+        {
+          "text": "Porque tenía muchas posesiones",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque estaba enfermo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque había perdido a su padre",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no lo dejaron entrar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué es más fácil que entrar un rico en el reino de Dios?",
+      "explanation": "Jesús dijo que más liviano trabajo es pasar un camello por el ojo de una aguja, que entrar un rico en el reino de Dios.",
+      "bibleReference": "Mateo 19:24",
+      "answers": [
+        {
+          "text": "Mover un monte y echarlo en la mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Contar todas las estrellas del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pasar un camello por el ojo de una aguja",
+          "isCorrect": true
+        },
+        {
+          "text": "Cruzar el mar a pie sin mojarse",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre qué prometió Jesús que se sentarían los que le habían seguido?",
+      "explanation": "Jesús dijo que se sentarían sobre doce tronos, para juzgar a las doce tribus de Israel.",
+      "bibleReference": "Mateo 19:28",
+      "answers": [
+        {
+          "text": "Sobre la cátedra de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre siete candeleros",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre doce tronos",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre las puertas de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué recibirá el que deja casas, familia o tierras por el nombre de Jesús?",
+      "explanation": "Mateo 19:29 dice que recibirá cien veces tanto y heredará la vida eterna.",
+      "bibleReference": "Mateo 19:29",
+      "answers": [
+        {
+          "text": "Diez ciudades y un reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Cien veces tanto y la vida eterna",
+          "isCorrect": true
+        },
+        {
+          "text": "El doble de lo que dejó en esta tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Una corona de oro en el templo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

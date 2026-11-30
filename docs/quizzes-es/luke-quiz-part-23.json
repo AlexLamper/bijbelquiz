@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 23",
+  "description": "Diez preguntas sobre Lucas 23: Jesús ante Pilato y Herodes, la liberación de Barrabás, la crucifixión en el lugar de la Calavera, su muerte y su sepultura por José.",
+  "slug": "luke-quiz-part-23",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Entre otras cosas, ¿de qué acusaron a Jesús ante Pilato?",
+      "explanation": "Dijeron que pervertía la nación y que vedaba dar tributo a César, diciendo que él era el Cristo, el rey.",
+      "bibleReference": "Lucas 23:2",
+      "answers": [
+        {
+          "text": "De quebrantar el sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "De comer con publicanos",
+          "isCorrect": false
+        },
+        {
+          "text": "De blasfemar contra el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "De vedar dar tributo a César",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Pilato a los príncipes de los sacerdotes después de interrogar a Jesús?",
+      "explanation": "Pilato dijo: Ninguna culpa hallo en este hombre.",
+      "bibleReference": "Lucas 23:4",
+      "answers": [
+        {
+          "text": "Este hombre es digno de muerte",
+          "isCorrect": false
+        },
+        {
+          "text": "Ninguna culpa hallo en este hombre",
+          "isCorrect": true
+        },
+        {
+          "text": "Llevadle vosotros a Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Juzgadle según vuestra ley",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién remitió Pilato a Jesús al saber que era de su jurisdicción?",
+      "explanation": "Al entender que era de la jurisdicción de Herodes, Pilato se lo remitió, porque Herodes estaba en Jerusalem.",
+      "bibleReference": "Lucas 23:7",
+      "answers": [
+        {
+          "text": "A César",
+          "isCorrect": false
+        },
+        {
+          "text": "Al centurión",
+          "isCorrect": false
+        },
+        {
+          "text": "A Herodes",
+          "isCorrect": true
+        },
+        {
+          "text": "A los ancianos del pueblo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién pidió toda la multitud que les soltara?",
+      "explanation": "La multitud dio voces diciendo: Quita a éste, y suéltanos a Barrabás.",
+      "bibleReference": "Lucas 23:18",
+      "answers": [
+        {
+          "text": "A Barrabás",
+          "isCorrect": true
+        },
+        {
+          "text": "A uno de los malhechores",
+          "isCorrect": false
+        },
+        {
+          "text": "A un Galileo",
+          "isCorrect": false
+        },
+        {
+          "text": "A un siervo del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién fue obligado a llevar la cruz tras Jesús?",
+      "explanation": "Tomaron a un Simón Cireneo, que venía del campo, y le pusieron encima la cruz.",
+      "bibleReference": "Lucas 23:26",
+      "answers": [
+        {
+          "text": "José de Arimatea",
+          "isCorrect": false
+        },
+        {
+          "text": "Simón Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Un centurión",
+          "isCorrect": false
+        },
+        {
+          "text": "Simón Cireneo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba el lugar donde crucificaron a Jesús?",
+      "explanation": "Vinieron al lugar que se llama de la Calavera y le crucificaron allí.",
+      "bibleReference": "Lucas 23:33",
+      "answers": [
+        {
+          "text": "El monte de las Olivas",
+          "isCorrect": false
+        },
+        {
+          "text": "El huerto de piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "El lugar de la Calavera",
+          "isCorrect": true
+        },
+        {
+          "text": "El valle de Judea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le prometió Jesús al malhechor que le pidió que se acordara de él?",
+      "explanation": "Jesús le dijo: De cierto te digo, que hoy estarás conmigo en el paraíso.",
+      "bibleReference": "Lucas 23:42-43",
+      "answers": [
+        {
+          "text": "Que sería bajado de la cruz",
+          "isCorrect": false
+        },
+        {
+          "text": "Que hoy estaría con él en el paraíso",
+          "isCorrect": true
+        },
+        {
+          "text": "Que vería venir su reino al tercer día",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sus pecados quedarían escritos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pasó al velo del templo?",
+      "explanation": "El sol se oscureció y el velo del templo se rompió por medio.",
+      "bibleReference": "Lucas 23:45",
+      "answers": [
+        {
+          "text": "Se rompió por medio",
+          "isCorrect": true
+        },
+        {
+          "text": "Se quemó con fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Fue llevado a Pilato",
+          "isCorrect": false
+        },
+        {
+          "text": "Cayó sobre el altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo el centurión al ver lo que había acontecido?",
+      "explanation": "El centurión dio gloria a Dios, diciendo: Verdaderamente este hombre era justo.",
+      "bibleReference": "Lucas 23:47",
+      "answers": [
+        {
+          "text": "Este es el Rey de los Judíos",
+          "isCorrect": false
+        },
+        {
+          "text": "Salvó a otros y no a sí mismo",
+          "isCorrect": false
+        },
+        {
+          "text": "Hemos crucificado a un profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Verdaderamente este hombre era justo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién llegó a Pilato y pidió el cuerpo de Jesús?",
+      "explanation": "Un varón llamado José, senador, bueno y justo, de Arimatea, llegó a Pilato y pidió el cuerpo de Jesús.",
+      "bibleReference": "Lucas 23:50-52",
+      "answers": [
+        {
+          "text": "José, de Arimatea",
+          "isCorrect": true
+        },
+        {
+          "text": "Nicodemo, el fariseo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro, el apóstol",
+          "isCorrect": false
+        },
+        {
+          "text": "La madre de Jesús",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 20",
+  "description": "Diez preguntas sobre Mateo 20: los obreros de la viña, la petición de la madre de los hijos de Zebedeo y los dos ciegos de Jericó.",
+  "slug": "matthew-quiz-part-20",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿En cuánto se concertó el padre de familia con los primeros obreros?",
+      "explanation": "Mateo 20:2 dice que se concertó con los obreros en un denario al día.",
+      "bibleReference": "Mateo 20:2",
+      "answers": [
+        {
+          "text": "En un denario al día",
+          "isCorrect": true
+        },
+        {
+          "text": "En dos dracmas al día",
+          "isCorrect": false
+        },
+        {
+          "text": "En un talento al mes",
+          "isCorrect": false
+        },
+        {
+          "text": "En una parte de la cosecha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué hora halló el padre de familia a los últimos obreros ociosos?",
+      "explanation": "Mateo 20:6 dice que salió cerca de la hora undécima y halló otros que estaban ociosos.",
+      "bibleReference": "Mateo 20:6",
+      "answers": [
+        {
+          "text": "A la media noche",
+          "isCorrect": false
+        },
+        {
+          "text": "Al salir el sol",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de la hora undécima",
+          "isCorrect": true
+        },
+        {
+          "text": "Cerca de la hora duodécima",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por dónde mandó el señor de la viña que comenzara el pago?",
+      "explanation": "El señor dijo a su mayordomo que pagara el jornal comenzando desde los postreros hasta los primeros.",
+      "bibleReference": "Mateo 20:8",
+      "answers": [
+        {
+          "text": "Por los primeros",
+          "isCorrect": false
+        },
+        {
+          "text": "Por los postreros",
+          "isCorrect": true
+        },
+        {
+          "text": "Por los más ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por los que más trabajaron",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la queja de los primeros obreros, ¿cuánto habían trabajado los postreros?",
+      "explanation": "Ellos dijeron: \"Estos postreros sólo han trabajado una hora.\"",
+      "bibleReference": "Mateo 20:11-12",
+      "answers": [
+        {
+          "text": "Tres horas",
+          "isCorrect": false
+        },
+        {
+          "text": "Medio día",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos horas",
+          "isCorrect": false
+        },
+        {
+          "text": "Una hora",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué palabras termina Jesús la parábola de los obreros?",
+      "explanation": "Mateo 20:16 dice: así los primeros serán postreros, y los postreros primeros: porque muchos son llamados, mas pocos escogidos.",
+      "bibleReference": "Mateo 20:16",
+      "answers": [
+        {
+          "text": "El obrero es digno de su salario",
+          "isCorrect": false
+        },
+        {
+          "text": "Muchos son llamados, mas pocos escogidos",
+          "isCorrect": true
+        },
+        {
+          "text": "Nadie puede servir a dos señores",
+          "isCorrect": false
+        },
+        {
+          "text": "El que tiene oídos, oiga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pidió a Jesús la madre de los hijos de Zebedeo?",
+      "explanation": "Ella pidió que sus dos hijos se sentaran el uno a su mano derecha y el otro a su izquierda, en su reino.",
+      "bibleReference": "Mateo 20:20-21",
+      "answers": [
+        {
+          "text": "Que sus hijos se sentaran a su derecha y a su izquierda",
+          "isCorrect": true
+        },
+        {
+          "text": "Que sanara a sus dos hijos enfermos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sus hijos fueran sacerdotes del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sus hijos volvieran a su barca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo reaccionaron los diez cuando oyeron la petición?",
+      "explanation": "Mateo 20:24 dice que los diez se enojaron de los dos hermanos.",
+      "bibleReference": "Mateo 20:24",
+      "answers": [
+        {
+          "text": "Se alegraron con ellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Pidieron lo mismo para sí",
+          "isCorrect": false
+        },
+        {
+          "text": "Se volvieron a sus casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Se enojaron de los dos hermanos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿para qué vino el Hijo del hombre?",
+      "explanation": "Jesús dijo que el Hijo del hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos.",
+      "bibleReference": "Mateo 20:28",
+      "answers": [
+        {
+          "text": "Para ser servido por todas las gentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Para juzgar a los príncipes de los Gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Para servir y dar su vida en rescate por muchos",
+          "isCorrect": true
+        },
+        {
+          "text": "Para reinar en Jerusalem sobre Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué ciudad estaban saliendo cuando los dos ciegos clamaron a Jesús?",
+      "explanation": "Mateo 20:29-30 dice que, saliendo de Jericó, dos ciegos sentados junto al camino clamaron a Jesús.",
+      "bibleReference": "Mateo 20:29-30",
+      "answers": [
+        {
+          "text": "De Jericó",
+          "isCorrect": true
+        },
+        {
+          "text": "De Capernaum",
+          "isCorrect": false
+        },
+        {
+          "text": "De Nazaret",
+          "isCorrect": false
+        },
+        {
+          "text": "De Bethsaida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pidieron los dos ciegos cuando Jesús les preguntó qué querían?",
+      "explanation": "Ellos le dijeron: \"Señor, que sean abiertos nuestros ojos.\"",
+      "bibleReference": "Mateo 20:32-33",
+      "answers": [
+        {
+          "text": "Que les diera dinero",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fueran abiertos sus ojos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que los llevara a Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que les perdonara sus pecados",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

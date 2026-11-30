@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 22",
+  "description": "Diez preguntas sobre Mateo 22: la parábola de las bodas, el tributo a César, la pregunta de los saduceos y el gran mandamiento.",
+  "slug": "matthew-quiz-part-22",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "En la parábola de las bodas, ¿qué hicieron los llamados cuando el rey volvió a invitarlos?",
+      "explanation": "Mateo 22:5 dice que no se cuidaron y se fueron, uno a su labranza y otro a sus negocios.",
+      "bibleReference": "Mateo 22:4-5",
+      "answers": [
+        {
+          "text": "Vinieron todos con alegría",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviaron regalos al rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Se fueron a su labranza y a sus negocios",
+          "isCorrect": true
+        },
+        {
+          "text": "Pidieron que se aplazara la boda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le faltaba al hombre que el rey vio entre los convidados?",
+      "explanation": "El rey vio un hombre no vestido de boda y le preguntó cómo había entrado sin vestido de boda.",
+      "bibleReference": "Mateo 22:11-12",
+      "answers": [
+        {
+          "text": "El vestido de boda",
+          "isCorrect": true
+        },
+        {
+          "text": "Un regalo para el novio",
+          "isCorrect": false
+        },
+        {
+          "text": "La invitación del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Una lámpara encendida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con quiénes enviaron los Fariseos a sus discípulos para tentar a Jesús?",
+      "explanation": "Mateo 22:16 dice que enviaron a él los discípulos de ellos con los Herodianos.",
+      "bibleReference": "Mateo 22:15-16",
+      "answers": [
+        {
+          "text": "Con los Saduceos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los Herodianos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué moneda le presentaron a Jesús cuando pidió la moneda del tributo?",
+      "explanation": "Mateo 22:19 dice que le presentaron un denario.",
+      "bibleReference": "Mateo 22:19",
+      "answers": [
+        {
+          "text": "Un estatero",
+          "isCorrect": false
+        },
+        {
+          "text": "Un denario",
+          "isCorrect": true
+        },
+        {
+          "text": "Una dracma",
+          "isCorrect": false
+        },
+        {
+          "text": "Una pieza de oro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué creían los Saduceos que vinieron a Jesús?",
+      "explanation": "Mateo 22:23 dice que los Saduceos dicen no haber resurrección.",
+      "bibleReference": "Mateo 22:23",
+      "answers": [
+        {
+          "text": "Que no hay resurrección",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Elías ya había vuelto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el templo sería destruido",
+          "isCorrect": false
+        },
+        {
+          "text": "Que había que pagar tributo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿cómo son las personas en la resurrección?",
+      "explanation": "Jesús dijo que en la resurrección ni los hombres tomarán mujeres, ni las mujeres maridos, sino que son como los ángeles de Dios en el cielo.",
+      "bibleReference": "Mateo 22:30",
+      "answers": [
+        {
+          "text": "Como reyes sentados en tronos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como niños pequeños",
+          "isCorrect": false
+        },
+        {
+          "text": "Como los ángeles de Dios en el cielo",
+          "isCorrect": true
+        },
+        {
+          "text": "Como sombras en el sepulcro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús de Dios al citar \"Yo soy el Dios de Abraham, y el Dios de Isaac, y el Dios de Jacob\"?",
+      "explanation": "Jesús concluyó: \"Dios no es Dios de muertos, sino de vivos.\"",
+      "bibleReference": "Mateo 22:32",
+      "answers": [
+        {
+          "text": "Que solo es Dios de los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no es Dios de muertos, sino de vivos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que es Dios solo de los ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que habita en el templo de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál es el segundo mandamiento, semejante al primero, según Jesús?",
+      "explanation": "Jesús dijo: \"el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.\"",
+      "bibleReference": "Mateo 22:39",
+      "answers": [
+        {
+          "text": "Guardarás el día de reposo",
+          "isCorrect": false
+        },
+        {
+          "text": "Honrarás a tu padre y a tu madre",
+          "isCorrect": false
+        },
+        {
+          "text": "No hurtarás",
+          "isCorrect": false
+        },
+        {
+          "text": "Amarás a tu prójimo como a ti mismo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿cómo manda amar al Señor el primero y grande mandamiento?",
+      "explanation": "Jesús dijo: \"Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.\" Este es el primero y el grande mandamiento.",
+      "bibleReference": "Mateo 22:37-38",
+      "answers": [
+        {
+          "text": "Con ofrendas, ayunos y diezmos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con palabras, cantos y oraciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Con temor, silencio y sacrificios",
+          "isCorrect": false
+        },
+        {
+          "text": "De todo corazón, de toda alma y de toda mente",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Cuando Jesús preguntó de quién es Hijo el Cristo, ¿qué respondieron los Fariseos?",
+      "explanation": "Mateo 22:42 dice que respondieron: \"De David.\"",
+      "bibleReference": "Mateo 22:41-42",
+      "answers": [
+        {
+          "text": "De David",
+          "isCorrect": true
+        },
+        {
+          "text": "De Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Aarón",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

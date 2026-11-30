@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 9",
+  "description": "Diez preguntas sobre Mateo 9: el paralítico perdonado, el llamamiento de Mateo, la hija del principal, la mujer del flujo de sangre y los obreros de la mies.",
+  "slug": "matthew-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué decían algunos de los escribas dentro de sí cuando Jesús perdonó los pecados del paralítico?",
+      "explanation": "El texto dice que algunos de los escribas decían dentro de sí: Este blasfema.",
+      "bibleReference": "Mateo 9:2-3",
+      "answers": [
+        {
+          "text": "Este blasfema",
+          "isCorrect": true
+        },
+        {
+          "text": "Este es el Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "Este es un profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Este es Elías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde estaba sentado Mateo cuando Jesús le dijo: Sígueme?",
+      "explanation": "Jesús vio a un hombre llamado Mateo sentado al banco de los públicos tributos, y le dijo: Sígueme.",
+      "bibleReference": "Mateo 9:9",
+      "answers": [
+        {
+          "text": "A la puerta de la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Al banco de los públicos tributos",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto a la mar remendando redes",
+          "isCorrect": false
+        },
+        {
+          "text": "Debajo de una higuera",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿quiénes tienen necesidad de médico?",
+      "explanation": "Jesús dijo: Los que están sanos no tienen necesidad de médico, sino los enfermos.",
+      "bibleReference": "Mateo 9:12",
+      "answers": [
+        {
+          "text": "Los sanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Los enfermos",
+          "isCorrect": true
+        },
+        {
+          "text": "Los ricos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué frase mandó Jesús a los Fariseos ir a aprender?",
+      "explanation": "Jesús les dijo: Andad pues, y aprended qué cosa es: Misericordia quiero, y no sacrificio.",
+      "bibleReference": "Mateo 9:13",
+      "answers": [
+        {
+          "text": "Honra a tu padre y a tu madre",
+          "isCorrect": false
+        },
+        {
+          "text": "Ojo por ojo, y diente por diente",
+          "isCorrect": false
+        },
+        {
+          "text": "No tentarás al Señor tu Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Misericordia quiero, y no sacrificio",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde se debe echar el vino nuevo, según Jesús?",
+      "explanation": "Jesús dice que no echan vino nuevo en cueros viejos, sino que echan el vino nuevo en cueros nuevos.",
+      "bibleReference": "Mateo 9:17",
+      "answers": [
+        {
+          "text": "En cueros nuevos",
+          "isCorrect": true
+        },
+        {
+          "text": "En cueros viejos",
+          "isCorrect": false
+        },
+        {
+          "text": "En vasijas de barro",
+          "isCorrect": false
+        },
+        {
+          "text": "En copas de plata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo llevaba enferma de flujo de sangre la mujer que tocó la franja del vestido de Jesús?",
+      "explanation": "El texto dice que una mujer enferma de flujo de sangre doce años había tocó la franja de su vestido.",
+      "bibleReference": "Mateo 9:20",
+      "answers": [
+        {
+          "text": "Siete años",
+          "isCorrect": false
+        },
+        {
+          "text": "Dieciocho años",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce años",
+          "isCorrect": true
+        },
+        {
+          "text": "Treinta y ocho años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús de la muchacha en la casa del principal?",
+      "explanation": "Jesús dijo: Apartaos, que la muchacha no es muerta, mas duerme. Y se burlaban de él.",
+      "bibleReference": "Mateo 9:24",
+      "answers": [
+        {
+          "text": "Que ya era tarde para ella",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no estaba muerta, sino que dormía",
+          "isCorrect": true
+        },
+        {
+          "text": "Que había que esperar tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Que su padre no tenía fe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llamaron a Jesús los dos ciegos que lo seguían dando voces?",
+      "explanation": "Los dos ciegos lo siguieron diciendo: Ten misericordia de nosotros, Hijo de David.",
+      "bibleReference": "Mateo 9:27",
+      "answers": [
+        {
+          "text": "Hijo de José",
+          "isCorrect": false
+        },
+        {
+          "text": "Maestro bueno",
+          "isCorrect": false
+        },
+        {
+          "text": "Profeta de Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "Hijo de David",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían los Fariseos después de que el mudo endemoniado habló?",
+      "explanation": "Los Fariseos decían: Por el príncipe de los demonios echa fuera los demonios.",
+      "bibleReference": "Mateo 9:33-34",
+      "answers": [
+        {
+          "text": "Que era un gran profeta de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era el Hijo de Dios venido al mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que echaba los demonios por el príncipe de los demonios",
+          "isCorrect": true
+        },
+        {
+          "text": "Que lo había hecho en sábado contra la ley",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús a sus discípulos acerca de la mies y los obreros?",
+      "explanation": "Jesús dijo: A la verdad la mies es mucha, mas los obreros pocos.",
+      "bibleReference": "Mateo 9:37",
+      "answers": [
+        {
+          "text": "Que la mies es mucha y los obreros pocos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que la mies es poca y los obreros muchos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que la mies aún no está madura",
+          "isCorrect": false
+        },
+        {
+          "text": "Que los obreros ya habían llegado",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

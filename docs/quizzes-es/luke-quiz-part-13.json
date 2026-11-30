@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 13",
+  "description": "Diez preguntas sobre Lucas 13: los Galileos y la torre de Siloé, la higuera sin fruto, la mujer encorvada, la puerta angosta y el lamento sobre Jerusalem.",
+  "slug": "luke-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué le contaban a Jesús acerca de los Galileos?",
+      "explanation": "Lucas 13:1 dice que le contaban acerca de los Galileos, cuya sangre Pilato había mezclado con sus sacrificios.",
+      "bibleReference": "Lucas 13:1",
+      "answers": [
+        {
+          "text": "Que Herodes los había echado de la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Que una torre había caído sobre ellos en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Pilato había mezclado su sangre con sus sacrificios",
+          "isCorrect": true
+        },
+        {
+          "text": "Que los Samaritanos no los habían recibido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde cayó la torre que mató a dieciocho?",
+      "explanation": "Lucas 13:4 habla de aquellos dieciocho sobre los cuales cayó la torre en Siloé.",
+      "bibleReference": "Lucas 13:4",
+      "answers": [
+        {
+          "text": "En Siloé",
+          "isCorrect": true
+        },
+        {
+          "text": "En Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "En Bethsaida",
+          "isCorrect": false
+        },
+        {
+          "text": "En Capernaum",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la parábola, ¿cuánto tiempo llevaba el dueño viniendo a buscar fruto en la higuera?",
+      "explanation": "Lucas 13:7 dice: He aquí tres años ha que vengo á buscar fruto en esta higuera, y no lo hallo.",
+      "bibleReference": "Lucas 13:7",
+      "answers": [
+        {
+          "text": "Siete años",
+          "isCorrect": false
+        },
+        {
+          "text": "Un año",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce años",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres años",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Durante cuántos años había tenido la mujer agobiada un espíritu de enfermedad?",
+      "explanation": "Lucas 13:11 dice que la mujer tenía espíritu de enfermedad dieciocho años y andaba agobiada.",
+      "bibleReference": "Lucas 13:11",
+      "answers": [
+        {
+          "text": "Doce años",
+          "isCorrect": false
+        },
+        {
+          "text": "Dieciocho años",
+          "isCorrect": true
+        },
+        {
+          "text": "Treinta y ocho años",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo enojado el príncipe de la sinagoga a la gente?",
+      "explanation": "Lucas 13:14 dice que dijo: Seis días hay en que es necesario obrar: en estos, pues, venid y sed curados, y no en día de sábado.",
+      "bibleReference": "Lucas 13:14",
+      "answers": [
+        {
+          "text": "Que vinieran a ser curados en los seis días y no en sábado",
+          "isCorrect": true
+        },
+        {
+          "text": "Que la mujer debía ofrecer un sacrificio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jesús debía salir de la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Que solo los sacerdotes podían poner las manos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué se convirtió el grano de mostaza que un hombre sembró en su huerto?",
+      "explanation": "Lucas 13:19 dice que creció y fue hecho árbol grande, y las aves del cielo hicieron nidos en sus ramas.",
+      "bibleReference": "Lucas 13:19",
+      "answers": [
+        {
+          "text": "En una vid frondosa",
+          "isCorrect": false
+        },
+        {
+          "text": "En un árbol grande",
+          "isCorrect": true
+        },
+        {
+          "text": "En una espiga llena",
+          "isCorrect": false
+        },
+        {
+          "text": "En un arbusto espinoso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué más comparó Jesús el reino de Dios, además del grano de mostaza?",
+      "explanation": "Lucas 13:21 dice que es semejante a la levadura que una mujer escondió en tres medidas de harina hasta que todo fermentó.",
+      "bibleReference": "Lucas 13:21",
+      "answers": [
+        {
+          "text": "A una perla de gran precio",
+          "isCorrect": false
+        },
+        {
+          "text": "A una red echada en el mar",
+          "isCorrect": false
+        },
+        {
+          "text": "A un tesoro escondido en un campo",
+          "isCorrect": false
+        },
+        {
+          "text": "A la levadura escondida en la harina",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué puerta mandó Jesús porfiar a entrar?",
+      "explanation": "Lucas 13:24 dice: Porfiad á entrar por la puerta angosta.",
+      "bibleReference": "Lucas 13:24",
+      "answers": [
+        {
+          "text": "Por la puerta del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la puerta de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la puerta angosta",
+          "isCorrect": true
+        },
+        {
+          "text": "Por la puerta de las ovejas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando le dijeron que Herodes le quería matar, ¿cómo llamó Jesús a Herodes?",
+      "explanation": "Lucas 13:32 dice que Jesús respondió: Id, y decid á aquella zorra.",
+      "bibleReference": "Lucas 13:32",
+      "answers": [
+        {
+          "text": "Aquel lobo",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquella zorra",
+          "isCorrect": true
+        },
+        {
+          "text": "Aquella serpiente",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquel león",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué imagen describió Jesús cómo quiso juntar a los hijos de Jerusalem?",
+      "explanation": "Lucas 13:34 dice: ¡cuántas veces quise juntar tus hijos, como la gallina sus pollos debajo de sus alas, y no quisiste!",
+      "bibleReference": "Lucas 13:34",
+      "answers": [
+        {
+          "text": "Como el pastor junta sus ovejas en el redil",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el águila lleva a sus hijos sobre sus alas",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el padre recibe al hijo en su casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Como la gallina junta sus pollos bajo sus alas",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

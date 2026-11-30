@@ -1,0 +1,242 @@
+{
+  "title": "Mateo Quiz bíblico - Capítulo 10",
+  "description": "Diez preguntas sobre Mateo 10: los doce apóstoles enviados: sus nombres, sus instrucciones y lo que les esperaba.",
+  "slug": "matthew-quiz-part-10",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Contra qué les dio Jesús potestad a sus doce discípulos?",
+      "explanation": "Jesús les dio potestad contra los espíritus inmundos, para echarlos fuera y sanar toda enfermedad y toda dolencia.",
+      "bibleReference": "Mateo 10:1",
+      "answers": [
+        {
+          "text": "Contra los reyes de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra los escribas y Fariseos",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra los espíritus inmundos",
+          "isCorrect": true
+        },
+        {
+          "text": "Contra los soldados romanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se describe a Mateo en la lista de los doce apóstoles?",
+      "explanation": "En la lista aparece \"Mateo el publicano\".",
+      "bibleReference": "Mateo 10:3",
+      "answers": [
+        {
+          "text": "El publicano",
+          "isCorrect": true
+        },
+        {
+          "text": "El pescador",
+          "isCorrect": false
+        },
+        {
+          "text": "El Cananita",
+          "isCorrect": false
+        },
+        {
+          "text": "El hijo de Alfeo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál era el sobrenombre de Lebeo?",
+      "explanation": "El texto nombra a Lebeo, por sobrenombre Tadeo.",
+      "bibleReference": "Mateo 10:3",
+      "answers": [
+        {
+          "text": "Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Iscariote",
+          "isCorrect": false
+        },
+        {
+          "text": "Bartolomé",
+          "isCorrect": false
+        },
+        {
+          "text": "Tadeo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes mandó Jesús que fueran los doce, en lugar de ir a los Gentiles o a los Samaritanos?",
+      "explanation": "Jesús les dijo que no fueran por camino de Gentiles ni entraran en ciudad de Samaritanos, sino a las ovejas perdidas de la casa de Israel.",
+      "bibleReference": "Mateo 10:5-6",
+      "answers": [
+        {
+          "text": "A los sacerdotes y levitas del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A las ovejas perdidas de la casa de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "A los discípulos de Juan en el desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "A los ricos y principales de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué frase acompaña el mandato de sanar enfermos y limpiar leprosos?",
+      "explanation": "Jesús dijo: Sanad enfermos, limpiad leprosos, resucitad muertos, echad fuera demonios: de gracia recibisteis, dad de gracia.",
+      "bibleReference": "Mateo 10:8",
+      "answers": [
+        {
+          "text": "El obrero digno es de su salario doble",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobrad lo justo a cada uno",
+          "isCorrect": false
+        },
+        {
+          "text": "De gracia recibisteis, dad de gracia",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedid ofrendas para el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debían sacudir los discípulos al salir de una casa o ciudad que no los recibiera?",
+      "explanation": "Jesús les dijo que salieran de aquella casa o ciudad y sacudieran el polvo de sus pies.",
+      "bibleReference": "Mateo 10:14",
+      "answers": [
+        {
+          "text": "Sus mantos en la puerta",
+          "isCorrect": false
+        },
+        {
+          "text": "Las ramas del camino",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus alforjas vacías",
+          "isCorrect": false
+        },
+        {
+          "text": "El polvo de sus pies",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo debían ser los discípulos, enviados como ovejas en medio de lobos?",
+      "explanation": "Jesús dijo: sed pues prudentes como serpientes, y sencillos como palomas.",
+      "bibleReference": "Mateo 10:16",
+      "answers": [
+        {
+          "text": "Prudentes como serpientes y sencillos como palomas",
+          "isCorrect": true
+        },
+        {
+          "text": "Fuertes como leones y rápidos como águilas",
+          "isCorrect": false
+        },
+        {
+          "text": "Mansos como corderos y astutos como zorras",
+          "isCorrect": false
+        },
+        {
+          "text": "Valientes como soldados y callados como piedras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por cuánto se venden dos pajarillos, según Jesús?",
+      "explanation": "Jesús pregunta: ¿No se venden dos pajarillos por un cuarto?",
+      "bibleReference": "Mateo 10:29",
+      "answers": [
+        {
+          "text": "Por un denario",
+          "isCorrect": false
+        },
+        {
+          "text": "Por un cuarto",
+          "isCorrect": true
+        },
+        {
+          "text": "Por dos blancas",
+          "isCorrect": false
+        },
+        {
+          "text": "Por una dracma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús que había venido a meter en la tierra, en lugar de paz?",
+      "explanation": "Jesús dijo: No he venido para meter paz, sino espada.",
+      "bibleReference": "Mateo 10:34",
+      "answers": [
+        {
+          "text": "Fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Hambre",
+          "isCorrect": false
+        },
+        {
+          "text": "Juicio",
+          "isCorrect": false
+        },
+        {
+          "text": "Espada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué no perderá su recompensa quien lo dé a uno de estos pequeñitos en nombre de discípulo?",
+      "explanation": "Jesús dice que quien diere a uno de estos pequeñitos un vaso de agua fría solamente, en nombre de discípulo, no perderá su recompensa.",
+      "bibleReference": "Mateo 10:42",
+      "answers": [
+        {
+          "text": "Un pedazo de pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Una moneda de plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Un vaso de agua fría",
+          "isCorrect": true
+        },
+        {
+          "text": "Un manto nuevo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

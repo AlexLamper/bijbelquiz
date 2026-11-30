@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 12",
+  "description": "Diez preguntas sobre Marcos 12: la parábola de los labradores de la viña, el tributo a César, la pregunta de los Saduceos, el primer mandamiento y la ofrenda de la viuda pobre.",
+  "slug": "mark-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "En la parábola, ¿a quiénes arrendó la viña el hombre que la había plantado?",
+      "explanation": "El hombre plantó una viña, la cercó, cavó un lagar, edificó una torre y la arrendó a labradores antes de partir lejos.",
+      "bibleReference": "Marcos 12:1",
+      "answers": [
+        {
+          "text": "A sus siervos",
+          "isCorrect": false
+        },
+        {
+          "text": "A su hijo amado",
+          "isCorrect": false
+        },
+        {
+          "text": "A los vecinos de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "A unos labradores",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijeron entre sí los labradores al ver venir al hijo amado del dueño?",
+      "explanation": "Los labradores dijeron: \"Este es el heredero; venid, matémosle, y la heredad será nuestra\".",
+      "bibleReference": "Marcos 12:7",
+      "answers": [
+        {
+          "text": "Que era el heredero y que debían matarle para quedarse con la heredad",
+          "isCorrect": true
+        },
+        {
+          "text": "Que debían tenerle en reverencia y darle el fruto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que debían enviarle vacío como a los siervos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que debían huir de la viña antes de que llegara su padre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la Escritura que cita Jesús, ¿en qué fue puesta la piedra que desecharon los que edificaban?",
+      "explanation": "Jesús cita: \"La piedra que desecharon los que edificaban, ésta es puesta por cabeza de esquina\".",
+      "bibleReference": "Marcos 12:10",
+      "answers": [
+        {
+          "text": "Por cabeza de esquina",
+          "isCorrect": true
+        },
+        {
+          "text": "Por fundamento del altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Por piedra de tropiezo",
+          "isCorrect": false
+        },
+        {
+          "text": "Por puerta de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes enviaron a Jesús para sorprenderle en alguna palabra?",
+      "explanation": "Le enviaron algunos de los Fariseos y de los Herodianos para que le sorprendiesen en alguna palabra.",
+      "bibleReference": "Marcos 12:13",
+      "answers": [
+        {
+          "text": "A unos soldados romanos de la cohorte",
+          "isCorrect": false
+        },
+        {
+          "text": "A los discípulos de Juan el Bautista",
+          "isCorrect": false
+        },
+        {
+          "text": "A algunos de los Fariseos y de los Herodianos",
+          "isCorrect": true
+        },
+        {
+          "text": "A los ancianos de la sinagoga del pueblo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién era la imagen y la inscripción de la moneda que le trajeron a Jesús?",
+      "explanation": "Jesús preguntó de quién era la imagen y la inscripción, y ellos respondieron: \"De César\".",
+      "bibleReference": "Marcos 12:16",
+      "answers": [
+        {
+          "text": "De Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "De César",
+          "isCorrect": true
+        },
+        {
+          "text": "De David",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían los Saduceos que vinieron a Jesús?",
+      "explanation": "El texto presenta a los Saduceos como los que dicen que no hay resurrección.",
+      "bibleReference": "Marcos 12:18",
+      "answers": [
+        {
+          "text": "Que no es lícito dar tributo a César",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el Cristo es hijo de David",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no hay resurrección",
+          "isCorrect": true
+        },
+        {
+          "text": "Que no es lícito sanar en sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿cómo son los que resucitan de los muertos?",
+      "explanation": "Jesús dice que cuando resuciten ni se casarán ni serán dados en casamiento, sino que son como los ángeles que están en los cielos.",
+      "bibleReference": "Marcos 12:25",
+      "answers": [
+        {
+          "text": "Como reyes sentados en tronos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como los siete hermanos con su mujer",
+          "isCorrect": false
+        },
+        {
+          "text": "Como los ángeles que están en los cielos",
+          "isCorrect": true
+        },
+        {
+          "text": "Como siervos en la casa de su señor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál es el segundo mandamiento, según la respuesta de Jesús al escriba?",
+      "explanation": "Jesús dice que el segundo es semejante al primero: \"Amarás á tu prójimo como á ti mismo\".",
+      "bibleReference": "Marcos 12:31",
+      "answers": [
+        {
+          "text": "Guardar todos los holocaustos y sacrificios",
+          "isCorrect": false
+        },
+        {
+          "text": "Amar al prójimo como a uno mismo",
+          "isCorrect": true
+        },
+        {
+          "text": "Honrar a los escribas en las plazas",
+          "isCorrect": false
+        },
+        {
+          "text": "Dar a César lo que es de César",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo Jesús al escriba que había respondido sabiamente?",
+      "explanation": "Viendo que había respondido sabiamente, Jesús le dijo: \"No estás lejos del reino de Dios\".",
+      "bibleReference": "Marcos 12:34",
+      "answers": [
+        {
+          "text": "No estás lejos del reino de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Tu fe te ha salvado; ve en paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Vende lo que tienes y sígueme",
+          "isCorrect": false
+        },
+        {
+          "text": "Bien has dicho, pero aún te falta mucho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué echó la viuda pobre en el arca de la ofrenda?",
+      "explanation": "Vino una viuda pobre y echó dos blancas, que son un maravedí.",
+      "bibleReference": "Marcos 12:42",
+      "answers": [
+        {
+          "text": "Una moneda con la imagen de César",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez blancas de lo que le sobraba",
+          "isCorrect": false
+        },
+        {
+          "text": "Un denario de plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos blancas, que son un maravedí",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 12",
+  "description": "Diez preguntas sobre Lucas 12: la levadura de los Fariseos, el rico necio, los cuervos y los lirios, los siervos que velan y la división en las casas.",
+  "slug": "luke-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según Jesús, ¿qué es la levadura de los Fariseos?",
+      "explanation": "Lucas 12:1 dice: Guardaos de la levadura de los Fariseos, que es hipocresía.",
+      "bibleReference": "Lucas 12:1",
+      "answers": [
+        {
+          "text": "La avaricia",
+          "isCorrect": false
+        },
+        {
+          "text": "La hipocresía",
+          "isCorrect": true
+        },
+        {
+          "text": "La soberbia",
+          "isCorrect": false
+        },
+        {
+          "text": "La incredulidad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por cuánto se venden cinco pajarillos, según Jesús?",
+      "explanation": "Lucas 12:6 pregunta: ¿No se venden cinco pajarillos por dos blancas? y dice que ni uno de ellos está olvidado delante de Dios.",
+      "bibleReference": "Lucas 12:6",
+      "answers": [
+        {
+          "text": "Por un denario",
+          "isCorrect": false
+        },
+        {
+          "text": "Por un maravedí",
+          "isCorrect": false
+        },
+        {
+          "text": "Por cinco blancas",
+          "isCorrect": false
+        },
+        {
+          "text": "Por dos blancas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pidió a Jesús un hombre de la compañía?",
+      "explanation": "Lucas 12:13 dice que uno le dijo: Maestro, di á mi hermano que parta conmigo la herencia.",
+      "bibleReference": "Lucas 12:13",
+      "answers": [
+        {
+          "text": "Que dijera a su hermano que partiera con él la herencia",
+          "isCorrect": true
+        },
+        {
+          "text": "Que sanara a su hermano de una enfermedad",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le enseñara a orar como Juan",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le dejara enterrar primero a su padre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pensaba hacer el hombre rico con sus alfolíes?",
+      "explanation": "Lucas 12:18 dice que el rico dijo: derribaré mis alfolíes, y los edificaré mayores.",
+      "bibleReference": "Lucas 12:18",
+      "answers": [
+        {
+          "text": "Venderlos y dar limosna",
+          "isCorrect": false
+        },
+        {
+          "text": "Llenarlos y cerrarlos con llave",
+          "isCorrect": false
+        },
+        {
+          "text": "Derribarlos y edificarlos mayores",
+          "isCorrect": true
+        },
+        {
+          "text": "Repartirlos entre sus hermanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo Dios al hombre rico?",
+      "explanation": "Lucas 12:20 dice: Necio, esta noche vuelven á pedir tu alma; y lo que has prevenido, ¿de quién será?",
+      "bibleReference": "Lucas 12:20",
+      "answers": [
+        {
+          "text": "Bien, siervo bueno y fiel",
+          "isCorrect": false
+        },
+        {
+          "text": "Reposa, come, bebe y huélgate",
+          "isCorrect": false
+        },
+        {
+          "text": "Necio, esta noche vuelven á pedir tu alma",
+          "isCorrect": true
+        },
+        {
+          "text": "Vende lo que tienes y sígueme",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué aves mandó considerar Jesús, que no siembran ni siegan y Dios las alimenta?",
+      "explanation": "Lucas 12:24 dice: Considerad los cuervos, que ni siembran, ni siegan; y Dios los alimenta.",
+      "bibleReference": "Lucas 12:24",
+      "answers": [
+        {
+          "text": "Los cuervos",
+          "isCorrect": true
+        },
+        {
+          "text": "Las palomas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los gorriones",
+          "isCorrect": false
+        },
+        {
+          "text": "Las golondrinas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿quién no se vistió con toda su gloria como uno de los lirios?",
+      "explanation": "Lucas 12:27 dice que ni Salomón con toda su gloria se vistió como uno de ellos.",
+      "bibleReference": "Lucas 12:27",
+      "answers": [
+        {
+          "text": "David",
+          "isCorrect": false
+        },
+        {
+          "text": "Salomón",
+          "isCorrect": true
+        },
+        {
+          "text": "Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿dónde estará el corazón?",
+      "explanation": "Lucas 12:34 dice: donde está vuestro tesoro, allí también estará vuestro corazón.",
+      "bibleReference": "Lucas 12:34",
+      "answers": [
+        {
+          "text": "Donde está la familia",
+          "isCorrect": false
+        },
+        {
+          "text": "Donde está el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Donde está la casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Donde está el tesoro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿cómo estarán divididos de aquí en adelante cinco en una casa?",
+      "explanation": "Lucas 12:52 dice que estarán cinco en una casa divididos; tres contra dos, y dos contra tres.",
+      "bibleReference": "Lucas 12:52",
+      "answers": [
+        {
+          "text": "Cuatro contra uno, y uno contra cuatro",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres contra dos, y dos contra tres",
+          "isCorrect": true
+        },
+        {
+          "text": "Todos los hijos contra el padre",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos contra dos, y uno aparte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta cuándo dijo Jesús que no se saldría de la cárcel?",
+      "explanation": "Lucas 12:59 dice: no saldrás de allá, hasta que hayas pagado hasta el último maravedí.",
+      "bibleReference": "Lucas 12:59",
+      "answers": [
+        {
+          "text": "Hasta pagar el último maravedí",
+          "isCorrect": true
+        },
+        {
+          "text": "Hasta que venga el señor de la casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta el tercer día",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta que el juez lo perdone",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

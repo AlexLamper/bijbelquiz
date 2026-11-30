@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 6",
+  "description": "Diez preguntas sobre Lucas 6: las espigas en sábado, la mano seca, la elección de los doce, las bienaventuranzas, el amor a los enemigos y las dos casas.",
+  "slug": "luke-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué hacían los discípulos al pasar por los sembrados en sábado?",
+      "explanation": "Sus discípulos arrancaban espigas y comían, restregándolas con las manos.",
+      "bibleReference": "Lucas 6:1",
+      "answers": [
+        {
+          "text": "Recogían higos de los árboles",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacaban agua de un pozo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cosechaban trigo para venderlo",
+          "isCorrect": false
+        },
+        {
+          "text": "Arrancaban espigas y comían",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿qué tomó David cuando entró en la casa de Dios?",
+      "explanation": "David entró en la casa de Dios, tomó los panes de la proposición, comió y dio también a los que estaban con él.",
+      "bibleReference": "Lucas 6:3-4",
+      "answers": [
+        {
+          "text": "La espada guardada en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "El incienso del altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Los panes de la proposición",
+          "isCorrect": true
+        },
+        {
+          "text": "Las vestiduras de los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenía el hombre que estaba en la sinagoga en otro sábado?",
+      "explanation": "En la sinagoga había un hombre que tenía la mano derecha seca.",
+      "bibleReference": "Lucas 6:6",
+      "answers": [
+        {
+          "text": "Un espíritu inmundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lepra en todo el cuerpo",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ojos ciegos",
+          "isCorrect": false
+        },
+        {
+          "text": "La mano derecha seca",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Jesús antes de escoger a los doce?",
+      "explanation": "Jesús fue al monte a orar y pasó la noche orando a Dios; cuando fue de día, escogió a doce.",
+      "bibleReference": "Lucas 6:12-13",
+      "answers": [
+        {
+          "text": "Ayunó cuarenta días en el desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Pasó la noche orando a Dios en el monte",
+          "isCorrect": true
+        },
+        {
+          "text": "Enseñó todo el día en la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Comió con publicanos en casa de Leví",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Entre los doce, ¿cómo se designa al Simón que no es Pedro?",
+      "explanation": "En la lista de los doce aparece \"Simón el que se llama Celador\".",
+      "bibleReference": "Lucas 6:15",
+      "answers": [
+        {
+          "text": "El hijo de Alfeo",
+          "isCorrect": false
+        },
+        {
+          "text": "El publicano de Capernaum",
+          "isCorrect": false
+        },
+        {
+          "text": "El de la costa de Sidón",
+          "isCorrect": false
+        },
+        {
+          "text": "El que se llama Celador",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿por qué son bienaventurados los pobres?",
+      "explanation": "Jesús dijo: \"Bienaventurados vosotros los pobres; porque vuestro es el reino de Dios\".",
+      "bibleReference": "Lucas 6:20",
+      "answers": [
+        {
+          "text": "Porque serán saciados",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque de ellos es el reino de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque reirán en aquel día",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tienen ya su consuelo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué manda Jesús hacer con el que te hiere en la mejilla?",
+      "explanation": "Jesús dice: \"Al que te hiriere en la mejilla, dale también la otra\".",
+      "bibleReference": "Lucas 6:29",
+      "answers": [
+        {
+          "text": "Devolverle el golpe",
+          "isCorrect": false
+        },
+        {
+          "text": "Llevarle ante el juez",
+          "isCorrect": false
+        },
+        {
+          "text": "Darle también la otra",
+          "isCorrect": true
+        },
+        {
+          "text": "Apartarse de él para siempre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pasará si un ciego guía a otro ciego, según la parábola?",
+      "explanation": "Jesús pregunta si puede el ciego guiar al ciego, y si no caerán ambos en el hoyo.",
+      "bibleReference": "Lucas 6:39",
+      "answers": [
+        {
+          "text": "Caerán ambos en el hoyo",
+          "isCorrect": true
+        },
+        {
+          "text": "Llegarán tarde a la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "El primero verá el camino",
+          "isCorrect": false
+        },
+        {
+          "text": "Se perderán en el desierto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debe sacar primero el hipócrita antes de sacar la paja del ojo de su hermano?",
+      "explanation": "Jesús dice: \"Hipócrita, echa primero fuera de tu ojo la viga\", y entonces verá bien para sacar la paja.",
+      "bibleReference": "Lucas 6:41-42",
+      "answers": [
+        {
+          "text": "La viga de su propio ojo",
+          "isCorrect": true
+        },
+        {
+          "text": "La paja de su propio ojo",
+          "isCorrect": false
+        },
+        {
+          "text": "Una espina de su mano",
+          "isCorrect": false
+        },
+        {
+          "text": "El polvo de sus pies",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde puso el fundamento el hombre que oye las palabras de Jesús y las hace?",
+      "explanation": "Es semejante al hombre que cavó, ahondó y puso el fundamento sobre la peña, y el río no pudo menear su casa.",
+      "bibleReference": "Lucas 6:47-48",
+      "answers": [
+        {
+          "text": "Sobre la peña",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre la arena del río",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre tierra, sin fundamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre un monte de piedras sueltas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

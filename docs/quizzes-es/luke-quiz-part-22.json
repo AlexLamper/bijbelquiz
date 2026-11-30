@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 22",
+  "description": "Diez preguntas sobre Lucas 22: la traición de Judas, la última pascua con los apóstoles, la oración en el monte de las Olivas, el arresto y las negaciones de Pedro.",
+  "slug": "luke-quiz-part-22",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el versículo 3, ¿quién entró en Judas, llamado Iscariote?",
+      "explanation": "El texto dice que entró Satanás en Judas, por sobrenombre Iscariote, uno de los doce.",
+      "bibleReference": "Lucas 22:3",
+      "answers": [
+        {
+          "text": "El temor del pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un ángel del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Satanás",
+          "isCorrect": true
+        },
+        {
+          "text": "La envidia de los escribas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes envió Jesús a preparar la pascua?",
+      "explanation": "Jesús envió a Pedro y a Juan, diciendo: Id, aparejadnos la pascua para que comamos.",
+      "bibleReference": "Lucas 22:8",
+      "answers": [
+        {
+          "text": "A Pedro y a Juan",
+          "isCorrect": true
+        },
+        {
+          "text": "A Andrés y a Felipe",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jacobo y a Mateo",
+          "isCorrect": false
+        },
+        {
+          "text": "A Judas y a Tomás",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué señal reconocerían al hombre que debían seguir en la ciudad?",
+      "explanation": "Jesús dijo que les encontraría un hombre que llevaba un cántaro de agua.",
+      "bibleReference": "Lucas 22:10",
+      "answers": [
+        {
+          "text": "Llevaría un cordero",
+          "isCorrect": false
+        },
+        {
+          "text": "Vestiría ropas blancas",
+          "isCorrect": false
+        },
+        {
+          "text": "Estaría sentado a la puerta",
+          "isCorrect": false
+        },
+        {
+          "text": "Llevaría un cántaro de agua",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús al dar el pan a los apóstoles?",
+      "explanation": "Dijo: Esto es mi cuerpo, que por vosotros es dado; haced esto en memoria de mí.",
+      "bibleReference": "Lucas 22:19",
+      "answers": [
+        {
+          "text": "Este pan es del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Esto es mi cuerpo, que por vosotros es dado",
+          "isCorrect": true
+        },
+        {
+          "text": "Comed, que mañana ayunaréis",
+          "isCorrect": false
+        },
+        {
+          "text": "Este es el pan de los ázimos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre qué hubo una contienda entre los apóstoles?",
+      "explanation": "Hubo entre ellos una contienda sobre quién de ellos parecía ser el mayor.",
+      "bibleReference": "Lucas 22:24",
+      "answers": [
+        {
+          "text": "Sobre quién llevaría la bolsa",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre dónde comerían la pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre quién se sentaría junto al fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre quién de ellos parecía ser el mayor",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas veces dijo Jesús que Pedro negaría conocerle antes de que cantara el gallo?",
+      "explanation": "Jesús le dijo que el gallo no cantaría hoy antes de que negara tres veces que le conocía.",
+      "bibleReference": "Lucas 22:34",
+      "answers": [
+        {
+          "text": "Dos veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres veces",
+          "isCorrect": true
+        },
+        {
+          "text": "Una vez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Mientras oraba en agonía, ¿cómo fue el sudor de Jesús?",
+      "explanation": "El texto dice que su sudor fue como grandes gotas de sangre que caían hasta la tierra.",
+      "bibleReference": "Lucas 22:44",
+      "answers": [
+        {
+          "text": "Como grandes gotas de sangre",
+          "isCorrect": true
+        },
+        {
+          "text": "Como lluvia de la mañana",
+          "isCorrect": false
+        },
+        {
+          "text": "Como rocío sobre la hierba",
+          "isCorrect": false
+        },
+        {
+          "text": "Como lágrimas de tristeza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le quitó uno de los discípulos al siervo del príncipe de los sacerdotes?",
+      "explanation": "Uno de ellos hirió al siervo del príncipe de los sacerdotes y le quitó la oreja derecha.",
+      "bibleReference": "Lucas 22:50",
+      "answers": [
+        {
+          "text": "Su espada y su cinto",
+          "isCorrect": false
+        },
+        {
+          "text": "La oreja derecha",
+          "isCorrect": true
+        },
+        {
+          "text": "La capa que vestía",
+          "isCorrect": false
+        },
+        {
+          "text": "El ojo izquierdo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién fue la primera en decir que Pedro estaba con Jesús?",
+      "explanation": "Una criada lo vio sentado al fuego, se fijó en él y dijo: Y éste con él estaba.",
+      "bibleReference": "Lucas 22:56",
+      "answers": [
+        {
+          "text": "Un soldado",
+          "isCorrect": false
+        },
+        {
+          "text": "Un escriba",
+          "isCorrect": false
+        },
+        {
+          "text": "Una criada",
+          "isCorrect": true
+        },
+        {
+          "text": "Un sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Ante el concilio, ¿dónde dijo Jesús que se asentaría el Hijo del hombre?",
+      "explanation": "Jesús dijo que el Hijo del hombre se asentaría a la diestra de la potencia de Dios.",
+      "bibleReference": "Lucas 22:69",
+      "answers": [
+        {
+          "text": "A la diestra de la potencia de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "En el trono de su padre David",
+          "isCorrect": false
+        },
+        {
+          "text": "En medio del templo de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "En el monte de las Olivas con los suyos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

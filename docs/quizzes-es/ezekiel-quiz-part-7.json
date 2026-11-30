@@ -14,11 +14,11 @@
       "bibleReference": "Ezequiel 7:2",
       "answers": [
         {
-          "text": "El fin",
+          "text": "La paz",
           "isCorrect": false
         },
         {
-          "text": "La paz",
+          "text": "El fin",
           "isCorrect": true
         },
         {
@@ -41,12 +41,12 @@
           "isCorrect": false
         },
         {
-          "text": "Día de alboroto, y no de alegría sobre los montes",
-          "isCorrect": false
+          "text": "Día de alboroto, y no de alegría",
+          "isCorrect": true
         },
         {
           "text": "Día de fiesta en los montes",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Día de cosecha abundante",
@@ -92,11 +92,11 @@
         },
         {
           "text": "Que el que compra no se alegre y el que vende no llore",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Que compren todo lo que puedan",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -111,11 +111,11 @@
         },
         {
           "text": "No habrá quien vaya a la batalla",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Todo el pueblo saldrá a pelear",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Se reunirán en el templo",
@@ -152,20 +152,20 @@
       "bibleReference": "Ezequiel 7:16",
       "answers": [
         {
-          "text": "Como palomas de los valles",
+          "text": "Como gorriones del campo",
           "isCorrect": false
         },
         {
-          "text": "Como gorriones",
-          "isCorrect": true
-        },
-        {
-          "text": "Como águilas",
+          "text": "Como águilas del monte",
           "isCorrect": false
         },
         {
           "text": "Como golondrinas",
           "isCorrect": false
+        },
+        {
+          "text": "Como palomas de los valles",
+          "isCorrect": true
         }
       ]
     },
@@ -184,11 +184,11 @@
         },
         {
           "text": "La arrojarán por las calles",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "La enterrarán en el campo",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -198,12 +198,8 @@
       "bibleReference": "Ezequiel 7:23",
       "answers": [
         {
-          "text": "Una cadena",
-          "isCorrect": false
-        },
-        {
           "text": "Un yugo",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Una espada",
@@ -212,6 +208,10 @@
         {
           "text": "Un altar",
           "isCorrect": false
+        },
+        {
+          "text": "Una cadena",
+          "isCorrect": true
         }
       ]
     },

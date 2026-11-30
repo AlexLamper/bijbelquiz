@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 13",
+  "description": "Diez preguntas sobre Ezequiel 13: los profetas insensatos, la pared encostrada con lodo suelto y las mujeres que cazan las almas.",
+  "slug": "ezekiel-quiz-part-13",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Tras qué andan los profetas insensatos, según el versículo 3?",
+      "explanation": "El versículo 3 dice: \"¡Ay de los profetas insensatos, que andan en pos de su propio espíritu, y nada vieron!\"",
+      "bibleReference": "Ezequiel 13:3",
+      "answers": [
+        {
+          "text": "Tras los ídolos de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Tras su propio espíritu",
+          "isCorrect": true
+        },
+        {
+          "text": "Tras el oro de los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Tras los sacerdotes del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué animales compara Jehová a los profetas de Israel?",
+      "explanation": "El versículo 4 dice que fueron como zorras en los desiertos.",
+      "bibleReference": "Ezequiel 13:4",
+      "answers": [
+        {
+          "text": "A lobos en la noche",
+          "isCorrect": false
+        },
+        {
+          "text": "A leones en el bosque",
+          "isCorrect": false
+        },
+        {
+          "text": "A perros junto a la puerta",
+          "isCorrect": false
+        },
+        {
+          "text": "A zorras en los desiertos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué no hicieron estos profetas en el día de la batalla?",
+      "explanation": "El versículo 5 dice que no subieron a los portillos ni echaron vallado en la casa de Israel.",
+      "bibleReference": "Ezequiel 13:5",
+      "answers": [
+        {
+          "text": "No tocaron trompetas ni alzaron bandera",
+          "isCorrect": false
+        },
+        {
+          "text": "No ofrecieron sacrificios por el pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "No subieron a los portillos ni echaron vallado",
+          "isCorrect": true
+        },
+        {
+          "text": "No llamaron a los ancianos a consejo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 9, ¿en qué libro no serán escritos los profetas que ven vanidad?",
+      "explanation": "El versículo 9 dice que no serán escritos en el libro de la casa de Israel.",
+      "bibleReference": "Ezequiel 13:9",
+      "answers": [
+        {
+          "text": "En el libro de las crónicas de los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "En el libro de la ley de los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "En el libro de los jueces",
+          "isCorrect": false
+        },
+        {
+          "text": "En el libro de la casa de Israel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían los profetas para engañar al pueblo?",
+      "explanation": "El versículo 10 dice que engañaron al pueblo diciendo \"Paz\", no habiendo paz.",
+      "bibleReference": "Ezequiel 13:10",
+      "answers": [
+        {
+          "text": "\"Guerra\", aunque no había guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Paz\", aunque no había paz",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Hambre\", aunque había pan",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Huid\", aunque no había peligro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué encostraban la pared que otros edificaban?",
+      "explanation": "El versículo 10 dice que los otros la encostraban con lodo suelto.",
+      "bibleReference": "Ezequiel 13:10",
+      "answers": [
+        {
+          "text": "Con lodo suelto",
+          "isCorrect": true
+        },
+        {
+          "text": "Con cal y arena fina",
+          "isCorrect": false
+        },
+        {
+          "text": "Con láminas de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Con betún y brea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué haría caer la pared encostrada, según el versículo 11?",
+      "explanation": "El versículo 11 anuncia lluvia inundante, piedras de granizo y viento tempestuoso.",
+      "bibleReference": "Ezequiel 13:11",
+      "answers": [
+        {
+          "text": "Un terremoto, fuego y langosta",
+          "isCorrect": false
+        },
+        {
+          "text": "El ejército de los Caldeos con arietes",
+          "isCorrect": false
+        },
+        {
+          "text": "Lluvia inundante, granizo y viento tempestuoso",
+          "isCorrect": true
+        },
+        {
+          "text": "Una larga sequía y la polilla",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué fin cosían almohadillas y hacían veletes las hijas del pueblo que profetizaban?",
+      "explanation": "El versículo 18 dice que lo hacían para cazar las almas.",
+      "bibleReference": "Ezequiel 13:18",
+      "answers": [
+        {
+          "text": "Para adornar el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para venderlos en el mercado",
+          "isCorrect": false
+        },
+        {
+          "text": "Para vestir a los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Para cazar las almas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué pago profanaban a Jehová entre su pueblo?",
+      "explanation": "El versículo 19 dice que lo hacían por puñados de cebada y por pedazos de pan.",
+      "bibleReference": "Ezequiel 13:19",
+      "answers": [
+        {
+          "text": "Por siclos de plata y anillos de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Por odres de vino y aceite",
+          "isCorrect": false
+        },
+        {
+          "text": "Por puñados de cebada y pedazos de pan",
+          "isCorrect": true
+        },
+        {
+          "text": "Por ovejas y cabritos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron estas mujeres con las manos del impío?",
+      "explanation": "El versículo 22 dice que esforzaron las manos del impío para que no se apartase de su mal camino.",
+      "bibleReference": "Ezequiel 13:22",
+      "answers": [
+        {
+          "text": "Las esforzaron para que no se apartase de su mal camino",
+          "isCorrect": true
+        },
+        {
+          "text": "Las ataron para que no pudiera hacer más mal",
+          "isCorrect": false
+        },
+        {
+          "text": "Las lavaron con agua para purificarlo de su pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "Las cortaron por orden del rey de Babilonia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

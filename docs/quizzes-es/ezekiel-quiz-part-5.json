@@ -19,11 +19,11 @@
         },
         {
           "text": "Una navaja de barbero",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Aceite de la unción",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Agua de purificación",
@@ -69,11 +69,11 @@
         },
         {
           "text": "Esparcirla al viento",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Enterrarla en el campo",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -83,12 +83,8 @@
       "bibleReference": "Ezequiel 5:3",
       "answers": [
         {
-          "text": "En el canto de su ropa",
-          "isCorrect": false
-        },
-        {
           "text": "En su cinto",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "En el cuerno del altar",
@@ -97,6 +93,10 @@
         {
           "text": "En la puerta de su casa",
           "isCorrect": false
+        },
+        {
+          "text": "En el canto de su ropa",
+          "isCorrect": true
         }
       ]
     },
@@ -114,12 +114,12 @@
           "isCorrect": false
         },
         {
-          "text": "En medio de las gentes y de las tierras alrededor",
-          "isCorrect": false
+          "text": "En medio de las gentes",
+          "isCorrect": true
         },
         {
           "text": "En los confines de la tierra",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     },
@@ -157,11 +157,11 @@
         },
         {
           "text": "Que los padres comerán a los hijos y los hijos a sus padres",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "Que los hijos serán vendidos como siervos",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Que los hijos serán llevados a Egipto",
@@ -175,12 +175,8 @@
       "bibleReference": "Ezequiel 5:11",
       "answers": [
         {
-          "text": "Por haber violado su santuario con todas sus abominaciones",
-          "isCorrect": false
-        },
-        {
           "text": "Por no haber traído los diezmos",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Por haber hecho alianza con Egipto",
@@ -189,6 +185,10 @@
         {
           "text": "Por haber matado a los profetas",
           "isCorrect": false
+        },
+        {
+          "text": "Por haber violado su santuario",
+          "isCorrect": true
         }
       ]
     },
@@ -226,11 +226,11 @@
         },
         {
           "text": "En desierto y en oprobio",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "En refugio para los pueblos",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "En granero de las naciones",

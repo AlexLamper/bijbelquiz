@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 7",
+  "description": "Diez preguntas sobre Juan 7: Jesús en la fiesta de los tabernáculos: la incredulidad de sus hermanos, su enseñanza en el templo, los ríos de agua viva y la división entre la gente.",
+  "slug": "john-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué fiesta de los Judíos estaba cerca?",
+      "explanation": "Estaba cerca la fiesta de los Judíos, la de los tabernáculos.",
+      "bibleReference": "Juan 7:2",
+      "answers": [
+        {
+          "text": "La Pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "La de los ázimos",
+          "isCorrect": false
+        },
+        {
+          "text": "La de la dedicación",
+          "isCorrect": false
+        },
+        {
+          "text": "La de los tabernáculos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el texto acerca de los hermanos de Jesús?",
+      "explanation": "El texto dice: Porque ni aun sus hermanos creían en él.",
+      "bibleReference": "Juan 7:5",
+      "answers": [
+        {
+          "text": "Que eran sus discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ni aun ellos creían en él",
+          "isCorrect": true
+        },
+        {
+          "text": "Que querían matarle",
+          "isCorrect": false
+        },
+        {
+          "text": "Que vivían en Judea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo subió Jesús a la fiesta después de sus hermanos?",
+      "explanation": "Subió también a la fiesta, no manifiestamente, sino como en secreto.",
+      "bibleReference": "Juan 7:10",
+      "answers": [
+        {
+          "text": "Montado en un asno y con palmas",
+          "isCorrect": false
+        },
+        {
+          "text": "Con gran multitud de sus discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "No manifiestamente, sino como en secreto",
+          "isCorrect": true
+        },
+        {
+          "text": "En barco por la mar de Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué se maravillaban los Judíos cuando Jesús enseñaba en el templo?",
+      "explanation": "Decían: ¿Cómo sabe éste letras, no habiendo aprendido?",
+      "bibleReference": "Juan 7:15",
+      "answers": [
+        {
+          "text": "De que sabía letras sin haber aprendido",
+          "isCorrect": true
+        },
+        {
+          "text": "De que sanaba a los enfermos",
+          "isCorrect": false
+        },
+        {
+          "text": "De que era de Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "De que tenía muchos discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo la gente cuando preguntó por qué le procuraban matar?",
+      "explanation": "La gente respondió: Demonio tienes: ¿quién te procura matar?",
+      "bibleReference": "Juan 7:19-20",
+      "answers": [
+        {
+          "text": "Eres un profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Eres el Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "Eres hijo de José",
+          "isCorrect": false
+        },
+        {
+          "text": "Demonio tienes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ejemplo usa Jesús de algo que ellos hacían en sábado?",
+      "explanation": "Jesús dice que en sábado circuncidaban al hombre para que la ley de Moisés no fuera quebrantada.",
+      "bibleReference": "Juan 7:22-23",
+      "answers": [
+        {
+          "text": "Sacaban un buey del pozo",
+          "isCorrect": false
+        },
+        {
+          "text": "Encendían fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Circuncidaban al hombre",
+          "isCorrect": true
+        },
+        {
+          "text": "Viajaban a Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué hablaba Jesús al decir que del que cree en él correrán ríos de agua viva?",
+      "explanation": "El texto dice que esto lo dijo del Espíritu que habían de recibir los que creyesen en él.",
+      "bibleReference": "Juan 7:38-39",
+      "answers": [
+        {
+          "text": "Del agua del bautismo de Juan en el Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Del Espíritu que recibirían los creyentes",
+          "isCorrect": true
+        },
+        {
+          "text": "Del agua que brota del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "De la lluvia que cae en la fiesta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según los que dudaban, ¿de qué aldea dice la Escritura que vendría el Cristo?",
+      "explanation": "Decían: ¿No dice la Escritura que de la simiente de David, y de la aldea de Bethlehem, vendrá el Cristo?",
+      "bibleReference": "Juan 7:41-42",
+      "answers": [
+        {
+          "text": "De Bethlehem",
+          "isCorrect": true
+        },
+        {
+          "text": "De Nazaret",
+          "isCorrect": false
+        },
+        {
+          "text": "De Capernaum",
+          "isCorrect": false
+        },
+        {
+          "text": "De Caná",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondieron los ministriles cuando les preguntaron por qué no habían traído a Jesús?",
+      "explanation": "Los ministriles respondieron: Nunca ha hablado hombre así como este hombre.",
+      "bibleReference": "Juan 7:45-46",
+      "answers": [
+        {
+          "text": "Se escondió entre la gente de la fiesta",
+          "isCorrect": false
+        },
+        {
+          "text": "El pueblo nos lo impidió con piedras",
+          "isCorrect": false
+        },
+        {
+          "text": "No le hallamos en el templo ni en la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Nunca ha hablado hombre así como este hombre",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién preguntó a los Fariseos si su ley juzga a un hombre sin oírle primero?",
+      "explanation": "Nicodemo, el que vino a él de noche y era uno de ellos, dijo: ¿Juzga nuestra ley a hombre, si primero no oyere de él?",
+      "bibleReference": "Juan 7:50-51",
+      "answers": [
+        {
+          "text": "Nicodemo",
+          "isCorrect": true
+        },
+        {
+          "text": "Gamaliel",
+          "isCorrect": false
+        },
+        {
+          "text": "José de Arimatea",
+          "isCorrect": false
+        },
+        {
+          "text": "Caifás",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

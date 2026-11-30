@@ -1,0 +1,242 @@
+{
+  "title": "Hageo Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Hageo 1: el llamado a reedificar la casa de Jehová y la respuesta de Zorobabel, Josué y el pueblo.",
+  "slug": "haggai-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿En qué año del rey Darío vino la palabra de Jehová por medio de Haggeo?",
+      "explanation": "Hageo 1:1 dice que fue en el año segundo del rey Darío, en el mes sexto.",
+      "bibleReference": "Hageo 1:1",
+      "answers": [
+        {
+          "text": "En el año primero",
+          "isCorrect": false
+        },
+        {
+          "text": "En el año segundo",
+          "isCorrect": true
+        },
+        {
+          "text": "En el año tercero",
+          "isCorrect": false
+        },
+        {
+          "text": "En el año séptimo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién era el gobernador de Judá?",
+      "explanation": "Hageo 1:1 menciona a Zorobabel hijo de Sealtiel, gobernador de Judá.",
+      "bibleReference": "Hageo 1:1",
+      "answers": [
+        {
+          "text": "Zorobabel hijo de Sealtiel",
+          "isCorrect": true
+        },
+        {
+          "text": "Josué hijo de Josadac",
+          "isCorrect": false
+        },
+        {
+          "text": "Esdras el escriba",
+          "isCorrect": false
+        },
+        {
+          "text": "Darío el rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decía este pueblo acerca de la casa de Jehová?",
+      "explanation": "Hageo 1:2 dice que el pueblo decía que aún no había venido el tiempo de que la casa de Jehová fuera reedificada.",
+      "bibleReference": "Hageo 1:2",
+      "answers": [
+        {
+          "text": "Que ya estaba terminada",
+          "isCorrect": false
+        },
+        {
+          "text": "Que debía construirse en otro monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era demasiado pequeña",
+          "isCorrect": false
+        },
+        {
+          "text": "Que aún no era tiempo de reedificarla",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué clase de casas moraba el pueblo mientras la casa de Jehová estaba desierta?",
+      "explanation": "Hageo 1:4 pregunta si era tiempo de morar en casas enmaderadas mientras la casa de Jehová estaba desierta.",
+      "bibleReference": "Hageo 1:4",
+      "answers": [
+        {
+          "text": "En tiendas de pieles",
+          "isCorrect": false
+        },
+        {
+          "text": "En cuevas de los montes",
+          "isCorrect": false
+        },
+        {
+          "text": "En casas enmaderadas",
+          "isCorrect": true
+        },
+        {
+          "text": "En palacios de marfil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde recibía su jornal el que trabajaba a jornal?",
+      "explanation": "Hageo 1:6 dice que el que anda a jornal recibe su jornal en trapo horadado.",
+      "bibleReference": "Hageo 1:6",
+      "answers": [
+        {
+          "text": "En trapo horadado",
+          "isCorrect": true
+        },
+        {
+          "text": "En una bolsa de cuero",
+          "isCorrect": false
+        },
+        {
+          "text": "En un cántaro roto",
+          "isCorrect": false
+        },
+        {
+          "text": "En la mano del rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandó Jehová traer del monte para reedificar la casa?",
+      "explanation": "Hageo 1:8 dice: «Subid al monte, y traed madera, y reedificad la casa».",
+      "bibleReference": "Hageo 1:8",
+      "answers": [
+        {
+          "text": "Piedras labradas",
+          "isCorrect": false
+        },
+        {
+          "text": "Plata y oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Madera",
+          "isCorrect": true
+        },
+        {
+          "text": "Agua del río",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué buscaban mucho y hallaban poco, según Jehová?",
+      "explanation": "Hageo 1:9 explica que era porque la casa de Jehová estaba desierta y cada uno corría a su propia casa.",
+      "bibleReference": "Hageo 1:9",
+      "answers": [
+        {
+          "text": "Porque habían olvidado guardar el sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque su casa estaba desierta y cada uno corría a la suya",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque sus enemigos les robaban la cosecha",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no habían pagado tributo al rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se detuvo de los cielos sobre el pueblo?",
+      "explanation": "Hageo 1:10 dice que se detuvo de los cielos la lluvia, y la tierra detuvo sus frutos.",
+      "bibleReference": "Hageo 1:10",
+      "answers": [
+        {
+          "text": "La luz del sol",
+          "isCorrect": false
+        },
+        {
+          "text": "El viento del norte",
+          "isCorrect": false
+        },
+        {
+          "text": "La nieve",
+          "isCorrect": false
+        },
+        {
+          "text": "La lluvia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo reaccionó el pueblo al oír la voz de Jehová y las palabras de Haggeo?",
+      "explanation": "Hageo 1:12 dice que oyeron la voz de Jehová y que el pueblo temió delante de Jehová.",
+      "bibleReference": "Hageo 1:12",
+      "answers": [
+        {
+          "text": "Temió delante de Jehová",
+          "isCorrect": true
+        },
+        {
+          "text": "Se burló del profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Huyó a Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Se enojó contra Zorobabel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué día vinieron a hacer obra en la casa de Jehová?",
+      "explanation": "Hageo 1:14-15 dice que vinieron e hicieron obra en la casa de Jehová el día veinte y cuatro del mes sexto.",
+      "bibleReference": "Hageo 1:14-15",
+      "answers": [
+        {
+          "text": "El día diez del mes séptimo",
+          "isCorrect": false
+        },
+        {
+          "text": "El día veinte y cuatro del mes sexto",
+          "isCorrect": true
+        },
+        {
+          "text": "El día quince del mes octavo",
+          "isCorrect": false
+        },
+        {
+          "text": "El día treinta del mes quinto",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

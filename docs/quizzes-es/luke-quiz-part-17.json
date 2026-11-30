@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 17",
+  "description": "Diez preguntas sobre Lucas 17: el perdón, la fe como un grano de mostaza, los diez leprosos y los días del Hijo del hombre.",
+  "slug": "luke-quiz-part-17",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según Jesús, ¿qué le fuera mejor al que escandaliza a uno de estos pequeñitos?",
+      "explanation": "Lucas 17:2 dice que mejor le fuera si le pusiesen al cuello una piedra de molino y le lanzasen en el mar.",
+      "bibleReference": "Lucas 17:2",
+      "answers": [
+        {
+          "text": "Que le echasen fuera de la sinagoga para siempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que le lanzasen al mar con una piedra de molino al cuello",
+          "isCorrect": true
+        },
+        {
+          "text": "Que le vendiesen como siervo con toda su casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no hubiese nacido nunca en el mundo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas veces al día dijo Jesús que hay que perdonar al hermano que vuelve diciendo «pésame»?",
+      "explanation": "Lucas 17:4 dice: si siete veces al día pecare contra ti, y siete veces al día se volviere á ti, diciendo, pésame, perdónale.",
+      "bibleReference": "Lucas 17:4",
+      "answers": [
+        {
+          "text": "Tres veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete veces",
+          "isCorrect": true
+        },
+        {
+          "text": "Diez veces",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Con fe como un grano de mostaza, ¿qué podrían decir a este sicómoro?",
+      "explanation": "Lucas 17:6 dice que dirían a este sicómoro: Desarráigate, y plántate en el mar; y os obedecerá.",
+      "bibleReference": "Lucas 17:6",
+      "answers": [
+        {
+          "text": "Desarráigate, y plántate en el mar",
+          "isCorrect": true
+        },
+        {
+          "text": "Da fruto en este mismo día",
+          "isCorrect": false
+        },
+        {
+          "text": "Sécate desde las raíces",
+          "isCorrect": false
+        },
+        {
+          "text": "Crece hasta llegar al cielo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debían decir los discípulos cuando hubieran hecho todo lo mandado?",
+      "explanation": "Lucas 17:10 dice que debían decir: Siervos inútiles somos, porque lo que debíamos hacer, hicimos.",
+      "bibleReference": "Lucas 17:10",
+      "answers": [
+        {
+          "text": "Hemos sido fieles en todo",
+          "isCorrect": false
+        },
+        {
+          "text": "Danos ya nuestro salario",
+          "isCorrect": false
+        },
+        {
+          "text": "Ahora nos sentaremos a la mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Siervos inútiles somos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandó Jesús a los diez hombres leprosos?",
+      "explanation": "Lucas 17:14 dice que les dijo: Id, mostraos á los sacerdotes; y yendo ellos, fueron limpios.",
+      "bibleReference": "Lucas 17:14",
+      "answers": [
+        {
+          "text": "Que se lavaran siete veces en el Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ofrecieran un cordero en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que volvieran a su aldea en silencio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fueran a mostrarse a los sacerdotes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De qué pueblo era el único leproso que volvió a dar gracias?",
+      "explanation": "Lucas 17:16 dice que se derribó sobre el rostro a sus pies dándole gracias, y éste era Samaritano.",
+      "bibleReference": "Lucas 17:16",
+      "answers": [
+        {
+          "text": "Era Samaritano",
+          "isCorrect": true
+        },
+        {
+          "text": "Era Galileo",
+          "isCorrect": false
+        },
+        {
+          "text": "Era Romano",
+          "isCorrect": false
+        },
+        {
+          "text": "Era Levita",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué respondió Jesús a los Fariseos sobre dónde está el reino de Dios?",
+      "explanation": "Lucas 17:21 dice: he aquí el reino de Dios entre vosotros está.",
+      "bibleReference": "Lucas 17:21",
+      "answers": [
+        {
+          "text": "Que está en el templo de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el reino de Dios está entre ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que vendrá con grandes señales",
+          "isCorrect": false
+        },
+        {
+          "text": "Que está lejos, en el desierto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué llovió del cielo el día que Lot salió de Sodoma?",
+      "explanation": "Lucas 17:29 dice que el día que Lot salió de Sodoma, llovió del cielo fuego y azufre, y destruyó a todos.",
+      "bibleReference": "Lucas 17:29",
+      "answers": [
+        {
+          "text": "Agua y granizo",
+          "isCorrect": false
+        },
+        {
+          "text": "Piedras y ceniza",
+          "isCorrect": false
+        },
+        {
+          "text": "Fuego y azufre",
+          "isCorrect": true
+        },
+        {
+          "text": "Sangre y polvo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién dijo Jesús que se acordaran?",
+      "explanation": "Lucas 17:32 dice: Acordaos de la mujer de Lot.",
+      "bibleReference": "Lucas 17:32",
+      "answers": [
+        {
+          "text": "De la mujer de Lot",
+          "isCorrect": true
+        },
+        {
+          "text": "Del arca de Noé",
+          "isCorrect": false
+        },
+        {
+          "text": "De los hijos de Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "De la viuda de Sidón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando le preguntaron «¿Dónde, Señor?», ¿qué dijo Jesús que se juntarán donde esté el cuerpo?",
+      "explanation": "Lucas 17:37 dice: Donde estuviere el cuerpo, allá se juntarán también las águilas.",
+      "bibleReference": "Lucas 17:37",
+      "answers": [
+        {
+          "text": "Los cuervos",
+          "isCorrect": false
+        },
+        {
+          "text": "Las águilas",
+          "isCorrect": true
+        },
+        {
+          "text": "Las palomas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ángeles",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Juan Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Juan 3: Nicodemo y el nuevo nacimiento, el amor de Dios por el mundo, la luz y las tinieblas y el último testimonio de Juan.",
+  "slug": "john-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A qué grupo pertenecía Nicodemo?",
+      "explanation": "Nicodemo era un hombre de los Fariseos, príncipe de los Judíos.",
+      "bibleReference": "Juan 3:1",
+      "answers": [
+        {
+          "text": "A los Saduceos",
+          "isCorrect": false
+        },
+        {
+          "text": "A los Levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "A los Samaritanos",
+          "isCorrect": false
+        },
+        {
+          "text": "A los Fariseos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo vino Nicodemo a Jesús?",
+      "explanation": "El texto dice que Nicodemo vino a Jesús de noche.",
+      "bibleReference": "Juan 3:2",
+      "answers": [
+        {
+          "text": "Al mediodía",
+          "isCorrect": false
+        },
+        {
+          "text": "De noche",
+          "isCorrect": true
+        },
+        {
+          "text": "En sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Al amanecer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Jesús, ¿quién no puede ver el reino de Dios?",
+      "explanation": "Jesús dijo: el que no naciere otra vez, no puede ver el reino de Dios.",
+      "bibleReference": "Juan 3:3",
+      "answers": [
+        {
+          "text": "El que no guarda el sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "El que no es hijo de Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "El que no naciere otra vez",
+          "isCorrect": true
+        },
+        {
+          "text": "El que no ayuna",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué compara Jesús a todo aquel que es nacido del Espíritu?",
+      "explanation": "Dice que el viento sopla de donde quiere y no sabes de dónde viene ni a dónde va; así es todo aquel que es nacido del Espíritu.",
+      "bibleReference": "Juan 3:8",
+      "answers": [
+        {
+          "text": "Con el viento",
+          "isCorrect": true
+        },
+        {
+          "text": "Con el agua del río",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una semilla",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la luz del sol",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué levantó Moisés en el desierto, según la comparación de Jesús?",
+      "explanation": "Como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del hombre sea levantado.",
+      "bibleReference": "Juan 3:14",
+      "answers": [
+        {
+          "text": "El tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Las tablas de piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Una vara de almendro",
+          "isCorrect": false
+        },
+        {
+          "text": "La serpiente",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 16, ¿qué ha dado Dios por haber amado de tal manera al mundo?",
+      "explanation": "De tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree no se pierda.",
+      "bibleReference": "Juan 3:16",
+      "answers": [
+        {
+          "text": "La ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "El pan del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "A su Hijo unigénito",
+          "isCorrect": true
+        },
+        {
+          "text": "Un nuevo templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué consiste la condenación, según el versículo 19?",
+      "explanation": "La luz vino al mundo, y los hombres amaron más las tinieblas que la luz, porque sus obras eran malas.",
+      "bibleReference": "Juan 3:19",
+      "answers": [
+        {
+          "text": "En que los hombres no ofrecieron sacrificios en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En que los hombres amaron más las tinieblas que la luz",
+          "isCorrect": true
+        },
+        {
+          "text": "En que no guardaron las fiestas de sus padres",
+          "isCorrect": false
+        },
+        {
+          "text": "En que no conocieron la ley que dio Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde bautizaba también Juan, y por qué allí?",
+      "explanation": "Juan bautizaba en Enón junto a Salim, porque había allí muchas aguas.",
+      "bibleReference": "Juan 3:23",
+      "answers": [
+        {
+          "text": "En Enón junto a Salim, porque había muchas aguas",
+          "isCorrect": true
+        },
+        {
+          "text": "En Jerusalem, junto al templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En Caná, porque allí vivían sus discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "En el mar de Galilea, por las barcas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Juan sobre sí mismo y sobre Jesús en el versículo 30?",
+      "explanation": "Juan dijo: A él conviene crecer, mas a mí menguar.",
+      "bibleReference": "Juan 3:30",
+      "answers": [
+        {
+          "text": "Yo bautizo con agua y él enseña",
+          "isCorrect": false
+        },
+        {
+          "text": "Los dos somos profetas de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Él es menor que yo y viene detrás",
+          "isCorrect": false
+        },
+        {
+          "text": "A él conviene crecer, mas a mí menguar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ha dado el Padre en la mano del Hijo?",
+      "explanation": "El texto dice: El Padre ama al Hijo, y todas las cosas dio en su mano.",
+      "bibleReference": "Juan 3:35",
+      "answers": [
+        {
+          "text": "Todas las cosas",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "La tierra de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "Las llaves de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

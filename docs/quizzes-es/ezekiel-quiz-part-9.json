@@ -37,7 +37,7 @@
       "bibleReference": "Ezequiel 9:2",
       "answers": [
         {
-          "text": "Un incensario",
+          "text": "Un incensario de oro",
           "isCorrect": false
         },
         {
@@ -46,11 +46,11 @@
         },
         {
           "text": "Una escribanía de escribano",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
-          "text": "Una espada",
-          "isCorrect": true
+          "text": "Una espada afilada",
+          "isCorrect": false
         }
       ]
     },
@@ -60,12 +60,12 @@
       "bibleReference": "Ezequiel 9:3",
       "answers": [
         {
-          "text": "De sobre el querubín sobre el cual había estado",
-          "isCorrect": false
+          "text": "De sobre el querubín",
+          "isCorrect": true
         },
         {
           "text": "Del monte de los Olivos",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "De en medio del fuego del altar",
@@ -87,12 +87,12 @@
           "isCorrect": false
         },
         {
-          "text": "A los que gimen y claman por las abominaciones",
-          "isCorrect": false
+          "text": "A los que gimen y claman",
+          "isCorrect": true
         },
         {
           "text": "A los sacerdotes del templo",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "A todos los niños",
@@ -129,12 +129,8 @@
       "bibleReference": "Ezequiel 9:6",
       "answers": [
         {
-          "text": "No llegar a él",
-          "isCorrect": false
-        },
-        {
           "text": "Llevarlo cautivo",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "Herirlo primero",
@@ -143,6 +139,10 @@
         {
           "text": "Encerrarlo en el templo",
           "isCorrect": false
+        },
+        {
+          "text": "No llegar a él",
+          "isCorrect": true
         }
       ]
     },
@@ -152,20 +152,20 @@
       "bibleReference": "Ezequiel 9:7",
       "answers": [
         {
-          "text": "Cerrar sus puertas",
+          "text": "Cerrar sus puertas y guardarlos bien",
           "isCorrect": false
         },
         {
-          "text": "Quemarlos con fuego",
+          "text": "Quemarlos con el fuego del altar",
           "isCorrect": false
         },
         {
           "text": "Contaminar la casa y henchir los atrios de muertos",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
-          "text": "Limpiarlos con agua",
-          "isCorrect": true
+          "text": "Limpiarlos y llenarlos de incienso",
+          "isCorrect": false
         }
       ]
     },
@@ -180,11 +180,11 @@
         },
         {
           "text": "¿Has de destruir todo el resto de Israel?",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "¿Hasta cuándo callarás?",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "¿Quién reinará en Jerusalem?",
@@ -198,12 +198,8 @@
       "bibleReference": "Ezequiel 9:9",
       "answers": [
         {
-          "text": "De sangres",
-          "isCorrect": false
-        },
-        {
           "text": "De oro y plata",
-          "isCorrect": true
+          "isCorrect": false
         },
         {
           "text": "De langostas",
@@ -212,6 +208,10 @@
         {
           "text": "De extranjeros",
           "isCorrect": false
+        },
+        {
+          "text": "De sangres",
+          "isCorrect": true
         }
       ]
     },
@@ -230,11 +230,11 @@
         },
         {
           "text": "Hecho he conforme a todo lo que me mandaste",
-          "isCorrect": false
+          "isCorrect": true
         },
         {
           "text": "No hallé a nadie con la señal",
-          "isCorrect": true
+          "isCorrect": false
         }
       ]
     }

@@ -1,0 +1,242 @@
+{
+  "title": "Hechos Quiz bíblico - Capítulo 24",
+  "description": "Diez preguntas sobre Hechos 24: la acusación de Tértulo, la defensa de Pablo ante Félix y los dos años que Pablo quedó preso en Cesarea.",
+  "slug": "acts-quiz-part-24",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo se llamaba el orador que descendió con el sumo sacerdote Ananías para acusar a Pablo?",
+      "explanation": "Ananías descendió con algunos ancianos y un cierto Tértulo, orador, y comparecieron ante el gobernador contra Pablo.",
+      "bibleReference": "Hechos 24:1",
+      "answers": [
+        {
+          "text": "Gamaliel",
+          "isCorrect": false
+        },
+        {
+          "text": "Alejandro",
+          "isCorrect": false
+        },
+        {
+          "text": "Tértulo",
+          "isCorrect": true
+        },
+        {
+          "text": "Demetrio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos días después descendió Ananías al gobernador?",
+      "explanation": "El texto dice que cinco días después descendió el sumo sacerdote Ananías con algunos de los ancianos.",
+      "bibleReference": "Hechos 24:1",
+      "answers": [
+        {
+          "text": "Cinco días",
+          "isCorrect": true
+        },
+        {
+          "text": "Tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué secta dijo Tértulo que Pablo era príncipe?",
+      "explanation": "Tértulo dijo que Pablo era pestilencial, levantador de sediciones y príncipe de la secta de los Nazarenos.",
+      "bibleReference": "Hechos 24:5",
+      "answers": [
+        {
+          "text": "De los Saduceos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los Galileos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los Samaritanos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los Nazarenos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según Pablo, ¿cuántos días hacía que había subido a adorar a Jerusalem?",
+      "explanation": "Pablo dijo que no hacía más de doce días que había subido a adorar a Jerusalem.",
+      "bibleReference": "Hechos 24:11",
+      "answers": [
+        {
+          "text": "No más de tres",
+          "isCorrect": false
+        },
+        {
+          "text": "No más de doce",
+          "isCorrect": true
+        },
+        {
+          "text": "No más de siete",
+          "isCorrect": false
+        },
+        {
+          "text": "No más de cuarenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llamaban sus acusadores al Camino conforme al cual Pablo servía a Dios?",
+      "explanation": "Pablo confesó que, conforme a aquel Camino que llaman herejía, servía al Dios de sus padres.",
+      "bibleReference": "Hechos 24:14",
+      "answers": [
+        {
+          "text": "Herejía",
+          "isCorrect": true
+        },
+        {
+          "text": "Idolatría",
+          "isCorrect": false
+        },
+        {
+          "text": "Locura",
+          "isCorrect": false
+        },
+        {
+          "text": "Blasfemia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué dijo Pablo que había venido a su nación después de muchos años?",
+      "explanation": "Pablo dijo que, pasados muchos años, vino a hacer limosnas a su nación, y ofrendas.",
+      "bibleReference": "Hechos 24:17",
+      "answers": [
+        {
+          "text": "Para pedir cartas contra los santos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para celebrar la fiesta de los tabernáculos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para hacer limosnas y ofrendas",
+          "isCorrect": true
+        },
+        {
+          "text": "Para buscar a su familia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes hallaron a Pablo purificado en el templo?",
+      "explanation": "Pablo dijo que unos Judíos de Asia le hallaron purificado en el templo, sin multitud ni alboroto.",
+      "bibleReference": "Hechos 24:18",
+      "answers": [
+        {
+          "text": "Unos soldados romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Unos Judíos de Asia",
+          "isCorrect": true
+        },
+        {
+          "text": "Los ancianos de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Unos Judíos de Alejandría",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba la mujer de Félix, que era Judía?",
+      "explanation": "Algunos días después vino Félix con Drusila, su mujer, que era Judía, y oyó a Pablo sobre la fe en Jesucristo.",
+      "bibleReference": "Hechos 24:24",
+      "answers": [
+        {
+          "text": "Bernice",
+          "isCorrect": false
+        },
+        {
+          "text": "Priscila",
+          "isCorrect": false
+        },
+        {
+          "text": "Lidia",
+          "isCorrect": false
+        },
+        {
+          "text": "Drusila",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo reaccionó Félix cuando Pablo habló de la justicia, la continencia y el juicio venidero?",
+      "explanation": "Félix, espantado, respondió: Ahora vete; cuando tenga oportunidad te llamaré.",
+      "bibleReference": "Hechos 24:25",
+      "answers": [
+        {
+          "text": "Se convirtió y pidió ser bautizado",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandó que le azotaran",
+          "isCorrect": false
+        },
+        {
+          "text": "Le soltó en ese mismo momento",
+          "isCorrect": false
+        },
+        {
+          "text": "Se espantó y le dijo que se fuera por ahora",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién sucedió a Félix al cabo de dos años?",
+      "explanation": "Al cabo de dos años Félix recibió por sucesor a Porcio Festo, y dejó preso a Pablo para ganar la gracia de los Judíos.",
+      "bibleReference": "Hechos 24:27",
+      "answers": [
+        {
+          "text": "Porcio Festo",
+          "isCorrect": true
+        },
+        {
+          "text": "Claudio Lisias",
+          "isCorrect": false
+        },
+        {
+          "text": "El rey Agripa",
+          "isCorrect": false
+        },
+        {
+          "text": "Julio el centurión",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

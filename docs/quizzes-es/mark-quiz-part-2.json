@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Marcos 2: el paralítico bajado por el techo, el llamamiento de Leví, la pregunta sobre el ayuno y Jesús como Señor del sábado.",
+  "slug": "mark-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Por cuántas personas era traído el paralítico?",
+      "explanation": "Marcos 2:3 dice que vinieron trayendo un paralítico, que era traído por cuatro.",
+      "bibleReference": "Marcos 2:3",
+      "answers": [
+        {
+          "text": "Por dos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por seis",
+          "isCorrect": false
+        },
+        {
+          "text": "Por doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Por cuatro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron para llegar a Jesús a pesar del gentío?",
+      "explanation": "Como no podían llegar a él, descubrieron el techo y, haciendo una abertura, bajaron el lecho del paralítico.",
+      "bibleReference": "Marcos 2:4",
+      "answers": [
+        {
+          "text": "Rompieron la puerta de la casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Descubrieron el techo y bajaron el lecho",
+          "isCorrect": true
+        },
+        {
+          "text": "Esperaron hasta la noche",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo llevaron por una ventana",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús primero al paralítico al ver la fe de ellos?",
+      "explanation": "Viendo Jesús la fe de ellos, dijo al paralítico: Hijo, tus pecados te son perdonados.",
+      "bibleReference": "Marcos 2:5",
+      "answers": [
+        {
+          "text": "Hijo, tus pecados te son perdonados",
+          "isCorrect": true
+        },
+        {
+          "text": "Ve y muéstrate al sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "No temas, cree solamente",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu fe te ha salvado, ve en paz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué pensaban los escribas cuando Jesús habló así?",
+      "explanation": "Pensaban: ¿Por qué habla éste así? Blasfemias dice. ¿Quién puede perdonar pecados, sino solo Dios?",
+      "bibleReference": "Marcos 2:6-7",
+      "answers": [
+        {
+          "text": "Que era un gran profeta enviado por Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era Elías que había vuelto del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que blasfemaba, pues solo Dios perdona pecados",
+          "isCorrect": true
+        },
+        {
+          "text": "Que tenía un espíritu inmundo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién era hijo Leví, a quien Jesús llamó en el banco de los tributos?",
+      "explanation": "Jesús vio a Leví, hijo de Alfeo, sentado al banco de los públicos tributos, y le dijo: Sígueme.",
+      "bibleReference": "Marcos 2:14",
+      "answers": [
+        {
+          "text": "De Zebedeo",
+          "isCorrect": false
+        },
+        {
+          "text": "De Jonás",
+          "isCorrect": false
+        },
+        {
+          "text": "De Alfeo",
+          "isCorrect": true
+        },
+        {
+          "text": "De Timeo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué ejemplo respondió Jesús a quienes criticaban que comiera con publicanos y pecadores?",
+      "explanation": "Jesús dijo: Los sanos no tienen necesidad de médico, mas los que tienen mal; no vino a llamar a justos sino a pecadores.",
+      "bibleReference": "Marcos 2:16-17",
+      "answers": [
+        {
+          "text": "Los sanos no tienen necesidad de médico",
+          "isCorrect": true
+        },
+        {
+          "text": "El pastor busca la oveja perdida",
+          "isCorrect": false
+        },
+        {
+          "text": "La luz no se esconde bajo el almud",
+          "isCorrect": false
+        },
+        {
+          "text": "El grano de trigo debe morir",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no pueden ayunar los que están de bodas, según Jesús?",
+      "explanation": "Jesús dijo que no pueden ayunar mientras el esposo está con ellos; ayunarán cuando el esposo les sea quitado.",
+      "bibleReference": "Marcos 2:19-20",
+      "answers": [
+        {
+          "text": "Porque es día de sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ya ayunaron antes",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque la ley lo prohíbe",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el esposo está con ellos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde se debe echar el vino nuevo?",
+      "explanation": "Jesús dijo que el vino nuevo rompe los odres viejos; el vino nuevo en odres nuevos se ha de echar.",
+      "bibleReference": "Marcos 2:22",
+      "answers": [
+        {
+          "text": "En odres viejos",
+          "isCorrect": false
+        },
+        {
+          "text": "En odres nuevos",
+          "isCorrect": true
+        },
+        {
+          "text": "En vasijas de barro",
+          "isCorrect": false
+        },
+        {
+          "text": "En tinajas de piedra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién era sumo pontífice cuando David comió los panes de la proposición?",
+      "explanation": "Jesús recordó cómo David entró en la casa de Dios, siendo Abiathar sumo pontífice, y comió los panes de la proposición.",
+      "bibleReference": "Marcos 2:25-26",
+      "answers": [
+        {
+          "text": "Abiathar",
+          "isCorrect": true
+        },
+        {
+          "text": "Caifás",
+          "isCorrect": false
+        },
+        {
+          "text": "Eleazar",
+          "isCorrect": false
+        },
+        {
+          "text": "Sadoc",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Jesús sobre el sábado al final del capítulo?",
+      "explanation": "Dijo que el sábado fue hecho por causa del hombre, y no el hombre por causa del sábado; así que el Hijo del hombre es Señor aun del sábado.",
+      "bibleReference": "Marcos 2:27-28",
+      "answers": [
+        {
+          "text": "Que debía guardarse sin comer",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fue hecho por causa del hombre",
+          "isCorrect": true
+        },
+        {
+          "text": "Que solo los sacerdotes podían trabajar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que había sido abolido",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
