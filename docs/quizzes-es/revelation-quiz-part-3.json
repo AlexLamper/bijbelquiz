@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Apocalipsis 3: los mensajes a las iglesias de Sardis, Filadelfia y Laodicea: velar, la puerta abierta y la tibieza.",
+  "slug": "revelation-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué reprocha el Señor a la iglesia de Sardis en el versículo 1?",
+      "explanation": "El versículo 1 dice a Sardis: tienes nombre que vives, y estás muerto.",
+      "bibleReference": "Apocalipsis 3:1",
+      "answers": [
+        {
+          "text": "Que persigue a los profetas y a los santos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que adora imágenes de oro y de plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tiene nombre de que vive, pero está muerta",
+          "isCorrect": true
+        },
+        {
+          "text": "Que desprecia a los pobres de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Si Sardis no vela, ¿cómo vendrá el Señor a ella?",
+      "explanation": "El versículo 3 dice: si no velares, vendré a ti como ladrón, y no sabrás en qué hora vendré a ti.",
+      "bibleReference": "Apocalipsis 3:3",
+      "answers": [
+        {
+          "text": "Como ladrón",
+          "isCorrect": true
+        },
+        {
+          "text": "Como relámpago",
+          "isCorrect": false
+        },
+        {
+          "text": "Como león",
+          "isCorrect": false
+        },
+        {
+          "text": "Como rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué libro promete el Señor no borrar el nombre del que venciere?",
+      "explanation": "El versículo 5 dice que el que venciere será vestido de vestiduras blancas, y no borrará su nombre del libro de la vida.",
+      "bibleReference": "Apocalipsis 3:5",
+      "answers": [
+        {
+          "text": "Del libro de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Del libro de los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Del libro de memoria",
+          "isCorrect": false
+        },
+        {
+          "text": "Del libro de la vida",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué llave tiene el que habla a la iglesia de Filadelfia?",
+      "explanation": "El versículo 7 dice que el Santo, el Verdadero, tiene la llave de David: abre y ninguno cierra, y cierra y ninguno abre.",
+      "bibleReference": "Apocalipsis 3:7",
+      "answers": [
+        {
+          "text": "La llave del abismo",
+          "isCorrect": false
+        },
+        {
+          "text": "La llave de David",
+          "isCorrect": true
+        },
+        {
+          "text": "La llave del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "La llave de Sion",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ha dado el Señor delante de la iglesia de Filadelfia?",
+      "explanation": "El versículo 8 dice: he dado una puerta abierta delante de ti, la cual ninguno puede cerrar.",
+      "bibleReference": "Apocalipsis 3:8",
+      "answers": [
+        {
+          "text": "Un candelero de oro encendido",
+          "isCorrect": false
+        },
+        {
+          "text": "Una mesa preparada para cenar",
+          "isCorrect": false
+        },
+        {
+          "text": "Una puerta abierta que nadie puede cerrar",
+          "isCorrect": true
+        },
+        {
+          "text": "Un camino estrecho y seguro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 12, ¿qué hará el Señor del que venciere?",
+      "explanation": "El versículo 12 dice: al que venciere, yo lo haré columna en el templo de mi Dios, y nunca más saldrá fuera.",
+      "bibleReference": "Apocalipsis 3:12",
+      "answers": [
+        {
+          "text": "Portero de la ciudad santa",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacerdote del altar de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Piedra del muro de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Columna en el templo de su Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo describe el Señor a la iglesia de Laodicea?",
+      "explanation": "Los versículos 15 y 16 dicen que Laodicea no es fría ni caliente, sino tibia, y por eso será vomitada de su boca.",
+      "bibleReference": "Apocalipsis 3:15-16",
+      "answers": [
+        {
+          "text": "Tibia",
+          "isCorrect": true
+        },
+        {
+          "text": "Fría",
+          "isCorrect": false
+        },
+        {
+          "text": "Caliente",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué debe ungir sus ojos Laodicea para que vea?",
+      "explanation": "El versículo 18 le aconseja ungir sus ojos con colirio, para que vea.",
+      "bibleReference": "Apocalipsis 3:18",
+      "answers": [
+        {
+          "text": "Con aceite",
+          "isCorrect": false
+        },
+        {
+          "text": "Con colirio",
+          "isCorrect": true
+        },
+        {
+          "text": "Con bálsamo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con mirra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hará el Señor si alguno oye su voz y abre la puerta?",
+      "explanation": "El versículo 20 dice que si alguno oyere su voz y abriere la puerta, entrará a él, y cenará con él, y él con el Señor.",
+      "bibleReference": "Apocalipsis 3:20",
+      "answers": [
+        {
+          "text": "Entrará a él y cenará con él",
+          "isCorrect": true
+        },
+        {
+          "text": "Le dará una corona de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Le enseñará toda la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Le llevará al desierto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 21, ¿qué dará el Señor al que venciere?",
+      "explanation": "El versículo 21 dice que al que venciere le dará que se siente con él en su trono, así como él se ha sentado con su Padre en su trono.",
+      "bibleReference": "Apocalipsis 3:21",
+      "answers": [
+        {
+          "text": "Que gobierne una gran ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lleve un cetro de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se siente con él en su trono",
+          "isCorrect": true
+        },
+        {
+          "text": "Que habite en un palacio",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

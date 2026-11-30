@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 15",
+  "description": "Diez preguntas sobre Apocalipsis 15: los siete ángeles con las siete plagas postreras, el cántico de Moisés y del Cordero y las siete copas de oro.",
+  "slug": "revelation-quiz-part-15",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué tenían los siete ángeles de la señal grande y admirable?",
+      "explanation": "Apocalipsis 15:1 dice que eran siete ángeles que tenían las siete plagas postreras, porque en ellas es consumada la ira de Dios.",
+      "bibleReference": "Apocalipsis 15:1",
+      "answers": [
+        {
+          "text": "Las siete trompetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Las siete plagas postreras",
+          "isCorrect": true
+        },
+        {
+          "text": "Los siete sellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Las siete estrellas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué clase de mar vio el narrador?",
+      "explanation": "Apocalipsis 15:2 dice: vi así como un mar de vidrio mezclado con fuego.",
+      "bibleReference": "Apocalipsis 15:2",
+      "answers": [
+        {
+          "text": "Un mar de aguas amargas y negras",
+          "isCorrect": false
+        },
+        {
+          "text": "Un río de agua viva y clara",
+          "isCorrect": false
+        },
+        {
+          "text": "Un lago de fuego y azufre",
+          "isCorrect": false
+        },
+        {
+          "text": "Un mar de vidrio mezclado con fuego",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenían los que habían alcanzado la victoria de la bestia?",
+      "explanation": "Apocalipsis 15:2 dice que estaban sobre el mar de vidrio, teniendo las arpas de Dios.",
+      "bibleReference": "Apocalipsis 15:2",
+      "answers": [
+        {
+          "text": "Las arpas de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Palmas en sus manos",
+          "isCorrect": false
+        },
+        {
+          "text": "Coronas de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Copas de incienso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué cántico cantan los vencedores?",
+      "explanation": "Apocalipsis 15:3 dice que cantan el cántico de Moisés siervo de Dios, y el cántico del Cordero.",
+      "bibleReference": "Apocalipsis 15:3",
+      "answers": [
+        {
+          "text": "El de David y el de Salomón",
+          "isCorrect": false
+        },
+        {
+          "text": "El de los veinticuatro ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "El de Moisés y el del Cordero",
+          "isCorrect": true
+        },
+        {
+          "text": "El de los cuatro animales",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué título llaman a Dios al final de 15:3?",
+      "explanation": "Apocalipsis 15:3 termina diciendo: justos y verdaderos son tus caminos, Rey de los santos.",
+      "bibleReference": "Apocalipsis 15:3",
+      "answers": [
+        {
+          "text": "Señor de los ejércitos",
+          "isCorrect": false
+        },
+        {
+          "text": "Pastor de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Padre de las luces",
+          "isCorrect": false
+        },
+        {
+          "text": "Rey de los santos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el cántico, ¿por qué vendrán todas las naciones y adorarán delante de Dios?",
+      "explanation": "Apocalipsis 15:4 dice que todas las naciones vendrán y adorarán delante de ti, porque tus juicios son manifestados.",
+      "bibleReference": "Apocalipsis 15:4",
+      "answers": [
+        {
+          "text": "Porque Babilonia ha caído",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque sus juicios son manifestados",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque el templo fue medido",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el dragón fue vencido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fue abierto en el cielo después de estas cosas?",
+      "explanation": "Apocalipsis 15:5 dice que el templo del tabernáculo del testimonio fue abierto en el cielo.",
+      "bibleReference": "Apocalipsis 15:5",
+      "answers": [
+        {
+          "text": "El libro de la vida del Cordero",
+          "isCorrect": false
+        },
+        {
+          "text": "El pozo del abismo",
+          "isCorrect": false
+        },
+        {
+          "text": "El templo del tabernáculo del testimonio",
+          "isCorrect": true
+        },
+        {
+          "text": "Las puertas de la ciudad santa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué estaban vestidos los siete ángeles que salieron del templo?",
+      "explanation": "Apocalipsis 15:6 dice que estaban vestidos de un lino limpio y blanco, y ceñidos alrededor de los pechos con bandas de oro.",
+      "bibleReference": "Apocalipsis 15:6",
+      "answers": [
+        {
+          "text": "De lino limpio y blanco",
+          "isCorrect": true
+        },
+        {
+          "text": "De púrpura y escarlata",
+          "isCorrect": false
+        },
+        {
+          "text": "De sacos de cilicio",
+          "isCorrect": false
+        },
+        {
+          "text": "De pieles de oveja",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién dio a los siete ángeles las siete copas de oro?",
+      "explanation": "Apocalipsis 15:7 dice que uno de los cuatro animales dio a los siete ángeles siete copas de oro, llenas de la ira de Dios.",
+      "bibleReference": "Apocalipsis 15:7",
+      "answers": [
+        {
+          "text": "Uno de los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno de los cuatro animales",
+          "isCorrect": true
+        },
+        {
+          "text": "El ángel del altar",
+          "isCorrect": false
+        },
+        {
+          "text": "El que estaba en la nube",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta cuándo no podía nadie entrar en el templo lleno de humo?",
+      "explanation": "Apocalipsis 15:8 dice que ninguno podía entrar en el templo hasta que fuesen consumadas las siete plagas de los siete ángeles.",
+      "bibleReference": "Apocalipsis 15:8",
+      "answers": [
+        {
+          "text": "Hasta que sonara la última trompeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta que se abriera el séptimo sello",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta que se cumplieran las siete plagas",
+          "isCorrect": true
+        },
+        {
+          "text": "Hasta que cayera la gran Babilonia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

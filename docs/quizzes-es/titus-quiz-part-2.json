@@ -1,0 +1,242 @@
+{
+  "title": "Tito Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Tito 2: lo que conviene a la sana doctrina para ancianos, jóvenes y siervos, y la gracia de Dios manifestada.",
+  "slug": "titus-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cuál de estas cualidades deben tener los viejos, según el versículo 2?",
+      "explanation": "Tito 2:2 dice que los viejos sean templados, graves, prudentes, sanos en la fe, en la caridad y en la paciencia.",
+      "bibleReference": "Tito 2:2",
+      "answers": [
+        {
+          "text": "Ser ricos en bienes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser sanos en la fe",
+          "isCorrect": true
+        },
+        {
+          "text": "Ser fuertes para la guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser callados en todo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué deben ser las viejas, según el versículo 3?",
+      "explanation": "Tito 2:3 pide que las viejas no sean calumniadoras ni dadas a mucho vino, sino maestras de honestidad.",
+      "bibleReference": "Tito 2:3",
+      "answers": [
+        {
+          "text": "Calumniadoras",
+          "isCorrect": false
+        },
+        {
+          "text": "Dadas a mucho vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Juezas de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Maestras de honestidad",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué deben enseñar las viejas a las mujeres jóvenes?",
+      "explanation": "Tito 2:4 dice que enseñen a las mujeres jóvenes a ser prudentes, a amar a sus maridos y a amar a sus hijos.",
+      "bibleReference": "Tito 2:4",
+      "answers": [
+        {
+          "text": "A amar a sus maridos y a sus hijos",
+          "isCorrect": true
+        },
+        {
+          "text": "A predicar en las plazas",
+          "isCorrect": false
+        },
+        {
+          "text": "A comerciar en el mercado",
+          "isCorrect": false
+        },
+        {
+          "text": "A dejar sus casas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué razón deben las jóvenes vivir así, según el versículo 5?",
+      "explanation": "Tito 2:5 termina diciendo: \"porque la palabra de Dios no sea blasfemada\".",
+      "bibleReference": "Tito 2:5",
+      "answers": [
+        {
+          "text": "Para ganar riquezas en esta vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Para agradar a los príncipes de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que la palabra de Dios no sea blasfemada",
+          "isCorrect": true
+        },
+        {
+          "text": "Para ser alabadas por todos los hombres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué deben ser los mancebos, según el versículo 6?",
+      "explanation": "Tito 2:6 dice: \"Exhorta asimismo á los mancebos á que sean comedidos\".",
+      "bibleReference": "Tito 2:6",
+      "answers": [
+        {
+          "text": "Valientes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Silenciosos",
+          "isCorrect": false
+        },
+        {
+          "text": "Comedidos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué efecto debe tener la palabra sana e irreprensible en el adversario?",
+      "explanation": "Tito 2:8 dice que el adversario se avergüence, no teniendo mal ninguno que decir de vosotros.",
+      "bibleReference": "Tito 2:8",
+      "answers": [
+        {
+          "text": "Que se enoje",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se avergüence",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se vaya lejos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se ría",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué NO deben ser los siervos con sus señores?",
+      "explanation": "Tito 2:9 pide que los siervos sean sujetos a sus señores, que agraden en todo y que no sean respondones.",
+      "bibleReference": "Tito 2:9",
+      "answers": [
+        {
+          "text": "Sujetos",
+          "isCorrect": false
+        },
+        {
+          "text": "Leales",
+          "isCorrect": false
+        },
+        {
+          "text": "Respondones",
+          "isCorrect": true
+        },
+        {
+          "text": "Agradables en todo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes trae salvación la gracia de Dios que se manifestó?",
+      "explanation": "Tito 2:11 dice que la gracia de Dios que trae salvación a todos los hombres se manifestó.",
+      "bibleReference": "Tito 2:11",
+      "answers": [
+        {
+          "text": "A todos los hombres",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo a los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo a los de Creta",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo a los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo será el pueblo propio que Jesucristo limpió para sí?",
+      "explanation": "Tito 2:14 dice que se dio a sí mismo para limpiar para sí un pueblo propio, celoso de buenas obras.",
+      "bibleReference": "Tito 2:14",
+      "answers": [
+        {
+          "text": "Rico en bienes",
+          "isCorrect": false
+        },
+        {
+          "text": "Celoso de buenas obras",
+          "isCorrect": true
+        },
+        {
+          "text": "Temido por las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Sabio en la ley",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué palabras termina el capítulo, según el versículo 15?",
+      "explanation": "Tito 2:15 dice: \"Esto habla y exhorta, y reprende con toda autoridad. Nadie te desprecie\".",
+      "bibleReference": "Tito 2:15",
+      "answers": [
+        {
+          "text": "Vuelve pronto a mí",
+          "isCorrect": false
+        },
+        {
+          "text": "Guarda silencio",
+          "isCorrect": false
+        },
+        {
+          "text": "Huye de Creta",
+          "isCorrect": false
+        },
+        {
+          "text": "Nadie te desprecie",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

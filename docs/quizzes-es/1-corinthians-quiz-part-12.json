@@ -1,0 +1,242 @@
+{
+  "title": "1 Corintios Quiz bíblico - Capítulo 12",
+  "description": "Diez preguntas sobre 1 Corintios 12: los dones espirituales que da el mismo Espíritu, el cuerpo con muchos miembros y un camino más excelente.",
+  "slug": "1-corinthians-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Por quién puede alguien llamar a Jesús Señor?",
+      "explanation": "Nadie puede llamar a Jesús Señor, sino por Espíritu Santo.",
+      "bibleReference": "1 Corintios 12:3",
+      "answers": [
+        {
+          "text": "Por la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Por su propia sabiduría",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Espíritu Santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Por los ángeles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 8, ¿qué es dado a uno por el Espíritu, mientras a otro se le da palabra de ciencia?",
+      "explanation": "A uno es dada por el Espíritu palabra de sabiduría, y a otro palabra de ciencia.",
+      "bibleReference": "1 Corintios 12:8",
+      "answers": [
+        {
+          "text": "Palabra de sabiduría",
+          "isCorrect": true
+        },
+        {
+          "text": "Muchas riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Autoridad sobre reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Una larga vida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál de estos dones aparece en la lista del versículo 10?",
+      "explanation": "La lista incluye operaciones de milagros, profecía, discreción de espíritus, géneros de lenguas e interpretación de lenguas.",
+      "bibleReference": "1 Corintios 12:10",
+      "answers": [
+        {
+          "text": "Hospitalidad con los extranjeros",
+          "isCorrect": false
+        },
+        {
+          "text": "Ayuno de muchos días",
+          "isCorrect": false
+        },
+        {
+          "text": "Limosna a los necesitados",
+          "isCorrect": false
+        },
+        {
+          "text": "Discreción de espíritus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 13, ¿quiénes son bautizados en un cuerpo por un Espíritu?",
+      "explanation": "Todos son bautizados en un cuerpo, ora Judíos o Griegos, ora siervos o libres.",
+      "bibleReference": "1 Corintios 12:13",
+      "answers": [
+        {
+          "text": "Solo los Judíos circuncidados",
+          "isCorrect": false
+        },
+        {
+          "text": "Judíos o Griegos, siervos o libres",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo los apóstoles",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo los que hablan lenguas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En el versículo 15, ¿qué miembro dice: \"Porque no soy mano, no soy del cuerpo\"?",
+      "explanation": "El versículo dice: \"Si dijere el pie: Porque no soy mano, no soy del cuerpo\".",
+      "bibleReference": "1 Corintios 12:15",
+      "answers": [
+        {
+          "text": "La oreja",
+          "isCorrect": false
+        },
+        {
+          "text": "El ojo",
+          "isCorrect": false
+        },
+        {
+          "text": "La cabeza",
+          "isCorrect": false
+        },
+        {
+          "text": "El pie",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Si todo el cuerpo fuese oído, ¿por cuál de estos sentidos pregunta el versículo 17 dónde estaría?",
+      "explanation": "Pregunta: \"Si todo fuese oído, ¿dónde estaría el olfato?\".",
+      "bibleReference": "1 Corintios 12:17",
+      "answers": [
+        {
+          "text": "El habla",
+          "isCorrect": false
+        },
+        {
+          "text": "El gusto",
+          "isCorrect": false
+        },
+        {
+          "text": "El olfato",
+          "isCorrect": true
+        },
+        {
+          "text": "El tacto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el versículo 22 de los miembros que parecen más flacos?",
+      "explanation": "Los miembros del cuerpo que parecen más flacos son mucho más necesarios.",
+      "bibleReference": "1 Corintios 12:22",
+      "answers": [
+        {
+          "text": "Que son necesarios",
+          "isCorrect": true
+        },
+        {
+          "text": "Que deben ser cortados",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no tienen honra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no son del cuerpo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Si un miembro padece, ¿qué hacen los demás miembros?",
+      "explanation": "Si un miembro padece, todos los miembros a una se duelen.",
+      "bibleReference": "1 Corintios 12:26",
+      "answers": [
+        {
+          "text": "Lo apartan del cuerpo",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos se duelen",
+          "isCorrect": true
+        },
+        {
+          "text": "Siguen como si nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Se gozan",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué puso Dios en la iglesia en tercer lugar?",
+      "explanation": "Dios puso primeramente apóstoles, luego profetas, lo tercero doctores.",
+      "bibleReference": "1 Corintios 12:28",
+      "answers": [
+        {
+          "text": "Doctores",
+          "isCorrect": true
+        },
+        {
+          "text": "Apóstoles",
+          "isCorrect": false
+        },
+        {
+          "text": "Profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ayudas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué promete mostrarles al final del capítulo?",
+      "explanation": "Les dice que procuren los mejores dones, y que él les muestra un camino más excelente.",
+      "bibleReference": "1 Corintios 12:31",
+      "answers": [
+        {
+          "text": "Un nuevo templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Una señal del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un camino más excelente",
+          "isCorrect": true
+        },
+        {
+          "text": "Una lista de los apóstoles",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

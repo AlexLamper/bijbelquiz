@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 11",
+  "description": "Diez preguntas sobre Romanos 11: el remanente por gracia, las ramas del olivo y la profundidad de la sabiduría de Dios.",
+  "slug": "romans-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De qué tribu dice ser el autor?",
+      "explanation": "Romanos 11:1 dice: también yo soy Israelita, de la simiente de Abraham, de la tribu de Benjamín.",
+      "bibleReference": "Romanos 11:1",
+      "answers": [
+        {
+          "text": "De la tribu de Benjamín",
+          "isCorrect": true
+        },
+        {
+          "text": "De la tribu de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tribu de Leví",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tribu de Efraín",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué profeta habló con Dios contra Israel diciendo que había quedado solo?",
+      "explanation": "Romanos 11:2-3 dice que Elías, hablando con Dios contra Israel, dijo: han muerto a tus profetas, y yo he quedado solo.",
+      "bibleReference": "Romanos 11:2-3",
+      "answers": [
+        {
+          "text": "Eliseo",
+          "isCorrect": false
+        },
+        {
+          "text": "Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "Elías",
+          "isCorrect": true
+        },
+        {
+          "text": "Samuel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos hombres dice Dios que se había dejado, que no habían doblado la rodilla delante de Baal?",
+      "explanation": "Romanos 11:4 dice que la divina respuesta fue: He dejado para mí siete mil hombres, que no han doblado la rodilla delante de Baal.",
+      "bibleReference": "Romanos 11:4",
+      "answers": [
+        {
+          "text": "Setecientos",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Tres mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Doce mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 6, si fuera por las obras y no por gracia, ¿qué pasaría con la gracia?",
+      "explanation": "Romanos 11:6 dice: si por gracia, luego no por las obras; de otra manera la gracia ya no es gracia.",
+      "bibleReference": "Romanos 11:6",
+      "answers": [
+        {
+          "text": "La gracia sería mayor",
+          "isCorrect": false
+        },
+        {
+          "text": "La gracia sería solo para Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "La gracia duraría para siempre",
+          "isCorrect": false
+        },
+        {
+          "text": "La gracia ya no sería gracia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué vino a los gentiles por el tropiezo de Israel?",
+      "explanation": "Romanos 11:11 dice que por el tropiezo de ellos vino la salud a los Gentiles, para que fuesen provocados a celos.",
+      "bibleReference": "Romanos 11:11",
+      "answers": [
+        {
+          "text": "La ira",
+          "isCorrect": false
+        },
+        {
+          "text": "La salud",
+          "isCorrect": true
+        },
+        {
+          "text": "La ley",
+          "isCorrect": false
+        },
+        {
+          "text": "El hambre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quiénes se llama apóstol el autor?",
+      "explanation": "Romanos 11:13 dice: Porque a vosotros hablo, Gentiles. Por cuanto pues, yo soy apóstol de los Gentiles, mi ministerio honro.",
+      "bibleReference": "Romanos 11:13",
+      "answers": [
+        {
+          "text": "De los Gentiles",
+          "isCorrect": true
+        },
+        {
+          "text": "De la circuncisión",
+          "isCorrect": false
+        },
+        {
+          "text": "De los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "De los ancianos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la imagen del olivo, ¿qué árbol es el gentil que ha sido injertado?",
+      "explanation": "Romanos 11:17 dice que algunas ramas fueron quebradas y tú, siendo acebuche, has sido ingerido en lugar de ellas.",
+      "bibleReference": "Romanos 11:17",
+      "answers": [
+        {
+          "text": "Una higuera",
+          "isCorrect": false
+        },
+        {
+          "text": "Una vid",
+          "isCorrect": false
+        },
+        {
+          "text": "Un cedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Un acebuche",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué fueron quebradas las ramas?",
+      "explanation": "Romanos 11:20 dice: por su incredulidad fueron quebradas, mas tú por la fe estás en pie.",
+      "bibleReference": "Romanos 11:20",
+      "answers": [
+        {
+          "text": "Por su pobreza",
+          "isCorrect": false
+        },
+        {
+          "text": "Por ser demasiado viejas",
+          "isCorrect": false
+        },
+        {
+          "text": "Por su incredulidad",
+          "isCorrect": true
+        },
+        {
+          "text": "Por una tempestad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según lo que está escrito, ¿de dónde vendrá el Libertador?",
+      "explanation": "Romanos 11:26 dice: Vendrá de Sión el Libertador, que quitará de Jacob la impiedad.",
+      "bibleReference": "Romanos 11:26",
+      "answers": [
+        {
+          "text": "De Sión",
+          "isCorrect": true
+        },
+        {
+          "text": "De Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "De Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "De Galilea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo describe el autor los juicios y los caminos de Dios?",
+      "explanation": "Romanos 11:33 dice: ¡Cuán incomprensibles son sus juicios, e inescrutables sus caminos!",
+      "bibleReference": "Romanos 11:33",
+      "answers": [
+        {
+          "text": "Duros e injustos",
+          "isCorrect": false
+        },
+        {
+          "text": "Incomprensibles e inescrutables",
+          "isCorrect": true
+        },
+        {
+          "text": "Sencillos y fáciles de entender",
+          "isCorrect": false
+        },
+        {
+          "text": "Cambiantes y pasajeros",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

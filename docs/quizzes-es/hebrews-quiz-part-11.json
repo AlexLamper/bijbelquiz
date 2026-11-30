@@ -1,0 +1,242 @@
+{
+  "title": "Hebreos Quiz bíblico - Capítulo 11",
+  "description": "Diez preguntas sobre Hebreos 11: la fe de Abel, Enoc, Noé, Abraham, Moisés, Rahab y tantos otros testigos.",
+  "slug": "hebrews-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo define el versículo 1 la fe?",
+      "explanation": "Hebreos 11:1 dice que la fe es la sustancia de las cosas que se esperan, la demostración de las cosas que no se ven.",
+      "bibleReference": "Hebreos 11:1",
+      "answers": [
+        {
+          "text": "El recuerdo de las cosas pasadas",
+          "isCorrect": false
+        },
+        {
+          "text": "La sustancia de las cosas que se esperan",
+          "isCorrect": true
+        },
+        {
+          "text": "La recompensa de las buenas obras",
+          "isCorrect": false
+        },
+        {
+          "text": "El fruto de una larga vida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién ofreció a Dios mayor sacrificio que Caín?",
+      "explanation": "Hebreos 11:4 dice que por la fe Abel ofreció a Dios mayor sacrificio que Caín.",
+      "bibleReference": "Hebreos 11:4",
+      "answers": [
+        {
+          "text": "Set",
+          "isCorrect": false
+        },
+        {
+          "text": "Noé",
+          "isCorrect": false
+        },
+        {
+          "text": "Abel",
+          "isCorrect": true
+        },
+        {
+          "text": "Enoc",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le sucedió a Enoc por la fe?",
+      "explanation": "Hebreos 11:5 dice que por la fe Enoc fue traspuesto para no ver muerte, y no fue hallado porque lo traspuso Dios.",
+      "bibleReference": "Hebreos 11:5",
+      "answers": [
+        {
+          "text": "Fue traspuesto para no ver muerte",
+          "isCorrect": true
+        },
+        {
+          "text": "Construyó un altar de piedras en lo alto del monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Fue echado en un horno de fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Vivió en una cueva toda su vida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Habiendo recibido respuesta de cosas que aún no se veían, ¿qué aparejó Noé?",
+      "explanation": "Hebreos 11:7 dice que Noé, con temor, aparejó el arca en que su casa se salvase.",
+      "bibleReference": "Hebreos 11:7",
+      "answers": [
+        {
+          "text": "Un altar de piedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Una torre muy alta",
+          "isCorrect": false
+        },
+        {
+          "text": "Un tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "El arca",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo salió Abraham al ser llamado?",
+      "explanation": "Hebreos 11:8 dice que Abraham obedeció y salió sin saber dónde iba.",
+      "bibleReference": "Hebreos 11:8",
+      "answers": [
+        {
+          "text": "Con un gran ejército",
+          "isCorrect": false
+        },
+        {
+          "text": "Llevando el arca del pacto",
+          "isCorrect": false
+        },
+        {
+          "text": "Sin saber dónde iba",
+          "isCorrect": true
+        },
+        {
+          "text": "Después de consultar a los sabios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandó José al morir, por la fe?",
+      "explanation": "Hebreos 11:22 dice que José, muriéndose, se acordó de la partida de los hijos de Israel y dio mandamiento acerca de sus huesos.",
+      "bibleReference": "Hebreos 11:22",
+      "answers": [
+        {
+          "text": "Mandó edificar un templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dio mandamiento acerca de sus huesos",
+          "isCorrect": true
+        },
+        {
+          "text": "Repartió la tierra entre sus hijos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ordenó volver a Egipto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Durante cuánto tiempo fue escondido Moisés por sus padres después de nacer?",
+      "explanation": "Hebreos 11:23 dice que Moisés, nacido, fue escondido de sus padres por tres meses, porque le vieron hermoso niño.",
+      "bibleReference": "Hebreos 11:23",
+      "answers": [
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Un año",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres meses",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mar pasaron por la fe como por tierra seca?",
+      "explanation": "Hebreos 11:29 dice que por fe pasaron el mar Bermejo como por tierra seca, y los Egipcios que lo intentaron fueron sumergidos.",
+      "bibleReference": "Hebreos 11:29",
+      "answers": [
+        {
+          "text": "El mar Bermejo",
+          "isCorrect": true
+        },
+        {
+          "text": "El mar de Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "El mar Muerto",
+          "isCorrect": false
+        },
+        {
+          "text": "El mar Grande",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué cayó por la fe después de rodearlo siete días?",
+      "explanation": "Hebreos 11:30 dice que por fe cayeron los muros de Jericó con rodearlos siete días.",
+      "bibleReference": "Hebreos 11:30",
+      "answers": [
+        {
+          "text": "La torre de Babel",
+          "isCorrect": false
+        },
+        {
+          "text": "Las puertas de Gaza",
+          "isCorrect": false
+        },
+        {
+          "text": "El templo de Dagón",
+          "isCorrect": false
+        },
+        {
+          "text": "Los muros de Jericó",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no pereció Rahab la ramera con los incrédulos?",
+      "explanation": "Hebreos 11:31 dice que por fe Rahab no pereció con los incrédulos, habiendo recibido a los espías con paz.",
+      "bibleReference": "Hebreos 11:31",
+      "answers": [
+        {
+          "text": "Porque recibió a los espías con paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque huyó a las montañas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque se casó con un israelita",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque escondió el oro de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "1 Pedro Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre 1 Pedro 1: la esperanza viva, la herencia reservada en los cielos, el llamado a ser santos y la palabra que permanece.",
+  "slug": "1-peter-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quiénes dirige Pedro su carta, según el versículo 1?",
+      "explanation": "1 Pedro 1:1 dice que Pedro escribe a los extranjeros esparcidos en Ponto, Galacia, Capadocia, Asia y Bithinia.",
+      "bibleReference": "1 Pedro 1:1",
+      "answers": [
+        {
+          "text": "A los ancianos y diáconos de la iglesia de Jerusalén",
+          "isCorrect": false
+        },
+        {
+          "text": "A los hermanos de Antioquía, Tarso, Siria y Cilicia",
+          "isCorrect": false
+        },
+        {
+          "text": "A los judíos que viven en Egipto, Libia y Cirene",
+          "isCorrect": false
+        },
+        {
+          "text": "A los extranjeros esparcidos en Ponto, Galacia, Capadocia, Asia y Bithinia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 3, ¿por medio de qué nos ha regenerado Dios en esperanza viva?",
+      "explanation": "1 Pedro 1:3 dice que Dios nos ha regenerado en esperanza viva por la resurrección de Jesucristo de los muertos.",
+      "bibleReference": "1 Pedro 1:3",
+      "answers": [
+        {
+          "text": "Por el bautismo de Juan en el desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la resurrección de Jesucristo de los muertos",
+          "isCorrect": true
+        },
+        {
+          "text": "Por las obras de la ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Por las ofrendas del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde está reservada la herencia incorruptible, según el versículo 4?",
+      "explanation": "1 Pedro 1:4 habla de una herencia incorruptible, que no puede contaminarse ni marchitarse, reservada en los cielos.",
+      "bibleReference": "1 Pedro 1:4",
+      "answers": [
+        {
+          "text": "En Jerusalén",
+          "isCorrect": false
+        },
+        {
+          "text": "En el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En los cielos",
+          "isCorrect": true
+        },
+        {
+          "text": "En la tierra prometida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 7, ¿qué es menos precioso que la prueba de la fe?",
+      "explanation": "1 Pedro 1:7 dice que la prueba de la fe es mucho más preciosa que el oro, el cual perece, aunque sea probado con fuego.",
+      "bibleReference": "1 Pedro 1:7",
+      "answers": [
+        {
+          "text": "El oro, que perece",
+          "isCorrect": true
+        },
+        {
+          "text": "Las perlas del mar",
+          "isCorrect": false
+        },
+        {
+          "text": "El aceite de la unción",
+          "isCorrect": false
+        },
+        {
+          "text": "El incienso del altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes desean mirar las cosas anunciadas por el evangelio, según el versículo 12?",
+      "explanation": "1 Pedro 1:12 dice que en las cosas anunciadas por el evangelio desean mirar los ángeles.",
+      "bibleReference": "1 Pedro 1:12",
+      "answers": [
+        {
+          "text": "Los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ángeles",
+          "isCorrect": true
+        },
+        {
+          "text": "Los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Los gentiles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice lo que está escrito, citado en el versículo 16?",
+      "explanation": "1 Pedro 1:16 dice: \"Porque escrito está: Sed santos, porque yo soy santo.\"",
+      "bibleReference": "1 Pedro 1:16",
+      "answers": [
+        {
+          "text": "\"Amarás a tu prójimo como a ti mismo\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"No hurtarás\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"El justo vivirá por la fe\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Sed santos, porque yo soy santo\"",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según los versículos 18 y 19, ¿con qué fueron rescatados?",
+      "explanation": "1 Pedro 1:18-19 dice que fueron rescatados no con cosas corruptibles como oro o plata, sino con la sangre preciosa de Cristo, como de un cordero sin mancha.",
+      "bibleReference": "1 Pedro 1:18-19",
+      "answers": [
+        {
+          "text": "Con la sangre preciosa de Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Con oro y plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Con sus buenas obras",
+          "isCorrect": false
+        },
+        {
+          "text": "Con las ofrendas de sus padres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo deben amarse unos a otros, según el versículo 22?",
+      "explanation": "1 Pedro 1:22 manda: \"amaos unos á otros entrañablemente de corazón puro\".",
+      "bibleReference": "1 Pedro 1:22",
+      "answers": [
+        {
+          "text": "Solo cuando sean amados",
+          "isCorrect": false
+        },
+        {
+          "text": "Con palabras, pero a distancia",
+          "isCorrect": false
+        },
+        {
+          "text": "Entrañablemente, de corazón puro",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo a los de su misma ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 24, ¿como qué es toda carne?",
+      "explanation": "1 Pedro 1:24 dice que toda carne es como la hierba, y toda la gloria del hombre como la flor de la hierba.",
+      "bibleReference": "1 Pedro 1:24",
+      "answers": [
+        {
+          "text": "Como la hierba",
+          "isCorrect": true
+        },
+        {
+          "text": "Como el polvo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como la sombra",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el humo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué permanece perpetuamente, según el versículo 25?",
+      "explanation": "1 Pedro 1:25 dice que la palabra del Señor permanece perpetuamente, y que esa es la palabra anunciada por el evangelio.",
+      "bibleReference": "1 Pedro 1:25",
+      "answers": [
+        {
+          "text": "La gloria del hombre",
+          "isCorrect": false
+        },
+        {
+          "text": "La palabra del Señor",
+          "isCorrect": true
+        },
+        {
+          "text": "La flor de la hierba",
+          "isCorrect": false
+        },
+        {
+          "text": "El oro y la plata",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "2 Corintios Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre 2 Corintios 3: las cartas escritas en el corazón, el ministerio del nuevo pacto, el velo de Moisés y la libertad del Espíritu.",
+  "slug": "2-corinthians-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "En el versículo 1, ¿de qué pregunta el autor si él y sus compañeros tienen necesidad, como algunos?",
+      "explanation": "En el versículo 1 pregunta si tienen necesidad, como algunos, de letras de recomendación.",
+      "bibleReference": "2 Corintios 3:1",
+      "answers": [
+        {
+          "text": "Un nuevo apóstol",
+          "isCorrect": false
+        },
+        {
+          "text": "Letras de recomendación",
+          "isCorrect": true
+        },
+        {
+          "text": "Señales y milagros",
+          "isCorrect": false
+        },
+        {
+          "text": "Permiso de los ancianos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes son las \"letras\" del autor, según el versículo 2?",
+      "explanation": "El autor dice a sus lectores: \"Nuestras letras sois vosotros, escritas en nuestros corazones\".",
+      "bibleReference": "2 Corintios 3:2",
+      "answers": [
+        {
+          "text": "Las tablas de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Los libros de los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Las cartas de los ancianos de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Los mismos lectores a quienes escribe",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué está escrita la letra de Cristo, en lugar de con tinta?",
+      "explanation": "El versículo 3 dice que no está escrita con tinta, sino con el Espíritu del Dios vivo.",
+      "bibleReference": "2 Corintios 3:3",
+      "answers": [
+        {
+          "text": "Con el Espíritu del Dios vivo",
+          "isCorrect": true
+        },
+        {
+          "text": "Con la sangre de los sacrificios",
+          "isCorrect": false
+        },
+        {
+          "text": "Con letras de oro fino",
+          "isCorrect": false
+        },
+        {
+          "text": "Con el dedo de Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué está escrita esa letra, en lugar de en tablas de piedra?",
+      "explanation": "Según el versículo 3, está escrita no en tablas de piedra, sino en tablas de carne del corazón.",
+      "bibleReference": "2 Corintios 3:3",
+      "answers": [
+        {
+          "text": "En rollos de pergamino",
+          "isCorrect": false
+        },
+        {
+          "text": "En tablas de madera de cedro",
+          "isCorrect": false
+        },
+        {
+          "text": "En tablas de carne del corazón",
+          "isCorrect": true
+        },
+        {
+          "text": "En las paredes del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 6, ¿qué hace la letra?",
+      "explanation": "El versículo 6 dice: \"la letra mata, mas el espíritu vivifica\".",
+      "bibleReference": "2 Corintios 3:6",
+      "answers": [
+        {
+          "text": "Mata",
+          "isCorrect": true
+        },
+        {
+          "text": "Vivifica",
+          "isCorrect": false
+        },
+        {
+          "text": "Ilumina",
+          "isCorrect": false
+        },
+        {
+          "text": "Consuela",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no podían los hijos de Israel poner los ojos en la faz de Moisés?",
+      "explanation": "El versículo 7 dice que fue a causa de la gloria de su rostro, la cual había de perecer.",
+      "bibleReference": "2 Corintios 3:7",
+      "answers": [
+        {
+          "text": "Porque estaba enfermo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estaba lejos en el monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque la nube lo cubría",
+          "isCorrect": false
+        },
+        {
+          "text": "A causa de la gloria de su rostro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ponía Moisés sobre su faz?",
+      "explanation": "El versículo 13 dice que Moisés ponía un velo sobre su faz.",
+      "bibleReference": "2 Corintios 3:13",
+      "answers": [
+        {
+          "text": "Ceniza",
+          "isCorrect": false
+        },
+        {
+          "text": "Un velo",
+          "isCorrect": true
+        },
+        {
+          "text": "Aceite",
+          "isCorrect": false
+        },
+        {
+          "text": "Una corona",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo se quitará el velo, según el versículo 16?",
+      "explanation": "El versículo 16 dice que cuando se convirtieren al Señor, el velo se quitará.",
+      "bibleReference": "2 Corintios 3:16",
+      "answers": [
+        {
+          "text": "Cuando lean la ley en voz alta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuando lleguen a Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuando se conviertan al Señor",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuando ofrezcan un sacrificio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hay donde está el Espíritu del Señor?",
+      "explanation": "El versículo 17 dice: \"donde hay el Espíritu del Señor, allí hay libertad\".",
+      "bibleReference": "2 Corintios 3:17",
+      "answers": [
+        {
+          "text": "Libertad",
+          "isCorrect": true
+        },
+        {
+          "text": "Temor",
+          "isCorrect": false
+        },
+        {
+          "text": "Silencio",
+          "isCorrect": false
+        },
+        {
+          "text": "Juicio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo miran todos la gloria del Señor, según el versículo 18?",
+      "explanation": "Mirando a cara descubierta, como en un espejo, la gloria del Señor, son transformados de gloria en gloria.",
+      "bibleReference": "2 Corintios 3:18",
+      "answers": [
+        {
+          "text": "Desde lejos, como en sueños",
+          "isCorrect": false
+        },
+        {
+          "text": "Con el rostro cubierto",
+          "isCorrect": false
+        },
+        {
+          "text": "A cara descubierta, como en un espejo",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo por medio de los profetas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

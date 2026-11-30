@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 10",
+  "description": "Diez preguntas sobre Romanos 10: la palabra de fe en la boca y en el corazón, y la fe que viene por el oír.",
+  "slug": "romans-quiz-part-10",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué testimonio da el autor acerca de Israel?",
+      "explanation": "Romanos 10:2 dice: yo les doy testimonio que tienen celo de Dios, mas no conforme a ciencia.",
+      "bibleReference": "Romanos 10:2",
+      "answers": [
+        {
+          "text": "Que no tienen ningún celo de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Que conocen bien la justicia de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Que todos han obedecido al evangelio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tienen celo de Dios, pero no conforme a ciencia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 4, ¿quién es el fin de la ley para justicia a todo aquel que cree?",
+      "explanation": "Romanos 10:4 dice que el fin de la ley es Cristo, para justicia a todo aquel que cree.",
+      "bibleReference": "Romanos 10:4",
+      "answers": [
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "Elías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la justicia que es por la fe, ¿dónde está cercana la palabra?",
+      "explanation": "Romanos 10:8 dice: Cercana está la palabra, en tu boca y en tu corazón. Esta es la palabra de fe que predicamos.",
+      "bibleReference": "Romanos 10:8",
+      "answers": [
+        {
+          "text": "En el cielo y en el abismo",
+          "isCorrect": false
+        },
+        {
+          "text": "En las tablas de piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "En tu boca y en tu corazón",
+          "isCorrect": true
+        },
+        {
+          "text": "En el templo de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Además de confesar con la boca al Señor Jesús, ¿qué hay que creer en el corazón para ser salvo?",
+      "explanation": "Romanos 10:9 dice: si confesares con tu boca al Señor Jesús, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.",
+      "bibleReference": "Romanos 10:9",
+      "answers": [
+        {
+          "text": "Que Dios le levantó de los muertos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Moisés dio la ley en el monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que la ley se cumple por obras",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Israel nunca tropezará",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Entre quiénes dice el texto que no hay diferencia?",
+      "explanation": "Romanos 10:12 dice que no hay diferencia de Judío y de Griego, porque el mismo es Señor de todos.",
+      "bibleReference": "Romanos 10:12",
+      "answers": [
+        {
+          "text": "Entre el Judío y el Griego",
+          "isCorrect": true
+        },
+        {
+          "text": "Entre sacerdotes y levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre ricos y pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre hombres y ángeles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le sucederá a todo aquel que invoque el nombre del Señor?",
+      "explanation": "Romanos 10:13 dice: todo aquel que invocare el nombre del Señor, será salvo.",
+      "bibleReference": "Romanos 10:13",
+      "answers": [
+        {
+          "text": "Será rico",
+          "isCorrect": false
+        },
+        {
+          "text": "Será juez",
+          "isCorrect": false
+        },
+        {
+          "text": "Será salvo",
+          "isCorrect": true
+        },
+        {
+          "text": "Será rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué parte de los que anuncian el evangelio de la paz se describe como hermosa?",
+      "explanation": "Romanos 10:15 dice: ¡Cuán hermosos son los pies de los que anuncian el evangelio de la paz!",
+      "bibleReference": "Romanos 10:15",
+      "answers": [
+        {
+          "text": "Las manos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ojos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los labios",
+          "isCorrect": false
+        },
+        {
+          "text": "Los pies",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 17, ¿por qué medio viene la fe?",
+      "explanation": "Romanos 10:17 dice: la fe es por el oír; y el oír por la palabra de Dios.",
+      "bibleReference": "Romanos 10:17",
+      "answers": [
+        {
+          "text": "Por ver señales",
+          "isCorrect": false
+        },
+        {
+          "text": "Por el oír",
+          "isCorrect": true
+        },
+        {
+          "text": "Por las obras de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la sabiduría",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Moisés, ¿con qué provocaría Dios a celos a Israel?",
+      "explanation": "Romanos 10:19 dice que Moisés dice: Yo os provocaré a celos con gente que no es mía; con gente insensata os provocaré a ira.",
+      "bibleReference": "Romanos 10:19",
+      "answers": [
+        {
+          "text": "Con plagas y hambre",
+          "isCorrect": false
+        },
+        {
+          "text": "Con un rey extranjero",
+          "isCorrect": false
+        },
+        {
+          "text": "Con gente que no es mía",
+          "isCorrect": true
+        },
+        {
+          "text": "Con la caída del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo describe Dios a Israel al final del capítulo?",
+      "explanation": "Romanos 10:21 dice acerca de Israel: Todo el día extendí mis manos a un pueblo rebelde y contradictor.",
+      "bibleReference": "Romanos 10:21",
+      "answers": [
+        {
+          "text": "Un pueblo santo y escogido",
+          "isCorrect": false
+        },
+        {
+          "text": "Un pueblo rebelde y contradictor",
+          "isCorrect": true
+        },
+        {
+          "text": "Un pueblo pequeño y humilde",
+          "isCorrect": false
+        },
+        {
+          "text": "Un pueblo sabio y entendido",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

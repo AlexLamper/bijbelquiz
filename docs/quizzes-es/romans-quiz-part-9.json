@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 9",
+  "description": "Diez preguntas sobre Romanos 9: la tristeza por Israel, los hijos de la promesa, el alfarero y la piedra de tropiezo.",
+  "slug": "romans-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué dice el autor que tiene en su corazón por sus hermanos según la carne?",
+      "explanation": "Romanos 9:2-3 dice que tiene gran tristeza y continuo dolor en su corazón por sus hermanos, sus parientes según la carne.",
+      "bibleReference": "Romanos 9:2-3",
+      "answers": [
+        {
+          "text": "Gran gozo y paz continua",
+          "isCorrect": false
+        },
+        {
+          "text": "Ira contra todos ellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Gran tristeza y continuo dolor",
+          "isCorrect": true
+        },
+        {
+          "text": "Temor de sus enemigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según lo que se dijo a Abraham, ¿en quién le sería llamada simiente?",
+      "explanation": "Romanos 9:7 dice que no todos son hijos por ser simiente de Abraham, sino: En Isaac te será llamada simiente.",
+      "bibleReference": "Romanos 9:7",
+      "answers": [
+        {
+          "text": "En Isaac",
+          "isCorrect": true
+        },
+        {
+          "text": "En Esaú",
+          "isCorrect": false
+        },
+        {
+          "text": "En Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "En Faraón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la palabra de la promesa, ¿quién tendría un hijo?",
+      "explanation": "Romanos 9:9 dice que la palabra de la promesa es esta: Como en este tiempo vendré, y tendrá Sara un hijo.",
+      "bibleReference": "Romanos 9:9",
+      "answers": [
+        {
+          "text": "Raquel",
+          "isCorrect": false
+        },
+        {
+          "text": "Lea",
+          "isCorrect": false
+        },
+        {
+          "text": "Agar",
+          "isCorrect": false
+        },
+        {
+          "text": "Sara",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le fue dicho a Rebeca acerca de sus hijos antes de que nacieran?",
+      "explanation": "Romanos 9:10-12 dice que, cuando Rebeca concibió de Isaac, y antes de que los hijos nacieran, le fue dicho que el mayor serviría al menor.",
+      "bibleReference": "Romanos 9:10-12",
+      "answers": [
+        {
+          "text": "Que el menor serviría al mayor",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el mayor serviría al menor",
+          "isCorrect": true
+        },
+        {
+          "text": "Que los dos serían reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ninguno tendría herencia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué levantó Dios a Faraón, según dice la Escritura?",
+      "explanation": "Romanos 9:17 dice que la Escritura dice de Faraón: para esto mismo te he levantado, para mostrar en ti mi potencia, y que mi nombre sea anunciado por toda la tierra.",
+      "bibleReference": "Romanos 9:17",
+      "answers": [
+        {
+          "text": "Para que edificara un templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que juzgara a las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que fuera padre de pueblos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para mostrar en él su potencia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué imagen usa el texto para mostrar que el hombre no debe altercar con Dios?",
+      "explanation": "Romanos 9:20-21 habla del vaso de barro que dice al que lo labró: ¿Por qué me has hecho tal?, y de la potestad del alfarero sobre la masa.",
+      "bibleReference": "Romanos 9:20-21",
+      "answers": [
+        {
+          "text": "El vaso de barro y el alfarero",
+          "isCorrect": true
+        },
+        {
+          "text": "La oveja y el pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "La vid y los pámpanos",
+          "isCorrect": false
+        },
+        {
+          "text": "El siervo y su señor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué libro dice Dios: \"Llamaré al que no era mi pueblo, pueblo mío\"?",
+      "explanation": "Romanos 9:25 dice: Como también en Oseas dice: Llamaré al que no era mi pueblo, pueblo mío; y a la no amada, amada.",
+      "bibleReference": "Romanos 9:25",
+      "answers": [
+        {
+          "text": "En Jeremías",
+          "isCorrect": false
+        },
+        {
+          "text": "En Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "En Oseas",
+          "isCorrect": true
+        },
+        {
+          "text": "En Ezequiel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué compara Isaías el número de los hijos de Israel?",
+      "explanation": "Romanos 9:27 dice que Isaías clama: Si fuere el número de los hijos de Israel como la arena de la mar, las reliquias serán salvas.",
+      "bibleReference": "Romanos 9:27",
+      "answers": [
+        {
+          "text": "Con las estrellas del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la arena de la mar",
+          "isCorrect": true
+        },
+        {
+          "text": "Con el polvo de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Con las hojas de los árboles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Isaías, si el Señor de los ejércitos no hubiera dejado simiente, ¿a qué ciudades habrían sido semejantes?",
+      "explanation": "Romanos 9:29 dice: Si el Señor de los ejércitos no nos hubiera dejado simiente, como Sodoma habríamos venido a ser, y a Gomorra fuéramos semejantes.",
+      "bibleReference": "Romanos 9:29",
+      "answers": [
+        {
+          "text": "A Tiro y Sidón",
+          "isCorrect": false
+        },
+        {
+          "text": "A Sodoma y Gomorra",
+          "isCorrect": true
+        },
+        {
+          "text": "A Nínive y Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jericó y Hai",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué Israel no llegó a la ley de justicia?",
+      "explanation": "Romanos 9:31-32 dice que Israel no llegó a la ley de justicia porque la seguía no por fe, sino como por las obras de la ley, y tropezó en la piedra de tropiezo.",
+      "bibleReference": "Romanos 9:31-32",
+      "answers": [
+        {
+          "text": "Porque nunca había oído la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque los gentiles se la quitaron",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no tenía profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque la seguía como por obras, no por fe",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

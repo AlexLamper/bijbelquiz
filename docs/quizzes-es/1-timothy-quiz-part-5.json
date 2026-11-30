@@ -1,0 +1,242 @@
+{
+  "title": "1 Timoteo Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre 1 Timoteo 5: el trato a ancianos y viudas, la honra de los que gobiernan bien y consejos personales.",
+  "slug": "1-timothy-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo debe exhortarse al anciano, según el versículo 1?",
+      "explanation": "No se le debe reprender, sino exhortarle como a padre.",
+      "bibleReference": "1 Timoteo 5:1",
+      "answers": [
+        {
+          "text": "Como a padre",
+          "isCorrect": true
+        },
+        {
+          "text": "Como a hermano menor",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a siervo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a extraño",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Si una viuda tiene hijos o nietos, ¿qué deben aprender ellos primero?",
+      "explanation": "Deben aprender primero a gobernar su casa piadosamente y a recompensar a sus padres.",
+      "bibleReference": "1 Timoteo 5:4",
+      "answers": [
+        {
+          "text": "A dejar a sus padres al cuidado de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "A viajar con los apóstoles por Macedonia",
+          "isCorrect": false
+        },
+        {
+          "text": "A gobernar su casa piadosamente y recompensar a sus padres",
+          "isCorrect": true
+        },
+        {
+          "text": "A vender la casa de su madre y repartirla",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el versículo 6 de la viuda que vive en delicias?",
+      "explanation": "El versículo 6 dice que viviendo está muerta.",
+      "bibleReference": "1 Timoteo 5:6",
+      "answers": [
+        {
+          "text": "Que será honrada por todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que viviendo está muerta",
+          "isCorrect": true
+        },
+        {
+          "text": "Que debe ser puesta en la lista",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ha hallado gracia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el versículo 8 del que no tiene cuidado de los suyos?",
+      "explanation": "La fe negó, y es peor que un infiel.",
+      "bibleReference": "1 Timoteo 5:8",
+      "answers": [
+        {
+          "text": "Que es digno de doble honra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que debe ser nombrado diácono",
+          "isCorrect": false
+        },
+        {
+          "text": "Que está libre de toda culpa",
+          "isCorrect": false
+        },
+        {
+          "text": "Que negó la fe y es peor que un infiel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué edad mínima debe tener la viuda puesta en clase especial?",
+      "explanation": "El versículo 9 dice que no menos de sesenta años.",
+      "bibleReference": "1 Timoteo 5:9",
+      "answers": [
+        {
+          "text": "Cuarenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "Cincuenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "Sesenta años",
+          "isCorrect": true
+        },
+        {
+          "text": "Setenta años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se dice de algunas viudas jóvenes en el versículo 13?",
+      "explanation": "Se acostumbran a ser ociosas, andar de casa en casa, y ser parleras y curiosas.",
+      "bibleReference": "1 Timoteo 5:13",
+      "answers": [
+        {
+          "text": "Se vuelven ociosas, parleras y curiosas",
+          "isCorrect": true
+        },
+        {
+          "text": "Se dedican a predicar en las plazas",
+          "isCorrect": false
+        },
+        {
+          "text": "Se van a vivir al desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Trabajan día y noche sin descanso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué cita el versículo 18 de la Escritura?",
+      "explanation": "La Escritura dice: No embozarás al buey que trilla; y: Digno es el obrero de su jornal.",
+      "bibleReference": "1 Timoteo 5:18",
+      "answers": [
+        {
+          "text": "No sembrarás tu campo con dos semillas",
+          "isCorrect": false
+        },
+        {
+          "text": "No cocerás el cabrito en la leche de su madre",
+          "isCorrect": false
+        },
+        {
+          "text": "No segarás los rincones de tu campo",
+          "isCorrect": false
+        },
+        {
+          "text": "No embozarás al buey que trilla",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con cuántos testigos puede recibirse una acusación contra un anciano?",
+      "explanation": "El versículo 19 dice que no se reciba acusación sino con dos o tres testigos.",
+      "bibleReference": "1 Timoteo 5:19",
+      "answers": [
+        {
+          "text": "Con un solo testigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con dos o tres testigos",
+          "isCorrect": true
+        },
+        {
+          "text": "Con siete testigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con doce testigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué advierte el versículo 22 sobre la imposición de manos?",
+      "explanation": "El versículo 22 dice: No impongas de ligero las manos a ninguno.",
+      "bibleReference": "1 Timoteo 5:22",
+      "answers": [
+        {
+          "text": "Que no se impongan de ligero a ninguno",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se impongan cada día de reposo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sólo las impongan los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que nunca se impongan a nadie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se le aconseja usar un poco de vino?",
+      "explanation": "El versículo 23 dice que use un poco de vino por causa del estómago y de sus continuas enfermedades.",
+      "bibleReference": "1 Timoteo 5:23",
+      "answers": [
+        {
+          "text": "Para celebrar las fiestas con los hermanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para honrar a los ancianos de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa del estómago y de sus enfermedades",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque el agua de la ciudad estaba envenenada",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "2 Juan Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre 2 Juan 1: la carta del anciano a la señora elegida sobre andar en verdad, amarse unos a otros y cuidarse de los engañadores.",
+  "slug": "2-john-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quién dirige el anciano esta carta?",
+      "explanation": "El versículo 1 dice que el anciano escribe a la señora elegida y a sus hijos, a los cuales ama en verdad.",
+      "bibleReference": "2 Juan 1:1",
+      "answers": [
+        {
+          "text": "A las siete iglesias de Asia",
+          "isCorrect": false
+        },
+        {
+          "text": "A la señora elegida y a sus hijos",
+          "isCorrect": true
+        },
+        {
+          "text": "A los ancianos de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "A un joven pastor y su familia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Además de la gracia y la misericordia, ¿qué desea el anciano que sea con ellos, según el versículo 3?",
+      "explanation": "El versículo 3 dice: sea con vosotros gracia, misericordia y paz de Dios Padre y del Señor Jesucristo.",
+      "bibleReference": "2 Juan 1:3",
+      "answers": [
+        {
+          "text": "Salud",
+          "isCorrect": false
+        },
+        {
+          "text": "Fortaleza",
+          "isCorrect": false
+        },
+        {
+          "text": "Riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "Paz",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se ha gozado mucho el anciano, según el versículo 4?",
+      "explanation": "El versículo 4 dice que se ha gozado mucho porque ha hallado de los hijos de ella que andan en verdad.",
+      "bibleReference": "2 Juan 1:4",
+      "answers": [
+        {
+          "text": "Porque halló de sus hijos que andan en verdad",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque la señora fue a visitarlo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque recibió una gran ofrenda",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque la iglesia creció en número",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mandamiento, tenido desde el principio, recuerda el anciano a la señora?",
+      "explanation": "El versículo 5 dice que no le escribe un nuevo mandamiento, sino el que tenían desde el principio: que nos amemos unos a otros.",
+      "bibleReference": "2 Juan 1:5",
+      "answers": [
+        {
+          "text": "Que guardemos el sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que demos el diezmo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que nos amemos unos a otros",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ayunemos cada semana",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 6, ¿qué es el amor?",
+      "explanation": "El versículo 6 dice: y este es amor, que andemos según sus mandamientos.",
+      "bibleReference": "2 Juan 1:6",
+      "answers": [
+        {
+          "text": "Que andemos según sus mandamientos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que hablemos bien de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que demos a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Que vivamos en paz con el mundo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué no confiesan los engañadores que han entrado en el mundo?",
+      "explanation": "El versículo 7 dice que muchos engañadores han entrado en el mundo, los cuales no confiesan que Jesucristo ha venido en carne.",
+      "bibleReference": "2 Juan 1:7",
+      "answers": [
+        {
+          "text": "Que Dios creó el mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jesucristo ha venido en carne",
+          "isCorrect": true
+        },
+        {
+          "text": "Que la ley es santa",
+          "isCorrect": false
+        },
+        {
+          "text": "Que habrá un juicio final",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 8, ¿qué desea el anciano que reciban en lugar de perder lo que han obrado?",
+      "explanation": "El versículo 8 dice: mirad por vosotros mismos, para que no perdamos lo que hemos obrado, sino que recibamos galardón cumplido.",
+      "bibleReference": "2 Juan 1:8",
+      "answers": [
+        {
+          "text": "Una corona de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Un nombre nuevo",
+          "isCorrect": false
+        },
+        {
+          "text": "Tierras y casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Galardón cumplido",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué deben hacer con alguien que viene a ellos y no trae esta doctrina?",
+      "explanation": "El versículo 10 dice que si alguno viene y no trae esta doctrina, no lo reciban en casa ni le digan bienvenido.",
+      "bibleReference": "2 Juan 1:10",
+      "answers": [
+        {
+          "text": "Recibirlo y enseñarle con paciencia",
+          "isCorrect": false
+        },
+        {
+          "text": "Llevarlo ante los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "No recibirlo en casa ni darle la bienvenida",
+          "isCorrect": true
+        },
+        {
+          "text": "Darle de comer y despedirlo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no quiere el anciano escribir muchas cosas con papel y tinta?",
+      "explanation": "El versículo 12 dice que no ha querido comunicarlas por papel y tinta, porque espera ir a ellos y hablar boca a boca, para que su gozo sea cumplido.",
+      "bibleReference": "2 Juan 1:12",
+      "answers": [
+        {
+          "text": "Porque no tiene papel ni tinta",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque espera ir a ellos y hablar boca a boca",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque teme que la carta se pierda",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque está enfermo y no puede escribir",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes envían saludos al final de la carta?",
+      "explanation": "El versículo 13 dice: los hijos de tu hermana elegida te saludan.",
+      "bibleReference": "2 Juan 1:13",
+      "answers": [
+        {
+          "text": "Los hijos de su hermana elegida",
+          "isCorrect": true
+        },
+        {
+          "text": "Todos los hermanos de Asia",
+          "isCorrect": false
+        },
+        {
+          "text": "Los santos de la casa del anciano",
+          "isCorrect": false
+        },
+        {
+          "text": "Los apóstoles que están con él",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

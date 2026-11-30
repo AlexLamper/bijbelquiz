@@ -1,0 +1,242 @@
+{
+  "title": "Santiago Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Santiago 2: la acepción de personas, la ley real y la fe que se muestra por las obras.",
+  "slug": "james-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "En el ejemplo del versículo 2, ¿qué lleva el hombre rico que entra en la congregación?",
+      "explanation": "Santiago 2:2 habla de un hombre que entra en la congregación con anillo de oro y de preciosa ropa.",
+      "bibleReference": "Santiago 2:2",
+      "answers": [
+        {
+          "text": "Una corona y un cetro real",
+          "isCorrect": false
+        },
+        {
+          "text": "Una espada de bronce al cinto",
+          "isCorrect": false
+        },
+        {
+          "text": "Un anillo de oro y ropa preciosa",
+          "isCorrect": true
+        },
+        {
+          "text": "Un rollo de la ley en la mano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se le dice al pobre en ese ejemplo?",
+      "explanation": "Santiago 2:3 dice que al pobre se le dice: \"Estáte tú allí en pie; ó siéntate aquí debajo de mi estrado\".",
+      "bibleReference": "Santiago 2:3",
+      "answers": [
+        {
+          "text": "Que se siente aquí en el mejor lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que salga de inmediato de la congregación",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lea en voz alta la Escritura",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se quede allí en pie o se siente debajo del estrado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes ha elegido Dios, ricos en fe y herederos del reino?",
+      "explanation": "Santiago 2:5 dice que Dios ha elegido a los pobres de este mundo, ricos en fe y herederos del reino.",
+      "bibleReference": "Santiago 2:5",
+      "answers": [
+        {
+          "text": "A los sabios de este siglo",
+          "isCorrect": false
+        },
+        {
+          "text": "A los pobres de este mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "A los príncipes de las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "A los fuertes en la batalla",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice la ley real conforme a la Escritura?",
+      "explanation": "Santiago 2:8 cita la ley real: \"Amarás á tu prójimo como á ti mismo\".",
+      "bibleReference": "Santiago 2:8",
+      "answers": [
+        {
+          "text": "Ojo por ojo, y diente por diente",
+          "isCorrect": false
+        },
+        {
+          "text": "Honra a tu padre y a tu madre",
+          "isCorrect": false
+        },
+        {
+          "text": "No hurtarás",
+          "isCorrect": false
+        },
+        {
+          "text": "Amarás a tu prójimo como a ti mismo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pasa al que guarda toda la ley pero ofende en un punto?",
+      "explanation": "Santiago 2:10 dice que quien guarda toda la ley y ofende en un punto es hecho culpado de todos.",
+      "bibleReference": "Santiago 2:10",
+      "answers": [
+        {
+          "text": "Queda libre de culpa",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo debe ofrecer un sacrificio",
+          "isCorrect": false
+        },
+        {
+          "text": "Es hecho culpado de todos",
+          "isCorrect": true
+        },
+        {
+          "text": "Pierde la mitad de su herencia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacen los demonios, según el versículo 19?",
+      "explanation": "Santiago 2:19 dice que también los demonios creen que Dios es uno, y tiemblan.",
+      "bibleReference": "Santiago 2:19",
+      "answers": [
+        {
+          "text": "Creen, y tiemblan",
+          "isCorrect": true
+        },
+        {
+          "text": "Niegan que Dios es uno",
+          "isCorrect": false
+        },
+        {
+          "text": "Huyen al desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Se esconden en el mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién ofreció Abraham sobre el altar, según el versículo 21?",
+      "explanation": "Santiago 2:21 dice que Abraham fue justificado por las obras cuando ofreció a su hijo Isaac sobre el altar.",
+      "bibleReference": "Santiago 2:21",
+      "answers": [
+        {
+          "text": "A un cordero de su rebaño",
+          "isCorrect": false
+        },
+        {
+          "text": "A su siervo",
+          "isCorrect": false
+        },
+        {
+          "text": "A un becerro gordo",
+          "isCorrect": false
+        },
+        {
+          "text": "A su hijo Isaac",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo fue llamado Abraham, según el versículo 23?",
+      "explanation": "Santiago 2:23 dice que Abraham creyó a Dios, le fue imputado a justicia y fue llamado amigo de Dios.",
+      "bibleReference": "Santiago 2:23",
+      "answers": [
+        {
+          "text": "Amigo de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Varón de guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Príncipe de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Profeta de las naciones",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes recibió Rahab la ramera y echó fuera por otro camino?",
+      "explanation": "Santiago 2:25 dice que Rahab fue justificada por obras cuando recibió a los mensajeros y los echó fuera por otro camino.",
+      "bibleReference": "Santiago 2:25",
+      "answers": [
+        {
+          "text": "A los soldados del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "A los mensajeros",
+          "isCorrect": true
+        },
+        {
+          "text": "A los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "A los mercaderes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el último versículo, ¿cómo está el cuerpo con el que se compara la fe sin obras?",
+      "explanation": "Santiago 2:26 dice que como el cuerpo sin espíritu está muerto, así también la fe sin obras es muerta.",
+      "bibleReference": "Santiago 2:26",
+      "answers": [
+        {
+          "text": "Cansado, porque está sin descanso",
+          "isCorrect": false
+        },
+        {
+          "text": "Enfermo, porque está sin pan",
+          "isCorrect": false
+        },
+        {
+          "text": "Muerto, porque está sin espíritu",
+          "isCorrect": true
+        },
+        {
+          "text": "Dormido, porque está sin luz",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

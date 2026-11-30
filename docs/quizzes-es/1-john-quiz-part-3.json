@@ -1,0 +1,242 @@
+{
+  "title": "1 Juan Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre 1 Juan 3: hijos de Dios, las obras del diablo, el ejemplo de Caín y el amor de obra y en verdad.",
+  "slug": "1-john-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el versículo 1, ¿qué amor nos ha dado el Padre?",
+      "explanation": "El versículo 1 dice: mirad cuál amor nos ha dado el Padre, que seamos llamados hijos de Dios.",
+      "bibleReference": "1 Juan 3:1",
+      "answers": [
+        {
+          "text": "Que seamos llamados reyes de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seamos llamados siervos del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seamos llamados hijos de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Que seamos llamados amigos de los ángeles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué sabemos que ocurrirá cuando él aparezca?",
+      "explanation": "El versículo 2 dice que cuando él apareciere seremos semejantes a él, porque le veremos como él es.",
+      "bibleReference": "1 Juan 3:2",
+      "answers": [
+        {
+          "text": "Seremos semejantes a él",
+          "isCorrect": true
+        },
+        {
+          "text": "Seremos juzgados por los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seremos llevados al desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Seremos reyes sobre las naciones",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 4, ¿qué es el pecado?",
+      "explanation": "El versículo 4 dice que el pecado es transgresión de la ley.",
+      "bibleReference": "1 Juan 3:4",
+      "answers": [
+        {
+          "text": "Falta de conocimiento",
+          "isCorrect": false
+        },
+        {
+          "text": "Una enfermedad del cuerpo",
+          "isCorrect": false
+        },
+        {
+          "text": "Olvido de los sacrificios",
+          "isCorrect": false
+        },
+        {
+          "text": "Transgresión de la ley",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué apareció el Hijo de Dios, según el versículo 8?",
+      "explanation": "El versículo 8 dice que para esto apareció el Hijo de Dios: para deshacer las obras del diablo.",
+      "bibleReference": "1 Juan 3:8",
+      "answers": [
+        {
+          "text": "Para restaurar el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para deshacer las obras del diablo",
+          "isCorrect": true
+        },
+        {
+          "text": "Para juzgar a los gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Para fundar un reino terrenal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué mató Caín a su hermano, según el versículo 12?",
+      "explanation": "El versículo 12 dice que Caín mató a su hermano porque sus obras eran malas, y las de su hermano justas.",
+      "bibleReference": "1 Juan 3:12",
+      "answers": [
+        {
+          "text": "Porque su hermano lo había engañado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque deseaba las tierras de su hermano",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque sus obras eran malas y las de su hermano justas",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque su padre se lo había mandado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué no deben maravillarse los hermanos, según el versículo 13?",
+      "explanation": "El versículo 13 dice: hermanos míos, no os maravilléis si el mundo os aborrece.",
+      "bibleReference": "1 Juan 3:13",
+      "answers": [
+        {
+          "text": "De que los ángeles los visiten",
+          "isCorrect": false
+        },
+        {
+          "text": "De que sus enemigos los honren",
+          "isCorrect": false
+        },
+        {
+          "text": "De que sus padres los bendigan",
+          "isCorrect": false
+        },
+        {
+          "text": "De que el mundo los aborrezca",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 15, ¿qué es cualquiera que aborrece a su hermano?",
+      "explanation": "El versículo 15 dice que cualquiera que aborrece a su hermano es homicida.",
+      "bibleReference": "1 Juan 3:15",
+      "answers": [
+        {
+          "text": "Un homicida",
+          "isCorrect": true
+        },
+        {
+          "text": "Un ladrón",
+          "isCorrect": false
+        },
+        {
+          "text": "Un idólatra",
+          "isCorrect": false
+        },
+        {
+          "text": "Un adúltero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué hemos conocido el amor, según el versículo 16?",
+      "explanation": "El versículo 16 dice que en esto hemos conocido el amor: en que él puso su vida por nosotros.",
+      "bibleReference": "1 Juan 3:16",
+      "answers": [
+        {
+          "text": "En que él nos dio la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "En que él puso su vida por nosotros",
+          "isCorrect": true
+        },
+        {
+          "text": "En que él sanó a los enfermos",
+          "isCorrect": false
+        },
+        {
+          "text": "En que él nos dio riquezas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo debemos amar, según el versículo 18?",
+      "explanation": "El versículo 18 dice que no amemos de palabra ni de lengua, sino de obra y en verdad.",
+      "bibleReference": "1 Juan 3:18",
+      "answers": [
+        {
+          "text": "De obra y en verdad",
+          "isCorrect": true
+        },
+        {
+          "text": "De palabra y de lengua",
+          "isCorrect": false
+        },
+        {
+          "text": "Con ofrendas y diezmos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con cánticos y oraciones",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 24, ¿por medio de qué sabemos que él permanece en nosotros?",
+      "explanation": "El versículo 24 dice que en esto sabemos que él permanece en nosotros: por el Espíritu que nos ha dado.",
+      "bibleReference": "1 Juan 3:24",
+      "answers": [
+        {
+          "text": "Por los milagros que hacemos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por las riquezas que recibimos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por el Espíritu que nos ha dado",
+          "isCorrect": true
+        },
+        {
+          "text": "Por las visiones que vemos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

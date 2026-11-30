@@ -1,0 +1,242 @@
+{
+  "title": "1 Juan Quiz bíblico - Capítulo 4",
+  "description": "Diez preguntas sobre 1 Juan 4: probar los espíritus, Dios es amor, el Hijo enviado como Salvador y el perfecto amor que echa fuera el temor.",
+  "slug": "1-john-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Por qué hay que probar los espíritus, según el versículo 1?",
+      "explanation": "El versículo 1 manda probar los espíritus si son de Dios, porque muchos falsos profetas han salido al mundo.",
+      "bibleReference": "1 Juan 4:1",
+      "answers": [
+        {
+          "text": "Porque el templo ha sido profanado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque los ángeles se han rebelado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el fin del mundo ya llegó",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque muchos falsos profetas han salido al mundo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué confiesa todo espíritu que es de Dios?",
+      "explanation": "El versículo 2 dice que todo espíritu que confiesa que Jesucristo es venido en carne es de Dios.",
+      "bibleReference": "1 Juan 4:2",
+      "answers": [
+        {
+          "text": "Que Moisés es el mayor profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jesucristo es venido en carne",
+          "isCorrect": true
+        },
+        {
+          "text": "Que la ley salva al hombre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el mundo es eterno",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué han vencido los hijitos, según el versículo 4?",
+      "explanation": "El versículo 4 dice que los han vencido porque el que en ellos está es mayor que el que está en el mundo.",
+      "bibleReference": "1 Juan 4:4",
+      "answers": [
+        {
+          "text": "Porque son muchos más que todos sus enemigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque conocen toda la ley de memoria",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el que está en ellos es mayor que el del mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque tienen la protección del rey y sus soldados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 8, ¿por qué el que no ama no conoce a Dios?",
+      "explanation": "El versículo 8 dice que el que no ama no conoce a Dios, porque Dios es amor.",
+      "bibleReference": "1 Juan 4:8",
+      "answers": [
+        {
+          "text": "Porque Dios es amor",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Dios es fuego consumidor",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Dios está lejos del hombre",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Dios es rey de reyes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué se mostró el amor de Dios para con nosotros, según el versículo 9?",
+      "explanation": "El versículo 9 dice que el amor de Dios se mostró en que Dios envió a su Hijo unigénito al mundo, para que vivamos por él.",
+      "bibleReference": "1 Juan 4:9",
+      "answers": [
+        {
+          "text": "En que abrió el mar en dos",
+          "isCorrect": false
+        },
+        {
+          "text": "En que envió a su Hijo unigénito al mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "En que dio la ley en el monte",
+          "isCorrect": false
+        },
+        {
+          "text": "En que hizo llover maná del cielo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el versículo 12 que ninguno hizo jamás?",
+      "explanation": "El versículo 12 dice: ninguno vió jamás a Dios.",
+      "bibleReference": "1 Juan 4:12",
+      "answers": [
+        {
+          "text": "Oír la voz de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Cumplir toda la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Subir al cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ver a Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 14, ¿para qué envió el Padre al Hijo?",
+      "explanation": "El versículo 14 dice que el Padre ha enviado al Hijo para ser Salvador del mundo.",
+      "bibleReference": "1 Juan 4:14",
+      "answers": [
+        {
+          "text": "Para ser rey de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ser sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ser Salvador del mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "Para juzgar a las naciones",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué echa fuera el perfecto amor?",
+      "explanation": "El versículo 18 dice que en amor no hay temor, sino que el perfecto amor echa fuera el temor.",
+      "bibleReference": "1 Juan 4:18",
+      "answers": [
+        {
+          "text": "El temor",
+          "isCorrect": true
+        },
+        {
+          "text": "La tristeza",
+          "isCorrect": false
+        },
+        {
+          "text": "El orgullo",
+          "isCorrect": false
+        },
+        {
+          "text": "La pereza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 19, ¿por qué le amamos?",
+      "explanation": "El versículo 19 dice: nosotros le amamos a él, porque él nos amó primero.",
+      "bibleReference": "1 Juan 4:19",
+      "answers": [
+        {
+          "text": "Porque nos lo manda la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tememos el juicio",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque nos da bendiciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque él nos amó primero",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué es el que dice que ama a Dios y aborrece a su hermano, según el versículo 20?",
+      "explanation": "El versículo 20 dice que si alguno dice \"Yo amo a Dios\" y aborrece a su hermano, es mentiroso.",
+      "bibleReference": "1 Juan 4:20",
+      "answers": [
+        {
+          "text": "Un hombre justo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un mentiroso",
+          "isCorrect": true
+        },
+        {
+          "text": "Un hijo de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Un siervo fiel",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

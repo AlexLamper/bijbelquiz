@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 8",
+  "description": "Diez preguntas sobre Apocalipsis 8: el silencio en el cielo, el incensario de oro y las primeras cuatro trompetas.",
+  "slug": "revelation-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué hubo en el cielo cuando se abrió el séptimo sello?",
+      "explanation": "Apocalipsis 8:1 dice que, cuando él abrió el séptimo sello, fue hecho silencio en el cielo casi por media hora.",
+      "bibleReference": "Apocalipsis 8:1",
+      "answers": [
+        {
+          "text": "Un gran terremoto con relámpagos",
+          "isCorrect": false
+        },
+        {
+          "text": "Un cántico nuevo de los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Silencio casi por media hora",
+          "isCorrect": true
+        },
+        {
+          "text": "Una lluvia de estrellas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se les dio a los siete ángeles que estaban delante de Dios?",
+      "explanation": "Apocalipsis 8:2 dice que a los siete ángeles les fueron dadas siete trompetas.",
+      "bibleReference": "Apocalipsis 8:2",
+      "answers": [
+        {
+          "text": "Siete trompetas",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete copas",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete sellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete coronas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenía el otro ángel que se paró delante del altar?",
+      "explanation": "Apocalipsis 8:3 dice que el ángel se paró delante del altar, teniendo un incensario de oro.",
+      "bibleReference": "Apocalipsis 8:3",
+      "answers": [
+        {
+          "text": "Una caña de medir",
+          "isCorrect": false
+        },
+        {
+          "text": "Una hoz aguda",
+          "isCorrect": false
+        },
+        {
+          "text": "Una llave de hierro",
+          "isCorrect": false
+        },
+        {
+          "text": "Un incensario de oro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué subió el humo del incienso delante de Dios?",
+      "explanation": "Apocalipsis 8:4 dice que el humo del incienso subió de la mano del ángel delante de Dios, con las oraciones de los santos.",
+      "bibleReference": "Apocalipsis 8:4",
+      "answers": [
+        {
+          "text": "Con los cánticos de los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con las oraciones de los santos",
+          "isCorrect": true
+        },
+        {
+          "text": "Con el clamor de los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la voz de los truenos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo el ángel con el incensario después de llenarlo del fuego del altar?",
+      "explanation": "Apocalipsis 8:5 dice que el ángel lo llenó del fuego del altar y lo echó en la tierra; y hubo truenos, voces, relámpagos y terremotos.",
+      "bibleReference": "Apocalipsis 8:5",
+      "answers": [
+        {
+          "text": "Lo echó en la tierra",
+          "isCorrect": true
+        },
+        {
+          "text": "Lo arrojó al mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo puso sobre el trono",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo dio a los ancianos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fue arrojado a la tierra cuando el primer ángel tocó la trompeta?",
+      "explanation": "Apocalipsis 8:7 dice que fue hecho granizo y fuego, mezclado con sangre, y fueron arrojados a la tierra.",
+      "bibleReference": "Apocalipsis 8:7",
+      "answers": [
+        {
+          "text": "Langostas que salían del humo",
+          "isCorrect": false
+        },
+        {
+          "text": "Una lluvia de ranas inmundas",
+          "isCorrect": false
+        },
+        {
+          "text": "Granizo y fuego mezclado con sangre",
+          "isCorrect": true
+        },
+        {
+          "text": "Tinieblas espesas y frías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fue lanzado en la mar cuando tocó el segundo ángel?",
+      "explanation": "Apocalipsis 8:8 dice que, como un grande monte ardiendo con fuego, fue lanzado en la mar, y la tercera parte de la mar se tornó en sangre.",
+      "bibleReference": "Apocalipsis 8:8",
+      "answers": [
+        {
+          "text": "Una piedra de molino",
+          "isCorrect": false
+        },
+        {
+          "text": "Como un grande monte ardiendo",
+          "isCorrect": true
+        },
+        {
+          "text": "Un dragón con siete cabezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Una nube de humo negro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba la estrella que cayó cuando tocó el tercer ángel?",
+      "explanation": "Apocalipsis 8:10-11 dice que cayó del cielo una grande estrella, y el nombre de la estrella se dice Ajenjo.",
+      "bibleReference": "Apocalipsis 8:10-11",
+      "answers": [
+        {
+          "text": "Apollyon",
+          "isCorrect": false
+        },
+        {
+          "text": "Lucero",
+          "isCorrect": false
+        },
+        {
+          "text": "Abaddon",
+          "isCorrect": false
+        },
+        {
+          "text": "Ajenjo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fue herido en su tercera parte cuando tocó el cuarto ángel?",
+      "explanation": "Apocalipsis 8:12 dice que fue herida la tercera parte del sol, de la luna y de las estrellas.",
+      "bibleReference": "Apocalipsis 8:12",
+      "answers": [
+        {
+          "text": "Los ríos y las fuentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Los árboles y la hierba",
+          "isCorrect": false
+        },
+        {
+          "text": "El sol, la luna y las estrellas",
+          "isCorrect": true
+        },
+        {
+          "text": "Los navíos del mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué clamaba en alta voz el ángel que volaba por medio del cielo?",
+      "explanation": "Apocalipsis 8:13 dice que el ángel decía en alta voz: ¡Ay! ¡ay! ¡ay! de los que moran en la tierra.",
+      "bibleReference": "Apocalipsis 8:13",
+      "answers": [
+        {
+          "text": "¡Ay, ay, ay de los que moran en la tierra!",
+          "isCorrect": true
+        },
+        {
+          "text": "¡Santo, santo, santo es el Señor!",
+          "isCorrect": false
+        },
+        {
+          "text": "¡Temed a Dios y dadle honra!",
+          "isCorrect": false
+        },
+        {
+          "text": "¡Venid y ved las obras de Dios!",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

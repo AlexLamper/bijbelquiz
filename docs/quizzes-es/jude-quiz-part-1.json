@@ -1,0 +1,242 @@
+{
+  "title": "Judas Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Judas 1: contender por la fe, ejemplos de juicio, el arcángel Miguel, la profecía de Enoc y la advertencia sobre los burladores.",
+  "slug": "jude-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De quién se presenta Judas como hermano en el versículo 1?",
+      "explanation": "El versículo 1 dice: Judas, siervo de Jesucristo, y hermano de Jacobo.",
+      "bibleReference": "Judas 1:1",
+      "answers": [
+        {
+          "text": "De Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "De Andrés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Felipe",
+          "isCorrect": false
+        },
+        {
+          "text": "De Jacobo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué exhorta Judas a contender eficazmente, según el versículo 3?",
+      "explanation": "El versículo 3 dice que les escribe amonestándoles a contender eficazmente por la fe que ha sido una vez dada a los santos.",
+      "bibleReference": "Judas 1:3",
+      "answers": [
+        {
+          "text": "Por la tierra de sus padres",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la fe que fue una vez dada a los santos",
+          "isCorrect": true
+        },
+        {
+          "text": "Por el templo de su ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la libertad de su pueblo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes destruyó el Señor después de haber salvado al pueblo de Egipto?",
+      "explanation": "El versículo 5 dice que el Señor, habiendo salvado al pueblo de Egipto, después destruyó a los que no creían.",
+      "bibleReference": "Judas 1:5",
+      "answers": [
+        {
+          "text": "A los reyes de Canaán",
+          "isCorrect": false
+        },
+        {
+          "text": "A los que adoraban a Baal",
+          "isCorrect": false
+        },
+        {
+          "text": "A los que no creían",
+          "isCorrect": true
+        },
+        {
+          "text": "A los sacerdotes infieles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde ha reservado el Señor a los ángeles que no guardaron su dignidad?",
+      "explanation": "El versículo 6 dice que los ha reservado debajo de oscuridad en prisiones eternas hasta el juicio del gran día.",
+      "bibleReference": "Judas 1:6",
+      "answers": [
+        {
+          "text": "Debajo de oscuridad en prisiones eternas",
+          "isCorrect": true
+        },
+        {
+          "text": "En el fondo del mar, bajo las aguas",
+          "isCorrect": false
+        },
+        {
+          "text": "En el desierto de Sinaí, entre las rocas",
+          "isCorrect": false
+        },
+        {
+          "text": "En las montañas del norte, en cuevas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ciudades fueron puestas por ejemplo, sufriendo el juicio del fuego eterno?",
+      "explanation": "El versículo 7 dice que Sodoma y Gomorra, y las ciudades comarcanas, fueron puestas por ejemplo, sufriendo el juicio del fuego eterno.",
+      "bibleReference": "Judas 1:7",
+      "answers": [
+        {
+          "text": "Tiro y Sidón",
+          "isCorrect": false
+        },
+        {
+          "text": "Sodoma y Gomorra",
+          "isCorrect": true
+        },
+        {
+          "text": "Nínive y Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Jericó y Hai",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre qué disputaba el arcángel Miguel con el diablo?",
+      "explanation": "El versículo 9 dice que el arcángel Miguel contendía con el diablo, disputando sobre el cuerpo de Moisés, y le dijo: El Señor te reprenda.",
+      "bibleReference": "Judas 1:9",
+      "answers": [
+        {
+          "text": "Sobre el trono de David",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre las tablas de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre el arca del pacto",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre el cuerpo de Moisés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 11, ¿en la contradicción de quién perecieron estos hombres?",
+      "explanation": "El versículo 11 dice que siguieron el camino de Caín, se lanzaron en el error de Balaam y perecieron en la contradicción de Coré.",
+      "bibleReference": "Judas 1:11",
+      "answers": [
+        {
+          "text": "De Acab",
+          "isCorrect": false
+        },
+        {
+          "text": "De Absalón",
+          "isCorrect": false
+        },
+        {
+          "text": "De Coré",
+          "isCorrect": true
+        },
+        {
+          "text": "De Faraón",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué compara el versículo 12 a estos hombres?",
+      "explanation": "El versículo 12 los llama nubes sin agua, llevadas de acá para allá por los vientos, y árboles marchitos sin fruto.",
+      "bibleReference": "Judas 1:12",
+      "answers": [
+        {
+          "text": "Con nubes sin agua",
+          "isCorrect": true
+        },
+        {
+          "text": "Con ovejas sin pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Con lámparas encendidas",
+          "isCorrect": false
+        },
+        {
+          "text": "Con ríos de agua viva",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué lugar ocupa Enoc desde Adam, según el versículo 14?",
+      "explanation": "El versículo 14 dice que profetizó Enoc, séptimo desde Adam.",
+      "bibleReference": "Judas 1:14",
+      "answers": [
+        {
+          "text": "Tercero",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinto",
+          "isCorrect": false
+        },
+        {
+          "text": "Décimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Séptimo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían los apóstoles que habría en el postrer tiempo?",
+      "explanation": "Los versículos 17 y 18 dicen que los apóstoles decían que en el postrer tiempo habría burladores que andarían según sus malvados deseos.",
+      "bibleReference": "Judas 1:17-18",
+      "answers": [
+        {
+          "text": "Grandes terremotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Burladores",
+          "isCorrect": true
+        },
+        {
+          "text": "Reyes justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Profetas verdaderos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

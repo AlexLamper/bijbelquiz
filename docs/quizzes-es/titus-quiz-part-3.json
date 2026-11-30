@@ -1,0 +1,242 @@
+{
+  "title": "Tito Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Tito 3: la sujeción a las autoridades, la salvación por misericordia de Dios y las últimas instrucciones a Tito.",
+  "slug": "titus-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quiénes deben sujetarse los creyentes, según el versículo 1?",
+      "explanation": "Tito 3:1 pide amonestarles que se sujeten a los príncipes y potestades y que obedezcan.",
+      "bibleReference": "Tito 3:1",
+      "answers": [
+        {
+          "text": "A los falsos maestros",
+          "isCorrect": false
+        },
+        {
+          "text": "A los de la circuncisión",
+          "isCorrect": false
+        },
+        {
+          "text": "A los filósofos griegos",
+          "isCorrect": false
+        },
+        {
+          "text": "A los príncipes y potestades",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo éramos también nosotros en otro tiempo, según el versículo 3?",
+      "explanation": "Tito 3:3 dice: \"también éramos nosotros necios en otro tiempo, rebeldes, extraviados\".",
+      "bibleReference": "Tito 3:3",
+      "answers": [
+        {
+          "text": "Sabios, prudentes y justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Santos y sin mancha alguna",
+          "isCorrect": false
+        },
+        {
+          "text": "Necios, rebeldes y extraviados",
+          "isCorrect": true
+        },
+        {
+          "text": "Ricos, nobles y poderosos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué nos salvó Dios, según el versículo 5?",
+      "explanation": "Tito 3:5 dice que no fue por obras de justicia que nosotros habíamos hecho, sino por su misericordia.",
+      "bibleReference": "Tito 3:5",
+      "answers": [
+        {
+          "text": "Por nuestras obras de justicia",
+          "isCorrect": false
+        },
+        {
+          "text": "Por su misericordia",
+          "isCorrect": true
+        },
+        {
+          "text": "Por nuestros sacrificios",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la ley de Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por medio de qué lavacro nos salvó Dios?",
+      "explanation": "Tito 3:5 dice que nos salvó por el lavacro de la regeneración y de la renovación del Espíritu Santo.",
+      "bibleReference": "Tito 3:5",
+      "answers": [
+        {
+          "text": "El lavacro de la regeneración",
+          "isCorrect": true
+        },
+        {
+          "text": "El lavacro del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "El lavacro del río",
+          "isCorrect": false
+        },
+        {
+          "text": "El lavacro de los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Justificados por su gracia, ¿según qué esperanza somos hechos herederos?",
+      "explanation": "Tito 3:7 dice que, justificados por su gracia, somos hechos herederos según la esperanza de la vida eterna.",
+      "bibleReference": "Tito 3:7",
+      "answers": [
+        {
+          "text": "La esperanza de heredar la tierra de Creta",
+          "isCorrect": false
+        },
+        {
+          "text": "La esperanza de los bienes de nuestros padres",
+          "isCorrect": false
+        },
+        {
+          "text": "La esperanza de la vida eterna",
+          "isCorrect": true
+        },
+        {
+          "text": "La esperanza de un reino terrenal en Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál de estas cosas debe evitar Tito por ser sin provecho y vana?",
+      "explanation": "Tito 3:9 manda evitar las cuestiones necias, las genealogías, las contenciones y los debates acerca de la ley.",
+      "bibleReference": "Tito 3:9",
+      "answers": [
+        {
+          "text": "Las buenas obras",
+          "isCorrect": false
+        },
+        {
+          "text": "La sana doctrina",
+          "isCorrect": false
+        },
+        {
+          "text": "La oración",
+          "isCorrect": false
+        },
+        {
+          "text": "Las genealogías",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo debe Tito rehusar al hombre hereje?",
+      "explanation": "Tito 3:10 dice: \"Rehusa hombre hereje, después de una y otra amonestación\".",
+      "bibleReference": "Tito 3:10",
+      "answers": [
+        {
+          "text": "Después de una y otra amonestación",
+          "isCorrect": true
+        },
+        {
+          "text": "Antes de oírle hablar una sola vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Después de siete años de paciencia",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo si toda la iglesia lo pide",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde debía ir Tito para reunirse con el autor de la carta?",
+      "explanation": "Tito 3:12 dice que, cuando le enviase a Artemas o a Tichîco, procurase venir a Nicópolis.",
+      "bibleReference": "Tito 3:12",
+      "answers": [
+        {
+          "text": "A Jerusalén",
+          "isCorrect": false
+        },
+        {
+          "text": "A Nicópolis",
+          "isCorrect": true
+        },
+        {
+          "text": "A Corinto",
+          "isCorrect": false
+        },
+        {
+          "text": "A Antioquía",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué había determinado hacer el autor en Nicópolis?",
+      "explanation": "Tito 3:12 dice: \"porque allí he determinado invernar\".",
+      "bibleReference": "Tito 3:12",
+      "answers": [
+        {
+          "text": "Fundar una iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Escribir un libro",
+          "isCorrect": false
+        },
+        {
+          "text": "Visitar a su familia",
+          "isCorrect": false
+        },
+        {
+          "text": "Pasar allí el invierno",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién es llamado \"doctor de la ley\" en el versículo 13?",
+      "explanation": "Tito 3:13 dice: \"A Zenas doctor de la ley, y á Apolos, envía delante\".",
+      "bibleReference": "Tito 3:13",
+      "answers": [
+        {
+          "text": "Artemas",
+          "isCorrect": false
+        },
+        {
+          "text": "Tichîco",
+          "isCorrect": false
+        },
+        {
+          "text": "Zenas",
+          "isCorrect": true
+        },
+        {
+          "text": "Erasto",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

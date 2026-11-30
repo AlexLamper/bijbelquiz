@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 13",
+  "description": "Diez preguntas sobre Apocalipsis 13: la bestia que sube del mar, la bestia que sube de la tierra, la marca y el número de la bestia.",
+  "slug": "revelation-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De dónde subía la bestia que tenía siete cabezas y diez cuernos?",
+      "explanation": "Apocalipsis 13:1 dice: vi una bestia subir del mar, que tenía siete cabezas y diez cuernos.",
+      "bibleReference": "Apocalipsis 13:1",
+      "answers": [
+        {
+          "text": "Del abismo",
+          "isCorrect": false
+        },
+        {
+          "text": "Del desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Del río Eufrates",
+          "isCorrect": false
+        },
+        {
+          "text": "Del mar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A qué animal era semejante la bestia que subió del mar?",
+      "explanation": "Apocalipsis 13:2 dice que la bestia era semejante a un leopardo, sus pies como de oso y su boca como boca de león.",
+      "bibleReference": "Apocalipsis 13:2",
+      "answers": [
+        {
+          "text": "A un caballo",
+          "isCorrect": false
+        },
+        {
+          "text": "A un leopardo",
+          "isCorrect": true
+        },
+        {
+          "text": "A un becerro",
+          "isCorrect": false
+        },
+        {
+          "text": "A un águila",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dio el dragón a la bestia?",
+      "explanation": "Apocalipsis 13:2 dice que el dragón le dio su poder, y su trono, y grande potestad.",
+      "bibleReference": "Apocalipsis 13:2",
+      "answers": [
+        {
+          "text": "Siete trompetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Una corona de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Su poder y su trono",
+          "isCorrect": true
+        },
+        {
+          "text": "Un librito abierto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le pasó a una de las cabezas de la bestia?",
+      "explanation": "Apocalipsis 13:3 dice que una de sus cabezas estaba como herida de muerte, y la llaga de su muerte fue curada.",
+      "bibleReference": "Apocalipsis 13:3",
+      "answers": [
+        {
+          "text": "Fue herida de muerte y sanó",
+          "isCorrect": true
+        },
+        {
+          "text": "Fue cortada y echada al mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Se convirtió en un cuerno",
+          "isCorrect": false
+        },
+        {
+          "text": "Cayó del cielo como estrella",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían los que adoraban a la bestia?",
+      "explanation": "Apocalipsis 13:4 dice que adoraron a la bestia, diciendo: ¿Quién es semejante a la bestia, y quién podrá lidiar con ella?",
+      "bibleReference": "Apocalipsis 13:4",
+      "answers": [
+        {
+          "text": "¿Hasta cuándo, Señor?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿Quién es digno de abrir el libro?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿Quién es semejante a la bestia?",
+          "isCorrect": true
+        },
+        {
+          "text": "¿Dónde está el Dios del cielo?",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por cuánto tiempo le fue dada a la bestia potencia de obrar?",
+      "explanation": "Apocalipsis 13:5 dice que le fue dada boca que hablaba grandes cosas y blasfemias, y potencia de obrar cuarenta y dos meses.",
+      "bibleReference": "Apocalipsis 13:5",
+      "answers": [
+        {
+          "text": "Setenta semanas",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres días y medio",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete años enteros",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta y dos meses",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo eran los cuernos de la otra bestia que subía de la tierra?",
+      "explanation": "Apocalipsis 13:11 dice que tenía dos cuernos semejantes a los de un cordero, mas hablaba como un dragón.",
+      "bibleReference": "Apocalipsis 13:11",
+      "answers": [
+        {
+          "text": "Dos cuernos como de cordero",
+          "isCorrect": true
+        },
+        {
+          "text": "Diez cuernos con diademas",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete cuernos y siete ojos",
+          "isCorrect": false
+        },
+        {
+          "text": "Un solo cuerno de hierro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué gran señal hace la segunda bestia delante de los hombres?",
+      "explanation": "Apocalipsis 13:13 dice que hace grandes señales, de tal manera que aun hace descender fuego del cielo a la tierra delante de los hombres.",
+      "bibleReference": "Apocalipsis 13:13",
+      "answers": [
+        {
+          "text": "Convierte el agua en sangre",
+          "isCorrect": false
+        },
+        {
+          "text": "Hace descender fuego del cielo",
+          "isCorrect": true
+        },
+        {
+          "text": "Detiene los cuatro vientos",
+          "isCorrect": false
+        },
+        {
+          "text": "Hace caer las estrellas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde se ponía la marca a todos, pequeños y grandes?",
+      "explanation": "Apocalipsis 13:16 dice que hacía que a todos se pusiese una marca en su mano derecha, o en sus frentes.",
+      "bibleReference": "Apocalipsis 13:16",
+      "answers": [
+        {
+          "text": "En el hombro o en el pecho",
+          "isCorrect": false
+        },
+        {
+          "text": "En la mano izquierda o en el pie",
+          "isCorrect": false
+        },
+        {
+          "text": "En el cuello o en la espalda",
+          "isCorrect": false
+        },
+        {
+          "text": "En la mano derecha o en la frente",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál es el número de la bestia?",
+      "explanation": "Apocalipsis 13:18 dice que es el número de hombre, y el número de ella, seiscientos sesenta y seis.",
+      "bibleReference": "Apocalipsis 13:18",
+      "answers": [
+        {
+          "text": "Seiscientos dieciséis",
+          "isCorrect": false
+        },
+        {
+          "text": "Seiscientos sesenta y seis",
+          "isCorrect": true
+        },
+        {
+          "text": "Ciento cuarenta y cuatro",
+          "isCorrect": false
+        },
+        {
+          "text": "Setecientos setenta y siete",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Gálatas Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Gálatas 2: el acuerdo de Jerusalem, Pablo frente a Pedro en Antioquía y la justificación por la fe.",
+  "slug": "galatians-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Pasados cuántos años fue el autor otra vez a Jerusalem?",
+      "explanation": "El autor dice que, pasados catorce años, fue otra vez a Jerusalem con Bernabé, llevando también a Tito.",
+      "bibleReference": "Gálatas 2:1",
+      "answers": [
+        {
+          "text": "Tres años",
+          "isCorrect": false
+        },
+        {
+          "text": "Catorce años",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete años",
+          "isCorrect": false
+        },
+        {
+          "text": "Treinta años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué no fue compelido Tito, aunque era Griego?",
+      "explanation": "Tito, que estaba con el autor y era Griego, no fue compelido a circuncidarse.",
+      "bibleReference": "Gálatas 2:3",
+      "answers": [
+        {
+          "text": "A guardar el sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "A raparse la cabeza",
+          "isCorrect": false
+        },
+        {
+          "text": "A ayunar en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A circuncidarse",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes parecían ser las columnas?",
+      "explanation": "Jacobo y Cefas y Juan, que parecían ser las columnas, vieron la gracia que le era dada al autor.",
+      "bibleReference": "Gálatas 2:9",
+      "answers": [
+        {
+          "text": "Jacobo, Cefas y Juan",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedro, Andrés y Felipe",
+          "isCorrect": false
+        },
+        {
+          "text": "Bernabé, Tito y Silas",
+          "isCorrect": false
+        },
+        {
+          "text": "Jacobo, Tomás y Mateo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué les dieron las columnas al autor y a Bernabé?",
+      "explanation": "Jacobo, Cefas y Juan les dieron las diestras de compañía, para que ellos fueran a los Gentiles.",
+      "bibleReference": "Gálatas 2:9",
+      "answers": [
+        {
+          "text": "Cartas de recomendación",
+          "isCorrect": false
+        },
+        {
+          "text": "Una ofrenda para el camino",
+          "isCorrect": false
+        },
+        {
+          "text": "Las diestras de compañía",
+          "isCorrect": true
+        },
+        {
+          "text": "Un mensajero para acompañarlos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué fue lo único que les pidieron?",
+      "explanation": "Solamente les pidieron que se acordaran de los pobres, lo cual el autor fue solícito en hacer.",
+      "bibleReference": "Gálatas 2:10",
+      "answers": [
+        {
+          "text": "Que circuncidaran a Tito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se acordaran de los pobres",
+          "isCorrect": true
+        },
+        {
+          "text": "Que guardaran las fiestas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que volvieran cada año",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde resistió el autor a Pedro en la cara?",
+      "explanation": "Cuando Pedro vino a Antioquía, el autor le resistió en la cara, porque era de condenar.",
+      "bibleReference": "Gálatas 2:11",
+      "answers": [
+        {
+          "text": "En Antioquía",
+          "isCorrect": true
+        },
+        {
+          "text": "En Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "En Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "En Galacia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué Pedro se retraía y se apartaba de los Gentiles?",
+      "explanation": "Después que vinieron unos de parte de Jacobo, Pedro se retraía y apartaba, teniendo miedo de los de la circuncisión.",
+      "bibleReference": "Gálatas 2:12",
+      "answers": [
+        {
+          "text": "Porque estaba ayunando",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque iba de viaje",
+          "isCorrect": false
+        },
+        {
+          "text": "Por miedo a los de la circuncisión",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque no lo invitaban",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién fue también llevado por la simulación de los otros Judíos?",
+      "explanation": "Los otros Judíos consintieron en la disimulación, de tal manera que aun Bernabé fue llevado de ellos.",
+      "bibleReference": "Gálatas 2:13",
+      "answers": [
+        {
+          "text": "Timoteo",
+          "isCorrect": false
+        },
+        {
+          "text": "Juan",
+          "isCorrect": false
+        },
+        {
+          "text": "Jacobo",
+          "isCorrect": false
+        },
+        {
+          "text": "Bernabé",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el autor, ¿cómo es justificado el hombre?",
+      "explanation": "El hombre no es justificado por las obras de la ley, sino por la fe de Jesucristo.",
+      "bibleReference": "Gálatas 2:16",
+      "answers": [
+        {
+          "text": "Por las obras de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la fe de Jesucristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Por la circuncisión",
+          "isCorrect": false
+        },
+        {
+          "text": "Por apartarse de los Gentiles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién dice el autor que vive en él?",
+      "explanation": "El autor dice: «Con Cristo estoy juntamente crucificado, y vivo, no ya yo, mas vive Cristo en mí».",
+      "bibleReference": "Gálatas 2:20",
+      "answers": [
+        {
+          "text": "Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "La ley",
+          "isCorrect": false
+        },
+        {
+          "text": "El pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "Su antiguo yo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

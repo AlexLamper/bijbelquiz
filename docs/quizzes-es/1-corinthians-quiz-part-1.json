@@ -1,0 +1,242 @@
+{
+  "title": "1 Corintios Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre 1 Corintios 1: las contiendas en Corinto, los que fueron bautizados y la locura de la predicación.",
+  "slug": "1-corinthians-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Quién aparece junto a Pablo en el saludo de la carta?",
+      "explanation": "1 Corintios 1:1 dice: Pablo, llamado a ser apóstol de Jesucristo por la voluntad de Dios, y Sóstenes el hermano.",
+      "bibleReference": "1 Corintios 1:1",
+      "answers": [
+        {
+          "text": "Timoteo el hermano",
+          "isCorrect": false
+        },
+        {
+          "text": "Silas el profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Sóstenes el hermano",
+          "isCorrect": true
+        },
+        {
+          "text": "Tito el compañero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde estaba la iglesia de Dios a la que se dirige la carta?",
+      "explanation": "1 Corintios 1:2 dice: A la iglesia de Dios que está en Corinto.",
+      "bibleReference": "1 Corintios 1:2",
+      "answers": [
+        {
+          "text": "En Corinto",
+          "isCorrect": true
+        },
+        {
+          "text": "En Éfeso",
+          "isCorrect": false
+        },
+        {
+          "text": "En Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "En Filipos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por medio de quiénes supo Pablo que había contiendas entre ellos?",
+      "explanation": "1 Corintios 1:11 dice que le fue declarado por los que son de Cloé que había contiendas entre ellos.",
+      "bibleReference": "1 Corintios 1:11",
+      "answers": [
+        {
+          "text": "Por los de la casa de Aquila",
+          "isCorrect": false
+        },
+        {
+          "text": "Por los ancianos de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Por una carta de Timoteo",
+          "isCorrect": false
+        },
+        {
+          "text": "Por los que son de Cloé",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Además de Pablo, Apolos y Cristo, ¿de quién decían algunos ser?",
+      "explanation": "1 Corintios 1:12 dice que cada uno decía: Yo soy de Pablo; yo de Apolos; yo de Cefas; y yo de Cristo.",
+      "bibleReference": "1 Corintios 1:12",
+      "answers": [
+        {
+          "text": "De Bernabé",
+          "isCorrect": false
+        },
+        {
+          "text": "De Cefas",
+          "isCorrect": true
+        },
+        {
+          "text": "De Santiago",
+          "isCorrect": false
+        },
+        {
+          "text": "De Juan",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes de ellos dice Pablo que bautizó personalmente?",
+      "explanation": "1 Corintios 1:14 dice: Doy gracias a Dios, que a ninguno de vosotros he bautizado, sino a Crispo y a Gayo.",
+      "bibleReference": "1 Corintios 1:14",
+      "answers": [
+        {
+          "text": "A Sóstenes y a Apolos",
+          "isCorrect": false
+        },
+        {
+          "text": "A Timoteo y a Tito",
+          "isCorrect": false
+        },
+        {
+          "text": "A Aquila y a Priscila",
+          "isCorrect": false
+        },
+        {
+          "text": "A Crispo y a Gayo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué familia dice Pablo que también bautizó?",
+      "explanation": "1 Corintios 1:16 dice: también bauticé la familia de Estéfanas; mas no sé si he bautizado algún otro.",
+      "bibleReference": "1 Corintios 1:16",
+      "answers": [
+        {
+          "text": "La familia de Estéfanas",
+          "isCorrect": true
+        },
+        {
+          "text": "La familia de Cloé",
+          "isCorrect": false
+        },
+        {
+          "text": "La familia de Aquila",
+          "isCorrect": false
+        },
+        {
+          "text": "La familia de Cornelio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué dice Pablo que lo envió Cristo?",
+      "explanation": "1 Corintios 1:17 dice: no me envió Cristo a bautizar, sino a predicar el evangelio, no en sabiduría de palabras.",
+      "bibleReference": "1 Corintios 1:17",
+      "answers": [
+        {
+          "text": "A bautizar",
+          "isCorrect": false
+        },
+        {
+          "text": "A sanar enfermos",
+          "isCorrect": false
+        },
+        {
+          "text": "A predicar el evangelio",
+          "isCorrect": true
+        },
+        {
+          "text": "A escribir leyes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 22, ¿qué buscan los griegos?",
+      "explanation": "1 Corintios 1:22 dice: los Judíos piden señales, y los Griegos buscan sabiduría.",
+      "bibleReference": "1 Corintios 1:22",
+      "answers": [
+        {
+          "text": "Señales",
+          "isCorrect": false
+        },
+        {
+          "text": "Sabiduría",
+          "isCorrect": true
+        },
+        {
+          "text": "Riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Leyes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el texto de lo loco de Dios?",
+      "explanation": "1 Corintios 1:25 dice: lo loco de Dios es más sabio que los hombres; y lo flaco de Dios es más fuerte que los hombres.",
+      "bibleReference": "1 Corintios 1:25",
+      "answers": [
+        {
+          "text": "Que es locura para los creyentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que es más sabio que los hombres",
+          "isCorrect": true
+        },
+        {
+          "text": "Que solo lo entienden los nobles",
+          "isCorrect": false
+        },
+        {
+          "text": "Que es igual a la sabiduría del mundo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según lo escrito al final del capítulo, ¿en quién debe gloriarse el que se gloría?",
+      "explanation": "1 Corintios 1:31 dice: El que se gloría, gloríese en el Señor.",
+      "bibleReference": "1 Corintios 1:31",
+      "answers": [
+        {
+          "text": "En su sabiduría",
+          "isCorrect": false
+        },
+        {
+          "text": "En sus obras",
+          "isCorrect": false
+        },
+        {
+          "text": "En su linaje",
+          "isCorrect": false
+        },
+        {
+          "text": "En el Señor",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

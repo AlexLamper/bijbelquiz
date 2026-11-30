@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 16",
+  "description": "Diez preguntas sobre Romanos 16: Febe, Priscila y Aquila, los saludos finales y Tercio, que escribió la epístola.",
+  "slug": "romans-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De qué iglesia era diaconisa Febe?",
+      "explanation": "Romanos 16:1 encomienda a Febe, hermana, diaconisa de la iglesia que está en Cencreas.",
+      "bibleReference": "Romanos 16:1",
+      "answers": [
+        {
+          "text": "De la iglesia en Éfeso",
+          "isCorrect": false
+        },
+        {
+          "text": "De la iglesia en Cencreas",
+          "isCorrect": true
+        },
+        {
+          "text": "De la iglesia en Antioquía",
+          "isCorrect": false
+        },
+        {
+          "text": "De la iglesia en Filipos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hicieron Priscila y Aquila por el autor?",
+      "explanation": "Romanos 16:3-4 dice que Priscila y Aquila, sus coadjutores, pusieron sus cuellos por su vida.",
+      "bibleReference": "Romanos 16:3-4",
+      "answers": [
+        {
+          "text": "Escribieron la epístola por él",
+          "isCorrect": false
+        },
+        {
+          "text": "Le prestaron dinero para el viaje",
+          "isCorrect": false
+        },
+        {
+          "text": "Le bautizaron en Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pusieron sus cuellos por su vida",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A quién llama el autor las primicias de Acaya en Cristo?",
+      "explanation": "Romanos 16:5 dice: Saludad a Epeneto, amado mío, que es las primicias de Acaya en Cristo.",
+      "bibleReference": "Romanos 16:5",
+      "answers": [
+        {
+          "text": "A Epeneto",
+          "isCorrect": true
+        },
+        {
+          "text": "A Amplias",
+          "isCorrect": false
+        },
+        {
+          "text": "A Urbano",
+          "isCorrect": false
+        },
+        {
+          "text": "A Apeles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo describe el autor a Andrónico y a Junia?",
+      "explanation": "Romanos 16:7 dice que Andrónico y Junia son sus parientes y sus compañeros en la cautividad, insignes entre los apóstoles.",
+      "bibleReference": "Romanos 16:7",
+      "answers": [
+        {
+          "text": "Sus huéspedes en la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Los tesoreros de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus parientes y compañeros en la cautividad",
+          "isCorrect": true
+        },
+        {
+          "text": "Los que llevaron la epístola",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién saluda el autor junto con \"su madre y mía\"?",
+      "explanation": "Romanos 16:13 dice: Saludad a Rufo, escogido en el Señor, y a su madre y mía.",
+      "bibleReference": "Romanos 16:13",
+      "answers": [
+        {
+          "text": "A Hermas",
+          "isCorrect": false
+        },
+        {
+          "text": "A Patrobas",
+          "isCorrect": false
+        },
+        {
+          "text": "A Rufo",
+          "isCorrect": true
+        },
+        {
+          "text": "A Nereo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo deben saludarse los unos a los otros?",
+      "explanation": "Romanos 16:16 dice: Saludaos los unos a los otros con ósculo santo.",
+      "bibleReference": "Romanos 16:16",
+      "answers": [
+        {
+          "text": "Con la mano derecha",
+          "isCorrect": false
+        },
+        {
+          "text": "Con ósculo santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Con una reverencia",
+          "isCorrect": false
+        },
+        {
+          "text": "Con un cántico",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué deben hacer con los que causan disensiones y escándalos contra la doctrina?",
+      "explanation": "Romanos 16:17 ruega que miren a los que causan disensiones y escándalos contra la doctrina que aprendieron, y que se aparten de ellos.",
+      "bibleReference": "Romanos 16:17",
+      "answers": [
+        {
+          "text": "Apartarse de ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Recibirlos en sus casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Saludarlos con alegría",
+          "isCorrect": false
+        },
+        {
+          "text": "Nombrarlos maestros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién quebrantará presto el Dios de paz debajo de sus pies?",
+      "explanation": "Romanos 16:20 dice: el Dios de paz quebrantará presto a Satanás debajo de vuestros pies.",
+      "bibleReference": "Romanos 16:20",
+      "answers": [
+        {
+          "text": "A Faraón",
+          "isCorrect": false
+        },
+        {
+          "text": "Al César",
+          "isCorrect": false
+        },
+        {
+          "text": "A los magistrados",
+          "isCorrect": false
+        },
+        {
+          "text": "A Satanás",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quién dice haber escrito la epístola?",
+      "explanation": "Romanos 16:22 dice: Yo Tercio, que escribí la epístola, os saludo en el Señor.",
+      "bibleReference": "Romanos 16:22",
+      "answers": [
+        {
+          "text": "Timoteo",
+          "isCorrect": false
+        },
+        {
+          "text": "Gayo",
+          "isCorrect": false
+        },
+        {
+          "text": "Erasto",
+          "isCorrect": false
+        },
+        {
+          "text": "Tercio",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué cargo tenía Erasto?",
+      "explanation": "Romanos 16:23 dice: Salúdaos Erasto, tesorero de la ciudad, y el hermano Cuarto.",
+      "bibleReference": "Romanos 16:23",
+      "answers": [
+        {
+          "text": "Tesorero de la ciudad",
+          "isCorrect": true
+        },
+        {
+          "text": "Centurión",
+          "isCorrect": false
+        },
+        {
+          "text": "Escriba del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Principal de la sinagoga",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

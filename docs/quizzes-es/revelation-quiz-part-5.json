@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre Apocalipsis 5: el libro sellado con siete sellos, el león de la tribu de Judá y el Cordero inmolado, digno de abrir el libro.",
+  "slug": "revelation-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Con cuántos sellos estaba sellado el libro que estaba en la mano derecha del que se sentaba en el trono?",
+      "explanation": "El versículo 1 dice que el libro estaba escrito de dentro y de fuera, sellado con siete sellos.",
+      "bibleReference": "Apocalipsis 5:1",
+      "answers": [
+        {
+          "text": "Con siete sellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Con tres sellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con cuatro sellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con doce sellos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué preguntaba en alta voz el fuerte ángel?",
+      "explanation": "El versículo 2 dice que un fuerte ángel predicaba en alta voz: ¿Quién es digno de abrir el libro, y de desatar sus sellos?",
+      "bibleReference": "Apocalipsis 5:2",
+      "answers": [
+        {
+          "text": "Quién puede contar las estrellas del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Quién hablará por el pueblo ante el trono",
+          "isCorrect": false
+        },
+        {
+          "text": "Quién es digno de abrir el libro y desatar sus sellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Quién sabe el día y la hora del fin",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué lloraba mucho el narrador, según el versículo 4?",
+      "explanation": "El versículo 4 dice que lloraba mucho porque no había sido hallado ninguno digno de abrir el libro, ni de leerlo, ni de mirarlo.",
+      "bibleReference": "Apocalipsis 5:4",
+      "answers": [
+        {
+          "text": "Porque estaba lejos de su tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque no se halló a nadie digno de abrir el libro",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque tenía miedo del trono",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque los ancianos lo reprendieron",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llama uno de los ancianos al que ha vencido para abrir el libro?",
+      "explanation": "El versículo 5 dice: he aquí el león de la tribu de Judá, la raíz de David, que ha vencido para abrir el libro.",
+      "bibleReference": "Apocalipsis 5:5",
+      "answers": [
+        {
+          "text": "El pastor de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "El hijo de Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "El príncipe de paz",
+          "isCorrect": false
+        },
+        {
+          "text": "El león de la tribu de Judá",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenía el Cordero que estaba como inmolado?",
+      "explanation": "El versículo 6 dice que el Cordero tenía siete cuernos y siete ojos, que son los siete Espíritus de Dios.",
+      "bibleReference": "Apocalipsis 5:6",
+      "answers": [
+        {
+          "text": "Diez cuernos y siete cabezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis alas y muchos ojos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos cuernos y una corona",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete cuernos y siete ojos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Además de copas de oro, ¿qué tenían los animales y los ancianos al postrarse ante el Cordero?",
+      "explanation": "El versículo 8 dice que se postraron delante del Cordero teniendo cada uno arpas, y copas de oro llenas de perfumes.",
+      "bibleReference": "Apocalipsis 5:8",
+      "answers": [
+        {
+          "text": "Arpas",
+          "isCorrect": true
+        },
+        {
+          "text": "Trompetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Espadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Lámparas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 8, ¿qué son los perfumes de las copas de oro?",
+      "explanation": "El versículo 8 dice que las copas de oro estaban llenas de perfumes, que son las oraciones de los santos.",
+      "bibleReference": "Apocalipsis 5:8",
+      "answers": [
+        {
+          "text": "Las lágrimas de los mártires",
+          "isCorrect": false
+        },
+        {
+          "text": "Las oraciones de los santos",
+          "isCorrect": true
+        },
+        {
+          "text": "Las obras de las iglesias",
+          "isCorrect": false
+        },
+        {
+          "text": "Las alabanzas de los ángeles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el nuevo cántico, ¿con qué nos ha redimido el Cordero para Dios?",
+      "explanation": "El versículo 9 dice: tú fuiste inmolado, y nos has redimido para Dios con tu sangre.",
+      "bibleReference": "Apocalipsis 5:9",
+      "answers": [
+        {
+          "text": "Con oro y plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Con su palabra",
+          "isCorrect": false
+        },
+        {
+          "text": "Con su sangre",
+          "isCorrect": true
+        },
+        {
+          "text": "Con su vara",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál era la multitud de los ángeles alrededor del trono?",
+      "explanation": "El versículo 11 dice que la multitud de los ángeles era millones de millones.",
+      "bibleReference": "Apocalipsis 5:11",
+      "answers": [
+        {
+          "text": "Doce legiones",
+          "isCorrect": false
+        },
+        {
+          "text": "Ciento cuarenta y cuatro mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Millones de millones",
+          "isCorrect": true
+        },
+        {
+          "text": "Mil doscientos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué decían los cuatro animales en el último versículo del capítulo?",
+      "explanation": "El versículo 14 dice que los cuatro animales decían: Amén, y los veinticuatro ancianos se postraron y adoraron.",
+      "bibleReference": "Apocalipsis 5:14",
+      "answers": [
+        {
+          "text": "Amén",
+          "isCorrect": true
+        },
+        {
+          "text": "Aleluya",
+          "isCorrect": false
+        },
+        {
+          "text": "Hosanna",
+          "isCorrect": false
+        },
+        {
+          "text": "Maranata",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

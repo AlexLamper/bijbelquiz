@@ -1,0 +1,242 @@
+{
+  "title": "Hebreos Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Hebreos 1: Dios ha hablado por el Hijo, que es superior a los ángeles.",
+  "slug": "hebrews-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Por medio de quiénes habló Dios en otro tiempo a los padres?",
+      "explanation": "Hebreos 1:1 dice que Dios habló muchas veces y en muchas maneras en otro tiempo a los padres por los profetas.",
+      "bibleReference": "Hebreos 1:1",
+      "answers": [
+        {
+          "text": "Por los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "Por los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Por los profetas",
+          "isCorrect": true
+        },
+        {
+          "text": "Por los sabios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por medio de quién nos ha hablado Dios en estos postreros días?",
+      "explanation": "Hebreos 1:2 dice que en estos postreros días nos ha hablado por el Hijo.",
+      "bibleReference": "Hebreos 1:2",
+      "answers": [
+        {
+          "text": "Por el Hijo",
+          "isCorrect": true
+        },
+        {
+          "text": "Por los ángeles",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Por un sueño",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué constituyó Dios al Hijo, según el versículo 2?",
+      "explanation": "Hebreos 1:2 dice que Dios constituyó al Hijo heredero de todo, y por él hizo el universo.",
+      "bibleReference": "Hebreos 1:2",
+      "answers": [
+        {
+          "text": "Sacerdote del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Juez de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Rey de Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Heredero de todo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde se sentó el Hijo después de hacer la purgación de nuestros pecados?",
+      "explanation": "Hebreos 1:3 dice que se sentó a la diestra de la Majestad en las alturas.",
+      "bibleReference": "Hebreos 1:3",
+      "answers": [
+        {
+          "text": "En el trono de David en Jerusalén",
+          "isCorrect": false
+        },
+        {
+          "text": "A la diestra de la Majestad en las alturas",
+          "isCorrect": true
+        },
+        {
+          "text": "Entre los ángeles de Dios en el cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "En el monte de los Olivos con sus discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué palabras de Dios cita el versículo 5, que nunca dijo a ninguno de los ángeles?",
+      "explanation": "Hebreos 1:5 pregunta a cuál de los ángeles dijo Dios jamás: \"Mi hijo eres tú, hoy yo te he engendrado\".",
+      "bibleReference": "Hebreos 1:5",
+      "answers": [
+        {
+          "text": "Mi hijo eres tú, hoy yo te he engendrado",
+          "isCorrect": true
+        },
+        {
+          "text": "Id y predicad a toda nación",
+          "isCorrect": false
+        },
+        {
+          "text": "Vosotros sois la sal de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Levántate y anda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Dios cuando introduce al Primogénito en la tierra?",
+      "explanation": "Hebreos 1:6 dice: \"Y adórenle todos los ángeles de Dios\".",
+      "bibleReference": "Hebreos 1:6",
+      "answers": [
+        {
+          "text": "Callen todos los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Témanle todas las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Adórenle todos los ángeles de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Huyan todos sus enemigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llama Dios a sus ministros, según el versículo 7?",
+      "explanation": "Hebreos 1:7 dice: \"El que hace á sus ángeles espíritus, y á sus ministros llama de fuego\".",
+      "bibleReference": "Hebreos 1:7",
+      "answers": [
+        {
+          "text": "Viento del desierto",
+          "isCorrect": false
+        },
+        {
+          "text": "Llama de fuego",
+          "isCorrect": true
+        },
+        {
+          "text": "Estrellas del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Agua de vida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué ungió Dios al Hijo más que a sus compañeros?",
+      "explanation": "Hebreos 1:9 dice que Dios le ungió con óleo de alegría más que a sus compañeros.",
+      "bibleReference": "Hebreos 1:9",
+      "answers": [
+        {
+          "text": "Con agua del Jordán",
+          "isCorrect": false
+        },
+        {
+          "text": "Con sangre de toros",
+          "isCorrect": false
+        },
+        {
+          "text": "Con vino nuevo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con óleo de alegría",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Los cielos, obras de sus manos, perecerán; ¿como qué se envejecerán?",
+      "explanation": "Hebreos 1:10-11 dice que los cielos son obras de sus manos, que perecerán y que todos ellos se envejecerán como una vestidura.",
+      "bibleReference": "Hebreos 1:10-11",
+      "answers": [
+        {
+          "text": "Como un árbol",
+          "isCorrect": false
+        },
+        {
+          "text": "Como una casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Como una vestidura",
+          "isCorrect": true
+        },
+        {
+          "text": "Como un rebaño",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué son los ángeles, según el versículo 14?",
+      "explanation": "Hebreos 1:14 dice que son espíritus administradores, enviados para servicio a favor de los que serán herederos de salud.",
+      "bibleReference": "Hebreos 1:14",
+      "answers": [
+        {
+          "text": "Espíritus administradores",
+          "isCorrect": true
+        },
+        {
+          "text": "Dioses menores del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Reyes sobre las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Hijos de los hombres",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

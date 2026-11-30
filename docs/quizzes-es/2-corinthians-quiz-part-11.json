@@ -1,0 +1,242 @@
+{
+  "title": "2 Corintios Quiz bíblico - Capítulo 11",
+  "description": "Diez preguntas sobre 2 Corintios 11: la locura de Pablo, los falsos apóstoles y sus muchos padecimientos por Cristo.",
+  "slug": "2-corinthians-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "El autor dice que ha desposado a sus lectores con un marido. ¿A quién quiere presentarlos como una virgen pura?",
+      "explanation": "El autor dice que los ha desposado con un marido para presentarlos como una virgen pura a Cristo.",
+      "bibleReference": "2 Corintios 11:2",
+      "answers": [
+        {
+          "text": "A Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "A los apóstoles",
+          "isCorrect": false
+        },
+        {
+          "text": "A la iglesia de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "A Dios el Padre en el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién engañó la serpiente con su astucia, según el temor que expresa el autor?",
+      "explanation": "El autor teme que, como la serpiente engañó a Eva con su astucia, los sentidos de ellos sean corrompidos.",
+      "bibleReference": "2 Corintios 11:3",
+      "answers": [
+        {
+          "text": "A Adán",
+          "isCorrect": false
+        },
+        {
+          "text": "A Sara",
+          "isCorrect": false
+        },
+        {
+          "text": "A Eva",
+          "isCorrect": true
+        },
+        {
+          "text": "A Abraham",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cuando el autor estaba con sus lectores y tenía necesidad, ¿quiénes suplieron lo que le faltaba?",
+      "explanation": "El autor no fue carga a nadie, porque lo que le faltaba lo suplieron los hermanos que vinieron de Macedonia.",
+      "bibleReference": "2 Corintios 11:9",
+      "answers": [
+        {
+          "text": "Los hermanos que vinieron de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Los hermanos que vinieron de Macedonia",
+          "isCorrect": true
+        },
+        {
+          "text": "Los santos que vivían en Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ancianos de las iglesias de Acaya",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llama el autor a los que se transfiguran en apóstoles de Cristo?",
+      "explanation": "El autor dice que éstos son falsos apóstoles, obreros fraudulentos, que se transfiguran en apóstoles de Cristo.",
+      "bibleReference": "2 Corintios 11:13",
+      "answers": [
+        {
+          "text": "Profetas verdaderos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sumos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ancianos de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Falsos apóstoles",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué se transfigura el mismo Satanás, según el autor?",
+      "explanation": "El autor dice que no es maravilla, porque el mismo Satanás se transfigura en ángel de luz.",
+      "bibleReference": "2 Corintios 11:14",
+      "answers": [
+        {
+          "text": "En un león rugiente",
+          "isCorrect": false
+        },
+        {
+          "text": "En ángel de luz",
+          "isCorrect": true
+        },
+        {
+          "text": "En una paloma blanca",
+          "isCorrect": false
+        },
+        {
+          "text": "En un anciano venerable",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Ante los que se glorían, ¿qué afirma el autor ser también él?",
+      "explanation": "El autor pregunta si ellos son Hebreos, Israelitas y simiente de Abraham, y responde cada vez que él también lo es.",
+      "bibleReference": "2 Corintios 11:22",
+      "answers": [
+        {
+          "text": "Hebreo, israelita y simiente de Abraham",
+          "isCorrect": true
+        },
+        {
+          "text": "Romano, griego y ciudadano libre",
+          "isCorrect": false
+        },
+        {
+          "text": "Levita y sacerdote del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Gentil nacido en Macedonia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas veces recibió el autor de los judíos cuarenta azotes menos uno?",
+      "explanation": "El autor dice que de los judíos cinco veces recibió cuarenta azotes menos uno.",
+      "bibleReference": "2 Corintios 11:24",
+      "answers": [
+        {
+          "text": "Dos veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez veces",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco veces",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo dice el autor que estuvo en lo profundo de la mar?",
+      "explanation": "Entre sus padecimientos, el autor cuenta que una noche y un día estuvo en lo profundo de la mar.",
+      "bibleReference": "2 Corintios 11:25",
+      "answers": [
+        {
+          "text": "Tres días y tres noches",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": false
+        },
+        {
+          "text": "Una noche y un día",
+          "isCorrect": true
+        },
+        {
+          "text": "Una semana entera",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se agolpa sobre el autor cada día, además de otras cosas?",
+      "explanation": "El autor dice que cada día se agolpa sobre él la solicitud de todas las iglesias.",
+      "bibleReference": "2 Corintios 11:28",
+      "answers": [
+        {
+          "text": "La solicitud de todas las iglesias",
+          "isCorrect": true
+        },
+        {
+          "text": "El temor a los gobernadores",
+          "isCorrect": false
+        },
+        {
+          "text": "La deuda con los hermanos",
+          "isCorrect": false
+        },
+        {
+          "text": "El deseo de volver a su nación",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En Damasco, cuando el gobernador del rey Aretas quería prenderlo, ¿cómo escapó el autor?",
+      "explanation": "El autor fue descolgado del muro en un serón por una ventana, y así escapó de sus manos.",
+      "bibleReference": "2 Corintios 11:32-33",
+      "answers": [
+        {
+          "text": "Escondido en un barco",
+          "isCorrect": false
+        },
+        {
+          "text": "Disfrazado de soldado",
+          "isCorrect": false
+        },
+        {
+          "text": "Por un túnel bajo la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "En un serón por una ventana",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

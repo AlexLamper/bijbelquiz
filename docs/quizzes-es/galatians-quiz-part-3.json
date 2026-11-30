@@ -1,0 +1,242 @@
+{
+  "title": "Gálatas Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Gálatas 3: los gálatas insensatos, la fe de Abraham y la ley como ayo hasta Cristo.",
+  "slug": "galatians-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo llama el autor a los Gálatas al comienzo del capítulo?",
+      "explanation": "El autor exclama: «¡Oh Gálatas insensatos! ¿quién os fascinó...?»",
+      "bibleReference": "Gálatas 3:1",
+      "answers": [
+        {
+          "text": "Prudentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Bienaventurados",
+          "isCorrect": false
+        },
+        {
+          "text": "Insensatos",
+          "isCorrect": true
+        },
+        {
+          "text": "Valientes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hizo Abraham que le fue imputado a justicia?",
+      "explanation": "El autor dice que Abraham creyó a Dios, y le fue imputado a justicia.",
+      "bibleReference": "Gálatas 3:6",
+      "answers": [
+        {
+          "text": "Creyó a Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Salió de su tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Edificó un altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardó la ley",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el autor, ¿quiénes son hijos de Abraham?",
+      "explanation": "El autor dice que los que son de fe, los tales son hijos de Abraham.",
+      "bibleReference": "Gálatas 3:7",
+      "answers": [
+        {
+          "text": "Los circuncidados",
+          "isCorrect": false
+        },
+        {
+          "text": "Los que son de fe",
+          "isCorrect": true
+        },
+        {
+          "text": "Los nacidos en Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Los que guardan la ley",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le anunció la Escritura de antemano a Abraham?",
+      "explanation": "La Escritura evangelizó antes a Abraham, diciendo: «En ti serán benditas todas las naciones».",
+      "bibleReference": "Gálatas 3:8",
+      "answers": [
+        {
+          "text": "Que su casa sería destruida",
+          "isCorrect": false
+        },
+        {
+          "text": "Que poseería toda la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que la ley vendría por él",
+          "isCorrect": false
+        },
+        {
+          "text": "Que en él serían benditas las naciones",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "El autor cita: «el justo por la fe...». ¿Cómo termina?",
+      "explanation": "El autor dice que queda manifiesto que el justo por la fe vivirá.",
+      "bibleReference": "Gálatas 3:11",
+      "answers": [
+        {
+          "text": "Vivirá",
+          "isCorrect": true
+        },
+        {
+          "text": "Será probado",
+          "isCorrect": false
+        },
+        {
+          "text": "Será juzgado",
+          "isCorrect": false
+        },
+        {
+          "text": "Prosperará",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según lo escrito que cita el autor, ¿quién es maldito?",
+      "explanation": "El autor cita: «Maldito cualquiera que es colgado en madero», al decir que Cristo fue hecho maldición por nosotros.",
+      "bibleReference": "Gálatas 3:13",
+      "answers": [
+        {
+          "text": "El que no tiene hijos",
+          "isCorrect": false
+        },
+        {
+          "text": "El que come con Gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "El colgado en madero",
+          "isCorrect": true
+        },
+        {
+          "text": "El que olvida el sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la promesa «y á tu simiente», ¿quién es esa simiente?",
+      "explanation": "El texto no dice «simientes», como de muchos, sino de uno: «á tu simiente, la cual es Cristo».",
+      "bibleReference": "Gálatas 3:16",
+      "answers": [
+        {
+          "text": "Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ángeles",
+          "isCorrect": false
+        },
+        {
+          "text": "Cristo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos años después del contrato confirmado de Dios fue hecha la ley?",
+      "explanation": "El autor dice que la ley, hecha cuatrocientos treinta años después, no abroga el contrato confirmado de Dios para invalidar la promesa.",
+      "bibleReference": "Gálatas 3:17",
+      "answers": [
+        {
+          "text": "Cuarenta años",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuatrocientos treinta años",
+          "isCorrect": true
+        },
+        {
+          "text": "Trescientos veinte años",
+          "isCorrect": false
+        },
+        {
+          "text": "Doscientos cincuenta años",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice el autor que fue la ley para llevarnos a Cristo?",
+      "explanation": "El autor dice que la ley fue nuestro ayo para llevarnos a Cristo, para que fuésemos justificados por la fe.",
+      "bibleReference": "Gálatas 3:24",
+      "answers": [
+        {
+          "text": "Nuestro rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Nuestro sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Nuestro ayo",
+          "isCorrect": true
+        },
+        {
+          "text": "Nuestra herencia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué no hay Judío ni Griego, siervo ni libre, varón ni hembra?",
+      "explanation": "El autor dice que no hay tales diferencias, porque todos ellos son uno en Cristo Jesús.",
+      "bibleReference": "Gálatas 3:28",
+      "answers": [
+        {
+          "text": "Porque la ley los iguala",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque todos son uno en Cristo Jesús",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque todos son de Galacia",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque todos guardan el sábado",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

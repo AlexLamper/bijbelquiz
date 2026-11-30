@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 2",
+  "description": "Diez preguntas sobre Apocalipsis 2: los mensajes a las iglesias de Efeso, Smirna, Pérgamo y Tiatira, con sus reproches y promesas al que venciere.",
+  "slug": "revelation-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué tiene el Señor contra la iglesia de Efeso, según el versículo 4?",
+      "explanation": "El versículo 4 dice: tengo contra ti que has dejado tu primer amor.",
+      "bibleReference": "Apocalipsis 2:4",
+      "answers": [
+        {
+          "text": "Que ha olvidado la oración",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ha dejado su primer amor",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ha amado el dinero",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ha cerrado sus puertas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Los hechos de quiénes aborrece la iglesia de Efeso?",
+      "explanation": "El versículo 6 dice que Efeso aborrece los hechos de los Nicolaítas, los cuales el Señor también aborrece.",
+      "bibleReference": "Apocalipsis 2:6",
+      "answers": [
+        {
+          "text": "De los fariseos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los samaritanos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los saduceos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los Nicolaítas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 7, ¿de qué dará a comer el Señor al que venciere?",
+      "explanation": "El versículo 7 dice que al que venciere le dará a comer del árbol de la vida, que está en medio del paraíso de Dios.",
+      "bibleReference": "Apocalipsis 2:7",
+      "answers": [
+        {
+          "text": "Del árbol de la vida",
+          "isCorrect": true
+        },
+        {
+          "text": "Del pan de los ángeles",
+          "isCorrect": false
+        },
+        {
+          "text": "Del fruto de la vid",
+          "isCorrect": false
+        },
+        {
+          "text": "De la higuera del huerto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántos días de tribulación tendría la iglesia de Smirna?",
+      "explanation": "El versículo 10 dice que el diablo enviaría a algunos a la cárcel para que fuesen probados, y tendrían tribulación de diez días.",
+      "bibleReference": "Apocalipsis 2:10",
+      "answers": [
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez días",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué promete el versículo 11 al que venciere?",
+      "explanation": "El versículo 11 dice que el que venciere no recibirá daño de la muerte segunda.",
+      "bibleReference": "Apocalipsis 2:11",
+      "answers": [
+        {
+          "text": "Que no recibirá daño de la muerte segunda",
+          "isCorrect": true
+        },
+        {
+          "text": "Que no sufrirá ninguna enfermedad",
+          "isCorrect": false
+        },
+        {
+          "text": "Que gobernará sobre Smirna",
+          "isCorrect": false
+        },
+        {
+          "text": "Que nunca será perseguido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llamaba el testigo fiel que fue muerto en Pérgamo?",
+      "explanation": "El versículo 13 menciona a Antipas, testigo fiel, que fue muerto entre ellos, donde Satanás mora.",
+      "bibleReference": "Apocalipsis 2:13",
+      "answers": [
+        {
+          "text": "Esteban",
+          "isCorrect": false
+        },
+        {
+          "text": "Antipas",
+          "isCorrect": true
+        },
+        {
+          "text": "Timoteo",
+          "isCorrect": false
+        },
+        {
+          "text": "Demetrio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién enseñaba Balaam a poner escándalo delante de los hijos de Israel?",
+      "explanation": "El versículo 14 dice que Balaam enseñaba a Balac a poner escándalo delante de los hijos de Israel.",
+      "bibleReference": "Apocalipsis 2:14",
+      "answers": [
+        {
+          "text": "A Faraón",
+          "isCorrect": false
+        },
+        {
+          "text": "A Acab",
+          "isCorrect": false
+        },
+        {
+          "text": "A Nabucodonosor",
+          "isCorrect": false
+        },
+        {
+          "text": "A Balac",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Junto con el maná escondido, ¿qué recibirá el vencedor según el versículo 17?",
+      "explanation": "El versículo 17 dice que al que venciere le dará una piedrecita blanca, y en ella un nombre nuevo escrito que nadie conoce sino el que lo recibe.",
+      "bibleReference": "Apocalipsis 2:17",
+      "answers": [
+        {
+          "text": "Un anillo de oro con un sello",
+          "isCorrect": false
+        },
+        {
+          "text": "Un manto de púrpura real",
+          "isCorrect": false
+        },
+        {
+          "text": "Una piedrecita blanca con un nombre nuevo",
+          "isCorrect": true
+        },
+        {
+          "text": "Una vara de almendro florecida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llama la mujer que se dice profetisa y a quien tolera la iglesia de Tiatira?",
+      "explanation": "El versículo 20 dice que Tiatira permite a aquella mujer Jezabel, que se dice profetisa, enseñar y engañar a los siervos del Señor.",
+      "bibleReference": "Apocalipsis 2:20",
+      "answers": [
+        {
+          "text": "Dalila",
+          "isCorrect": false
+        },
+        {
+          "text": "Jezabel",
+          "isCorrect": true
+        },
+        {
+          "text": "Herodías",
+          "isCorrect": false
+        },
+        {
+          "text": "Atalía",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 28, ¿qué dará el Señor al que venciere en Tiatira?",
+      "explanation": "El versículo 28 dice: y le daré la estrella de la mañana.",
+      "bibleReference": "Apocalipsis 2:28",
+      "answers": [
+        {
+          "text": "La estrella de la mañana",
+          "isCorrect": true
+        },
+        {
+          "text": "La luna nueva",
+          "isCorrect": false
+        },
+        {
+          "text": "Una lámpara de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Una corona de plata",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

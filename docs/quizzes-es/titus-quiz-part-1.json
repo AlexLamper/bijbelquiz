@@ -1,0 +1,242 @@
+{
+  "title": "Tito Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Tito 1: Tito en Creta, los requisitos de los ancianos y obispos y la advertencia contra los engañadores.",
+  "slug": "titus-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo describe Pablo al Dios que prometió la vida eterna?",
+      "explanation": "Tito 1:2 habla de la vida eterna, la cual Dios, que no puede mentir, prometió antes de los tiempos de los siglos.",
+      "bibleReference": "Tito 1:2",
+      "answers": [
+        {
+          "text": "Como el Dios de los Cretenses",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el Dios que nunca habla",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el Dios que no puede mentir",
+          "isCorrect": true
+        },
+        {
+          "text": "Como el Dios de los filósofos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo llama Pablo a Tito en el saludo?",
+      "explanation": "En Tito 1:4 Pablo escribe: \"A Tito, verdadero hijo en la común fe\".",
+      "bibleReference": "Tito 1:4",
+      "answers": [
+        {
+          "text": "Verdadero hijo en la común fe",
+          "isCorrect": true
+        },
+        {
+          "text": "Hermano en la prisión",
+          "isCorrect": false
+        },
+        {
+          "text": "Siervo de los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Profeta de Creta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde dejó Pablo a Tito?",
+      "explanation": "Tito 1:5 dice: \"Por esta causa te dejé en Creta\".",
+      "bibleReference": "Tito 1:5",
+      "answers": [
+        {
+          "text": "En Chipre",
+          "isCorrect": false
+        },
+        {
+          "text": "En Efeso",
+          "isCorrect": false
+        },
+        {
+          "text": "En Malta",
+          "isCorrect": false
+        },
+        {
+          "text": "En Creta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debía poner Tito por las villas?",
+      "explanation": "Tito 1:5 dice que lo dejó para que corrigiese lo que falta y pusiese ancianos por las villas.",
+      "bibleReference": "Tito 1:5",
+      "answers": [
+        {
+          "text": "Jueces",
+          "isCorrect": false
+        },
+        {
+          "text": "Ancianos",
+          "isCorrect": true
+        },
+        {
+          "text": "Soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 6, ¿de cuántas mujeres debe ser marido el anciano?",
+      "explanation": "Tito 1:6 pide que sea sin crimen, \"marido de una mujer\", con hijos fieles.",
+      "bibleReference": "Tito 1:6",
+      "answers": [
+        {
+          "text": "De una mujer",
+          "isCorrect": true
+        },
+        {
+          "text": "De dos mujeres",
+          "isCorrect": false
+        },
+        {
+          "text": "De ninguna",
+          "isCorrect": false
+        },
+        {
+          "text": "De tres mujeres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Como qué debe ser sin crimen el obispo?",
+      "explanation": "Tito 1:7 dice que es menester que el obispo sea sin crimen, como dispensador de Dios.",
+      "bibleReference": "Tito 1:7",
+      "answers": [
+        {
+          "text": "Como rey de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Como juez de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Como dispensador de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Como soldado de Roma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuál de estas cualidades debe tener el obispo?",
+      "explanation": "Tito 1:8 dice que el obispo debe ser hospedador, amador de lo bueno, templado, justo, santo y continente.",
+      "bibleReference": "Tito 1:8",
+      "answers": [
+        {
+          "text": "Iracundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Hospedador",
+          "isCorrect": true
+        },
+        {
+          "text": "Amador del vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Codicioso de torpes ganancias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes son mayormente los contumaces y engañadores de las almas?",
+      "explanation": "Tito 1:10 dice que hay muchos contumaces y engañadores, mayormente los que son de la circuncisión.",
+      "bibleReference": "Tito 1:10",
+      "answers": [
+        {
+          "text": "Los que son de Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ancianos de las villas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los siervos de los ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Los que son de la circuncisión",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo de los Cretenses uno de sus propios profetas?",
+      "explanation": "Tito 1:12 cita: \"Los Cretenses, siempre mentirosos, malas bestias, vientres perezosos\".",
+      "bibleReference": "Tito 1:12",
+      "answers": [
+        {
+          "text": "Que son grandes marinos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que son muy hospitalarios",
+          "isCorrect": false
+        },
+        {
+          "text": "Que son siempre mentirosos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que son sabios y prudentes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para quiénes son limpias todas las cosas, según el versículo 15?",
+      "explanation": "Tito 1:15 dice: \"Todas las cosas son limpias á los limpios\"; para los contaminados e infieles nada es limpio.",
+      "bibleReference": "Tito 1:15",
+      "answers": [
+        {
+          "text": "Para los limpios",
+          "isCorrect": true
+        },
+        {
+          "text": "Para los infieles",
+          "isCorrect": false
+        },
+        {
+          "text": "Para los contaminados",
+          "isCorrect": false
+        },
+        {
+          "text": "Para los ricos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Efesios Quiz bíblico - Capítulo 6",
+  "description": "Diez preguntas sobre Efesios 6: hijos y padres, siervos y amos, la armadura de Dios y el envío de Tichîco.",
+  "slug": "ephesians-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Por qué deben los hijos obedecer en el Señor a sus padres?",
+      "explanation": "El versículo 1 dice: \"HIJOS, obedeced en el Señor á vuestros padres; porque esto es justo\".",
+      "bibleReference": "Efesios 6:1",
+      "answers": [
+        {
+          "text": "Porque esto es justo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque así lo manda el rey",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque así heredarán riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque es costumbre antigua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se dice del mandamiento \"Honra a tu padre y a tu madre\"?",
+      "explanation": "El versículo 2 dice que es el primer mandamiento con promesa.",
+      "bibleReference": "Efesios 6:2",
+      "answers": [
+        {
+          "text": "Es el último mandamiento de la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Es solo para los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Es el primer mandamiento con promesa",
+          "isCorrect": true
+        },
+        {
+          "text": "Es un mandamiento sin promesa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo deben los padres criar a sus hijos?",
+      "explanation": "El versículo 4 dice que no los provoquen a ira, sino que los críen en disciplina y amonestación del Señor.",
+      "bibleReference": "Efesios 6:4",
+      "answers": [
+        {
+          "text": "Con riquezas y honra",
+          "isCorrect": false
+        },
+        {
+          "text": "En disciplina y amonestación del Señor",
+          "isCorrect": true
+        },
+        {
+          "text": "En las costumbres de los Gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Con temor de los hombres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué deben dejar los amos al tratar a sus siervos?",
+      "explanation": "El versículo 9 dice a los amos que hagan lo mismo, dejando las amenazas, pues el Señor de ellos y de sus siervos está en los cielos.",
+      "bibleReference": "Efesios 6:9",
+      "answers": [
+        {
+          "text": "Sus casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sus tierras",
+          "isCorrect": false
+        },
+        {
+          "text": "Las amenazas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 12, ¿contra qué NO tenemos lucha?",
+      "explanation": "El versículo 12 dice que no tenemos lucha contra sangre y carne, sino contra principados, potestades y malicias espirituales.",
+      "bibleReference": "Efesios 6:12",
+      "answers": [
+        {
+          "text": "Contra sangre y carne",
+          "isCorrect": true
+        },
+        {
+          "text": "Contra principados",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra potestades",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra malicias espirituales",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la armadura de Dios, ¿con qué están ceñidos los lomos?",
+      "explanation": "El versículo 14 dice: \"ceñidos vuestros lomos de verdad, y vestidos de la cota de justicia\".",
+      "bibleReference": "Efesios 6:14",
+      "answers": [
+        {
+          "text": "Con la fe",
+          "isCorrect": false
+        },
+        {
+          "text": "Con el gozo",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la verdad",
+          "isCorrect": true
+        },
+        {
+          "text": "Con la fortaleza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se puede apagar con el escudo de la fe?",
+      "explanation": "El versículo 16 dice que con el escudo de la fe se pueden apagar todos los dardos de fuego del maligno.",
+      "bibleReference": "Efesios 6:16",
+      "answers": [
+        {
+          "text": "Las flechas de los Gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Los dardos de fuego del maligno",
+          "isCorrect": true
+        },
+        {
+          "text": "Las palabras de los necios",
+          "isCorrect": false
+        },
+        {
+          "text": "El fuego del altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué es la espada del Espíritu?",
+      "explanation": "El versículo 17 dice que tomen la espada del Espíritu, que es la palabra de Dios.",
+      "bibleReference": "Efesios 6:17",
+      "answers": [
+        {
+          "text": "La oración",
+          "isCorrect": false
+        },
+        {
+          "text": "La ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "El nombre de Jesús",
+          "isCorrect": false
+        },
+        {
+          "text": "La palabra de Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se describe el autor en el versículo 20?",
+      "explanation": "En el versículo 20 dice que por el evangelio es embajador en cadenas.",
+      "bibleReference": "Efesios 6:20",
+      "answers": [
+        {
+          "text": "Embajador en cadenas",
+          "isCorrect": true
+        },
+        {
+          "text": "Soldado herido",
+          "isCorrect": false
+        },
+        {
+          "text": "Extranjero en tierra ajena",
+          "isCorrect": false
+        },
+        {
+          "text": "Siervo sin paga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién les hará saber los negocios del autor y cómo lo pasa?",
+      "explanation": "El versículo 21 dice que todo se lo hará saber Tichîco, hermano amado y fiel ministro en el Señor.",
+      "bibleReference": "Efesios 6:21",
+      "answers": [
+        {
+          "text": "Timoteo",
+          "isCorrect": false
+        },
+        {
+          "text": "Bernabé",
+          "isCorrect": false
+        },
+        {
+          "text": "Tichîco",
+          "isCorrect": true
+        },
+        {
+          "text": "Silas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

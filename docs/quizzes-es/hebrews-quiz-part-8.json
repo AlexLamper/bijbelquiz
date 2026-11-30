@@ -1,0 +1,242 @@
+{
+  "title": "Hebreos Quiz bíblico - Capítulo 8",
+  "description": "Diez preguntas sobre Hebreos 8: el pontífice sentado a la diestra de la Majestad, el verdadero tabernáculo y el nuevo pacto.",
+  "slug": "hebrews-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Dónde se asentó el pontífice que tenemos?",
+      "explanation": "Hebreos 8:1 dice que tenemos tal pontífice que se asentó a la diestra del trono de la Majestad en los cielos.",
+      "bibleReference": "Hebreos 8:1",
+      "answers": [
+        {
+          "text": "En el templo de Jerusalem, junto al altar",
+          "isCorrect": false
+        },
+        {
+          "text": "En el monte de los Olivos, frente a la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "A la diestra del trono de la Majestad en los cielos",
+          "isCorrect": true
+        },
+        {
+          "text": "A la puerta del tabernáculo de reunión",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién asentó el verdadero tabernáculo, según el versículo 2?",
+      "explanation": "Hebreos 8:2 habla del verdadero tabernáculo que el Señor asentó, y no hombre.",
+      "bibleReference": "Hebreos 8:2",
+      "answers": [
+        {
+          "text": "Moisés con los levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "El Señor, y no hombre",
+          "isCorrect": true
+        },
+        {
+          "text": "Salomón con sus obreros",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ancianos de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué sirven los sacerdotes que ofrecen los presentes según la ley?",
+      "explanation": "Hebreos 8:4-5 dice que los sacerdotes que ofrecen los presentes según la ley sirven de bosquejo y sombra de las cosas celestiales.",
+      "bibleReference": "Hebreos 8:4-5",
+      "answers": [
+        {
+          "text": "De luz y guía para todas las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "De jueces y príncipes sobre el pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "De guardianes del arca y de sus vasos",
+          "isCorrect": false
+        },
+        {
+          "text": "De bosquejo y sombra de las cosas celestiales",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde se le mostró a Moisés el dechado del tabernáculo?",
+      "explanation": "Hebreos 8:5 cita lo respondido a Moisés: haz todas las cosas conforme al dechado que te ha sido mostrado en el monte.",
+      "bibleReference": "Hebreos 8:5",
+      "answers": [
+        {
+          "text": "En el desierto de Madián",
+          "isCorrect": false
+        },
+        {
+          "text": "En la corte de Faraón",
+          "isCorrect": false
+        },
+        {
+          "text": "En el monte",
+          "isCorrect": true
+        },
+        {
+          "text": "A orillas del Jordán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre qué ha sido formado el mejor pacto del cual él es mediador?",
+      "explanation": "Hebreos 8:6 dice que es mediador de un mejor pacto, el cual ha sido formado sobre mejores promesas.",
+      "bibleReference": "Hebreos 8:6",
+      "answers": [
+        {
+          "text": "Sobre mejores promesas",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre la sangre de los toros",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre tablas de piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre la tierra de Canaán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Con quiénes dice el Señor que consumará un nuevo pacto?",
+      "explanation": "Hebreos 8:8 dice que el Señor consumará un nuevo pacto con la casa de Israel y con la casa de Judá.",
+      "bibleReference": "Hebreos 8:8",
+      "answers": [
+        {
+          "text": "Con Egipto y Asiria",
+          "isCorrect": false
+        },
+        {
+          "text": "Con la casa de Israel y la casa de Judá",
+          "isCorrect": true
+        },
+        {
+          "text": "Con los sacerdotes y los levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Con los reyes de la tierra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué tierra tomó Dios por la mano a los padres para sacarlos?",
+      "explanation": "Hebreos 8:9 habla del pacto que hizo con sus padres el día que los tomó por la mano para sacarlos de la tierra de Egipto.",
+      "bibleReference": "Hebreos 8:9",
+      "answers": [
+        {
+          "text": "De la tierra de Egipto",
+          "isCorrect": true
+        },
+        {
+          "text": "De la tierra de Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tierra de Ur",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tierra de Moab",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En el nuevo pacto, ¿dónde escribirá Dios sus leyes?",
+      "explanation": "Hebreos 8:10 dice: daré mis leyes en el alma de ellos, y sobre el corazón de ellos las escribiré.",
+      "bibleReference": "Hebreos 8:10",
+      "answers": [
+        {
+          "text": "En tablas de piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "En un libro sellado",
+          "isCorrect": false
+        },
+        {
+          "text": "En las puertas de sus casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre el corazón de ellos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes conocerán al Señor, según el versículo 11?",
+      "explanation": "Hebreos 8:11 dice que todos le conocerán, desde el menor de ellos hasta el mayor.",
+      "bibleReference": "Hebreos 8:11",
+      "answers": [
+        {
+          "text": "Solo los sacerdotes y los levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos, desde el menor hasta el mayor",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo los ancianos de cada ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo los que estudian la ley de día y de noche",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se dice de lo que es dado por viejo y se envejece?",
+      "explanation": "Hebreos 8:13 dice que lo que es dado por viejo y se envejece, cerca está de desvanecerse.",
+      "bibleReference": "Hebreos 8:13",
+      "answers": [
+        {
+          "text": "Que cerca está de desvanecerse",
+          "isCorrect": true
+        },
+        {
+          "text": "Que durará para siempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que será renovado cada año",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se guardará en el arca",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

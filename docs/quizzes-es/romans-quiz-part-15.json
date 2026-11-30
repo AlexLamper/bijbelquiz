@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 15",
+  "description": "Diez preguntas sobre Romanos 15: sobrellevar a los flacos, el evangelio a los Gentiles y los planes de viaje a España.",
+  "slug": "romans-quiz-part-15",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué deben hacer los que son más firmes?",
+      "explanation": "Romanos 15:1 dice que los que somos más firmes debemos sobrellevar las flaquezas de los flacos, y no agradarnos a nosotros mismos.",
+      "bibleReference": "Romanos 15:1",
+      "answers": [
+        {
+          "text": "Sobrellevar las flaquezas de los flacos",
+          "isCorrect": true
+        },
+        {
+          "text": "Apartarse de los que son flacos",
+          "isCorrect": false
+        },
+        {
+          "text": "Agradarse a sí mismos primero",
+          "isCorrect": false
+        },
+        {
+          "text": "Juzgar y reprender a los flacos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué fueron escritas las cosas que antes se escribieron?",
+      "explanation": "Romanos 15:4 dice que las cosas que antes fueron escritas, para nuestra enseñanza fueron escritas, para que tengamos esperanza.",
+      "bibleReference": "Romanos 15:4",
+      "answers": [
+        {
+          "text": "Solo para los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Para condenar a los gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Para nuestra enseñanza",
+          "isCorrect": true
+        },
+        {
+          "text": "Para guardarlas en el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según Isaías, ¿de quién es la raíz que se levantará a regir a los gentiles?",
+      "explanation": "Romanos 15:12 dice que Isaías dice: Estará la raíz de Jessé, y el que se levantará a regir los Gentiles.",
+      "bibleReference": "Romanos 15:12",
+      "answers": [
+        {
+          "text": "De Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "De Jessé",
+          "isCorrect": true
+        },
+        {
+          "text": "De Aarón",
+          "isCorrect": false
+        },
+        {
+          "text": "De José",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué desea el autor que el Dios de esperanza los llene?",
+      "explanation": "Romanos 15:13 dice: el Dios de esperanza os llene de todo gozo y paz creyendo, para que abundéis en esperanza.",
+      "bibleReference": "Romanos 15:13",
+      "answers": [
+        {
+          "text": "De temor y temblor",
+          "isCorrect": false
+        },
+        {
+          "text": "De riquezas y honra",
+          "isCorrect": false
+        },
+        {
+          "text": "De sabiduría humana",
+          "isCorrect": false
+        },
+        {
+          "text": "De todo gozo y paz",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por la gracia que Dios le dio, ¿de quiénes debía ser el autor ministro de Jesucristo?",
+      "explanation": "Romanos 15:15-16 dice que la gracia de Dios le fue dada para ser ministro de Jesucristo a los Gentiles, ministrando el evangelio de Dios.",
+      "bibleReference": "Romanos 15:15-16",
+      "answers": [
+        {
+          "text": "A los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "De los Gentiles",
+          "isCorrect": true
+        },
+        {
+          "text": "A los de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "A los fariseos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta dónde ha llenado todo del evangelio de Cristo, desde Jerusalem?",
+      "explanation": "Romanos 15:19 dice: desde Jerusalem, y por los alrededores hasta Ilírico, he llenado todo del evangelio de Cristo.",
+      "bibleReference": "Romanos 15:19",
+      "answers": [
+        {
+          "text": "Hasta Ilírico",
+          "isCorrect": true
+        },
+        {
+          "text": "Hasta Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta Arabia",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta Babilonia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué se esforzó en predicar donde Cristo no había sido nombrado?",
+      "explanation": "Romanos 15:20 dice que se esforzó a predicar el evangelio no donde antes Cristo fuese nombrado, por no edificar sobre ajeno fundamento.",
+      "bibleReference": "Romanos 15:20",
+      "answers": [
+        {
+          "text": "Por miedo a los judíos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque allí no le recibían",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque le faltaba dinero",
+          "isCorrect": false
+        },
+        {
+          "text": "Por no edificar sobre ajeno fundamento",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿A qué tierra pensaba partir el autor, pasando por donde estaban sus lectores?",
+      "explanation": "Romanos 15:24 dice: Cuando partiere para España, iré a vosotros; porque espero que pasando os veré.",
+      "bibleReference": "Romanos 15:24",
+      "answers": [
+        {
+          "text": "A Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "A Asia",
+          "isCorrect": false
+        },
+        {
+          "text": "A España",
+          "isCorrect": true
+        },
+        {
+          "text": "A Galacia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes tuvieron por bien hacer una colecta para los pobres de los santos en Jerusalem?",
+      "explanation": "Romanos 15:26 dice que Macedonia y Acaya tuvieron por bien hacer una colecta para los pobres de los santos que están en Jerusalem.",
+      "bibleReference": "Romanos 15:26",
+      "answers": [
+        {
+          "text": "Macedonia y Acaya",
+          "isCorrect": true
+        },
+        {
+          "text": "Galacia y Asia",
+          "isCorrect": false
+        },
+        {
+          "text": "Judea y Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Creta y Chipre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quiénes pide el autor ser librado?",
+      "explanation": "Romanos 15:30-31 les ruega que oren por él a Dios, para que sea librado de los rebeldes que están en Judea.",
+      "bibleReference": "Romanos 15:30-31",
+      "answers": [
+        {
+          "text": "De los gentiles de España",
+          "isCorrect": false
+        },
+        {
+          "text": "De los rebeldes que están en Judea",
+          "isCorrect": true
+        },
+        {
+          "text": "De los magistrados de Macedonia",
+          "isCorrect": false
+        },
+        {
+          "text": "De los ladrones del camino",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

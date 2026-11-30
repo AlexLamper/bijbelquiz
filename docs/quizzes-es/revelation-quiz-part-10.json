@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 10",
+  "description": "Diez preguntas sobre Apocalipsis 10: el ángel fuerte con el librito abierto, los siete truenos y el librito dulce en la boca y amargo en el vientre.",
+  "slug": "revelation-quiz-part-10",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué había sobre la cabeza del ángel fuerte que descendió del cielo?",
+      "explanation": "Apocalipsis 10:1 dice que el ángel estaba cercado de una nube, y el arco celeste sobre su cabeza.",
+      "bibleReference": "Apocalipsis 10:1",
+      "answers": [
+        {
+          "text": "El arco celeste",
+          "isCorrect": true
+        },
+        {
+          "text": "Una corona de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete diademas",
+          "isCorrect": false
+        },
+        {
+          "text": "Una llama de fuego",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo eran los pies del ángel fuerte?",
+      "explanation": "Apocalipsis 10:1 dice que su rostro era como el sol, y sus pies como columnas de fuego.",
+      "bibleReference": "Apocalipsis 10:1",
+      "answers": [
+        {
+          "text": "Como pies de oso",
+          "isCorrect": false
+        },
+        {
+          "text": "Como columnas de mármol",
+          "isCorrect": false
+        },
+        {
+          "text": "Como columnas de fuego",
+          "isCorrect": true
+        },
+        {
+          "text": "Como alas de águila",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenía el ángel en su mano?",
+      "explanation": "Apocalipsis 10:2 dice que tenía en su mano un librito abierto.",
+      "bibleReference": "Apocalipsis 10:2",
+      "answers": [
+        {
+          "text": "Un libro con siete sellos",
+          "isCorrect": false
+        },
+        {
+          "text": "Un librito abierto",
+          "isCorrect": true
+        },
+        {
+          "text": "Una caña de medir",
+          "isCorrect": false
+        },
+        {
+          "text": "Una copa de oro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué se parecía el clamor del ángel?",
+      "explanation": "Apocalipsis 10:3 dice que clamó con grande voz, como cuando un león ruge, y siete truenos hablaron sus voces.",
+      "bibleReference": "Apocalipsis 10:3",
+      "answers": [
+        {
+          "text": "A una trompeta",
+          "isCorrect": false
+        },
+        {
+          "text": "A un río caudaloso",
+          "isCorrect": false
+        },
+        {
+          "text": "A un gran terremoto",
+          "isCorrect": false
+        },
+        {
+          "text": "A un león cuando ruge",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo la voz del cielo sobre lo que habían hablado los siete truenos?",
+      "explanation": "Apocalipsis 10:4 dice que la voz del cielo le dijo: Sella las cosas que los siete truenos han hablado, y no las escribas.",
+      "bibleReference": "Apocalipsis 10:4",
+      "answers": [
+        {
+          "text": "Que lo escribiera en un libro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lo sellara y no lo escribiera",
+          "isCorrect": true
+        },
+        {
+          "text": "Que lo anunciara a las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lo dijera a los ancianos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué juró el ángel por el que vive para siempre jamás?",
+      "explanation": "Apocalipsis 10:5-6 dice que el ángel levantó su mano al cielo y juró que el tiempo no será más.",
+      "bibleReference": "Apocalipsis 10:5-6",
+      "answers": [
+        {
+          "text": "Que el tiempo no será más",
+          "isCorrect": true
+        },
+        {
+          "text": "Que la tierra será destruida",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Babilonia ha caído",
+          "isCorrect": false
+        },
+        {
+          "text": "Que el mar se secará",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué sucederá en los días de la voz del séptimo ángel?",
+      "explanation": "Apocalipsis 10:7 dice que, cuando el séptimo ángel comenzare a tocar la trompeta, el misterio de Dios será consumado.",
+      "bibleReference": "Apocalipsis 10:7",
+      "answers": [
+        {
+          "text": "El dragón será atado en el abismo",
+          "isCorrect": false
+        },
+        {
+          "text": "El templo de Dios será medido",
+          "isCorrect": false
+        },
+        {
+          "text": "Los mares y los ríos se secarán",
+          "isCorrect": false
+        },
+        {
+          "text": "El misterio de Dios será consumado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dijo el ángel que hiciera con el librito?",
+      "explanation": "Apocalipsis 10:9 dice que el ángel le dijo: Toma, y trágalo.",
+      "bibleReference": "Apocalipsis 10:9",
+      "answers": [
+        {
+          "text": "Que lo leyera a las iglesias",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lo quemara en el altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lo tomara y lo tragara",
+          "isCorrect": true
+        },
+        {
+          "text": "Que lo devolviera al trono",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo era el librito en su boca cuando lo comió?",
+      "explanation": "Apocalipsis 10:10 dice que el librito era dulce en su boca como la miel, pero cuando lo hubo devorado, fue amargo su vientre.",
+      "bibleReference": "Apocalipsis 10:10",
+      "answers": [
+        {
+          "text": "Dulce como la miel",
+          "isCorrect": true
+        },
+        {
+          "text": "Amargo como el ajenjo",
+          "isCorrect": false
+        },
+        {
+          "text": "Salado como el mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Duro como la piedra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el final del capítulo, ¿a quiénes era necesario que profetizara otra vez?",
+      "explanation": "Apocalipsis 10:11 dice: Necesario es que otra vez profetices a muchos pueblos y gentes y lenguas y reyes.",
+      "bibleReference": "Apocalipsis 10:11",
+      "answers": [
+        {
+          "text": "Solamente a los hijos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "A los siete ángeles del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "A los ancianos que rodean el trono",
+          "isCorrect": false
+        },
+        {
+          "text": "A muchos pueblos, gentes, lenguas y reyes",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

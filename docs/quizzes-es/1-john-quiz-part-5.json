@@ -1,0 +1,242 @@
+{
+  "title": "1 Juan Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre 1 Juan 5: la fe que vence al mundo, el testimonio de Dios, la vida en el Hijo, la oración confiada y guardarse de los ídolos.",
+  "slug": "1-john-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué dice el versículo 1 de todo aquel que cree que Jesús es el Cristo?",
+      "explanation": "El versículo 1 dice que todo aquel que cree que Jesús es el Cristo es nacido de Dios.",
+      "bibleReference": "1 Juan 5:1",
+      "answers": [
+        {
+          "text": "Que es nacido de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Que será rico en este mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que es igual a los ángeles",
+          "isCorrect": false
+        },
+        {
+          "text": "Que nunca será tentado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo describe el versículo 3 los mandamientos de Dios?",
+      "explanation": "El versículo 3 dice que el amor de Dios es que guardemos sus mandamientos, y que sus mandamientos no son penosos.",
+      "bibleReference": "1 Juan 5:3",
+      "answers": [
+        {
+          "text": "Son imposibles de guardar",
+          "isCorrect": false
+        },
+        {
+          "text": "Son solo para los sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "No son penosos",
+          "isCorrect": true
+        },
+        {
+          "text": "Son demasiados para recordarlos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 4, ¿cuál es la victoria que vence al mundo?",
+      "explanation": "El versículo 4 dice que esta es la victoria que vence al mundo: nuestra fe.",
+      "bibleReference": "1 Juan 5:4",
+      "answers": [
+        {
+          "text": "Nuestra fuerza",
+          "isCorrect": false
+        },
+        {
+          "text": "Nuestra fe",
+          "isCorrect": true
+        },
+        {
+          "text": "Nuestra sabiduría",
+          "isCorrect": false
+        },
+        {
+          "text": "Nuestra riqueza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por medio de qué vino Jesucristo, según el versículo 6?",
+      "explanation": "El versículo 6 dice que Jesucristo vino por agua y sangre; no por agua solamente, sino por agua y sangre.",
+      "bibleReference": "1 Juan 5:6",
+      "answers": [
+        {
+          "text": "Por agua solamente",
+          "isCorrect": false
+        },
+        {
+          "text": "Por fuego y viento",
+          "isCorrect": false
+        },
+        {
+          "text": "Por pan y vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Por agua y sangre",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes dan testimonio en el cielo, según el versículo 7?",
+      "explanation": "El versículo 7 dice que tres son los que dan testimonio en el cielo: el Padre, el Verbo y el Espíritu Santo.",
+      "bibleReference": "1 Juan 5:7",
+      "answers": [
+        {
+          "text": "El Espíritu, el agua y la sangre",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés, Elías y los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los ángeles, los ancianos y los santos",
+          "isCorrect": false
+        },
+        {
+          "text": "El Padre, el Verbo y el Espíritu Santo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 11, ¿dónde está la vida eterna que Dios nos ha dado?",
+      "explanation": "El versículo 11 dice que Dios nos ha dado vida eterna, y esta vida está en su Hijo.",
+      "bibleReference": "1 Juan 5:11",
+      "answers": [
+        {
+          "text": "En su Hijo",
+          "isCorrect": true
+        },
+        {
+          "text": "En la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "En el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En nuestras obras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué condición pone el versículo 14 para que él nos oiga cuando pedimos algo?",
+      "explanation": "El versículo 14 dice que si demandáremos alguna cosa conforme a su voluntad, él nos oye.",
+      "bibleReference": "1 Juan 5:14",
+      "answers": [
+        {
+          "text": "Que pidamos con muchas palabras",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pidamos conforme a su voluntad",
+          "isCorrect": true
+        },
+        {
+          "text": "Que pidamos dentro del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pidamos después de ayunar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ocurre, según el versículo 16, cuando alguien pide por un hermano que comete pecado no de muerte?",
+      "explanation": "El versículo 16 dice que si alguno viere a su hermano cometer pecado no de muerte, demandará, y se le dará vida.",
+      "bibleReference": "1 Juan 5:16",
+      "answers": [
+        {
+          "text": "Será expulsado de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Deberá ofrecer un sacrificio",
+          "isCorrect": false
+        },
+        {
+          "text": "Se le dará vida",
+          "isCorrect": true
+        },
+        {
+          "text": "Será juzgado por los ancianos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 19, ¿en qué está puesto todo el mundo?",
+      "explanation": "El versículo 19 dice: sabemos que somos de Dios, y todo el mundo está puesto en maldad.",
+      "bibleReference": "1 Juan 5:19",
+      "answers": [
+        {
+          "text": "En paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Bajo la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "En maldad",
+          "isCorrect": true
+        },
+        {
+          "text": "En espera del juicio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué manda guardarse el último versículo del capítulo?",
+      "explanation": "El versículo 21 dice: hijitos, guardaos de los ídolos.",
+      "bibleReference": "1 Juan 5:21",
+      "answers": [
+        {
+          "text": "De los ídolos",
+          "isCorrect": true
+        },
+        {
+          "text": "De los fariseos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "De los falsos maestros",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 16",
+  "description": "Diez preguntas sobre Apocalipsis 16: las siete copas de la ira de Dios, los espíritus como ranas, Armagedón y el gran granizo.",
+  "slug": "revelation-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué mandó la gran voz del templo a los siete ángeles?",
+      "explanation": "Apocalipsis 16:1 dice: Id, y derramad las siete copas de la ira de Dios sobre la tierra.",
+      "bibleReference": "Apocalipsis 16:1",
+      "answers": [
+        {
+          "text": "Tocar las siete trompetas en el cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Abrir los siete sellos del libro",
+          "isCorrect": false
+        },
+        {
+          "text": "Derramar las siete copas sobre la tierra",
+          "isCorrect": true
+        },
+        {
+          "text": "Medir el templo y el altar de Dios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre quiénes vino la plaga mala y dañosa de la primera copa?",
+      "explanation": "Apocalipsis 16:2 dice que vino una plaga mala y dañosa sobre los hombres que tenían la señal de la bestia y sobre los que adoraban su imagen.",
+      "bibleReference": "Apocalipsis 16:2",
+      "answers": [
+        {
+          "text": "Sobre los que tenían la señal de la bestia",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre los santos y los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre los ancianos del trono",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre los reyes del Oriente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué se convirtió el mar cuando el segundo ángel derramó su copa?",
+      "explanation": "Apocalipsis 16:3 dice que el mar se convirtió en sangre como de un muerto, y toda alma viviente fue muerta en el mar.",
+      "bibleReference": "Apocalipsis 16:3",
+      "answers": [
+        {
+          "text": "En vidrio mezclado con fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "En hielo duro como piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "En aguas amargas",
+          "isCorrect": false
+        },
+        {
+          "text": "En sangre como de un muerto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Sobre qué derramó su copa el cuarto ángel?",
+      "explanation": "Apocalipsis 16:8 dice que el cuarto ángel derramó su copa sobre el sol, y le fue dado quemar a los hombres con fuego.",
+      "bibleReference": "Apocalipsis 16:8",
+      "answers": [
+        {
+          "text": "Sobre la luna",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre el sol",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre las estrellas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre los montes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para quiénes se preparó el camino cuando se secó el agua del Eufrates?",
+      "explanation": "Apocalipsis 16:12 dice que el agua se secó para que fuese preparado el camino de los reyes del Oriente.",
+      "bibleReference": "Apocalipsis 16:12",
+      "answers": [
+        {
+          "text": "Para los reyes del Oriente",
+          "isCorrect": true
+        },
+        {
+          "text": "Para el pueblo de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Para los ejércitos del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para los siete ángeles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué se parecían los tres espíritus inmundos que salieron de la boca del dragón, la bestia y el falso profeta?",
+      "explanation": "Apocalipsis 16:13 dice que vio salir tres espíritus inmundos a manera de ranas.",
+      "bibleReference": "Apocalipsis 16:13",
+      "answers": [
+        {
+          "text": "A langostas",
+          "isCorrect": false
+        },
+        {
+          "text": "A escorpiones",
+          "isCorrect": false
+        },
+        {
+          "text": "A ranas",
+          "isCorrect": true
+        },
+        {
+          "text": "A serpientes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo dice que viene el que habla en 16:15?",
+      "explanation": "Apocalipsis 16:15 dice: He aquí, yo vengo como ladrón. Bienaventurado el que vela, y guarda sus vestiduras.",
+      "bibleReference": "Apocalipsis 16:15",
+      "answers": [
+        {
+          "text": "Como león",
+          "isCorrect": false
+        },
+        {
+          "text": "Como ladrón",
+          "isCorrect": true
+        },
+        {
+          "text": "Como relámpago",
+          "isCorrect": false
+        },
+        {
+          "text": "Como rey",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llama en hebreo el lugar donde fueron congregados los reyes?",
+      "explanation": "Apocalipsis 16:16 dice: Y los congregó en el lugar que en hebreo se llama Armagedón.",
+      "bibleReference": "Apocalipsis 16:16",
+      "answers": [
+        {
+          "text": "Sión",
+          "isCorrect": false
+        },
+        {
+          "text": "Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Armagedón",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo la grande voz del trono cuando el séptimo ángel derramó su copa por el aire?",
+      "explanation": "Apocalipsis 16:17 dice que salió una grande voz del templo del cielo, del trono, diciendo: Hecho es.",
+      "bibleReference": "Apocalipsis 16:17",
+      "answers": [
+        {
+          "text": "Ven y ve",
+          "isCorrect": false
+        },
+        {
+          "text": "Subid acá",
+          "isCorrect": false
+        },
+        {
+          "text": "Hecho es",
+          "isCorrect": true
+        },
+        {
+          "text": "Sella estas cosas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué peso era el grande granizo que cayó del cielo?",
+      "explanation": "Apocalipsis 16:21 dice que cayó del cielo sobre los hombres un grande granizo como del peso de un talento.",
+      "bibleReference": "Apocalipsis 16:21",
+      "answers": [
+        {
+          "text": "Como del peso de un talento",
+          "isCorrect": true
+        },
+        {
+          "text": "Como del peso de un denario",
+          "isCorrect": false
+        },
+        {
+          "text": "Como del peso de una libra",
+          "isCorrect": false
+        },
+        {
+          "text": "Como del peso de un siclo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Hebreos Quiz bíblico - Capítulo 12",
+  "description": "Diez preguntas sobre Hebreos 12: la carrera de la fe con los ojos en Jesús, el castigo del Señor y el monte de Sión.",
+  "slug": "hebrews-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué tenemos en derredor nuestro, según el versículo 1?",
+      "explanation": "Hebreos 12:1 dice que tenemos en derredor nuestro una tan grande nube de testigos, y exhorta a correr con paciencia la carrera.",
+      "bibleReference": "Hebreos 12:1",
+      "answers": [
+        {
+          "text": "Un ejército de carros de fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Un muro de piedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Una multitud de enemigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Una tan grande nube de testigos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué menospreció Jesús cuando sufrió la cruz?",
+      "explanation": "Hebreos 12:2 dice que Jesús, habiéndole sido propuesto gozo, sufrió la cruz, menospreciando la vergüenza.",
+      "bibleReference": "Hebreos 12:2",
+      "answers": [
+        {
+          "text": "La vergüenza",
+          "isCorrect": true
+        },
+        {
+          "text": "El reino del mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "La ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "La ayuda de los ángeles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién castiga el Señor, según el versículo 6?",
+      "explanation": "Hebreos 12:6 dice que el Señor al que ama castiga, y azota a cualquiera que recibe por hijo.",
+      "bibleReference": "Hebreos 12:6",
+      "answers": [
+        {
+          "text": "Solo a los extranjeros",
+          "isCorrect": false
+        },
+        {
+          "text": "Solo a los que no le conocen",
+          "isCorrect": false
+        },
+        {
+          "text": "Al que ama",
+          "isCorrect": true
+        },
+        {
+          "text": "A nadie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Si están fuera del castigo, ¿qué son?",
+      "explanation": "Hebreos 12:8 dice que si están fuera del castigo, del cual todos han sido hechos participantes, son bastardos, y no hijos.",
+      "bibleReference": "Hebreos 12:8",
+      "answers": [
+        {
+          "text": "Siervos fieles",
+          "isCorrect": false
+        },
+        {
+          "text": "Herederos perfectos",
+          "isCorrect": false
+        },
+        {
+          "text": "Amigos de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "Bastardos, y no hijos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué da después el castigo a los que en él son ejercitados?",
+      "explanation": "Hebreos 12:11 dice que ningún castigo parece al presente causa de gozo, pero después da fruto apacible de justicia a los que en él son ejercitados.",
+      "bibleReference": "Hebreos 12:11",
+      "answers": [
+        {
+          "text": "Fruto apacible de justicia",
+          "isCorrect": true
+        },
+        {
+          "text": "Riquezas y honra",
+          "isCorrect": false
+        },
+        {
+          "text": "Larga vida sobre la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Fama entre las naciones",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Sin qué nadie verá al Señor?",
+      "explanation": "Hebreos 12:14 exhorta a seguir la paz con todos y la santidad, sin la cual nadie verá al Señor.",
+      "bibleReference": "Hebreos 12:14",
+      "answers": [
+        {
+          "text": "Sin el ayuno",
+          "isCorrect": false
+        },
+        {
+          "text": "Sin la santidad",
+          "isCorrect": true
+        },
+        {
+          "text": "Sin la circuncisión",
+          "isCorrect": false
+        },
+        {
+          "text": "Sin la sabiduría",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué vendió Esaú su primogenitura?",
+      "explanation": "Hebreos 12:16 dice que Esaú, por una vianda, vendió su primogenitura.",
+      "bibleReference": "Hebreos 12:16",
+      "answers": [
+        {
+          "text": "Por treinta piezas de plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Por un manto precioso",
+          "isCorrect": false
+        },
+        {
+          "text": "Por una vianda",
+          "isCorrect": true
+        },
+        {
+          "text": "Por un campo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dijo Moisés ante lo terrible que se veía?",
+      "explanation": "Hebreos 12:21 dice que tan terrible era lo que se veía que Moisés dijo: \"Estoy asombrado y temblando\".",
+      "bibleReference": "Hebreos 12:21",
+      "answers": [
+        {
+          "text": "\"Heme aquí, envíame a mí\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Estoy asombrado y temblando\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Soy tardo en el habla\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Muéstrame tu gloria\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Mejor que la sangre de quién habla la sangre del esparcimiento?",
+      "explanation": "Hebreos 12:24 dice que la sangre del esparcimiento habla mejor que la de Abel.",
+      "bibleReference": "Hebreos 12:24",
+      "answers": [
+        {
+          "text": "La de Isaac",
+          "isCorrect": false
+        },
+        {
+          "text": "La de Abel",
+          "isCorrect": true
+        },
+        {
+          "text": "La de Zacarías",
+          "isCorrect": false
+        },
+        {
+          "text": "La de los profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué es nuestro Dios, según el último versículo?",
+      "explanation": "Hebreos 12:29 dice: \"Porque nuestro Dios es fuego consumidor\".",
+      "bibleReference": "Hebreos 12:29",
+      "answers": [
+        {
+          "text": "Fuego consumidor",
+          "isCorrect": true
+        },
+        {
+          "text": "Roca de refugio",
+          "isCorrect": false
+        },
+        {
+          "text": "Pastor de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Luz de las naciones",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

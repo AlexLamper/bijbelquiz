@@ -1,0 +1,242 @@
+{
+  "title": "Santiago Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre Santiago 5: la advertencia a los ricos, la paciencia del labrador, la oración por los enfermos y el ejemplo de Elías.",
+  "slug": "james-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el versículo 2, ¿qué les ha pasado a las ropas de los ricos?",
+      "explanation": "Santiago 5:2 dice que sus riquezas están podridas y sus ropas están comidas de polilla.",
+      "bibleReference": "Santiago 5:2",
+      "answers": [
+        {
+          "text": "Están quemadas por el fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Están manchadas de sangre",
+          "isCorrect": false
+        },
+        {
+          "text": "Están comidas de polilla",
+          "isCorrect": true
+        },
+        {
+          "text": "Están rotas por el viento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué están corrompidos el oro y la plata de los ricos?",
+      "explanation": "Santiago 5:3 dice que su oro y su plata están corrompidos de orín, y que ese orín les será en testimonio.",
+      "bibleReference": "Santiago 5:3",
+      "answers": [
+        {
+          "text": "De orín",
+          "isCorrect": true
+        },
+        {
+          "text": "De polvo",
+          "isCorrect": false
+        },
+        {
+          "text": "De ceniza",
+          "isCorrect": false
+        },
+        {
+          "text": "De agua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 4, ¿a dónde han llegado los clamores de los que segaron?",
+      "explanation": "Santiago 5:4 dice que los clamores de los segadores, cuyo jornal no fue pagado, han entrado en los oídos del Señor de los ejércitos.",
+      "bibleReference": "Santiago 5:4",
+      "answers": [
+        {
+          "text": "Al palacio del rey",
+          "isCorrect": false
+        },
+        {
+          "text": "A los oídos del Señor de los ejércitos",
+          "isCorrect": true
+        },
+        {
+          "text": "A los jueces de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "A los mercaderes del puerto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué espera con paciencia el labrador, según el versículo 7?",
+      "explanation": "Santiago 5:7 dice que el labrador espera el precioso fruto de la tierra, aguardando con paciencia hasta que reciba la lluvia temprana y tardía.",
+      "bibleReference": "Santiago 5:7",
+      "answers": [
+        {
+          "text": "La nieve del invierno",
+          "isCorrect": false
+        },
+        {
+          "text": "El rocío de la mañana",
+          "isCorrect": false
+        },
+        {
+          "text": "El viento del norte",
+          "isCorrect": false
+        },
+        {
+          "text": "La lluvia temprana y tardía",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 9, ¿dónde está el juez?",
+      "explanation": "Santiago 5:9 dice: \"he aquí, el juez está delante de la puerta\".",
+      "bibleReference": "Santiago 5:9",
+      "answers": [
+        {
+          "text": "Delante de la puerta",
+          "isCorrect": true
+        },
+        {
+          "text": "En el monte santo",
+          "isCorrect": false
+        },
+        {
+          "text": "Sentado en el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lejos, al otro lado del mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De la paciencia de quién han oído, según el versículo 11?",
+      "explanation": "Santiago 5:11 dice: \"Habéis oído la paciencia de Job\", y añade que el Señor es muy misericordioso y piadoso.",
+      "bibleReference": "Santiago 5:11",
+      "answers": [
+        {
+          "text": "De Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Job",
+          "isCorrect": true
+        },
+        {
+          "text": "De David",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué manda el versículo 12 \"sobre todo\"?",
+      "explanation": "Santiago 5:12 manda no jurar, ni por el cielo ni por la tierra, sino que su sí sea sí y su no sea no.",
+      "bibleReference": "Santiago 5:12",
+      "answers": [
+        {
+          "text": "Que ayunen siempre antes de hablar con otros",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no juren, sino que su sí sea sí y su no sea no",
+          "isCorrect": true
+        },
+        {
+          "text": "Que juren solamente por el cielo y por la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que juren delante de los ancianos de la iglesia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 14, ¿con qué deben ungir al enfermo los ancianos de la iglesia?",
+      "explanation": "Santiago 5:14 dice que los ancianos oren por el enfermo, ungiéndole con aceite en el nombre del Señor.",
+      "bibleReference": "Santiago 5:14",
+      "answers": [
+        {
+          "text": "Con agua",
+          "isCorrect": false
+        },
+        {
+          "text": "Con vino",
+          "isCorrect": false
+        },
+        {
+          "text": "Con mirra",
+          "isCorrect": false
+        },
+        {
+          "text": "Con aceite",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuánto tiempo no llovió sobre la tierra cuando oró Elías?",
+      "explanation": "Santiago 5:17 dice que Elías rogó que no lloviese, y no llovió sobre la tierra en tres años y seis meses.",
+      "bibleReference": "Santiago 5:17",
+      "answers": [
+        {
+          "text": "Siete años completos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuarenta días y cuarenta noches",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos años y tres meses",
+          "isCorrect": false
+        },
+        {
+          "text": "Tres años y seis meses",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 20, ¿qué hace el que hace convertir al pecador del error de su camino?",
+      "explanation": "Santiago 5:20 dice que el que hace convertir al pecador salvará un alma de muerte y cubrirá multitud de pecados.",
+      "bibleReference": "Santiago 5:20",
+      "answers": [
+        {
+          "text": "Recibirá una corona de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Salvará un alma de muerte",
+          "isCorrect": true
+        },
+        {
+          "text": "Será nombrado anciano de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Heredará muchas tierras",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

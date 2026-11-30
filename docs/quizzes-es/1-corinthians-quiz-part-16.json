@@ -1,0 +1,242 @@
+{
+  "title": "1 Corintios Quiz bíblico - Capítulo 16",
+  "description": "Diez preguntas sobre 1 Corintios 16: la colecta para los santos, los planes de viaje de Pablo, Timoteo y Apolos, y los saludos finales.",
+  "slug": "1-corinthians-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿En qué iglesias había ordenado Pablo la misma manera de hacer la colecta para los santos?",
+      "explanation": "El versículo 1 dice que debían hacer la colecta de la manera que Pablo ordenó en las iglesias de Galacia.",
+      "bibleReference": "1 Corintios 16:1",
+      "answers": [
+        {
+          "text": "Las iglesias de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "Las iglesias de Siria",
+          "isCorrect": false
+        },
+        {
+          "text": "Las iglesias de Galacia",
+          "isCorrect": true
+        },
+        {
+          "text": "Las iglesias de Creta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo debía cada uno apartar en su casa lo que pudiera?",
+      "explanation": "El versículo 2 manda que cada primer día de la semana cada uno aparte en su casa lo que pudiere.",
+      "bibleReference": "1 Corintios 16:2",
+      "answers": [
+        {
+          "text": "Cada primer día de la semana",
+          "isCorrect": true
+        },
+        {
+          "text": "Cada sábado por la tarde",
+          "isCorrect": false
+        },
+        {
+          "text": "Al final de cada mes",
+          "isCorrect": false
+        },
+        {
+          "text": "Una vez al año, en la Pascua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A qué ciudad debían llevar los enviados el beneficio de los corintios?",
+      "explanation": "Pablo dice que enviaría a los aprobados por cartas para llevar su beneficio a Jerusalem.",
+      "bibleReference": "1 Corintios 16:3",
+      "answers": [
+        {
+          "text": "A Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "A Antioquía",
+          "isCorrect": false
+        },
+        {
+          "text": "A Atenas",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jerusalem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué región dice Pablo que tenía que pasar antes de ir a ellos?",
+      "explanation": "En el versículo 5 Pablo dice que iría a ellos cuando hubiere pasado por Macedonia.",
+      "bibleReference": "1 Corintios 16:5",
+      "answers": [
+        {
+          "text": "Por Siria",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Macedonia",
+          "isCorrect": true
+        },
+        {
+          "text": "Por Galilea",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Egipto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta cuándo pensaba quedarse Pablo en Efeso?",
+      "explanation": "El versículo 8 dice: \"estaré en Efeso hasta Pentecostés\".",
+      "bibleReference": "1 Corintios 16:8",
+      "answers": [
+        {
+          "text": "Hasta la Pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta Pentecostés",
+          "isCorrect": true
+        },
+        {
+          "text": "Hasta la siega",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta el fin del invierno",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué quería quedarse Pablo en Efeso?",
+      "explanation": "Según los versículos 8-9, quería quedarse hasta Pentecostés porque se le había abierto una puerta grande y eficaz, y los adversarios eran muchos.",
+      "bibleReference": "1 Corintios 16:8-9",
+      "answers": [
+        {
+          "text": "Porque estaba enfermo y no podía viajar",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque esperaba un barco que lo llevara a Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estaba preso allí por los magistrados",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque se le había abierto una puerta grande y eficaz",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Pablo acerca del hermano Apolos?",
+      "explanation": "Pablo le rogó mucho que fuese a ellos, pero Apolos no tuvo voluntad de ir por ahora; iría cuando tuviera oportunidad.",
+      "bibleReference": "1 Corintios 16:12",
+      "answers": [
+        {
+          "text": "Que no quiso ir por ahora, pero iría cuando tuviera oportunidad",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ya iba de camino hacia ellos junto con Tito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se había quedado en Galacia para siempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que había vuelto a su tierra y no pensaba regresar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué región era primicias la casa de Estéfanas?",
+      "explanation": "El versículo 15 dice que la casa de Estéfanas es las primicias de Acaya.",
+      "bibleReference": "1 Corintios 16:15",
+      "answers": [
+        {
+          "text": "De Asia",
+          "isCorrect": false
+        },
+        {
+          "text": "De Macedonia",
+          "isCorrect": false
+        },
+        {
+          "text": "De Acaya",
+          "isCorrect": true
+        },
+        {
+          "text": "De Cilicia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes saludan mucho en el Señor con la iglesia que está en su casa?",
+      "explanation": "El versículo 19 dice que Aquila y Priscila saludan mucho en el Señor, con la iglesia que está en su casa.",
+      "bibleReference": "1 Corintios 16:19",
+      "answers": [
+        {
+          "text": "Aquila y Priscila",
+          "isCorrect": true
+        },
+        {
+          "text": "Estéfanas y Fortunato",
+          "isCorrect": false
+        },
+        {
+          "text": "Timoteo y Apolos",
+          "isCorrect": false
+        },
+        {
+          "text": "Bernabé y Marcos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice Pablo del que no ama al Señor Jesucristo?",
+      "explanation": "El versículo 22 dice: \"El que no amare al Señor Jesucristo, sea anatema\".",
+      "bibleReference": "1 Corintios 16:22",
+      "answers": [
+        {
+          "text": "Que sea perdonado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sea bautizado de nuevo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sea enviado a Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sea anatema",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

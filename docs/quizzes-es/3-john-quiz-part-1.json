@@ -1,0 +1,242 @@
+{
+  "title": "3 Juan Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre 3 Juan 1: la carta del anciano a Gaio, que anda en la verdad, con advertencias sobre Diótrefes y buen testimonio de Demetrio.",
+  "slug": "3-john-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quién escribe el anciano esta carta?",
+      "explanation": "El versículo 1 dice que el anciano escribe al muy amado Gaio, al cual ama en verdad.",
+      "bibleReference": "3 Juan 1:1",
+      "answers": [
+        {
+          "text": "A Demetrio",
+          "isCorrect": false
+        },
+        {
+          "text": "A Diótrefes",
+          "isCorrect": false
+        },
+        {
+          "text": "A Gaio",
+          "isCorrect": true
+        },
+        {
+          "text": "A Timoteo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué desea el anciano para Gaio, según el versículo 2?",
+      "explanation": "El versículo 2 dice que desea que sea prosperado en todas las cosas y que tenga salud, así como su alma está en prosperidad.",
+      "bibleReference": "3 Juan 1:2",
+      "answers": [
+        {
+          "text": "Que sea prosperado en todo y que tenga salud",
+          "isCorrect": true
+        },
+        {
+          "text": "Que sea nombrado anciano de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que viaje pronto a visitarlo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que reciba una gran herencia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 4, ¿cuál es el mayor gozo del anciano?",
+      "explanation": "El versículo 4 dice que no tiene mayor gozo que oír que sus hijos andan en la verdad.",
+      "bibleReference": "3 Juan 1:4",
+      "answers": [
+        {
+          "text": "Ver crecer la iglesia en número",
+          "isCorrect": false
+        },
+        {
+          "text": "Recibir cartas de los hermanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Volver a ver su tierra natal",
+          "isCorrect": false
+        },
+        {
+          "text": "Oír que sus hijos andan en la verdad",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde dieron testimonio los hermanos del amor de Gaio?",
+      "explanation": "Los versículos 5 y 6 dicen que los hermanos y los extranjeros han dado testimonio de su amor en presencia de la iglesia.",
+      "bibleReference": "3 Juan 1:5-6",
+      "answers": [
+        {
+          "text": "Ante los gobernadores",
+          "isCorrect": false
+        },
+        {
+          "text": "En presencia de la iglesia",
+          "isCorrect": true
+        },
+        {
+          "text": "En la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Ante los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quiénes no tomaron nada los que partieron por amor de su nombre?",
+      "explanation": "El versículo 7 dice que partieron por amor de su nombre, no tomando nada de los Gentiles.",
+      "bibleReference": "3 Juan 1:7",
+      "answers": [
+        {
+          "text": "De los judíos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "De los Gentiles",
+          "isCorrect": true
+        },
+        {
+          "text": "De los sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 8, ¿para qué debemos recibir a tales hermanos?",
+      "explanation": "El versículo 8 dice que debemos recibir a los tales para que seamos cooperadores a la verdad.",
+      "bibleReference": "3 Juan 1:8",
+      "answers": [
+        {
+          "text": "Para ganar honra ante los hombres",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que la iglesia crezca en número",
+          "isCorrect": false
+        },
+        {
+          "text": "Para recibir una recompensa en dinero",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ser cooperadores a la verdad",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué ama Diótrefes, según el versículo 9?",
+      "explanation": "El versículo 9 dice que Diótrefes ama tener el primado entre ellos y no los recibe.",
+      "bibleReference": "3 Juan 1:9",
+      "answers": [
+        {
+          "text": "Tener el primado entre ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "El dinero de las ofrendas",
+          "isCorrect": false
+        },
+        {
+          "text": "Enseñar en las sinagogas",
+          "isCorrect": false
+        },
+        {
+          "text": "Viajar con los hermanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hace Diótrefes con los que quieren recibir a los hermanos?",
+      "explanation": "El versículo 10 dice que Diótrefes no recibe a los hermanos, prohíbe a los que los quieren recibir y los echa de la iglesia.",
+      "bibleReference": "3 Juan 1:10",
+      "answers": [
+        {
+          "text": "Los entrega a los magistrados",
+          "isCorrect": false
+        },
+        {
+          "text": "Los echa de la iglesia",
+          "isCorrect": true
+        },
+        {
+          "text": "Los saluda por nombre",
+          "isCorrect": false
+        },
+        {
+          "text": "Les cobra un tributo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién dan testimonio todos, y aun la misma verdad, según el versículo 12?",
+      "explanation": "El versículo 12 dice que todos dan testimonio de Demetrio, y aun la misma verdad.",
+      "bibleReference": "3 Juan 1:12",
+      "answers": [
+        {
+          "text": "De Demetrio",
+          "isCorrect": true
+        },
+        {
+          "text": "De Diótrefes",
+          "isCorrect": false
+        },
+        {
+          "text": "De Bernabé",
+          "isCorrect": false
+        },
+        {
+          "text": "De Tito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué espera hacer el anciano en lugar de escribir con tinta y pluma?",
+      "explanation": "Los versículos 13 y 14 dicen que no quiere escribir por tinta y pluma, porque espera verle en breve y hablar boca a boca.",
+      "bibleReference": "3 Juan 1:13-14",
+      "answers": [
+        {
+          "text": "Enviarle a un mensajero de confianza",
+          "isCorrect": false
+        },
+        {
+          "text": "Escribir otra carta a la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Verle en breve y hablar boca a boca",
+          "isCorrect": true
+        },
+        {
+          "text": "Esperar a que Gaio vaya a verlo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

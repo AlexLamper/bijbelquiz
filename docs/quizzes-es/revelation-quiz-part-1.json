@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Apocalipsis 1: la revelación a Juan en Patmos, las siete iglesias de Asia y la visión de uno semejante al Hijo del hombre entre siete candeleros de oro.",
+  "slug": "revelation-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el versículo 1, ¿por medio de quién fue declarada la revelación a Juan?",
+      "explanation": "El versículo 1 dice que la revelación de Jesucristo fue declarada enviándola por su ángel a Juan su siervo.",
+      "bibleReference": "Apocalipsis 1:1",
+      "answers": [
+        {
+          "text": "Por su ángel",
+          "isCorrect": true
+        },
+        {
+          "text": "Por un profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Por un anciano",
+          "isCorrect": false
+        },
+        {
+          "text": "Por un sueño",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 3, ¿por qué es bienaventurado el que guarda las palabras de esta profecía?",
+      "explanation": "El versículo 3 llama bienaventurado al que lee y a los que oyen y guardan las palabras de esta profecía, porque el tiempo está cerca.",
+      "bibleReference": "Apocalipsis 1:3",
+      "answers": [
+        {
+          "text": "Porque el templo será reconstruido",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque los reyes se convertirán",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque el tiempo está cerca",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque la ley será abolida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quiénes escribe Juan, según el versículo 4?",
+      "explanation": "El versículo 4 dice: Juan a las siete iglesias que están en Asia.",
+      "bibleReference": "Apocalipsis 1:4",
+      "answers": [
+        {
+          "text": "A las doce tribus dispersas",
+          "isCorrect": false
+        },
+        {
+          "text": "A las siete iglesias que están en Asia",
+          "isCorrect": true
+        },
+        {
+          "text": "A una sola iglesia de Judea",
+          "isCorrect": false
+        },
+        {
+          "text": "A los ancianos de Roma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se presenta el Señor en el versículo 8?",
+      "explanation": "En el versículo 8 el Señor dice: Yo soy el Alpha y la Omega, principio y fin.",
+      "bibleReference": "Apocalipsis 1:8",
+      "answers": [
+        {
+          "text": "Como el buen pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Como la luz del mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el pan de vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el Alpha y la Omega",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿En qué isla estaba Juan?",
+      "explanation": "El versículo 9 dice que Juan estaba en la isla que es llamada Patmos, por la palabra de Dios y el testimonio de Jesucristo.",
+      "bibleReference": "Apocalipsis 1:9",
+      "answers": [
+        {
+          "text": "Creta",
+          "isCorrect": false
+        },
+        {
+          "text": "Chipre",
+          "isCorrect": false
+        },
+        {
+          "text": "Malta",
+          "isCorrect": false
+        },
+        {
+          "text": "Patmos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo dice Juan que fue en el Espíritu?",
+      "explanation": "El versículo 10 dice: Yo fuí en el Espíritu en el día del Señor.",
+      "bibleReference": "Apocalipsis 1:10",
+      "answers": [
+        {
+          "text": "En el día del Señor",
+          "isCorrect": true
+        },
+        {
+          "text": "En la noche de la pascua",
+          "isCorrect": false
+        },
+        {
+          "text": "En el día de pentecostés",
+          "isCorrect": false
+        },
+        {
+          "text": "En la fiesta de los tabernáculos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué vio Juan al volverse para ver la voz que hablaba con él?",
+      "explanation": "El versículo 12 dice que se volvió a ver la voz que hablaba con él y vio siete candeleros de oro.",
+      "bibleReference": "Apocalipsis 1:12",
+      "answers": [
+        {
+          "text": "Siete trompetas de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete candeleros de oro",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete copas de plata",
+          "isCorrect": false
+        },
+        {
+          "text": "Un trono de marfil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué salía de la boca del que era semejante al Hijo del hombre?",
+      "explanation": "El versículo 16 dice que de su boca salía una espada aguda de dos filos.",
+      "bibleReference": "Apocalipsis 1:16",
+      "answers": [
+        {
+          "text": "Un río de agua viva",
+          "isCorrect": false
+        },
+        {
+          "text": "Fuego y azufre",
+          "isCorrect": false
+        },
+        {
+          "text": "Una espada aguda de dos filos",
+          "isCorrect": true
+        },
+        {
+          "text": "Una nube resplandeciente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 18, ¿qué llaves tiene el que vive por siglos de siglos?",
+      "explanation": "El versículo 18 dice: tengo las llaves del infierno y de la muerte.",
+      "bibleReference": "Apocalipsis 1:18",
+      "answers": [
+        {
+          "text": "Las llaves del templo y de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Las llaves del cielo y de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Las llaves del infierno y de la muerte",
+          "isCorrect": true
+        },
+        {
+          "text": "Las llaves del mar y del abismo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué son las siete estrellas, según el versículo 20?",
+      "explanation": "El versículo 20 dice que las siete estrellas son los ángeles de las siete iglesias.",
+      "bibleReference": "Apocalipsis 1:20",
+      "answers": [
+        {
+          "text": "Los ángeles de las siete iglesias",
+          "isCorrect": true
+        },
+        {
+          "text": "Los siete apóstoles",
+          "isCorrect": false
+        },
+        {
+          "text": "Las siete ciudades de Asia",
+          "isCorrect": false
+        },
+        {
+          "text": "Los siete reyes de la tierra",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

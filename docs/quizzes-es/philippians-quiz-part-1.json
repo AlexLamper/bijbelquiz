@@ -1,0 +1,242 @@
+{
+  "title": "Filipenses Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Filipenses 1: la gratitud de Pablo, sus prisiones que ayudan al evangelio y el vivir que es Cristo.",
+  "slug": "philippians-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Quiénes aparecen como remitentes de la carta en el primer versículo?",
+      "explanation": "El versículo 1 dice: \"PABLO y Timoteo, siervos de Jesucristo\".",
+      "bibleReference": "Filipenses 1:1",
+      "answers": [
+        {
+          "text": "Pablo y Silas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pablo y Bernabé",
+          "isCorrect": false
+        },
+        {
+          "text": "Pablo y Timoteo",
+          "isCorrect": true
+        },
+        {
+          "text": "Pablo y Lucas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Además de los santos en Filipos, ¿a quiénes se dirige la carta?",
+      "explanation": "El versículo 1 se dirige a todos los santos en Cristo Jesús que están en Filipos, con los obispos y diáconos.",
+      "bibleReference": "Filipenses 1:1",
+      "answers": [
+        {
+          "text": "A los obispos y diáconos",
+          "isCorrect": true
+        },
+        {
+          "text": "A los sacerdotes y levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "A los ancianos y escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "A los reyes y príncipes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta cuándo perfeccionará la buena obra el que la comenzó en ellos?",
+      "explanation": "El versículo 6 dice que el que comenzó en ellos la buena obra la perfeccionará hasta el día de Jesucristo.",
+      "bibleReference": "Filipenses 1:6",
+      "answers": [
+        {
+          "text": "Hasta el fin del año",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta la vuelta de Pablo",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta el día de reposo",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta el día de Jesucristo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Dónde se hicieron célebres en Cristo las prisiones del autor?",
+      "explanation": "El versículo 13 dice que sus prisiones han sido célebres en Cristo en todo el pretorio y a todos los demás.",
+      "bibleReference": "Filipenses 1:13",
+      "answers": [
+        {
+          "text": "En el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "En todo el pretorio",
+          "isCorrect": true
+        },
+        {
+          "text": "En la sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "En el mercado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 15, algunos predican a Cristo por buena voluntad. ¿Por qué lo hacen otros?",
+      "explanation": "El versículo 15 dice que algunos predican a Cristo por envidia y porfía, y otros por buena voluntad.",
+      "bibleReference": "Filipenses 1:15",
+      "answers": [
+        {
+          "text": "Por miedo al César",
+          "isCorrect": false
+        },
+        {
+          "text": "Por orden de los ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por envidia y porfía",
+          "isCorrect": true
+        },
+        {
+          "text": "Por ganar dinero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo reacciona el autor al ver que Cristo es anunciado, sea por pretexto o por verdad?",
+      "explanation": "El versículo 18 dice que de todas maneras Cristo es anunciado, \"y en esto me huelgo, y aun me holgaré\".",
+      "bibleReference": "Filipenses 1:18",
+      "answers": [
+        {
+          "text": "Se alegra por ello",
+          "isCorrect": true
+        },
+        {
+          "text": "Se entristece",
+          "isCorrect": false
+        },
+        {
+          "text": "Pide que se callen",
+          "isCorrect": false
+        },
+        {
+          "text": "Se queja ante los hermanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "\"Para mí el vivir es Cristo, y el morir es...\"",
+      "explanation": "El versículo 21 dice: \"Porque para mí el vivir es Cristo, y el morir es ganancia\".",
+      "bibleReference": "Filipenses 1:21",
+      "answers": [
+        {
+          "text": "Pérdida",
+          "isCorrect": false
+        },
+        {
+          "text": "Descanso",
+          "isCorrect": false
+        },
+        {
+          "text": "Silencio",
+          "isCorrect": false
+        },
+        {
+          "text": "Ganancia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué deseo expresa el autor en el versículo 23?",
+      "explanation": "En el versículo 23 dice que tiene deseo de ser desatado y estar con Cristo, lo cual es mucho mejor.",
+      "bibleReference": "Filipenses 1:23",
+      "answers": [
+        {
+          "text": "Volver a Jerusalén",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser desatado y estar con Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Ver al César en persona",
+          "isCorrect": false
+        },
+        {
+          "text": "Viajar a otras naciones",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por causa de quién es más necesario que el autor quede en la carne?",
+      "explanation": "El versículo 24 dice que quedar en la carne es más necesario por causa de vosotros, es decir, de los lectores.",
+      "bibleReference": "Filipenses 1:24",
+      "answers": [
+        {
+          "text": "Por causa de su familia",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa de Timoteo",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa de los lectores",
+          "isCorrect": true
+        },
+        {
+          "text": "Por causa de los judíos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Además de creer en Cristo, ¿qué les ha sido concedido a los lectores?",
+      "explanation": "El versículo 29 dice que les es concedido no solo que crean en él, sino también que padezcan por él.",
+      "bibleReference": "Filipenses 1:29",
+      "answers": [
+        {
+          "text": "Padecer por él",
+          "isCorrect": true
+        },
+        {
+          "text": "Hacer milagros",
+          "isCorrect": false
+        },
+        {
+          "text": "Gobernar con él",
+          "isCorrect": false
+        },
+        {
+          "text": "Ver su rostro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

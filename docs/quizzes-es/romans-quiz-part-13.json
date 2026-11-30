@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 13",
+  "description": "Diez preguntas sobre Romanos 13: las potestades superiores, el amor que cumple la ley y vestirse del Señor Jesucristo.",
+  "slug": "romans-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A qué debe someterse toda alma?",
+      "explanation": "Romanos 13:1 dice: toda alma se someta a las potestades superiores; porque no hay potestad sino de Dios.",
+      "bibleReference": "Romanos 13:1",
+      "answers": [
+        {
+          "text": "A los ancianos de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "A sus propios deseos",
+          "isCorrect": false
+        },
+        {
+          "text": "A las potestades superiores",
+          "isCorrect": true
+        },
+        {
+          "text": "A los sacerdotes del templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "El que se opone a la potestad, ¿a qué resiste?",
+      "explanation": "Romanos 13:2 dice que el que se opone a la potestad, a la ordenación de Dios resiste.",
+      "bibleReference": "Romanos 13:2",
+      "answers": [
+        {
+          "text": "A la ordenación de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo a los hombres",
+          "isCorrect": false
+        },
+        {
+          "text": "A la ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "A los ángeles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para quién son temor los magistrados?",
+      "explanation": "Romanos 13:3 dice que los magistrados no son para temor al que bien hace, sino al malo.",
+      "bibleReference": "Romanos 13:3",
+      "answers": [
+        {
+          "text": "Para el que bien hace",
+          "isCorrect": false
+        },
+        {
+          "text": "Para los extranjeros",
+          "isCorrect": false
+        },
+        {
+          "text": "Para los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Para el malo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué lleva el ministro de Dios, y no en vano?",
+      "explanation": "Romanos 13:4 dice que si hicieres lo malo, teme, porque no en vano lleva el cuchillo; es ministro de Dios, vengador para castigo al que hace lo malo.",
+      "bibleReference": "Romanos 13:4",
+      "answers": [
+        {
+          "text": "La corona",
+          "isCorrect": false
+        },
+        {
+          "text": "El cuchillo",
+          "isCorrect": true
+        },
+        {
+          "text": "La vara",
+          "isCorrect": false
+        },
+        {
+          "text": "La balanza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué manda el versículo 7?",
+      "explanation": "Romanos 13:7 dice: Pagad a todos lo que debéis: al que tributo, tributo; al que pecho, pecho; al que temor, temor; al que honra, honra.",
+      "bibleReference": "Romanos 13:7",
+      "answers": [
+        {
+          "text": "No pagar tributo a nadie",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagar solo a los hermanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dar todo a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagar a todos lo que se les debe",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué es lo único que deben a los demás?",
+      "explanation": "Romanos 13:8 dice: No debáis a nadie nada, sino amaros unos a otros; porque el que ama al prójimo, cumplió la ley.",
+      "bibleReference": "Romanos 13:8",
+      "answers": [
+        {
+          "text": "Amarse unos a otros",
+          "isCorrect": true
+        },
+        {
+          "text": "El diezmo de todo",
+          "isCorrect": false
+        },
+        {
+          "text": "Obediencia a los fariseos",
+          "isCorrect": false
+        },
+        {
+          "text": "Una ofrenda cada año",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué sentencia se resumen los mandamientos?",
+      "explanation": "Romanos 13:9 dice que los mandamientos se comprenden sumariamente en esta sentencia: Amarás a tu prójimo como a ti mismo.",
+      "bibleReference": "Romanos 13:9",
+      "answers": [
+        {
+          "text": "Honra a tu padre y a tu madre",
+          "isCorrect": false
+        },
+        {
+          "text": "Acuérdate del día de reposo",
+          "isCorrect": false
+        },
+        {
+          "text": "Amarás a tu prójimo como a ti mismo",
+          "isCorrect": true
+        },
+        {
+          "text": "Ojo por ojo, diente por diente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 10, ¿qué es el cumplimiento de la ley?",
+      "explanation": "Romanos 13:10 dice: la caridad no hace mal al prójimo: así que, el cumplimiento de la ley es la caridad.",
+      "bibleReference": "Romanos 13:10",
+      "answers": [
+        {
+          "text": "La circuncisión",
+          "isCorrect": false
+        },
+        {
+          "text": "La caridad",
+          "isCorrect": true
+        },
+        {
+          "text": "El sacrificio",
+          "isCorrect": false
+        },
+        {
+          "text": "El ayuno",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Conociendo el tiempo, ¿qué hora dice el texto que es ya?",
+      "explanation": "Romanos 13:11 dice que es ya hora de levantarnos del sueño, porque ahora está más cerca nuestra salud que cuando creímos.",
+      "bibleReference": "Romanos 13:11",
+      "answers": [
+        {
+          "text": "Hora de descansar en la casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Hora de levantarnos del sueño",
+          "isCorrect": true
+        },
+        {
+          "text": "Hora de ayunar y llorar",
+          "isCorrect": false
+        },
+        {
+          "text": "Hora de huir a los montes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De quién manda vestirse el final del capítulo?",
+      "explanation": "Romanos 13:14 dice: vestíos del Señor Jesucristo, y no hagáis caso de la carne en sus deseos.",
+      "bibleReference": "Romanos 13:14",
+      "answers": [
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De los ángeles",
+          "isCorrect": false
+        },
+        {
+          "text": "De los magistrados",
+          "isCorrect": false
+        },
+        {
+          "text": "Del Señor Jesucristo",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

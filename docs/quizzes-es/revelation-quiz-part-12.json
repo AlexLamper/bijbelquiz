@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 12",
+  "description": "Diez preguntas sobre Apocalipsis 12: la mujer vestida del sol, el gran dragón bermejo, la batalla de Miguel en el cielo y la huida al desierto.",
+  "slug": "revelation-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué tenía sobre su cabeza la mujer vestida del sol?",
+      "explanation": "Apocalipsis 12:1 dice que la mujer tenía la luna debajo de sus pies, y sobre su cabeza una corona de doce estrellas.",
+      "bibleReference": "Apocalipsis 12:1",
+      "answers": [
+        {
+          "text": "Una corona de siete estrellas",
+          "isCorrect": false
+        },
+        {
+          "text": "El arco celeste",
+          "isCorrect": false
+        },
+        {
+          "text": "Una corona de doce estrellas",
+          "isCorrect": true
+        },
+        {
+          "text": "Siete diademas de oro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuántas cabezas y cuernos tenía el gran dragón bermejo?",
+      "explanation": "Apocalipsis 12:3 dice que el grande dragón bermejo tenía siete cabezas y diez cuernos, y en sus cabezas siete diademas.",
+      "bibleReference": "Apocalipsis 12:3",
+      "answers": [
+        {
+          "text": "Siete cabezas y diez cuernos",
+          "isCorrect": true
+        },
+        {
+          "text": "Tres cabezas y siete cuernos",
+          "isCorrect": false
+        },
+        {
+          "text": "Una cabeza y dos cuernos",
+          "isCorrect": false
+        },
+        {
+          "text": "Diez cabezas y siete cuernos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué arrastraba la cola del dragón?",
+      "explanation": "Apocalipsis 12:4 dice que su cola arrastraba la tercera parte de las estrellas del cielo, y las echó en tierra.",
+      "bibleReference": "Apocalipsis 12:4",
+      "answers": [
+        {
+          "text": "La cuarta parte de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "La mitad de los ángeles",
+          "isCorrect": false
+        },
+        {
+          "text": "La décima parte del mar",
+          "isCorrect": false
+        },
+        {
+          "text": "La tercera parte de las estrellas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué había de regir a todas las gentes el hijo varón?",
+      "explanation": "Apocalipsis 12:5 dice que ella parió un hijo varón, el cual había de regir todas las gentes con vara de hierro.",
+      "bibleReference": "Apocalipsis 12:5",
+      "answers": [
+        {
+          "text": "Con cetro de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "Con vara de hierro",
+          "isCorrect": true
+        },
+        {
+          "text": "Con espada aguda",
+          "isCorrect": false
+        },
+        {
+          "text": "Con vara de almendro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Adónde huyó la mujer después de dar a luz?",
+      "explanation": "Apocalipsis 12:6 dice que la mujer huyó al desierto, donde tiene lugar aparejado de Dios.",
+      "bibleReference": "Apocalipsis 12:6",
+      "answers": [
+        {
+          "text": "Al desierto",
+          "isCorrect": true
+        },
+        {
+          "text": "Al monte de Sión",
+          "isCorrect": false
+        },
+        {
+          "text": "A Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "Al templo de Dios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes lidiaban contra el dragón en la batalla del cielo?",
+      "explanation": "Apocalipsis 12:7 dice: Miguel y sus ángeles lidiaban contra el dragón.",
+      "bibleReference": "Apocalipsis 12:7",
+      "answers": [
+        {
+          "text": "Gabriel y sus ángeles",
+          "isCorrect": false
+        },
+        {
+          "text": "Los veinticuatro ancianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Miguel y sus ángeles",
+          "isCorrect": true
+        },
+        {
+          "text": "Los dos testigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo se llama el gran dragón, la serpiente antigua?",
+      "explanation": "Apocalipsis 12:9 dice que el gran dragón, la serpiente antigua, se llama Diablo y Satanás, el cual engaña a todo el mundo.",
+      "bibleReference": "Apocalipsis 12:9",
+      "answers": [
+        {
+          "text": "Abaddon y Apollyon",
+          "isCorrect": false
+        },
+        {
+          "text": "Diablo y Satanás",
+          "isCorrect": true
+        },
+        {
+          "text": "Ajenjo y Belial",
+          "isCorrect": false
+        },
+        {
+          "text": "Muerte e Infierno",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por medio de qué vencieron los hermanos al acusador?",
+      "explanation": "Apocalipsis 12:11 dice que le han vencido por la sangre del Cordero y por la palabra de su testimonio.",
+      "bibleReference": "Apocalipsis 12:11",
+      "answers": [
+        {
+          "text": "Por la fuerza de sus ejércitos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por el fuego del altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Por sus arpas y cánticos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la sangre del Cordero",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué se le dio a la mujer para volar al desierto?",
+      "explanation": "Apocalipsis 12:14 dice que fueron dadas a la mujer dos alas de grande águila, para que volase al desierto, a su lugar.",
+      "bibleReference": "Apocalipsis 12:14",
+      "answers": [
+        {
+          "text": "Un caballo blanco",
+          "isCorrect": false
+        },
+        {
+          "text": "Una nube del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos alas de grande águila",
+          "isCorrect": true
+        },
+        {
+          "text": "Un carro de fuego",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Quién ayudó a la mujer cuando la serpiente echó tras ella agua como un río?",
+      "explanation": "Apocalipsis 12:15-16 dice que la tierra ayudó a la mujer, abrió su boca y sorbió el río que había echado el dragón.",
+      "bibleReference": "Apocalipsis 12:15-16",
+      "answers": [
+        {
+          "text": "La tierra, que sorbió el río",
+          "isCorrect": true
+        },
+        {
+          "text": "Miguel, que secó el río",
+          "isCorrect": false
+        },
+        {
+          "text": "Un ángel, que detuvo el agua",
+          "isCorrect": false
+        },
+        {
+          "text": "El viento, que apartó el agua",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

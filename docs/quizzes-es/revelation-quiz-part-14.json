@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipsis Quiz bíblico - Capítulo 14",
+  "description": "Diez preguntas sobre Apocalipsis 14: el Cordero sobre el monte de Sión, los mensajes de los tres ángeles y la siega y la vendimia de la tierra.",
+  "slug": "revelation-quiz-part-14",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Sobre qué monte estaba el Cordero con los ciento cuarenta y cuatro mil?",
+      "explanation": "Apocalipsis 14:1 dice que el Cordero estaba sobre el monte de Sión, y con él ciento cuarenta y cuatro mil.",
+      "bibleReference": "Apocalipsis 14:1",
+      "answers": [
+        {
+          "text": "El monte de Sión",
+          "isCorrect": true
+        },
+        {
+          "text": "El monte de los Olivos",
+          "isCorrect": false
+        },
+        {
+          "text": "El monte Sinaí",
+          "isCorrect": false
+        },
+        {
+          "text": "El monte Carmelo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenían escrito en sus frentes los ciento cuarenta y cuatro mil?",
+      "explanation": "Apocalipsis 14:1 dice que tenían el nombre de su Padre escrito en sus frentes.",
+      "bibleReference": "Apocalipsis 14:1",
+      "answers": [
+        {
+          "text": "Un nombre de blasfemia",
+          "isCorrect": false
+        },
+        {
+          "text": "El número de la bestia",
+          "isCorrect": false
+        },
+        {
+          "text": "El nombre de su Padre",
+          "isCorrect": true
+        },
+        {
+          "text": "La palabra Misterio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué no podía aprender nadie sino los ciento cuarenta y cuatro mil?",
+      "explanation": "Apocalipsis 14:3 dice que ninguno podía aprender el cántico sino aquellos ciento cuarenta y cuatro mil.",
+      "bibleReference": "Apocalipsis 14:3",
+      "answers": [
+        {
+          "text": "El nombre del Cordero",
+          "isCorrect": false
+        },
+        {
+          "text": "El cántico",
+          "isCorrect": true
+        },
+        {
+          "text": "El misterio de Dios",
+          "isCorrect": false
+        },
+        {
+          "text": "La lengua de los ángeles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenía para predicar el ángel que volaba por en medio del cielo?",
+      "explanation": "Apocalipsis 14:6 dice que el ángel tenía el evangelio eterno para predicarlo a los que moran en la tierra.",
+      "bibleReference": "Apocalipsis 14:6",
+      "answers": [
+        {
+          "text": "El libro de la vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Las siete copas",
+          "isCorrect": false
+        },
+        {
+          "text": "La llave del abismo",
+          "isCorrect": false
+        },
+        {
+          "text": "El evangelio eterno",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué anunció el ángel que siguió al que tenía el evangelio eterno?",
+      "explanation": "Apocalipsis 14:8 dice que otro ángel le siguió, diciendo: Ha caído, ha caído Babilonia, aquella grande ciudad.",
+      "bibleReference": "Apocalipsis 14:8",
+      "answers": [
+        {
+          "text": "Que el tiempo no será más",
+          "isCorrect": false
+        },
+        {
+          "text": "Que había caído Babilonia",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se abriera el séptimo sello",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se midiera el templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué beberá el que adore a la bestia y a su imagen?",
+      "explanation": "Apocalipsis 14:9-10 dice que el que adora a la bestia y toma su señal beberá del vino de la ira de Dios.",
+      "bibleReference": "Apocalipsis 14:9-10",
+      "answers": [
+        {
+          "text": "Del vino de la ira de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Del agua de la vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Del cáliz de la salvación",
+          "isCorrect": false
+        },
+        {
+          "text": "De las fuentes de las aguas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según la voz del cielo, ¿quiénes son bienaventurados?",
+      "explanation": "Apocalipsis 14:13 dice: Bienaventurados los muertos que de aquí adelante mueren en el Señor.",
+      "bibleReference": "Apocalipsis 14:13",
+      "answers": [
+        {
+          "text": "Los que moran en Babilonia",
+          "isCorrect": false
+        },
+        {
+          "text": "Los reyes de la tierra",
+          "isCorrect": false
+        },
+        {
+          "text": "Los que adoran a la imagen",
+          "isCorrect": false
+        },
+        {
+          "text": "Los muertos que mueren en el Señor",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué tenía el que estaba sentado sobre la nube blanca?",
+      "explanation": "Apocalipsis 14:14 dice que tenía en su cabeza una corona de oro, y en su mano una hoz aguda.",
+      "bibleReference": "Apocalipsis 14:14",
+      "answers": [
+        {
+          "text": "Un arco y una espada grande",
+          "isCorrect": false
+        },
+        {
+          "text": "Un incensario y una trompeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Una corona de oro y una hoz aguda",
+          "isCorrect": true
+        },
+        {
+          "text": "Una caña y un librito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿En qué echó el ángel la uva de la viña de la tierra?",
+      "explanation": "Apocalipsis 14:19 dice que el ángel vendimió la viña de la tierra, y echó la uva en el grande lagar de la ira de Dios.",
+      "bibleReference": "Apocalipsis 14:19",
+      "answers": [
+        {
+          "text": "En el grande lagar de la ira de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "En el mar de vidrio con fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "En el pozo del abismo",
+          "isCorrect": false
+        },
+        {
+          "text": "En el gran río Eufrates",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Hasta dónde llegó la sangre que salió del lagar?",
+      "explanation": "Apocalipsis 14:20 dice que del lagar salió sangre hasta los frenos de los caballos por mil y seiscientos estadios.",
+      "bibleReference": "Apocalipsis 14:20",
+      "answers": [
+        {
+          "text": "Hasta las rodillas de los hombres",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta las puertas de la ciudad",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta lo alto de los montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Hasta los frenos de los caballos",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "2 Pedro Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre 2 Pedro 3: los burladores, el día del Señor como ladrón, los cielos nuevos y la tierra nueva, y las epístolas de Pablo.",
+  "slug": "2-peter-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué carta dice el autor que escribe ahora, según el versículo 1?",
+      "explanation": "2 Pedro 3:1 dice: \"yo os escribo ahora esta segunda carta\".",
+      "bibleReference": "2 Pedro 3:1",
+      "answers": [
+        {
+          "text": "La primera carta",
+          "isCorrect": false
+        },
+        {
+          "text": "La tercera carta",
+          "isCorrect": false
+        },
+        {
+          "text": "La segunda carta",
+          "isCorrect": true
+        },
+        {
+          "text": "La última de siete cartas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según los versículos 3 y 4, ¿qué dirán los burladores?",
+      "explanation": "2 Pedro 3:3-4 dice que en los postrimeros días vendrán burladores diciendo: \"¿Dónde está la promesa de su advenimiento?\"",
+      "bibleReference": "2 Pedro 3:3-4",
+      "answers": [
+        {
+          "text": "\"¿Dónde está la promesa de su advenimiento?\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"¿Quién es nuestro rey?\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"¿Cuándo se reedificará el templo?\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"¿Por qué ayunan los discípulos?\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo pereció el mundo de entonces, según el versículo 6?",
+      "explanation": "2 Pedro 3:6 dice que el mundo de entonces pereció anegado en agua.",
+      "bibleReference": "2 Pedro 3:6",
+      "answers": [
+        {
+          "text": "Quemado por fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "Anegado en agua",
+          "isCorrect": true
+        },
+        {
+          "text": "Destruido por un terremoto",
+          "isCorrect": false
+        },
+        {
+          "text": "Consumido por el hambre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 8, ¿cómo es un día delante del Señor?",
+      "explanation": "2 Pedro 3:8 dice que un día delante del Señor es como mil años, y mil años como un día.",
+      "bibleReference": "2 Pedro 3:8",
+      "answers": [
+        {
+          "text": "Como una hora",
+          "isCorrect": false
+        },
+        {
+          "text": "Como cien años",
+          "isCorrect": false
+        },
+        {
+          "text": "Como una semana",
+          "isCorrect": false
+        },
+        {
+          "text": "Como mil años",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué es paciente el Señor, según el versículo 9?",
+      "explanation": "2 Pedro 3:9 dice que el Señor es paciente, no queriendo que ninguno perezca, sino que todos procedan al arrepentimiento.",
+      "bibleReference": "2 Pedro 3:9",
+      "answers": [
+        {
+          "text": "Porque no quiere que ninguno perezca",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque todavía no ha decidido el día",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque espera que se reedifique el templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque los ángeles no están preparados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 10, ¿cómo vendrá el día del Señor?",
+      "explanation": "2 Pedro 3:10 dice que el día del Señor vendrá como ladrón en la noche.",
+      "bibleReference": "2 Pedro 3:10",
+      "answers": [
+        {
+          "text": "Como lluvia en el verano",
+          "isCorrect": false
+        },
+        {
+          "text": "Como un rey con su ejército",
+          "isCorrect": false
+        },
+        {
+          "text": "Como ladrón en la noche",
+          "isCorrect": true
+        },
+        {
+          "text": "Como la aurora de la mañana",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué mora en los cielos nuevos y la tierra nueva, según el versículo 13?",
+      "explanation": "2 Pedro 3:13 dice que esperan cielos nuevos y tierra nueva, según sus promesas, en los cuales mora la justicia.",
+      "bibleReference": "2 Pedro 3:13",
+      "answers": [
+        {
+          "text": "La tristeza",
+          "isCorrect": false
+        },
+        {
+          "text": "La justicia",
+          "isCorrect": true
+        },
+        {
+          "text": "El fuego",
+          "isCorrect": false
+        },
+        {
+          "text": "La muerte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 15, ¿qué amado hermano también les había escrito?",
+      "explanation": "2 Pedro 3:15 menciona a \"nuestro amado hermano Pablo\", que les escribió según la sabiduría que le fue dada.",
+      "bibleReference": "2 Pedro 3:15",
+      "answers": [
+        {
+          "text": "Silvano",
+          "isCorrect": false
+        },
+        {
+          "text": "Timoteo",
+          "isCorrect": false
+        },
+        {
+          "text": "Bernabé",
+          "isCorrect": false
+        },
+        {
+          "text": "Pablo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes tuercen las cosas difíciles de entender en las epístolas, según el versículo 16?",
+      "explanation": "2 Pedro 3:16 dice que en las epístolas hay cosas difíciles de entender, las cuales los indoctos e inconstantes tuercen para su propia perdición.",
+      "bibleReference": "2 Pedro 3:16",
+      "answers": [
+        {
+          "text": "Los ancianos de la iglesia",
+          "isCorrect": false
+        },
+        {
+          "text": "Los santos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los apóstoles del Señor",
+          "isCorrect": false
+        },
+        {
+          "text": "Los indoctos e inconstantes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 18, ¿en qué deben crecer?",
+      "explanation": "2 Pedro 3:18 dice: \"Mas creced en la gracia y conocimiento de nuestro Señor y Salvador Jesucristo\".",
+      "bibleReference": "2 Pedro 3:18",
+      "answers": [
+        {
+          "text": "En riquezas y honra delante de los hombres",
+          "isCorrect": false
+        },
+        {
+          "text": "En la gracia y conocimiento de nuestro Señor",
+          "isCorrect": true
+        },
+        {
+          "text": "En número, en fuerza y en poder",
+          "isCorrect": false
+        },
+        {
+          "text": "En la sabiduría de este mundo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

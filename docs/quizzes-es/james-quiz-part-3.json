@@ -1,0 +1,242 @@
+{
+  "title": "Santiago Quiz bíblico - Capítulo 3",
+  "description": "Diez preguntas sobre Santiago 3: los maestros, el freno y el timón, la lengua como fuego y la sabiduría que es de lo alto.",
+  "slug": "james-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Según el versículo 1, ¿por qué no deben hacerse muchos maestros?",
+      "explanation": "Santiago 3:1 dice que no se hagan muchos maestros, sabiendo que recibirán mayor condenación.",
+      "bibleReference": "Santiago 3:1",
+      "answers": [
+        {
+          "text": "Porque nadie querrá escucharlos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque recibirán mayor condenación",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque la ley no lo permite",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque solo los ancianos pueden enseñar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién llama el versículo 2 \"varón perfecto\"?",
+      "explanation": "Según Santiago 3:2, si alguno no ofende en palabra, este es varón perfecto, que también puede gobernar todo el cuerpo.",
+      "bibleReference": "Santiago 3:2",
+      "answers": [
+        {
+          "text": "Al que ayuna dos veces por semana",
+          "isCorrect": false
+        },
+        {
+          "text": "Al que conoce toda la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Al que da todos sus bienes a los pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Al que no ofende en palabra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Con qué son gobernadas las naves, aunque sean tan grandes?",
+      "explanation": "Santiago 3:4 dice que las naves, aunque grandes y llevadas de impetuosos vientos, son gobernadas con un muy pequeño timón.",
+      "bibleReference": "Santiago 3:4",
+      "answers": [
+        {
+          "text": "Con un muy pequeño timón",
+          "isCorrect": true
+        },
+        {
+          "text": "Con muchos remeros",
+          "isCorrect": false
+        },
+        {
+          "text": "Con velas muy grandes",
+          "isCorrect": false
+        },
+        {
+          "text": "Con un ancla pesada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 5, ¿qué enciende un pequeño fuego?",
+      "explanation": "Santiago 3:5 compara la lengua con un pequeño fuego y dice: \"¡cuán grande bosque enciende!\"",
+      "bibleReference": "Santiago 3:5",
+      "answers": [
+        {
+          "text": "Una ciudad entera",
+          "isCorrect": false
+        },
+        {
+          "text": "Un campo de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un gran bosque",
+          "isCorrect": true
+        },
+        {
+          "text": "Una casa de madera",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo describe el versículo 6 a la lengua?",
+      "explanation": "Santiago 3:6 dice: \"la lengua es un fuego, un mundo de maldad\".",
+      "bibleReference": "Santiago 3:6",
+      "answers": [
+        {
+          "text": "Como una espada de dos filos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como una fuente de vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Como un fuego, un mundo de maldad",
+          "isCorrect": true
+        },
+        {
+          "text": "Como un pozo sin fondo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según los versículos 7 y 8, ¿qué no puede domar ningún hombre?",
+      "explanation": "Santiago 3:7-8 dice que toda clase de bestias, aves, serpientes y seres de la mar es domada, pero ningún hombre puede domar la lengua.",
+      "bibleReference": "Santiago 3:7-8",
+      "answers": [
+        {
+          "text": "La lengua",
+          "isCorrect": true
+        },
+        {
+          "text": "Las serpientes",
+          "isCorrect": false
+        },
+        {
+          "text": "Las bestias del campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Los seres de la mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 9, ¿a semejanza de quién están hechos los hombres a quienes maldecimos con la lengua?",
+      "explanation": "Santiago 3:9 dice que con la lengua maldecimos a los hombres, los cuales son hechos a la semejanza de Dios.",
+      "bibleReference": "Santiago 3:9",
+      "answers": [
+        {
+          "text": "A la semejanza de los ángeles",
+          "isCorrect": false
+        },
+        {
+          "text": "A la semejanza de sus padres",
+          "isCorrect": false
+        },
+        {
+          "text": "A la semejanza de las bestias",
+          "isCorrect": false
+        },
+        {
+          "text": "A la semejanza de Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En el versículo 12, ¿qué pregunta si puede producir la higuera?",
+      "explanation": "Santiago 3:12 pregunta si puede la higuera producir aceitunas, o la vid higos.",
+      "bibleReference": "Santiago 3:12",
+      "answers": [
+        {
+          "text": "Uvas",
+          "isCorrect": false
+        },
+        {
+          "text": "Aceitunas",
+          "isCorrect": true
+        },
+        {
+          "text": "Dátiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Granadas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué es primeramente la sabiduría que es de lo alto?",
+      "explanation": "Santiago 3:17 dice que la sabiduría que es de lo alto primeramente es pura, y después pacífica, modesta y benigna.",
+      "bibleReference": "Santiago 3:17",
+      "answers": [
+        {
+          "text": "Pura",
+          "isCorrect": true
+        },
+        {
+          "text": "Antigua",
+          "isCorrect": false
+        },
+        {
+          "text": "Secreta",
+          "isCorrect": false
+        },
+        {
+          "text": "Terrena",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 18, ¿dónde se siembra el fruto de justicia?",
+      "explanation": "Santiago 3:18 dice que el fruto de justicia se siembra en paz para aquellos que hacen paz.",
+      "bibleReference": "Santiago 3:18",
+      "answers": [
+        {
+          "text": "En lágrimas",
+          "isCorrect": false
+        },
+        {
+          "text": "En secreto",
+          "isCorrect": false
+        },
+        {
+          "text": "En paz",
+          "isCorrect": true
+        },
+        {
+          "text": "En el desierto",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

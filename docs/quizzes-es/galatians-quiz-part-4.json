@@ -1,0 +1,242 @@
+{
+  "title": "Gálatas Quiz bíblico - Capítulo 4",
+  "description": "Diez preguntas sobre Gálatas 4: de siervos a hijos, el cariño de los gálatas por Pablo y la alegoría de la sierva y la libre.",
+  "slug": "galatians-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Mientras el heredero es niño, ¿debajo de quiénes está?",
+      "explanation": "El autor dice que el heredero, siendo niño, está debajo de tutores y curadores hasta el tiempo señalado por el padre.",
+      "bibleReference": "Gálatas 4:1-2",
+      "answers": [
+        {
+          "text": "De tutores y curadores",
+          "isCorrect": true
+        },
+        {
+          "text": "De sacerdotes y levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "De jueces y reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "De ángeles y profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cuándo envió Dios a su Hijo, hecho de mujer?",
+      "explanation": "Venido el cumplimiento del tiempo, Dios envió su Hijo, hecho de mujer, hecho súbdito a la ley.",
+      "bibleReference": "Gálatas 4:4",
+      "answers": [
+        {
+          "text": "En los días de Abraham",
+          "isCorrect": false
+        },
+        {
+          "text": "Al dar la ley en el Sinaí",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuando Israel se lo pidió",
+          "isCorrect": false
+        },
+        {
+          "text": "Venido el cumplimiento del tiempo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué clama el Espíritu del Hijo que Dios envió a los corazones?",
+      "explanation": "Dios envió el Espíritu de su Hijo a sus corazones, el cual clama: «Abba, Padre».",
+      "bibleReference": "Gálatas 4:6",
+      "answers": [
+        {
+          "text": "«Santo, santo, santo»",
+          "isCorrect": false
+        },
+        {
+          "text": "«Hosanna en las alturas»",
+          "isCorrect": false
+        },
+        {
+          "text": "«Abba, Padre»",
+          "isCorrect": true
+        },
+        {
+          "text": "«Maranatha»",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué guardaban sus lectores, según el autor?",
+      "explanation": "El autor les dice: «Guardáis los días, y los meses, y los tiempos, y los años».",
+      "bibleReference": "Gálatas 4:10",
+      "answers": [
+        {
+          "text": "Las tradiciones de sus padres",
+          "isCorrect": false
+        },
+        {
+          "text": "Los días, meses, tiempos y años",
+          "isCorrect": true
+        },
+        {
+          "text": "Los mandamientos de Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "Las cartas de los apóstoles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo recibieron sus lectores al autor, a pesar de su flaqueza de carne?",
+      "explanation": "Sus lectores no lo desecharon, sino que lo recibieron como a un ángel de Dios, como a Cristo Jesús.",
+      "bibleReference": "Gálatas 4:13-14",
+      "answers": [
+        {
+          "text": "Como a un extranjero",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a un enemigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a un falso profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a un ángel de Dios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué testifica el autor que sus lectores habrían hecho por él, si se pudiera?",
+      "explanation": "El autor da testimonio de que, si se pudiera hacer, se habrían sacado los ojos para dárselos.",
+      "bibleReference": "Gálatas 4:15",
+      "answers": [
+        {
+          "text": "Sacarse los ojos y dárselos",
+          "isCorrect": true
+        },
+        {
+          "text": "Vender sus casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Seguirlo a Arabia",
+          "isCorrect": false
+        },
+        {
+          "text": "Morir en su lugar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según lo escrito, ¿cómo eran los dos hijos de Abraham?",
+      "explanation": "El autor dice que Abraham tuvo dos hijos: uno de la sierva y el otro de la libre.",
+      "bibleReference": "Gálatas 4:22",
+      "answers": [
+        {
+          "text": "Uno rico y otro pobre",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno de la sierva y otro de la libre",
+          "isCorrect": true
+        },
+        {
+          "text": "Los dos de la misma madre",
+          "isCorrect": false
+        },
+        {
+          "text": "Uno de Egipto y otro de Canaán",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En la alegoría, Agar se relaciona con un monte de Arabia. ¿Cuál?",
+      "explanation": "El autor dice que Agar o Sinaí es un monte de Arabia.",
+      "bibleReference": "Gálatas 4:24-25",
+      "answers": [
+        {
+          "text": "El monte Sión",
+          "isCorrect": false
+        },
+        {
+          "text": "El monte Carmelo",
+          "isCorrect": false
+        },
+        {
+          "text": "El monte Sinaí",
+          "isCorrect": true
+        },
+        {
+          "text": "El monte Moria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Como quién dice el autor que los hermanos son hijos de la promesa?",
+      "explanation": "El autor dice: «nosotros como Isaac somos hijos de la promesa».",
+      "bibleReference": "Gálatas 4:28",
+      "answers": [
+        {
+          "text": "Como Jacob",
+          "isCorrect": false
+        },
+        {
+          "text": "Como José",
+          "isCorrect": false
+        },
+        {
+          "text": "Como Isaac",
+          "isCorrect": true
+        },
+        {
+          "text": "Como Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué dice la Escritura que se haga con la sierva y su hijo?",
+      "explanation": "La Escritura dice: «Echa fuera á la sierva y á su hijo», porque el hijo de la sierva no será heredero con el de la libre.",
+      "bibleReference": "Gálatas 4:30",
+      "answers": [
+        {
+          "text": "Darles parte de la herencia",
+          "isCorrect": false
+        },
+        {
+          "text": "Llevarlos a Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Hacerlos libres",
+          "isCorrect": false
+        },
+        {
+          "text": "Echarlos fuera",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

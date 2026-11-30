@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 8",
+  "description": "Diez preguntas sobre Romanos 8: ninguna condenación en Cristo, el espíritu de adopción y el amor de Dios del que nada nos puede apartar.",
+  "slug": "romans-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Qué no hay para los que están en Cristo Jesús?",
+      "explanation": "Romanos 8:1 dice que ninguna condenación hay para los que están en Cristo Jesús, los que no andan conforme a la carne, sino conforme al espíritu.",
+      "bibleReference": "Romanos 8:1",
+      "answers": [
+        {
+          "text": "Ninguna tribulación",
+          "isCorrect": false
+        },
+        {
+          "text": "Ninguna condenación",
+          "isCorrect": true
+        },
+        {
+          "text": "Ningún mandamiento",
+          "isCorrect": false
+        },
+        {
+          "text": "Ninguna esperanza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "La intención de la carne es muerte; ¿qué es la intención del espíritu?",
+      "explanation": "Romanos 8:6 dice que la intención de la carne es muerte, pero la intención del espíritu es vida y paz.",
+      "bibleReference": "Romanos 8:6",
+      "answers": [
+        {
+          "text": "Ley y temor",
+          "isCorrect": false
+        },
+        {
+          "text": "Gozo y riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "Fuerza y gloria",
+          "isCorrect": false
+        },
+        {
+          "text": "Vida y paz",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Quiénes son hijos de Dios, según el versículo 14?",
+      "explanation": "Romanos 8:14 dice que todos los que son guiados por el Espíritu de Dios, los tales son hijos de Dios.",
+      "bibleReference": "Romanos 8:14",
+      "answers": [
+        {
+          "text": "Los que son guiados por el Espíritu de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Los que guardan toda la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Los que nunca han padecido nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Los que nacieron en Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por el espíritu de adopción, ¿qué clamamos?",
+      "explanation": "Romanos 8:15 dice que no recibieron el espíritu de servidumbre, sino el espíritu de adopción, por el cual clamamos: Abba, Padre.",
+      "bibleReference": "Romanos 8:15",
+      "answers": [
+        {
+          "text": "Hosanna",
+          "isCorrect": false
+        },
+        {
+          "text": "Aleluya",
+          "isCorrect": false
+        },
+        {
+          "text": "Abba, Padre",
+          "isCorrect": true
+        },
+        {
+          "text": "Santo, santo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Si somos hijos de Dios, ¿qué somos también?",
+      "explanation": "Romanos 8:17 dice: si hijos, también herederos; herederos de Dios, y coherederos de Cristo.",
+      "bibleReference": "Romanos 8:17",
+      "answers": [
+        {
+          "text": "Siervos de la ley y esclavos del temor",
+          "isCorrect": false
+        },
+        {
+          "text": "Jueces de los ángeles y de los hombres",
+          "isCorrect": false
+        },
+        {
+          "text": "Herederos de Dios y coherederos de Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Sacerdotes del templo de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacen todas las criaturas a una hasta ahora?",
+      "explanation": "Romanos 8:22 dice que todas las criaturas gimen a una, y a una están de parto hasta ahora.",
+      "bibleReference": "Romanos 8:22",
+      "answers": [
+        {
+          "text": "Cantan y se alegran",
+          "isCorrect": false
+        },
+        {
+          "text": "Gimen y están de parto",
+          "isCorrect": true
+        },
+        {
+          "text": "Duermen y descansan",
+          "isCorrect": false
+        },
+        {
+          "text": "Callan y esperan en silencio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo pide el Espíritu por nosotros?",
+      "explanation": "Romanos 8:26 dice que no sabemos qué hemos de pedir como conviene, pero el mismo Espíritu pide por nosotros con gemidos indecibles.",
+      "bibleReference": "Romanos 8:26",
+      "answers": [
+        {
+          "text": "Con gemidos indecibles",
+          "isCorrect": true
+        },
+        {
+          "text": "Con voz de trompeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Con lágrimas y ayunos",
+          "isCorrect": false
+        },
+        {
+          "text": "Con palabras de sabiduría",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacen todas las cosas para los que aman a Dios?",
+      "explanation": "Romanos 8:28 dice que a los que aman a Dios, todas las cosas les ayudan a bien, a los que conforme al propósito son llamados.",
+      "bibleReference": "Romanos 8:28",
+      "answers": [
+        {
+          "text": "Les son contrarias",
+          "isCorrect": false
+        },
+        {
+          "text": "Les traen riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Les quitan todo temor",
+          "isCorrect": false
+        },
+        {
+          "text": "Les ayudan a bien",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Completa la pregunta del versículo 31: \"Si Dios por nosotros, ...\"",
+      "explanation": "Romanos 8:31 dice: ¿Pues qué diremos a esto? Si Dios por nosotros, ¿quién contra nosotros?",
+      "bibleReference": "Romanos 8:31",
+      "answers": [
+        {
+          "text": "¿qué nos faltará?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿a quién temeremos?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿quién nos juzgará?",
+          "isCorrect": false
+        },
+        {
+          "text": "¿quién contra nosotros?",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el final del capítulo, ¿de qué no nos podrá apartar ninguna criatura?",
+      "explanation": "Romanos 8:38-39 dice que ni la muerte, ni la vida, ni ninguna criatura nos podrá apartar del amor de Dios, que es en Cristo Jesús Señor nuestro.",
+      "bibleReference": "Romanos 8:38-39",
+      "answers": [
+        {
+          "text": "Del amor de Dios, que es en Cristo Jesús",
+          "isCorrect": true
+        },
+        {
+          "text": "De la ley que fue dada por Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tierra que fue prometida a los padres",
+          "isCorrect": false
+        },
+        {
+          "text": "De la casa y del pueblo de Israel",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

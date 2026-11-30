@@ -1,0 +1,242 @@
+{
+  "title": "Gálatas Quiz bíblico - Capítulo 1",
+  "description": "Diez preguntas sobre Gálatas 1: el apostolado de Pablo, el único evangelio y su llamamiento por revelación.",
+  "slug": "galatians-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿A quiénes va dirigida la carta?",
+      "explanation": "Pablo y los hermanos que están con él escriben a las iglesias de Galacia.",
+      "bibleReference": "Gálatas 1:1-2",
+      "answers": [
+        {
+          "text": "A la iglesia de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "A los hermanos de Macedonia",
+          "isCorrect": false
+        },
+        {
+          "text": "A los santos de Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "A las iglesias de Galacia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Pablo dice que es apóstol no de los hombres ni por hombre. ¿Por quién lo es?",
+      "explanation": "Pablo es apóstol por Jesucristo y por Dios el Padre, que lo resucitó de los muertos.",
+      "bibleReference": "Gálatas 1:1",
+      "answers": [
+        {
+          "text": "Por Jesucristo y Dios el Padre",
+          "isCorrect": true
+        },
+        {
+          "text": "Por los apóstoles de Jerusalem",
+          "isCorrect": false
+        },
+        {
+          "text": "Por la iglesia de Antioquía",
+          "isCorrect": false
+        },
+        {
+          "text": "Por elección de los hermanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué está maravillado Pablo?",
+      "explanation": "Pablo está maravillado de que tan pronto se hayan traspasado del que los llamó a la gracia de Cristo a otro evangelio.",
+      "bibleReference": "Gálatas 1:6",
+      "answers": [
+        {
+          "text": "De que no le envíen ofrendas",
+          "isCorrect": false
+        },
+        {
+          "text": "De que persigan a los judíos",
+          "isCorrect": false
+        },
+        {
+          "text": "De que tan pronto pasen a otro evangelio",
+          "isCorrect": true
+        },
+        {
+          "text": "De que no contesten sus cartas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué debe ser el que anuncie otro evangelio distinto del que recibieron?",
+      "explanation": "Pablo dice dos veces que, si alguno anuncia otro evangelio del que han recibido, sea anatema.",
+      "bibleReference": "Gálatas 1:8-9",
+      "answers": [
+        {
+          "text": "Perdonado",
+          "isCorrect": false
+        },
+        {
+          "text": "Anatema",
+          "isCorrect": true
+        },
+        {
+          "text": "Bautizado otra vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviado a Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Cómo recibió Pablo el evangelio que anunció?",
+      "explanation": "Pablo dice que ni lo recibió ni lo aprendió de hombre, sino por revelación de Jesucristo.",
+      "bibleReference": "Gálatas 1:12",
+      "answers": [
+        {
+          "text": "Por revelación de Jesucristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Por enseñanza de Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Por los escritos de los profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Por una carta de los apóstoles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué hacía Pablo en otro tiempo, cuando estaba en el Judaismo?",
+      "explanation": "Pablo recuerda que perseguía sobremanera la iglesia de Dios y la destruía.",
+      "bibleReference": "Gálatas 1:13",
+      "answers": [
+        {
+          "text": "Servía como sacerdote del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Enseñaba la ley a los Gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Perseguía la iglesia de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Vivía apartado en el desierto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En vez de ir a Jerusalem a los que eran apóstoles antes que él, ¿adónde se fue Pablo?",
+      "explanation": "Pablo no fue a Jerusalem, sino que se fue a la Arabia, y volvió de nuevo a Damasco.",
+      "bibleReference": "Gálatas 1:17",
+      "answers": [
+        {
+          "text": "A Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "A Galacia",
+          "isCorrect": false
+        },
+        {
+          "text": "A Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "A la Arabia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Pasados tres años, Pablo fue a Jerusalem a ver a Pedro. ¿Cuánto tiempo estuvo con él?",
+      "explanation": "Pablo fue a Jerusalem a ver a Pedro y estuvo con él quince días.",
+      "bibleReference": "Gálatas 1:18",
+      "answers": [
+        {
+          "text": "Tres días",
+          "isCorrect": false
+        },
+        {
+          "text": "Quince días",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuarenta días",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete días",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Además de Pedro, ¿a qué otro de los apóstoles vio Pablo en Jerusalem?",
+      "explanation": "Pablo no vio a ningún otro de los apóstoles, sino a Jacobo el hermano del Señor.",
+      "bibleReference": "Gálatas 1:19",
+      "answers": [
+        {
+          "text": "A Juan",
+          "isCorrect": false
+        },
+        {
+          "text": "A Tomás",
+          "isCorrect": false
+        },
+        {
+          "text": "A Felipe",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jacobo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué habían oído decir de Pablo las iglesias de Judea?",
+      "explanation": "Habían oído decir: «Aquel que en otro tiempo nos perseguía, ahora anuncia la fe que en otro tiempo destruía».",
+      "bibleReference": "Gálatas 1:22-23",
+      "answers": [
+        {
+          "text": "Que antes perseguía y ahora anuncia la fe",
+          "isCorrect": true
+        },
+        {
+          "text": "Que había muerto en Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se había vuelto a la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era discípulo de Pedro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

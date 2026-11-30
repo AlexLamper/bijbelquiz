@@ -1,0 +1,242 @@
+{
+  "title": "Hebreos Quiz bíblico - Capítulo 7",
+  "description": "Diez preguntas sobre Hebreos 7: Melchîsedec, rey de Salem, los diezmos de Abraham y el sacerdocio inmutable de Jesús.",
+  "slug": "hebrews-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿De qué ciudad era rey Melchîsedec?",
+      "explanation": "Hebreos 7:1 presenta a Melchîsedec como rey de Salem y sacerdote del Dios Altísimo.",
+      "bibleReference": "Hebreos 7:1",
+      "answers": [
+        {
+          "text": "De Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "De Egipto",
+          "isCorrect": false
+        },
+        {
+          "text": "De Hebrón",
+          "isCorrect": false
+        },
+        {
+          "text": "De Salem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Qué le dio Abraham a Melchîsedec?",
+      "explanation": "Hebreos 7:2 dice que Abraham le dio los diezmos de todo.",
+      "bibleReference": "Hebreos 7:2",
+      "answers": [
+        {
+          "text": "Su espada y su escudo",
+          "isCorrect": false
+        },
+        {
+          "text": "Un rebaño de ovejas",
+          "isCorrect": false
+        },
+        {
+          "text": "Los diezmos de todo",
+          "isCorrect": true
+        },
+        {
+          "text": "La mitad de su tierra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 2, ¿qué significa primeramente el nombre de Melchîsedec?",
+      "explanation": "Hebreos 7:2 dice que primeramente se interpreta Rey de justicia, y luego también Rey de Salem, que es Rey de paz.",
+      "bibleReference": "Hebreos 7:2",
+      "answers": [
+        {
+          "text": "Rey de justicia",
+          "isCorrect": true
+        },
+        {
+          "text": "Siervo del Altísimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Padre de muchos",
+          "isCorrect": false
+        },
+        {
+          "text": "Varón de guerra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién es hecho semejante Melchîsedec, que permanece sacerdote para siempre?",
+      "explanation": "Hebreos 7:3 dice que Melchîsedec, sin padre, sin madre, sin linaje, es hecho semejante al Hijo de Dios.",
+      "bibleReference": "Hebreos 7:3",
+      "answers": [
+        {
+          "text": "A Moisés el legislador",
+          "isCorrect": false
+        },
+        {
+          "text": "Al Hijo de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "A los ángeles del cielo",
+          "isCorrect": false
+        },
+        {
+          "text": "A Aarón el sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 7, ¿cómo es la bendición, sin contradicción alguna?",
+      "explanation": "Hebreos 7:7 dice que, sin contradicción alguna, lo que es menos es bendecido de lo que es más.",
+      "bibleReference": "Hebreos 7:7",
+      "answers": [
+        {
+          "text": "Lo mayor es bendecido por lo menor",
+          "isCorrect": false
+        },
+        {
+          "text": "Los iguales se bendicen entre sí",
+          "isCorrect": false
+        },
+        {
+          "text": "Lo menor es bendecido por lo mayor",
+          "isCorrect": true
+        },
+        {
+          "text": "Solo los sacerdotes pueden ser bendecidos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿De qué tribu nació el Señor, según el versículo 14?",
+      "explanation": "Hebreos 7:14 dice que es notorio que el Señor nació de la tribu de Judá.",
+      "bibleReference": "Hebreos 7:14",
+      "answers": [
+        {
+          "text": "De la tribu de Judá",
+          "isCorrect": true
+        },
+        {
+          "text": "De la tribu de Leví",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tribu de Benjamín",
+          "isCorrect": false
+        },
+        {
+          "text": "De la tribu de Efraín",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 19, ¿qué perfeccionó la ley?",
+      "explanation": "Hebreos 7:19 dice que nada perfeccionó la ley; lo hizo la introducción de mejor esperanza.",
+      "bibleReference": "Hebreos 7:19",
+      "answers": [
+        {
+          "text": "Todas las cosas",
+          "isCorrect": false
+        },
+        {
+          "text": "El sacerdocio de Aarón",
+          "isCorrect": false
+        },
+        {
+          "text": "La conciencia del pueblo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿De qué es hecho fiador Jesús?",
+      "explanation": "Hebreos 7:22 dice que Jesús es hecho fiador de un mejor testamento.",
+      "bibleReference": "Hebreos 7:22",
+      "answers": [
+        {
+          "text": "De la ley de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De un mejor testamento",
+          "isCorrect": true
+        },
+        {
+          "text": "De las tablas de piedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Del templo de Jerusalem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Para qué vive siempre el que puede salvar eternamente a los que se acercan a Dios por él?",
+      "explanation": "Hebreos 7:25 dice que puede salvar eternamente a los que por él se allegan a Dios, viviendo siempre para interceder por ellos.",
+      "bibleReference": "Hebreos 7:25",
+      "answers": [
+        {
+          "text": "Para interceder por ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Para juzgar a las naciones",
+          "isCorrect": false
+        },
+        {
+          "text": "Para recoger los diezmos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ofrecer sacrificios cada día",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 27, ¿cómo ofreció Jesús su sacrificio?",
+      "explanation": "Hebreos 7:27 dice que esto lo hizo una sola vez, ofreciéndose a sí mismo.",
+      "bibleReference": "Hebreos 7:27",
+      "answers": [
+        {
+          "text": "Cada día, como los otros sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Cada año, con sangre de becerros",
+          "isCorrect": false
+        },
+        {
+          "text": "Siete veces, delante del altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Una sola vez, ofreciéndose a sí mismo",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

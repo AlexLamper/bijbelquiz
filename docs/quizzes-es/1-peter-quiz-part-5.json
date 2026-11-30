@@ -1,0 +1,242 @@
+{
+  "title": "1 Pedro Quiz bíblico - Capítulo 5",
+  "description": "Diez preguntas sobre 1 Pedro 5: los ancianos que apacientan la grey, la humildad, el diablo como león rugiente y los saludos finales.",
+  "slug": "1-peter-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "¿Cómo se describe a sí mismo el que escribe, según el versículo 1?",
+      "explanation": "1 Pedro 5:1 dice que el que ruega es anciano también con ellos, y testigo de las aflicciones de Cristo.",
+      "bibleReference": "1 Pedro 5:1",
+      "answers": [
+        {
+          "text": "Como rey y sacerdote de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Como profeta enviado a los Gentiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Como el menor de todos los discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como anciano y testigo de las aflicciones de Cristo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 2, ¿qué deben apacentar los ancianos?",
+      "explanation": "1 Pedro 5:2 dice: \"Apacentad la grey de Dios que está entre vosotros\", no por fuerza sino voluntariamente.",
+      "bibleReference": "1 Pedro 5:2",
+      "answers": [
+        {
+          "text": "Los rebaños del templo",
+          "isCorrect": false
+        },
+        {
+          "text": "La grey de Dios",
+          "isCorrect": true
+        },
+        {
+          "text": "Las ovejas de sus padres",
+          "isCorrect": false
+        },
+        {
+          "text": "Los campos de la ciudad",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Qué recibirán cuando aparezca el Príncipe de los pastores, según el versículo 4?",
+      "explanation": "1 Pedro 5:4 dice que cuando aparezca el Príncipe de los pastores recibirán la corona incorruptible de gloria.",
+      "bibleReference": "1 Pedro 5:4",
+      "answers": [
+        {
+          "text": "Una casa en Jerusalén",
+          "isCorrect": false
+        },
+        {
+          "text": "Un cayado de oro",
+          "isCorrect": false
+        },
+        {
+          "text": "La corona incorruptible de gloria",
+          "isCorrect": true
+        },
+        {
+          "text": "Muchas tierras por herencia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 5, ¿a quiénes deben estar sujetos los mancebos?",
+      "explanation": "1 Pedro 5:5 dice: \"mancebos, sed sujetos á los ancianos\".",
+      "bibleReference": "1 Pedro 5:5",
+      "answers": [
+        {
+          "text": "A los ancianos",
+          "isCorrect": true
+        },
+        {
+          "text": "A los reyes",
+          "isCorrect": false
+        },
+        {
+          "text": "A sus maestros",
+          "isCorrect": false
+        },
+        {
+          "text": "A los gobernadores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿Por qué deben echar toda su solicitud en Dios, según el versículo 7?",
+      "explanation": "1 Pedro 5:7 dice que echen toda su solicitud en él, porque él tiene cuidado de ellos.",
+      "bibleReference": "1 Pedro 5:7",
+      "answers": [
+        {
+          "text": "Porque así lo manda la ley",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque él tiene cuidado de ellos",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque el tiempo es corto",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ellos no pueden hacer nada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 8, ¿cómo anda alrededor el diablo?",
+      "explanation": "1 Pedro 5:8 dice que el adversario, el diablo, anda alrededor cual león rugiente, buscando a quien devore.",
+      "bibleReference": "1 Pedro 5:8",
+      "answers": [
+        {
+          "text": "Como lobo vestido de oveja entre el rebaño",
+          "isCorrect": false
+        },
+        {
+          "text": "Como serpiente escondida entre la hierba alta",
+          "isCorrect": false
+        },
+        {
+          "text": "Como ladrón que entra de noche en la casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Cual león rugiente, buscando a quien devore",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "¿Por medio de quién dice el versículo 12 que ha escrito brevemente?",
+      "explanation": "1 Pedro 5:12 dice: \"Por Silvano, el hermano fiel, según yo pienso, os he escrito brevemente\".",
+      "bibleReference": "1 Pedro 5:12",
+      "answers": [
+        {
+          "text": "Por Silvano, el hermano fiel",
+          "isCorrect": true
+        },
+        {
+          "text": "Por Timoteo, su compañero",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Bernabé, el levita",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Tito, su hijo en la fe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 13, ¿dónde está la iglesia que los saluda?",
+      "explanation": "1 Pedro 5:13 dice: \"La iglesia que está en Babilonia, juntamente elegida con vosotros, os saluda\".",
+      "bibleReference": "1 Pedro 5:13",
+      "answers": [
+        {
+          "text": "En Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "En Jerusalén",
+          "isCorrect": false
+        },
+        {
+          "text": "En Babilonia",
+          "isCorrect": true
+        },
+        {
+          "text": "En Antioquía",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "¿A quién llama el autor \"mi hijo\" en el versículo 13?",
+      "explanation": "1 Pedro 5:13 dice que los saluda la iglesia que está en Babilonia, \"y Marcos mi hijo\".",
+      "bibleReference": "1 Pedro 5:13",
+      "answers": [
+        {
+          "text": "A Marcos",
+          "isCorrect": true
+        },
+        {
+          "text": "A Silvano",
+          "isCorrect": false
+        },
+        {
+          "text": "A Lucas",
+          "isCorrect": false
+        },
+        {
+          "text": "A Juan",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Según el versículo 14, ¿con qué deben saludarse unos a otros?",
+      "explanation": "1 Pedro 5:14 dice: \"Saludaos unos á otros con ósculo de caridad.\"",
+      "bibleReference": "1 Pedro 5:14",
+      "answers": [
+        {
+          "text": "Con un abrazo de paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Con ósculo de caridad",
+          "isCorrect": true
+        },
+        {
+          "text": "Con la mano derecha",
+          "isCorrect": false
+        },
+        {
+          "text": "Con una reverencia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
