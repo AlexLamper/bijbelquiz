@@ -6,10 +6,10 @@
   "rewardXp": 100,
   "difficulty": "medium",
   "isPremium": true,
-  "status": "draft",
+  "status": "approved",
   "questions": [
     {
-      "text": "¿Qué reprocha el Señor a la iglesia de Sardis en el versículo 1?",
+      "text": "¿Qué reprocha a la iglesia de Sardis el que tiene los siete Espíritus de Dios, en el versículo 1?",
       "explanation": "El versículo 1 dice a Sardis: tienes nombre que vives, y estás muerto.",
       "bibleReference": "Apocalipsis 3:1",
       "answers": [
@@ -22,7 +22,7 @@
           "isCorrect": false
         },
         {
-          "text": "Que tiene nombre de que vive, pero está muerta",
+          "text": "Que tiene fama de estar viva, pero está muerta",
           "isCorrect": true
         },
         {
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "Si Sardis no vela, ¿cómo vendrá el Señor a ella?",
+      "text": "Si Sardis no vela, ¿cómo vendrá a ella el que le habla?",
       "explanation": "El versículo 3 dice: si no velares, vendré a ti como ladrón, y no sabrás en qué hora vendré a ti.",
       "bibleReference": "Apocalipsis 3:3",
       "answers": [
@@ -55,8 +55,8 @@
       ]
     },
     {
-      "text": "¿De qué libro promete el Señor no borrar el nombre del que venciere?",
-      "explanation": "El versículo 5 dice que el que venciere será vestido de vestiduras blancas, y no borrará su nombre del libro de la vida.",
+      "text": "¿De qué libro promete no borrar el nombre del que venciere, según el versículo 5?",
+      "explanation": "El versículo 5 dice que el que venciere será vestido de vestiduras blancas, y que no se borrará su nombre del libro de la vida.",
       "bibleReference": "Apocalipsis 3:5",
       "answers": [
         {
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "text": "¿Qué ha dado el Señor delante de la iglesia de Filadelfia?",
+      "text": "¿Qué ha dado el Santo, el Verdadero, delante de la iglesia de Filadelfia?",
       "explanation": "El versículo 8 dice: he dado una puerta abierta delante de ti, la cual ninguno puede cerrar.",
       "bibleReference": "Apocalipsis 3:8",
       "answers": [
@@ -124,7 +124,7 @@
       ]
     },
     {
-      "text": "Según el versículo 12, ¿qué hará el Señor del que venciere?",
+      "text": "Según el versículo 12, ¿qué hará del que venciere el que habla?",
       "explanation": "El versículo 12 dice: al que venciere, yo lo haré columna en el templo de mi Dios, y nunca más saldrá fuera.",
       "bibleReference": "Apocalipsis 3:12",
       "answers": [
@@ -147,9 +147,9 @@
       ]
     },
     {
-      "text": "¿Cómo describe el Señor a la iglesia de Laodicea?",
-      "explanation": "Los versículos 15 y 16 dicen que Laodicea no es fría ni caliente, sino tibia, y por eso será vomitada de su boca.",
-      "bibleReference": "Apocalipsis 3:15-16",
+      "text": "¿Cómo describe el Amén, el testigo fiel y verdadero, a la iglesia de Laodicea?",
+      "explanation": "Los versículos 14 a 16 dicen que el Amén declara que Laodicea no es fría ni caliente, sino tibia, y por eso la vomitará de su boca.",
+      "bibleReference": "Apocalipsis 3:14-16",
       "answers": [
         {
           "text": "Tibia",
@@ -193,8 +193,8 @@
       ]
     },
     {
-      "text": "¿Qué hará el Señor si alguno oye su voz y abre la puerta?",
-      "explanation": "El versículo 20 dice que si alguno oyere su voz y abriere la puerta, entrará a él, y cenará con él, y él con el Señor.",
+      "text": "Según el versículo 20, ¿qué hará el que está a la puerta y llama si alguno oye su voz y abre?",
+      "explanation": "El versículo 20 dice que si alguno oyere su voz y abriere la puerta, entrará a él y cenará con él, y él con él.",
       "bibleReference": "Apocalipsis 3:20",
       "answers": [
         {
@@ -216,7 +216,7 @@
       ]
     },
     {
-      "text": "Según el versículo 21, ¿qué dará el Señor al que venciere?",
+      "text": "Según el versículo 21, ¿qué se le dará al que venciere?",
       "explanation": "El versículo 21 dice que al que venciere le dará que se siente con él en su trono, así como él se ha sentado con su Padre en su trono.",
       "bibleReference": "Apocalipsis 3:21",
       "answers": [

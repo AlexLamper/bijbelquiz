@@ -6,7 +6,7 @@
   "rewardXp": 100,
   "difficulty": "medium",
   "isPremium": false,
-  "status": "draft",
+  "status": "approved",
   "questions": [
     {
       "text": "¿A quién dirige el anciano esta carta?",
@@ -147,7 +147,7 @@
       ]
     },
     {
-      "text": "Según el versículo 8, ¿qué desea el anciano que reciban en lugar de perder lo que han obrado?",
+      "text": "Según el versículo 8, ¿qué debemos recibir, en lugar de perder lo que hemos obrado?",
       "explanation": "El versículo 8 dice: mirad por vosotros mismos, para que no perdamos lo que hemos obrado, sino que recibamos galardón cumplido.",
       "bibleReference": "2 Juan 1:8",
       "answers": [
