@@ -1,5 +1,5 @@
 import { ROUTE_PAIRS } from '@/config/route-map';
-import { getSiteConfig, INTL_LOCALES, INTL_ORIGIN, isNlSite } from '@/config/site';
+import { getSiteConfig, INTL_INDEXED_LOCALES, INTL_ORIGIN, isNlSite } from '@/config/site';
 
 /** Turns a Next path pattern into a matcher: `/a/:id/b` -> /^\/a\/([^/]+)\/b$/. */
 function matcher(pattern: string): RegExp {
@@ -43,8 +43,40 @@ export function pageAlternates(path: string): { canonical: string; languages?: R
   if (isNlSite()) return { canonical };
   const tail = canonical === '/' ? '' : canonical;
   const languages: Record<string, string> = {};
-  for (const l of INTL_LOCALES) languages[l] = `${INTL_ORIGIN}${l === 'en' ? '' : `/${l}`}${tail}` || INTL_ORIGIN;
+  for (const l of INTL_INDEXED_LOCALES) languages[l] = `${INTL_ORIGIN}${l === 'en' ? '' : `/${l}`}${tail}` || INTL_ORIGIN;
   languages['x-default'] = `${INTL_ORIGIN}${tail}`;
+  return { canonical, languages };
+}
+
+/**
+ * A chapter quiz's slug in one intl language. English slugs read
+ * `genesis-bible-quiz-part-1`, the other languages `genesis-quiz-part-1`.
+ */
+function chapterQuizSlug(locale: string, book: string, chapter: string): string {
+  return locale === 'en' ? `${book}-bible-quiz-part-${chapter}` : `${book}-quiz-part-${chapter}`;
+}
+
+/**
+ * Metadata `alternates` for a chapter quiz page (`/bijbelquiz/:slug` or
+ * `/quiz/:slug`). Quiz slugs differ per language, so the same chapter is found
+ * by book and chapter. NL, and slugs that are not a chapter quiz, keep a plain
+ * canonical.
+ */
+export function quizAlternates(
+  basePath: '/bijbelquiz' | '/quiz',
+  slug: string,
+): { canonical: string; languages?: Record<string, string> } {
+  const canonical = localizePath(`${basePath}/${slug}`);
+  if (isNlSite()) return { canonical };
+  const m = /^(.+?)-(?:bible-)?quiz-part-(\d+)$/.exec(slug);
+  if (!m) return { canonical };
+  const [, book, chapter] = m;
+  const languages: Record<string, string> = {};
+  for (const l of INTL_INDEXED_LOCALES) {
+    const prefix = l === 'en' ? '' : `/${l}`;
+    languages[l] = `${INTL_ORIGIN}${prefix}${localizePath(`${basePath}/${chapterQuizSlug(l, book, chapter)}`)}`;
+  }
+  languages['x-default'] = languages.en;
   return { canonical, languages };
 }
 

@@ -51,6 +51,14 @@ export const INTL_ORIGIN = 'https://biblequizzes.app';
  */
 export const INTL_LOCALES = ['en', 'es', 'pt', 'de', 'fr'] as const;
 
+/**
+ * The languages with their full quiz library live and indexable. Only these get
+ * hreflang links and a sitemap entry in the root robots.txt, so Google is never
+ * pointed at a language that is still noindex. Add a language here in the same
+ * change that sets SITE_INDEXABLE=true on its Vercel project.
+ */
+export const INTL_INDEXED_LOCALES: readonly (typeof INTL_LOCALES)[number][] = ['en', 'es'];
+
 function intlLocale(): string {
   // NEXT_PUBLIC_SITE_LOCALE is set from SITE_LOCALE in next.config.ts (see getSiteId).
   const raw = process.env.NEXT_PUBLIC_SITE_LOCALE ?? process.env.SITE_LOCALE ?? 'en';

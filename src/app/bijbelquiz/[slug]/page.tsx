@@ -1,5 +1,5 @@
 import { cache } from 'react';
-import { localizePath } from '@/config/routes';
+import { localizePath, quizAlternates } from '@/config/routes';
 import mongoose from 'mongoose';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -115,13 +115,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title,
     description,
-    alternates: {
-      canonical: localizePath(`/bijbelquiz/${quiz.slug || slug}`),
-    },
+    alternates: quizAlternates('/bijbelquiz', quiz.slug || slug),
     openGraph: {
       title: t('pages.quizPage.ogTitle', { quiz: quiz.title }),
       description,
-      url: `${getSiteConfig().baseUrl}/bijbelquiz/${quiz.slug || slug}`,
+      url: `${getSiteConfig().baseUrl}${localizePath(`/bijbelquiz/${quiz.slug || slug}`)}`,
     },
     keywords: [
       t('pages.quizPage.kw1', { quiz: quiz.title }),

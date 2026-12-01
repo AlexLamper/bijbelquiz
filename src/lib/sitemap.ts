@@ -1,4 +1,4 @@
-import { getSiteConfig } from '@/config/site';
+import { getSiteConfig, isNlSite } from '@/config/site';
 import { localizePath } from '@/config/routes';
 import { connectDB, Quiz } from '@/database';
 
@@ -16,6 +16,9 @@ export interface SitemapEntry {
 }
 
 export function getSiteBaseUrl(): string {
+  // Intl: always the site config. NEXT_PUBLIC_SITE_URL is the bare origin on
+  // every language project, which would point the Spanish sitemap at English URLs.
+  if (!isNlSite()) return getSiteConfig().baseUrl;
   const envUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
   if (envUrl) {
     return envUrl.replace(/\/+$/, '');
@@ -44,7 +47,10 @@ export function getStaticSitemapEntries(baseUrl = getSiteBaseUrl()): SitemapEntr
     { url: `${baseUrl}${localizePath(`/registreren`)}`, priority: 0.35, changeFrequency: 'monthly' },
   ];
 
-  return entries.map((entry) => ({
+  // Bijbelstudie is NL-only; it 404s on intl.
+  const live = isNlSite() ? entries : entries.filter((e) => !e.url.endsWith('/bijbelstudie'));
+
+  return live.map((entry) => ({
     ...entry,
     lastModified: now,
   }));

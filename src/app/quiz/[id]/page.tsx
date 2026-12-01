@@ -1,5 +1,5 @@
 import { notFound, redirect } from 'next/navigation';
-import { localizePath } from '@/config/routes';
+import { localizePath, quizAlternates } from '@/config/routes';
 import { getServerSession } from 'next-auth';
 import type { Metadata, ResolvingMetadata } from 'next';
 import { authOptions } from '@/lib/auth';
@@ -73,9 +73,7 @@ export async function generateMetadata(
       title: quiz.title,
       description: quiz.description || t('pages.quizLegacy.twitterDescription', { quiz: quiz.title }),
     },
-    alternates: {
-      canonical: localizePath(`/quiz/${quiz.slug || quiz._id}`),
-    },
+    alternates: quizAlternates('/quiz', String(quiz.slug || quiz._id)),
   };
 }
 
