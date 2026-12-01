@@ -119,6 +119,12 @@ export default async function AdminDashboard() {
   const at = (bucket: CountByPlatform, key: PlatformKey) => bucket.byPlatform[key] ?? 0;
   const internalExcluded = premiumStats.internalExcluded;
   const revenue = premiumStats.revenue;
+  // The Premium card counts only Premium that was (or will be) paid for:
+  // trials, subscriptions, lifetime and group licences. Premium given by hand
+  // from beheer is left out of the number, the share and the line under it.
+  const countedPremium = Math.max(0, byKind.total - byKind.manual);
+  const realAccounts = Math.max(0, totalUsers - internalExcluded);
+  const countedPremiumShare = realAccounts > 0 ? Math.round((countedPremium / realAccounts) * 1000) / 10 : 0;
 
   const pipeline = paymentsHealth?.overall ?? 'warn';
   const pipelineFails = paymentsHealth?.checks.filter((check) => check.status === 'fail').length ?? 0;
@@ -182,14 +188,13 @@ export default async function AdminDashboard() {
           </StatNote>
           <ArrowLink href="/beheer/gebruikers">Alle gebruikers</ArrowLink>
         </StatCard>
-        <StatCard label="Premium" value={nl.format(premiumStats.premiumUsers)} icon={<CrownIcon />} tone="gold">
+        <StatCard label="Premium" value={nl.format(countedPremium)} icon={<CrownIcon />} tone="gold">
           <StatNote>
-            {pct.format(premiumStats.premiumShareExact)}% van de accounts
+            {pct.format(countedPremiumShare)}% van de accounts
             {internalExcluded > 0 && ` · ${internalExcluded} testaccounts niet meegeteld`}
           </StatNote>
           <span className="tabular text-xs font-bold leading-4 text-ink-muted">
             Proef {byKind.trial.total} · Betaald {byKind.paid.total} · Levenslang {byKind.lifetime}
-            {byKind.manual > 0 && ` · Gegeven ${byKind.manual}`}
             {byKind.group > 0 && ` · Groep ${byKind.group}`}
           </span>
         </StatCard>
