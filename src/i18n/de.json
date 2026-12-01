@@ -1060,7 +1060,7 @@
   },
   "pages": {
     "account-verwijderen": {
-      "title": "Konto löschen | Bibelquizze",
+      "title": "Konto löschen",
       "description": "Lösche dein Bibelquizze-Konto und die dazugehörigen Daten oder sende eine Anfrage per E-Mail."
     },
     "bijbelstudie": {
@@ -1106,7 +1106,7 @@
       "ogDescription": "Willkommen zurück! Melde dich an, um weiterzuspielen."
     },
     "instellingen": {
-      "title": "Einstellungen | Bibelquizze",
+      "title": "Einstellungen",
       "description": "Verwalte deine persönlichen Einstellungen und Kontoeinstellungen."
     },
     "home": {
@@ -1125,7 +1125,7 @@
       "title": "Willkommen bei Premium"
     },
     "privacybeleid": {
-      "title": "Datenschutzerklärung | Bibelquizze",
+      "title": "Datenschutzerklärung",
       "description": "Wie wir bei Bibelquizze mit deinen Daten und deiner Privatsphäre umgehen. Lies unsere Datenschutzerklärung."
     },
     "profiel": {
@@ -1135,7 +1135,7 @@
       "title": "Quiz-Übersicht - Bibelquizze"
     },
     "quizzen": {
-      "title": "Alle Bibelquizze - Wähle Kategorie und Niveau | Bibelquizze",
+      "title": "Alle Bibelquizze - Wähle Kategorie und Niveau",
       "description": "Übersicht aller verfügbaren Bibelquizze. Filtere nach Kategorie, spiele sofort und teste dein Wissen über das Alte und Neue Testament.",
       "keywords": [
         "Bibelquizze",
@@ -1154,7 +1154,7 @@
       "ogDescription": "Kämpfe um Platz eins. Spiele Quizze, sammle Punkte und werde die Nummer 1."
     },
     "registreren": {
-      "title": "Kostenloses Konto erstellen | Bibelquizze",
+      "title": "Kostenloses Konto erstellen",
       "description": "Registriere dich kostenlos bei Bibelquizze. Verfolge deinen Fortschritt, sammle Abzeichen und lerne mehr über die Bibel. Werde Teil der Gemeinschaft.",
       "ogTitle": "Starte mit Bibelquizze - Konto erstellen",
       "ogDescription": "Teste noch heute dein Bibelwissen. Registriere dich kostenlos."
@@ -1173,19 +1173,19 @@
       "description": "Spiele mit deiner Gruppe gleichzeitig dasselbe Bibelquiz, jeder auf seinem eigenen Handy. Kostenlos, bis zu 20 Spieler."
     },
     "voorwaarden": {
-      "title": "Allgemeine Geschäftsbedingungen | Bibelquizze",
+      "title": "Allgemeine Geschäftsbedingungen",
       "description": "Lies unsere allgemeinen Geschäftsbedingungen für die Nutzung der Dienste und Produkte von Bibelquizze."
     },
     "wachtwoord-herstellen": {
-      "title": "Neues Passwort | Bibelquizze",
+      "title": "Neues Passwort",
       "description": "Wähle ein neues Passwort für dein Bibelquizze-Konto."
     },
     "wachtwoord-vergeten": {
-      "title": "Passwort vergessen | Bibelquizze",
+      "title": "Passwort vergessen",
       "description": "Fordere einen Link an, um ein neues Passwort für dein Bibelquizze-Konto zu wählen."
     },
     "quizPage": {
-      "notFoundTitle": "Bibelquiz nicht gefunden | Bibelquizze",
+      "notFoundTitle": "Bibelquiz nicht gefunden",
       "notFoundDescription": "Dieses Bibelquiz existiert nicht oder ist noch nicht verfügbar.",
       "defaultCategory": "Bibel",
       "title": "Bibelquiz {quiz} | Spiele das Quiz {category}",
@@ -1199,7 +1199,7 @@
     },
     "quizLegacy": {
       "notFound": "Quiz nicht gefunden",
-      "title": "{quiz} - Quiz {category} | Bibelquizze",
+      "title": "{quiz} - Quiz {category}",
       "description": "Teste dein Wissen über {quiz}. Ein interaktives Quiz zu {category} mit Fragen zur Bibel. Kostenlos spielen auf biblequizzes.app.",
       "kwCategory": "Quiz {category}",
       "ogTitle": "{quiz} | Das ultimative Bibelquiz",

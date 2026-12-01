@@ -1060,7 +1060,7 @@
   },
   "pages": {
     "account-verwijderen": {
-      "title": "Supprimer le compte | Quiz Bibliques",
+      "title": "Supprimer le compte",
       "description": "Supprimez votre compte Quiz Bibliques et les données associées, ou envoyez une demande par e-mail."
     },
     "bijbelstudie": {
@@ -1106,7 +1106,7 @@
       "ogDescription": "Bon retour ! Connectez-vous pour continuer à jouer."
     },
     "instellingen": {
-      "title": "Paramètres | Quiz Bibliques",
+      "title": "Paramètres",
       "description": "Gérez vos préférences personnelles et les paramètres de votre compte."
     },
     "home": {
@@ -1125,7 +1125,7 @@
       "title": "Bienvenue dans Premium"
     },
     "privacybeleid": {
-      "title": "Politique de confidentialité | Quiz Bibliques",
+      "title": "Politique de confidentialité",
       "description": "Comment nous traitons vos données et votre vie privée chez Quiz Bibliques. Lisez notre déclaration de confidentialité."
     },
     "profiel": {
@@ -1135,7 +1135,7 @@
       "title": "Aperçu du quiz - Quiz Bibliques"
     },
     "quizzen": {
-      "title": "Tous les quiz bibliques - Choisissez catégorie et niveau | Quiz Bibliques",
+      "title": "Tous les quiz bibliques - Choisissez catégorie et niveau",
       "description": "Aperçu de tous les quiz bibliques disponibles. Filtrez par catégorie, jouez tout de suite et testez vos connaissances de l'Ancien et du Nouveau Testament.",
       "keywords": [
         "quiz bibliques",
@@ -1154,7 +1154,7 @@
       "ogDescription": "Luttez pour la première place. Jouez aux quiz, gagnez des points et devenez numéro 1."
     },
     "registreren": {
-      "title": "Créer un compte gratuit | Quiz Bibliques",
+      "title": "Créer un compte gratuit",
       "description": "Inscrivez-vous gratuitement sur Quiz Bibliques. Suivez votre progression, gagnez des badges et découvrez la Bible. Rejoignez la communauté.",
       "ogTitle": "Commencez avec Quiz Bibliques - Créez un compte",
       "ogDescription": "Commencez dès aujourd'hui à tester vos connaissances bibliques. Inscrivez-vous gratuitement."
@@ -1173,19 +1173,19 @@
       "description": "Jouez en même temps au même quiz biblique avec votre groupe, chacun sur son téléphone. Gratuit, jusqu'à 20 joueurs."
     },
     "voorwaarden": {
-      "title": "Conditions générales | Quiz Bibliques",
+      "title": "Conditions générales",
       "description": "Lisez nos conditions générales d'utilisation des services et produits de Quiz Bibliques."
     },
     "wachtwoord-herstellen": {
-      "title": "Nouveau mot de passe | Quiz Bibliques",
+      "title": "Nouveau mot de passe",
       "description": "Choisissez un nouveau mot de passe pour votre compte Quiz Bibliques."
     },
     "wachtwoord-vergeten": {
-      "title": "Mot de passe oublié | Quiz Bibliques",
+      "title": "Mot de passe oublié",
       "description": "Demandez un lien pour choisir un nouveau mot de passe pour votre compte Quiz Bibliques."
     },
     "quizPage": {
-      "notFoundTitle": "Quiz biblique introuvable | Quiz Bibliques",
+      "notFoundTitle": "Quiz biblique introuvable",
       "notFoundDescription": "Ce quiz biblique n'existe pas ou n'est pas encore disponible.",
       "defaultCategory": "Bible",
       "title": "Quiz biblique {quiz} | Jouez au quiz {category}",
@@ -1199,7 +1199,7 @@
     },
     "quizLegacy": {
       "notFound": "Quiz introuvable",
-      "title": "{quiz} - Quiz {category} | Quiz Bibliques",
+      "title": "{quiz} - Quiz {category}",
       "description": "Testez vos connaissances sur {quiz}. Un quiz interactif {category} avec des questions sur la Bible. Jouez gratuitement sur biblequizzes.app.",
       "kwCategory": "quiz {category}",
       "ogTitle": "{quiz} | Le quiz biblique ultime",

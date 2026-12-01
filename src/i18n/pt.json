@@ -1060,7 +1060,7 @@
   },
   "pages": {
     "account-verwijderen": {
-      "title": "Excluir conta | Quizzes Bíblicos",
+      "title": "Excluir conta",
       "description": "Exclua sua conta de Quizzes Bíblicos e os dados associados, ou envie uma solicitação por e-mail."
     },
     "bijbelstudie": {
@@ -1106,7 +1106,7 @@
       "ogDescription": "Bem-vindo de volta! Entre para continuar jogando."
     },
     "instellingen": {
-      "title": "Configurações | Quizzes Bíblicos",
+      "title": "Configurações",
       "description": "Gerencie suas preferências pessoais e as configurações da sua conta."
     },
     "home": {
@@ -1125,7 +1125,7 @@
       "title": "Bem-vindo ao Premium"
     },
     "privacybeleid": {
-      "title": "Política de privacidade | Quizzes Bíblicos",
+      "title": "Política de privacidade",
       "description": "Como tratamos seus dados e sua privacidade em Quizzes Bíblicos. Leia nossa declaração de privacidade."
     },
     "profiel": {
@@ -1135,7 +1135,7 @@
       "title": "Resumo do quiz - Quizzes Bíblicos"
     },
     "quizzen": {
-      "title": "Todos os quizzes bíblicos - Escolha categoria e nível | Quizzes Bíblicos",
+      "title": "Todos os quizzes bíblicos - Escolha categoria e nível",
       "description": "Visão geral de todos os quizzes bíblicos disponíveis. Filtre por categoria, jogue na hora e teste seu conhecimento do Antigo e do Novo Testamento.",
       "keywords": [
         "quizzes bíblicos",
@@ -1154,7 +1154,7 @@
       "ogDescription": "Dispute o primeiro lugar. Jogue quizzes, ganhe pontos e chegue ao número 1."
     },
     "registreren": {
-      "title": "Crie uma conta grátis | Quizzes Bíblicos",
+      "title": "Crie uma conta grátis",
       "description": "Cadastre-se grátis em Quizzes Bíblicos. Acompanhe seu progresso, ganhe medalhas e aprenda mais sobre a Bíblia. Junte-se à comunidade.",
       "ogTitle": "Comece com Quizzes Bíblicos - Crie uma conta",
       "ogDescription": "Comece hoje a testar seu conhecimento bíblico. Cadastre-se grátis."
@@ -1173,19 +1173,19 @@
       "description": "Jogue o mesmo quiz bíblico ao mesmo tempo com seu grupo, cada um no próprio celular. Grátis, até 20 jogadores."
     },
     "voorwaarden": {
-      "title": "Termos e condições | Quizzes Bíblicos",
+      "title": "Termos e condições",
       "description": "Leia nossos termos e condições de uso dos serviços e produtos de Quizzes Bíblicos."
     },
     "wachtwoord-herstellen": {
-      "title": "Nova senha | Quizzes Bíblicos",
+      "title": "Nova senha",
       "description": "Escolha uma nova senha para sua conta de Quizzes Bíblicos."
     },
     "wachtwoord-vergeten": {
-      "title": "Esqueceu a senha? | Quizzes Bíblicos",
+      "title": "Esqueceu a senha?",
       "description": "Solicite um link para escolher uma nova senha para sua conta de Quizzes Bíblicos."
     },
     "quizPage": {
-      "notFoundTitle": "Quiz bíblico não encontrado | Quizzes Bíblicos",
+      "notFoundTitle": "Quiz bíblico não encontrado",
       "notFoundDescription": "Este quiz bíblico não existe ou ainda não está disponível.",
       "defaultCategory": "Bíblia",
       "title": "Quiz bíblico de {quiz} | Jogue o quiz de {category}",
@@ -1199,7 +1199,7 @@
     },
     "quizLegacy": {
       "notFound": "Quiz não encontrado",
-      "title": "{quiz} - Quiz de {category} | Quizzes Bíblicos",
+      "title": "{quiz} - Quiz de {category}",
       "description": "Teste seu conhecimento de {quiz}. Um quiz interativo de {category} com perguntas sobre a Bíblia. Jogue grátis em biblequizzes.app.",
       "kwCategory": "quiz de {category}",
       "ogTitle": "{quiz} | O quiz bíblico definitivo",

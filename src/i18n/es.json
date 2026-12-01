@@ -1060,7 +1060,7 @@
   },
   "pages": {
     "account-verwijderen": {
-      "title": "Eliminar cuenta | Cuestionarios Bíblicos",
+      "title": "Eliminar cuenta",
       "description": "Elimina tu cuenta de Cuestionarios Bíblicos y los datos asociados, o envía una solicitud por correo electrónico."
     },
     "bijbelstudie": {
@@ -1106,7 +1106,7 @@
       "ogDescription": "¡Bienvenido de nuevo! Inicia sesión para seguir jugando."
     },
     "instellingen": {
-      "title": "Ajustes | Cuestionarios Bíblicos",
+      "title": "Ajustes",
       "description": "Gestiona tus preferencias personales y los ajustes de tu cuenta."
     },
     "home": {
@@ -1125,7 +1125,7 @@
       "title": "Bienvenido a Premium"
     },
     "privacybeleid": {
-      "title": "Política de privacidad | Cuestionarios Bíblicos",
+      "title": "Política de privacidad",
       "description": "Cómo tratamos tus datos y tu privacidad en Cuestionarios Bíblicos. Lee nuestra declaración de privacidad."
     },
     "profiel": {
@@ -1135,7 +1135,7 @@
       "title": "Resumen del cuestionario - Cuestionarios Bíblicos"
     },
     "quizzen": {
-      "title": "Todos los cuestionarios bíblicos - Elige categoría y nivel | Cuestionarios Bíblicos",
+      "title": "Todos los cuestionarios bíblicos - Elige categoría y nivel",
       "description": "Resumen de todos los cuestionarios bíblicos disponibles. Filtra por categoría, juega al instante y pon a prueba tu conocimiento del Antiguo y del Nuevo Testamento.",
       "keywords": [
         "cuestionarios bíblicos",
@@ -1154,7 +1154,7 @@
       "ogDescription": "Compite por el primer puesto. Juega cuestionarios, gana puntos y llega al número 1."
     },
     "registreren": {
-      "title": "Crea una cuenta gratis | Cuestionarios Bíblicos",
+      "title": "Crea una cuenta gratis",
       "description": "Regístrate gratis en Cuestionarios Bíblicos. Sigue tu progreso, gana insignias y aprende más sobre la Biblia. Únete a la comunidad.",
       "ogTitle": "Empieza con Cuestionarios Bíblicos - Crea una cuenta",
       "ogDescription": "Empieza hoy a poner a prueba tu conocimiento bíblico. Regístrate gratis."
@@ -1173,19 +1173,19 @@
       "description": "Juega el mismo cuestionario bíblico a la vez con tu grupo, cada uno desde su móvil. Gratis, hasta 20 jugadores."
     },
     "voorwaarden": {
-      "title": "Términos y condiciones | Cuestionarios Bíblicos",
+      "title": "Términos y condiciones",
       "description": "Lee nuestros términos y condiciones de uso de los servicios y productos de Cuestionarios Bíblicos."
     },
     "wachtwoord-herstellen": {
-      "title": "Nueva contraseña | Cuestionarios Bíblicos",
+      "title": "Nueva contraseña",
       "description": "Elige una nueva contraseña para tu cuenta de Cuestionarios Bíblicos."
     },
     "wachtwoord-vergeten": {
-      "title": "¿Olvidaste tu contraseña? | Cuestionarios Bíblicos",
+      "title": "¿Olvidaste tu contraseña?",
       "description": "Solicita un enlace para elegir una nueva contraseña para tu cuenta de Cuestionarios Bíblicos."
     },
     "quizPage": {
-      "notFoundTitle": "Cuestionario bíblico no encontrado | Cuestionarios Bíblicos",
+      "notFoundTitle": "Cuestionario bíblico no encontrado",
       "notFoundDescription": "Este cuestionario bíblico no existe o aún no está disponible.",
       "defaultCategory": "Biblia",
       "title": "Cuestionario bíblico de {quiz} | Juega el cuestionario de {category}",
@@ -1199,7 +1199,7 @@
     },
     "quizLegacy": {
       "notFound": "Cuestionario no encontrado",
-      "title": "{quiz} - Cuestionario de {category} | Cuestionarios Bíblicos",
+      "title": "{quiz} - Cuestionario de {category}",
       "description": "Pon a prueba tu conocimiento de {quiz}. Un cuestionario interactivo de {category} con preguntas sobre la Biblia. Juega gratis en biblequizzes.app.",
       "kwCategory": "cuestionario de {category}",
       "ogTitle": "{quiz} | El cuestionario bíblico definitivo",

@@ -1060,7 +1060,7 @@
   },
   "pages": {
     "account-verwijderen": {
-      "title": "Delete Account | Bible Quizzes",
+      "title": "Delete Account",
       "description": "Delete your Bible Quizzes account and the data that goes with it, or submit a request by email."
     },
     "bijbelstudie": {
@@ -1106,7 +1106,7 @@
       "ogDescription": "Welcome back! Log in to keep playing."
     },
     "instellingen": {
-      "title": "Settings | Bible Quizzes",
+      "title": "Settings",
       "description": "Manage your personal preferences and account settings."
     },
     "home": {
@@ -1125,7 +1125,7 @@
       "title": "Welcome to Premium"
     },
     "privacybeleid": {
-      "title": "Privacy Policy | Bible Quizzes",
+      "title": "Privacy Policy",
       "description": "How we handle your data and privacy at Bible Quizzes. Read our privacy statement."
     },
     "profiel": {
@@ -1135,7 +1135,7 @@
       "title": "Quiz Overview - Bible Quizzes"
     },
     "quizzen": {
-      "title": "All Bible Quizzes - Choose Your Category and Level | Bible Quizzes",
+      "title": "All Bible Quizzes - Choose Your Category and Level",
       "description": "Overview of all available Bible quizzes. Filter by category, play right away and test your knowledge of the Old and New Testament.",
       "keywords": [
         "bible quizzes",
@@ -1154,7 +1154,7 @@
       "ogDescription": "Compete for first place. Play quizzes, earn points and become number 1."
     },
     "registreren": {
-      "title": "Create a Free Account | Bible Quizzes",
+      "title": "Create a Free Account",
       "description": "Sign up for free at Bible Quizzes. Track your progress, earn badges and learn more about the Bible. Join the community.",
       "ogTitle": "Get Started with Bible Quizzes - Create an Account",
       "ogDescription": "Start testing your Bible knowledge today. Sign up for free."
@@ -1173,19 +1173,19 @@
       "description": "Play the same Bible quiz at the same time with your group, each on their own phone. Free, up to 20 players."
     },
     "voorwaarden": {
-      "title": "Terms and Conditions | Bible Quizzes",
+      "title": "Terms and Conditions",
       "description": "Read our terms and conditions for using Bible Quizzes services and products."
     },
     "wachtwoord-herstellen": {
-      "title": "New password | Bible Quizzes",
+      "title": "New password",
       "description": "Choose a new password for your Bible Quizzes account."
     },
     "wachtwoord-vergeten": {
-      "title": "Forgot password | Bible Quizzes",
+      "title": "Forgot password",
       "description": "Request a link to choose a new password for your Bible Quizzes account."
     },
     "quizPage": {
-      "notFoundTitle": "Bible quiz not found | Bible Quizzes",
+      "notFoundTitle": "Bible quiz not found",
       "notFoundDescription": "This Bible quiz does not exist or is not available yet.",
       "defaultCategory": "Bible",
       "title": "{quiz} Bible quiz | Play the {category} quiz",
@@ -1199,7 +1199,7 @@
     },
     "quizLegacy": {
       "notFound": "Quiz not found",
-      "title": "{quiz} - {category} Quiz | Bible Quizzes",
+      "title": "{quiz} - {category} Quiz",
       "description": "Test your knowledge of {quiz}. An interactive {category} quiz with questions about the Bible. Play for free on biblequizzes.app.",
       "kwCategory": "{category} quiz",
       "ogTitle": "{quiz} | The Ultimate Bible Quiz",
