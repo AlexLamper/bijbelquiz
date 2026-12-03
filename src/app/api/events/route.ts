@@ -4,6 +4,8 @@ import { getSession } from '@/lib/get-session';
 import { recordEvents } from '@/lib/analytics/record';
 import type { AnalyticsPlatform } from '@/lib/analytics/events';
 import { touchLastActive, webPlatformFromDevice, webPlatformFromUserAgent } from '@/lib/admin/platform';
+import { PRICE_ARM_COOKIE, PRICE_TEST_EVENTS, priceTestProps } from '@/lib/price-test';
+import { resolvePriceArm } from '@/lib/price-test-server';
 
 /**
  * POST /api/events - the funnel ingest endpoint.
@@ -37,6 +39,7 @@ export async function POST(req: NextRequest) {
     const session = await getSession(req);
 
     const platform = readPlatform(body?.platform);
+    await stampPriceArm(events, { userId: session?.user?.id ?? null, platform, cookie: req.cookies.get(PRICE_ARM_COOKIE)?.value ?? null });
     const accepted = await recordEvents(events, {
       userId: session?.user?.id ?? null,
       anonymousId: typeof body?.anonymousId === 'string' ? body.anonymousId : null,
@@ -58,5 +61,37 @@ export async function POST(req: NextRequest) {
   } catch (error) {
     console.error('[EVENTS_POST]', error);
     return NextResponse.json({ accepted: 0 }, { status: 202 });
+  }
+}
+
+/**
+ * Paywall events from a surface that does not know about the price test (a
+ * locked-quiz modal, an older app build) still get the player's arm, from the
+ * account or the guest cookie - never a new assignment - so the per-arm
+ * comparison on /beheer/prijstest sees every paywall, not only /premium.
+ */
+async function stampPriceArm(
+  events: Array<{ name?: unknown; props?: unknown }>,
+  context: { userId: string | null; platform: AnalyticsPlatform; cookie: string | null },
+): Promise<void> {
+  const missing = events.filter((event) => {
+    if (typeof event?.name !== 'string' || !PRICE_TEST_EVENTS.has(event.name)) return false;
+    const props = event.props as Record<string, unknown> | undefined;
+    return !props || typeof props !== 'object' || props.arm === undefined;
+  });
+  if (missing.length === 0) return;
+
+  const resolved = await resolvePriceArm({
+    userId: context.userId,
+    cookie: context.cookie,
+    surface: context.platform === 'web' ? 'web' : 'app',
+    assign: false,
+  });
+  if (!resolved.running || !resolved.assigned) return;
+
+  const stamp = priceTestProps(resolved.arm);
+  for (const event of missing) {
+    const props = event.props && typeof event.props === 'object' && !Array.isArray(event.props) ? (event.props as Record<string, unknown>) : {};
+    event.props = { ...props, ...stamp };
   }
 }

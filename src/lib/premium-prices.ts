@@ -1,6 +1,7 @@
 // Server only: imports the Stripe client with the secret key.
 import stripe from '@/lib/stripe';
-import { STRIPE_PLANS } from '@/lib/stripe-plans';
+import { armListPriceLabels, CONTROL_ARM, PRICE_ARMS, type PriceArmId } from '@/lib/price-test';
+import { resolveArmPriceId } from '@/lib/price-test-stripe';
 import {
   formatStripeAmount,
   pickPriceLabel,
@@ -23,7 +24,7 @@ import {
 const CACHE_MS = 10 * 60 * 1000;
 const LOOKUP_TIMEOUT_MS = 2500;
 
-let cache: { at: number; labels: Partial<Record<PremiumPlanId, string>> } | null = null;
+const cache = new Map<PriceArmId, { at: number; labels: Partial<Record<PremiumPlanId, string>> }>();
 
 function stripeConfigured(): boolean {
   const key = process.env.STRIPE_SECRET_KEY || '';
@@ -33,8 +34,8 @@ function stripeConfigured(): boolean {
   return ok;
 }
 
-async function stripeLabel(plan: PremiumPlanId): Promise<string | null> {
-  const priceId = process.env[STRIPE_PLANS[plan].priceEnvKey];
+async function stripeLabel(plan: PremiumPlanId, arm: PriceArmId): Promise<string | null> {
+  const priceId = await resolveArmPriceId(arm, plan);
   if (!priceId) return null;
 
   const lookup = stripe.prices.retrieve(priceId).then((price) => formatStripeAmount(price.unit_amount, price.currency));
@@ -48,23 +49,41 @@ async function stripeLabel(plan: PremiumPlanId): Promise<string | null> {
   }
 }
 
-async function stripeLabels(): Promise<Partial<Record<PremiumPlanId, string>>> {
+async function stripeLabels(arm: PriceArmId): Promise<Partial<Record<PremiumPlanId, string>>> {
   if (!stripeConfigured()) return {};
-  if (cache && Date.now() - cache.at < CACHE_MS) return cache.labels;
+  const cached = cache.get(arm);
+  if (cached && Date.now() - cached.at < CACHE_MS) return cached.labels;
 
-  const entries = await Promise.all(PREMIUM_PLAN_IDS.map(async (plan) => [plan, await stripeLabel(plan)] as const));
+  const entries = await Promise.all(PREMIUM_PLAN_IDS.map(async (plan) => [plan, await stripeLabel(plan, arm)] as const));
   const labels: Partial<Record<PremiumPlanId, string>> = {};
   for (const [plan, label] of entries) {
     if (label) labels[plan] = label;
   }
 
-  cache = { at: Date.now(), labels };
+  cache.set(arm, { at: Date.now(), labels });
   return labels;
 }
 
-export async function getPremiumPriceLabels(): Promise<PremiumPriceLabels> {
+/**
+ * The prices for a price-test arm (`price-test.ts`). The control arm keeps the
+ * order above; another arm reads its own Stripe prices, then its list prices.
+ * The `NEXT_PUBLIC_..._PRICE_LABEL` overrides belong to the control prices and
+ * would hide the very difference a test arm exists to show, so they are not
+ * applied to the other arms.
+ */
+export async function getPremiumPriceLabels(arm: PriceArmId = CONTROL_ARM): Promise<PremiumPriceLabels> {
+  if (arm !== CONTROL_ARM) {
+    const fromStripe = await stripeLabels(arm);
+    const list = armListPriceLabels(arm);
+    return {
+      yearly: fromStripe.yearly ?? list.yearly,
+      monthly: fromStripe.monthly ?? list.monthly,
+      lifetime: fromStripe.lifetime ?? list.lifetime,
+    };
+  }
+
   const needsStripe = PREMIUM_PLAN_IDS.some((plan) => !(process.env[PREMIUM_PRICE_LABEL_ENV[plan]] || '').trim());
-  const fromStripe = needsStripe ? await stripeLabels() : {};
+  const fromStripe = needsStripe ? await stripeLabels(CONTROL_ARM) : {};
 
   return {
     yearly: pickPriceLabel(process.env[PREMIUM_PRICE_LABEL_ENV.yearly], fromStripe.yearly, PREMIUM_PRICE_FALLBACKS.yearly),
@@ -80,6 +99,8 @@ export async function getPremiumPriceLabels(): Promise<PremiumPriceLabels> {
  * `/beheer/betalingen` flags it.
  */
 export function sellablePremiumPlans(): PremiumPlanId[] {
-  const configured = PREMIUM_PLAN_IDS.filter((plan) => Boolean(process.env[STRIPE_PLANS[plan].priceEnvKey]));
+  // A test arm sells what the control arm sells (its prices are resolved, or
+  // created, by price-test-stripe.ts; an arm that cannot be is never shown).
+  const configured = PREMIUM_PLAN_IDS.filter((plan) => Boolean(process.env[PRICE_ARMS[CONTROL_ARM].stripeEnv[plan]]));
   return configured.length > 0 ? configured : [...PREMIUM_PLAN_IDS];
 }

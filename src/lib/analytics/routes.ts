@@ -75,6 +75,7 @@ export const SITE_ROUTES: SiteRoute[] = [
   { path: '/beheer', label: 'Beheer', group: 'admin', publicFacing: false },
   { path: '/beheer/betalingen', label: 'Beheer · betalingen', group: 'admin', publicFacing: false },
   { path: '/beheer/funnel', label: 'Beheer · funnel', group: 'admin', publicFacing: false },
+  { path: '/beheer/prijstest', label: 'Beheer · prijstest', group: 'admin', publicFacing: false },
   { path: '/beheer/statistieken', label: 'Beheer · statistieken', group: 'admin', publicFacing: false },
   { path: '/beheer/quizzen', label: 'Beheer · quizzen', group: 'admin', publicFacing: false },
   { path: '/beheer/quizzen/aanmaken', label: 'Beheer · quiz aanmaken', group: 'admin', publicFacing: false },

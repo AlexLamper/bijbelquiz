@@ -44,13 +44,23 @@ export interface CheckoutSessionInput {
    * without this a Bible Quizzes buyer would see the Dutch brand.
    */
   brandName?: string;
+  /**
+   * Price-test arm and test id (`price-test.ts`), when the test is running.
+   * Travels in the metadata so every later webhook can tell which arm a sale
+   * came from.
+   */
+  priceTest?: { id: string; arm: string } | null;
 }
 
 export function buildCheckoutSessionParams(input: CheckoutSessionInput): Stripe.Checkout.SessionCreateParams {
   const config = STRIPE_PLANS[input.plan];
   const localize = input.localize ?? ((path: string) => path);
   const site: Record<string, string> = input.siteTag ? { site: input.siteTag } : {};
-  const metadata = { userId: input.userId, plan: input.plan, returnPath: input.returnPath, ...site };
+  const metadata: Record<string, string> = { userId: input.userId, plan: input.plan, returnPath: input.returnPath, ...site };
+  if (input.priceTest) {
+    metadata.priceTest = input.priceTest.id;
+    metadata.priceArm = input.priceTest.arm;
+  }
 
   // Built by hand rather than through `URL`: Stripe's placeholder has to reach
   // it as literal braces, and `searchParams` would percent-encode them.
@@ -96,7 +106,14 @@ export function buildCheckoutSessionParams(input: CheckoutSessionInput): Stripe.
       ...(trialDays > 0 ? { trial_period_days: trialDays } : {}),
     };
   } else {
-    params.payment_intent_data = { metadata: { userId: input.userId, plan: input.plan, ...site } };
+    params.payment_intent_data = {
+      metadata: {
+        userId: input.userId,
+        plan: input.plan,
+        ...site,
+        ...(input.priceTest ? { priceTest: input.priceTest.id, priceArm: input.priceTest.arm } : {}),
+      },
+    };
   }
 
   return params;

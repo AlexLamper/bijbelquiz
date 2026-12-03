@@ -2,9 +2,11 @@ import type { Metadata } from 'next';
 import { pageAlternates } from '@/config/routes';
 import Link from 'next/link';
 import { getServerSession } from 'next-auth';
+import { cookies } from 'next/headers';
 
 import { Button, Container } from '@/components/bq';
 import { PlanPicker } from '@/components/web2/premium/PlanPicker';
+import { PriceArmCookie } from '@/components/web2/premium/PriceArmCookie';
 import {
   BenefitList,
   CheckDisc,
@@ -22,10 +24,12 @@ import { GROUP_LICENSE_SEATS } from '@/lib/group-license-constants';
 import { parsePriceLabel, yearlyPricePerWeek } from '@/lib/premium-benefits';
 import { readPremiumPageQuery, trialReminderDay } from '@/lib/premium-offer';
 import { getPremiumPriceLabels, sellablePremiumPlans } from '@/lib/premium-prices';
+import { PRICE_ARM_COOKIE } from '@/lib/price-test';
+import { resolvePriceArm } from '@/lib/price-test-server';
 import { trialDaysForPlan } from '@/lib/stripe-plans';
 import { isMailConfigured } from '@/lib/auth/mail';
 import { isPremiumUser, PREMIUM_MEMBER_FIELDS, resolvePremiumMemberState, type PremiumMemberState } from './member-state';
-import { getSiteConfig } from '@/config/site';
+import { getSiteConfig, isNlSite } from '@/config/site';
 import { t } from '@/i18n';
 import { rich } from '@/i18n/rich';
 
@@ -67,6 +71,12 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
   const trigger = reden ? readPaywallTrigger(reden) : query.locked ? 'gratis-limiet' : 'direct';
 
   const session = await getServerSession(authOptions);
+  const cookieStore = await cookies();
+  // The price test (src/lib/price-test.ts): which prices this player sees.
+  const priceArm = await resolvePriceArm({
+    userId: session?.user?.id ?? null,
+    cookie: cookieStore.get(PRICE_ARM_COOKIE)?.value ?? null,
+  });
 
   await connectDB();
   const [user, quizCount, prices] = await Promise.all([
@@ -77,7 +87,7 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
           .catch(() => null)
       : null,
     Quiz.countDocuments(PLAYABLE_QUIZ).catch(() => 0),
-    getPremiumPriceLabels(),
+    getPremiumPriceLabels(priceArm.arm),
   ]);
 
   // The database decides, not the session: the session flag lags a purchase.
@@ -113,6 +123,7 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
 
   return (
     <div className="flex flex-col">
+      <PriceArmCookie arm={priceArm.cookie} />
       <Container as="section" className="pt-14 max-m:pt-10">
         <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,500px)] items-center gap-x-16 gap-y-10 max-m:grid-cols-1">
           <div className="flex min-w-0 flex-col items-start gap-[22px]">
@@ -137,6 +148,7 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
               trialDays={trialDays}
               trialReminder={trialReminder}
               sellable={sellablePremiumPlans()}
+              priceArm={priceArm.running ? priceArm.arm : null}
               initialPlan={query.plan}
               isLoggedIn={Boolean(session?.user?.id)}
               locked={query.locked}
@@ -160,7 +172,7 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
       <Container as="section" className="pb-20 pt-[88px] max-m:pt-12">
         <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.75fr)] items-start gap-x-14 gap-y-8 max-m:grid-cols-1">
           <div className="flex flex-col items-start gap-4">
-            <SectionHead title={t('pagesBody.premium.faq')} subtitle={t('pagesBody.premium.faqSub')} />
+            <SectionHead title={t('pagesBody.premium.faq')} subtitle={trialDays > 0 ? t('pagesBody.premium.faqSub') : t('pagesBody.premium.faqSubNone')} />
             <Link href="/hulp" className="flex items-center gap-1 text-base font-extrabold no-underline">
               {t('pagesBody.premium.moreHelp')}
               <svg width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.6} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -171,7 +183,7 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
           <FaqList
             items={[
               {
-                question: t('pagesBody.premium.q1'),
+                question: trialDays > 0 ? t('pagesBody.premium.q1') : t('pagesBody.premium.q1None'),
                 open: true,
                 answer:
                   trialDays > 0
@@ -182,10 +194,14 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
                 question: t('pagesBody.premium.q2'),
                 answer: t('pagesBody.premium.a2'),
               },
-              {
-                question: t('pagesBody.premium.q3'),
-                answer: t('pagesBody.premium.a3'),
-              },
+              ...(trialDays > 0 || !isNlSite()
+                ? [
+                    {
+                      question: t('pagesBody.premium.q3'),
+                      answer: t('pagesBody.premium.a3'),
+                    },
+                  ]
+                : []),
               {
                 question: t('pagesBody.premium.q4'),
                 answer: t('pagesBody.premium.a4'),

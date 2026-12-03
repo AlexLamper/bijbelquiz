@@ -8,6 +8,7 @@
  */
 
 import { readTrialDays } from './premium-benefits';
+import { stripePriceEnvKeysFor } from './price-test';
 
 export const STRIPE_PLAN_IDS = ['monthly', 'yearly', 'lifetime', 'group'] as const;
 
@@ -150,6 +151,12 @@ export function planForStripePrice(
     for (const plan of STRIPE_PLAN_IDS) {
       const configured = env[STRIPE_PLANS[plan].priceEnvKey];
       if (configured && configured === input.priceId) return plan;
+    }
+    // The price-test arms (`price-test.ts`) sell the same plans at other prices.
+    for (const plan of ['yearly', 'monthly', 'lifetime'] as const) {
+      for (const key of stripePriceEnvKeysFor(plan)) {
+        if (env[key] && env[key] === input.priceId) return plan;
+      }
     }
   }
 

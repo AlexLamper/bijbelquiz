@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { BarChart3, BookOpen, CreditCard, Filter, LayoutDashboard, Users } from 'lucide-react';
+import { BarChart3, BookOpen, CreditCard, Filter, FlaskConical, LayoutDashboard, Users } from 'lucide-react';
 
 import { cn } from '@/lib/utils';
 import { isActivePath } from './nav';
@@ -14,6 +14,7 @@ const ADMIN_NAV = [
   { label: 'Statistieken', href: '/beheer/statistieken', icon: BarChart3 },
   { label: 'Betalingen', href: '/beheer/betalingen', icon: CreditCard },
   { label: 'Funnel', href: '/beheer/funnel', icon: Filter },
+  { label: 'Prijstest', href: '/beheer/prijstest', icon: FlaskConical },
 ];
 
 /** The beheer sidebar links; a row that scrolls sideways on phones. */

@@ -24,6 +24,7 @@
 
 import Stripe from 'stripe';
 
+import { CONTROL_ARM, PRICE_ARM_IDS, PRICE_ARMS } from '../src/lib/price-test';
 import { STRIPE_WEBHOOK_EVENTS, STRIPE_WEBHOOK_PATH } from '../src/lib/stripe-webhook-events';
 import { loadEnvFiles, stripeModeOf } from './lib/stripe-env.mjs';
 
@@ -42,6 +43,8 @@ interface PlanSpec {
   envKey: string;
   /** Stable handle used to find the price again on the next run. */
   lookupKey: string;
+  /** Price-test arm (`src/lib/price-test.ts`); unset for today's prices. */
+  arm?: string;
 }
 
 const CURRENCY = 'eur';
@@ -117,6 +120,28 @@ const PLANS: PlanSpec[] = [
   },
 ];
 
+/**
+ * The price-test arms: the same three products, other amounts (one extra
+ * price per plan per arm, on the existing product). Each lands in its own
+ * environment variable (`STRIPE_PRICE_MONTHLY_LAAG`, ...); nothing is sold at
+ * these prices until `PRICE_TEST=on`.
+ */
+for (const armId of PRICE_ARM_IDS) {
+  if (armId === CONTROL_ARM) continue;
+  const arm = PRICE_ARMS[armId];
+  for (const base of PLANS.filter((plan) => plan.id === 'monthly' || plan.id === 'yearly' || plan.id === 'lifetime')) {
+    const planId = base.id as 'monthly' | 'yearly' | 'lifetime';
+    if (base.arm) continue;
+    PLANS.push({
+      ...base,
+      amount: arm.cents[planId],
+      envKey: arm.stripeEnv[planId],
+      lookupKey: `${base.lookupKey}_${armId}`,
+      arm: armId,
+    });
+  }
+}
+
 function formatAmount(amountCents: number): string {
   return `€${(amountCents / 100).toLocaleString('nl-NL', {
     minimumFractionDigits: 2,
@@ -126,7 +151,7 @@ function formatAmount(amountCents: number): string {
 
 function describe(plan: PlanSpec): string {
   const period = plan.interval === null ? 'eenmalig' : `per ${plan.interval === 'month' ? 'maand' : 'jaar'}`;
-  return `${plan.id.padEnd(9)} ${formatAmount(plan.amount).padStart(9)} ${period}`;
+  return `${plan.id.padEnd(9)} ${formatAmount(plan.amount).padStart(9)} ${period}${plan.arm ? `  (prijstest: ${plan.arm})` : ''}`;
 }
 
 /**
@@ -206,7 +231,7 @@ async function syncPlans(stripe: Stripe, apply: boolean): Promise<string[]> {
       unit_amount: plan.amount,
       lookup_key: plan.lookupKey,
       ...(plan.interval ? { recurring: { interval: plan.interval } } : {}),
-      metadata: { bijbelquiz_plan: plan.id },
+      metadata: { bijbelquiz_plan: plan.id, ...(plan.arm ? { bijbelquiz_price_arm: plan.arm } : {}) },
     });
 
     console.log(`+ price created   ${plan.id.padEnd(9)} ${price.id}  ${formatAmount(plan.amount)}`);
@@ -271,7 +296,8 @@ async function syncWebhook(stripe: Stripe, apply: boolean, baseUrl: string): Pro
 /** Monthly and yearly, as product + price, for plan switching in the portal. */
 async function switchablePlans(stripe: Stripe): Promise<Array<{ product: string; prices: string[] }>> {
   const byProduct = new Map<string, string[]>();
-  for (const plan of PLANS.filter((entry) => entry.id === 'monthly' || entry.id === 'yearly')) {
+  // Today's prices only: switching plans in the portal must not move a buyer between price-test arms.
+  for (const plan of PLANS.filter((entry) => (entry.id === 'monthly' || entry.id === 'yearly') && !entry.arm)) {
     const price = await findPrice(stripe, plan);
     if (!price) continue;
     const product = typeof price.product === 'string' ? price.product : price.product.id;

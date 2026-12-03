@@ -267,7 +267,7 @@
       "toHelp": "Naar de hulp",
       "free": {
         "q": "Is {brand} gratis?",
-        "a": "Je speelt 3 quizzen gratis, zonder account. Daarna kun je Premium 7 dagen gratis proberen. Samen spelen met je gezin of vrienden is altijd gratis."
+        "a": "Je speelt 3 quizzen gratis, zonder account. Wil je alle quizzen spelen, dan neem je Premium. Samen spelen met je gezin of vrienden is altijd gratis."
       },
       "account": {
         "q": "Heb ik een account nodig?",
@@ -326,7 +326,7 @@
       },
       "premium": {
         "title": "Premium en betalen",
-        "text": "Proefperiode, opzeggen en de groepslicentie"
+        "text": "Betalen, opzeggen en de groepslicentie"
       },
       "account": {
         "title": "Account en privacy",
@@ -340,7 +340,7 @@
     "q": {
       "free": {
         "q": "Is {brand} gratis?",
-        "a": "Je speelt 3 quizzen gratis, zonder account. Samen spelen is altijd gratis. Wil je alle quizzen en de uitleg bij elk antwoord, dan probeer je Premium 7 dagen gratis."
+        "a": "Je speelt 3 quizzen gratis, zonder account. Samen spelen is altijd gratis. Wil je alle quizzen en de uitleg bij elk antwoord, dan neem je Premium."
       },
       "group": {
         "q": "Hoe start ik een spel voor mijn groep?",
@@ -908,9 +908,9 @@
       "togetherText": "Met je gezin of vrienden: iedereen speelt tegelijk dezelfde quiz, ieder op een eigen telefoon.",
       "startRoom": "Start een kamer",
       "stats": "Statistieken",
-      "tryPremium": "Probeer Premium",
+      "tryPremium": "Word Premium",
       "premiumText": "Alle quizzen en uitleg bij elk antwoord",
-      "trial": "7 dagen gratis",
+      "trial": "Bekijk Premium",
       "verse": "Dagtekst",
       "edit": "Bewerken"
     },
@@ -1161,7 +1161,7 @@
     },
     "premium": {
       "title": "Premium - Speel onbeperkt",
-      "description": "Speel alle bijbelquizzen zo vaak je wilt, lees de uitleg bij elk antwoord en kijk je antwoorden terug na elke quiz. Jaarlijks met 7 dagen gratis proberen.",
+      "description": "Speel alle bijbelquizzen zo vaak je wilt, lees de uitleg bij elk antwoord en kijk je antwoorden terug na elke quiz.",
       "ogTitle": "BijbelQuiz Premium",
       "ogDescription": "Alle quizzen, zo vaak je wilt. Uitleg bij elk antwoord. Je antwoorden terugkijken na elke quiz."
     },
@@ -1493,7 +1493,7 @@
       "q1": "Hoe werkt de proefperiode?",
       "a1": "Kies je Jaarlijks, dan betaal je de eerste {days} dagen niets.{reminder} Zeg je niet op, dan start je jaarabonnement na de {days} dagen.",
       "a1Reminder": " Op dag {day} krijg je een herinnering.",
-      "a1None": "Op dit moment is er geen proefperiode. Je betaalt vanaf de eerste dag en kunt opzeggen wanneer je wilt.",
+      "a1None": "Nee. Je betaalt vanaf de eerste dag en kunt opzeggen wanneer je wilt.",
       "q2": "Hoe zeg ik op?",
       "a2": "Wanneer je wilt, met de knop Beheer je abonnement op deze pagina of in Instellingen. Je houdt Premium tot het einde van de periode die je al betaald hebt. Betaal je via de app, dan zeg je op in de App Store of Google Play.",
       "q3": "Wat als ik opzeg in de proefperiode?",
@@ -1523,7 +1523,9 @@
       "rowXp": "XP, reeks en ranglijst",
       "caption": "Verschil tussen gratis en Premium",
       "whatYouGet": "Wat je krijgt",
-      "yes": "Ja"
+      "yes": "Ja",
+      "faqSubNone": "Over betalen en opzeggen.",
+      "q1None": "Is er een proefperiode?"
     },
     "success": {
       "lifetime": "Levenslang",
