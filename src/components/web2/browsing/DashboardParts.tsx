@@ -191,17 +191,21 @@ export function LevelCard({ summary }: { summary: LevelSummary }) {
  * horizontal card with the book's progress (quizzes played of the book; the
  * site keeps no half-played quizzes).
  */
-export function ContinueBookCard({ next, book, played, total, allHref }: { next: BrowseQuiz; book: BrowseBook; played: number; total: number; allHref: string }) {
+export function ContinueBookCard({ next, book, played, total, allHref, compact = false }: { next: BrowseQuiz; book: BrowseBook; played: number; total: number; allHref: string; compact?: boolean }) {
   const detail = [book.title, next.chapterFrom ? `Hoofdstuk ${next.chapterFrom}` : null].filter(Boolean).join(' · ');
   return (
-    <section className="flex flex-col gap-3">
+    <section className={compact ? 'flex w-full flex-col gap-2 min-[820px]:w-[360px] min-[820px]:shrink-0' : 'flex flex-col gap-3'}>
       <div className="flex items-baseline justify-between gap-3">
-        <h2 className="m-0 text-[22px] leading-7">Verder spelen</h2>
-        <Link href={allHref} className="whitespace-nowrap text-[15px] font-extrabold no-underline">
+        {compact ? (
+          <h2 className="m-0 font-sans text-[13px] font-extrabold uppercase leading-5 tracking-wide text-ink-muted">Verder spelen</h2>
+        ) : (
+          <h2 className="m-0 text-[22px] leading-7">Verder spelen</h2>
+        )}
+        <Link href={allHref} className={compact ? 'whitespace-nowrap text-[13px] font-extrabold no-underline' : 'whitespace-nowrap text-[15px] font-extrabold no-underline'}>
           Alles in {book.title}
         </Link>
       </div>
-      <div className="grid grid-cols-1 gap-3 min-[560px]:grid-cols-2 lg:grid-cols-3">
+      <div className={compact ? 'grid grid-cols-1' : 'grid grid-cols-1 gap-3 min-[560px]:grid-cols-2 lg:grid-cols-3'}>
         <Link
           href={playHref(next)}
           className="flex min-w-0 items-center gap-3.5 rounded-[14px] border border-line bg-card p-3 text-ink no-underline transition-colors hover:border-input-line hover:text-ink"
