@@ -30,9 +30,9 @@ test('the groups partition the pool', () => {
 test('a slug always gets the same photo, from the group of its book', () => {
   const url = resolveQuizImageUrl({ _id: 'a', slug: 'johannes-bijbelquiz-deel-3' });
   assert.equal(url, resolveQuizImageUrl({ _id: 'b', slug: 'johannes-bijbelquiz-deel-3' }));
-  const n = Number(url.match(/(\d\d)\.webp$/)?.[1]);
+  const n = Number(url.match(/(\d{2,3})\.webp$/)?.[1]);
   assert.ok(NATURE_GROUPS.gospels.includes(n), url);
-  const psalm = Number(natureCoverForSlug('psalmen-bijbelquiz-deel-7').match(/(\d\d)\.webp$/)?.[1]);
+  const psalm = Number(natureCoverForSlug('psalmen-bijbelquiz-deel-7').match(/(\d{2,3})\.webp$/)?.[1]);
   assert.ok(NATURE_GROUPS.poetry.includes(psalm));
 });
 
@@ -48,7 +48,7 @@ test('neighbouring chapters of a book get different photos', () => {
 test('every drawn quiz slug resolves to a nature photo that exists', () => {
   for (const slug of QUIZ_COVER_SLUGS) {
     const url = resolveQuizImageUrl({ _id: 'x', slug });
-    assert.match(url, /^\/images\/quizzes\/nature\/\d\d\.webp$/, slug);
+    assert.match(url, /^\/images\/quizzes\/nature\/\d{2,3}\.webp$/, slug);
     assert.ok(fs.existsSync(path.join(process.cwd(), 'public', url)), url);
   }
 });
@@ -76,8 +76,8 @@ test('legacy paths are mapped for clients that cannot resolve a quiz', () => {
     normalizeQuizImagePath('/images/quizzes/jesaja-bijbelquiz-deel-3.png'),
     natureCoverForSlug('jesaja-bijbelquiz-deel-3'),
   );
-  assert.match(normalizeQuizImagePath('/images/quizzes/img9.png'), /^\/images\/quizzes\/nature\/\d\d\.webp$/);
-  assert.match(normalizeQuizImagePath(''), /^\/images\/quizzes\/nature\/\d\d\.webp$/);
+  assert.match(normalizeQuizImagePath('/images/quizzes/img9.png'), /^\/images\/quizzes\/nature\/\d{2,3}\.webp$/);
+  assert.match(normalizeQuizImagePath(''), /^\/images\/quizzes\/nature\/\d{2,3}\.webp$/);
   assert.equal(normalizeQuizImagePath('https://example.com/a.png'), 'https://example.com/a.png');
 });
 

@@ -21,8 +21,11 @@ USAGE
 Needs Pillow with WebP support. Downloads from images.unsplash.com.
 """
 import argparse
+import hashlib
 import json
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -41,7 +44,37 @@ WARM_ALPHA = 0.06
 GROUPS = ["law", "history", "poetry", "prophets", "gospels", "letters", "revelation"]
 
 
-def download(photo_id: str, dest: Path) -> None:
+def key_of(p: dict) -> str:
+    """Stable identity of a photo: Unsplash id or the source url."""
+    return p.get("id") or p["url"]
+
+
+def cache_name(p: dict) -> str:
+    if p.get("id"):
+        return f"{p['id']}.jpg"
+    return "ov-" + hashlib.sha1(p["url"].encode()).hexdigest()[:20] + ".jpg"
+
+
+def download(p: dict, dest: Path) -> None:
+    if not p.get("id"):
+        # Wikimedia and friends rate limit: go slowly and honour Retry-After.
+        req = urllib.request.Request(p["url"], headers={"User-Agent": "BijbelQuiz-cover-pipeline/1.0"})
+        for attempt in range(8):
+            try:
+                with urllib.request.urlopen(req, timeout=90) as res:
+                    data = res.read()
+                break
+            except urllib.error.HTTPError as err:
+                if err.code not in (429, 503) or attempt == 7:
+                    raise
+                wait = min(int(err.headers.get("Retry-After", "30") or 30), 180)
+                print(f"  rate limited, waiting {wait}s", flush=True)
+                time.sleep(wait)
+        dest.write_bytes(data)
+        Image.open(dest).verify()
+        time.sleep(1.0)
+        return
+    photo_id = p["id"]
     url = f"https://images.unsplash.com/{photo_id}?w=1408&q=80&auto=format&fit=crop"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=60) as res:
@@ -62,6 +95,8 @@ def cover_crop(img: Image.Image, size: tuple[int, int]) -> Image.Image:
         nh = round(w / target)
         top = (h - nh) // 2
         img = img.crop((0, top, w, top + nh))
+    if img.size[0] < size[0]:  # never upscale a smaller source
+        size = (img.size[0], round(img.size[0] * 9 / 16))
     return img.resize(size, Image.LANCZOS)
 
 
@@ -80,7 +115,7 @@ def main() -> int:
     (OUT / "thumbs").mkdir(parents=True, exist_ok=True)
 
     photos = json.loads(IDS_FILE.read_text(encoding="utf-8"))["photos"]
-    ids = [p["id"] for p in photos]
+    ids = [key_of(p) for p in photos]
     if len(set(ids)) != len(ids):
         print("duplicate photo ids in", IDS_FILE, file=sys.stderr)
         return 1
@@ -91,23 +126,26 @@ def main() -> int:
 
     groups: dict[str, list[int]] = {g: [] for g in GROUPS}
     for n, p in enumerate(photos, start=1):
-        src = cache / f"{p['id']}.jpg"
+        src = cache / cache_name(p)
         if not src.exists():
-            print(f"downloading {p['id']}")
-            download(p["id"], src)
+            print(f"downloading {key_of(p)}")
+            download(p, src)
         img = grade(cover_crop(Image.open(src), FULL))
         name = f"{n:02d}.webp"
-        img.save(OUT / name, "WEBP", quality=72, method=6)
-        img.resize(THUMB, Image.LANCZOS).save(OUT / "thumbs" / name, "WEBP", quality=70, method=6)
+        img.save(OUT / name, "WEBP", quality=64, method=6)
+        img.resize((min(THUMB[0], img.size[0]), round(min(THUMB[0], img.size[0]) * 9 / 16)), Image.LANCZOS).save(OUT / "thumbs" / name, "WEBP", quality=66, method=6)
         groups[p["group"]].append(n)
 
     credits = ["# Quiz cover photos", "",
-               "Photographs from Unsplash (https://unsplash.com/license, free to use). Processed by",
-               "`scripts/generate-nature-covers.py`: 16:9 centre crop, desaturated to 85 percent and a faint warm overlay.",
-               "Photographer names are not recorded; the id is the part after `photo-` in the image URL.", "",
-               "| File | Group | Unsplash image id |", "| --- | --- | --- |"]
+               "Photographs under free licences: Unsplash (https://unsplash.com/license) and CC0 / public domain",
+               "files found through Openverse (https://openverse.org). Processed by `scripts/generate-nature-covers.py`:",
+               "16:9 centre crop, desaturated to 85 percent and a faint warm overlay.", "",
+               "| File | Group | Source | Creator | Licence | Link |", "| --- | --- | --- | --- | --- | --- |"]
     for n, p in enumerate(photos, start=1):
-        credits.append(f"| {n:02d}.webp | {p['group']} | {p['id']} |")
+        if p.get("id"):
+            credits.append(f"| {n:02d}.webp | {p['group']} | Unsplash | unknown | Unsplash | https://images.unsplash.com/{p['id']} |")
+        else:
+            credits.append(f"| {n:02d}.webp | {p['group']} | {p.get('source','openverse')} | {p.get('creator') or 'unknown'} | {p.get('license','cc0')} | {p.get('landing') or p['url']} |")
     (OUT / "CREDITS.md").write_text("\n".join(credits) + "\n", encoding="utf-8")
 
     body = ",\n".join(f"  {g}: [{', '.join(str(n) for n in groups[g])}]" for g in GROUPS)

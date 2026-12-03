@@ -29,7 +29,7 @@ export const DEFAULT_QUIZ_IMAGE = `${NATURE_DIR}01.webp`;
 
 /** `/images/quizzes/<file>`: the illustrated covers and placeholders, all retired. */
 const LEGACY_QUIZ_IMAGE = /^\/images\/quizzes\/([^/]+)\.(?:png|jpe?g|webp)$/i;
-const NATURE_IMAGE = /^\/images\/quizzes\/nature\/(\d{2})\.webp$/i;
+const NATURE_IMAGE = /^\/images\/quizzes\/nature\/(\d{2,3})\.webp$/i;
 
 const GROUP_OF_BOOK_GROUP: Record<BookGroupId, NatureGroup> = {
   wet: 'law',

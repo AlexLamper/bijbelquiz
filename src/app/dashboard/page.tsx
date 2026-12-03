@@ -118,23 +118,25 @@ export default async function DashboardPage() {
 
   return (
     <div className="mx-auto box-border flex w-full max-w-[1200px] flex-col gap-8 px-4 pb-20 pt-6 m:px-8 m:pt-10">
-      <div className="flex flex-col gap-1">
-        <h1 className="m-0 text-[30px] leading-9 m:text-[36px] m:leading-[44px]">
-          {greeting}
-          {firstName ? `, ${firstName}` : ''}
-        </h1>
-        <p className="m-0 text-[17px] font-semibold leading-[23px] text-ink-muted">Ga verder waar je gebleven was, of begin aan iets nieuws.</p>
+      <div className="flex flex-col gap-5 min-[820px]:flex-row min-[820px]:items-end min-[820px]:justify-between min-[820px]:gap-8">
+        <div className="flex flex-col gap-1">
+          <h1 className="m-0 text-[30px] leading-9 m:text-[36px] m:leading-[44px]">
+            {greeting}
+            {firstName ? `, ${firstName}` : ''}
+          </h1>
+          <p className="m-0 text-[17px] font-semibold leading-[23px] text-ink-muted">Ga verder waar je gebleven was, of begin aan iets nieuws.</p>
+        </div>
+        {resume && (
+          <ContinueBookCard
+            compact
+            next={resume.next}
+            book={resume.book}
+            played={resume.played}
+            total={resume.total}
+            allHref={`/quizzen?boek=${resume.book.slug}`}
+          />
+        )}
       </div>
-
-      {resume && (
-        <ContinueBookCard
-          next={resume.next}
-          book={resume.book}
-          played={resume.played}
-          total={resume.total}
-          allHref={`/quizzen?boek=${resume.book.slug}`}
-        />
-      )}
 
       <div className="grid grid-cols-1 items-stretch gap-4 lg:grid-cols-[2fr_1fr] lg:gap-6">
         {daily && <QuizOfTheDayCard quiz={daily} endsAt={dailyEndsAt} secondsLeft={dailySecondsLeft} />}
