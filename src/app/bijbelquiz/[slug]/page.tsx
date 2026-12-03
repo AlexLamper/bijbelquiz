@@ -16,6 +16,7 @@ import { bookByCode } from '@/lib/bible-books';
 import { passageFromBookName } from '@/lib/ecosystem-links';
 import { getFreeQuizAllowanceForUser } from '@/lib/free-quiz-limit-server';
 import { loadBrowseCatalogue } from '@/lib/quiz-browse';
+import { resolveQuizImageUrl } from '@/lib/quiz-image';
 import { playHref, quizHref, sortByChapter, themeGroups, type BrowseQuiz } from '@/lib/quiz-browse-shape';
 import { resolveQuizPassage } from '@/lib/quiz-passage';
 import { getSiteBaseUrl } from '@/lib/sitemap';
@@ -46,12 +47,16 @@ interface QuizDoc {
   questions?: QuestionRefs[];
 }
 
+function absoluteImageUrl(url: string): string {
+  return /^https?:\/\//i.test(url) ? url : `https://www.bijbelquiz.com${url}`;
+}
+
 /** One read per request: metadata and page share it. Only the reference fields of the questions. */
 const getQuizBySlug = cache(async (slug: string): Promise<QuizDoc | null> => {
   await connectDB();
   const quiz = await Quiz.findOne({ slug, $or: [{ status: 'approved' }, { status: { $exists: false } }] })
     .select(
-      'title slug description difficulty rewardXp isPremium categoryId questions.bibleReference questions.refBook questions.refChapter questions.refVerse questions.refVerseEnd',
+      'title slug description imageUrl difficulty rewardXp isPremium categoryId questions.bibleReference questions.refBook questions.refChapter questions.refVerse questions.refVerseEnd',
     )
     .populate('categoryId', 'title slug')
     .lean();
@@ -119,6 +124,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: `${quiz.title} bijbelquiz`,
       description,
       url: `https://www.bijbelquiz.com/bijbelquiz/${quiz.slug || slug}`,
+      images: [{ url: absoluteImageUrl(resolveQuizImageUrl(quiz)), width: 1408, height: 792 }],
     },
     keywords: [
       `${quiz.title} bijbelquiz`,
@@ -230,7 +236,7 @@ export default async function QuizLandingPage({ params }: PageProps) {
               {reference && (
                 <span className="absolute left-4 top-4 z-[1] rounded-full bg-card px-3 py-[5px] text-[13px] font-extrabold text-lapis">{reference}</span>
               )}
-              <QuizCover title={quiz.title} imageUrl={card?.cover ?? null} seed={quiz.slug || quiz._id} inset={false} className="!aspect-auto size-full rounded-none" />
+              <QuizCover title={quiz.title} imageUrl={resolveQuizImageUrl(quiz)} seed={quiz.slug || quiz._id} inset={false} className="!aspect-auto size-full rounded-none" />
             </div>
             <div className="flex flex-col gap-5 px-7 pb-7 pt-6 max-m:p-5">
               <div className="flex flex-col gap-1.5">

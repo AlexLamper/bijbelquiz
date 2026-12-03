@@ -7,7 +7,7 @@ import { ArrowRight, Check, Lock } from 'lucide-react';
 
 import { cn } from '@/lib/utils';
 import { PIGMENT_TEXT, type Pigment } from './index';
-import { DEFAULT_QUIZ_IMAGE, normalizeQuizImagePath } from '@/lib/quiz-image';
+import { DEFAULT_QUIZ_IMAGE, fallbackQuizImageUrl, normalizeQuizImagePath } from '@/lib/quiz-image';
 
 export interface DashboardQuiz {
   _id: string;
@@ -41,15 +41,8 @@ const DIFFICULTY: Record<string, { label: string; pigment: Pigment }> = {
   advanced: { label: 'Moeilijk', pigment: 'vermilion' },
 };
 
-const IMAGE_POOL = Array.from({ length: 10 }, (_, index) => `/images/quizzes/img${index + 1}.png`);
-
 function fallbackImage(seed: string): string {
-  let hash = 0;
-  for (let index = 0; index < seed.length; index += 1) {
-    hash = (hash << 5) - hash + seed.charCodeAt(index);
-    hash |= 0;
-  }
-  return IMAGE_POOL[Math.abs(hash) % IMAGE_POOL.length];
+  return fallbackQuizImageUrl(seed);
 }
 
 /**

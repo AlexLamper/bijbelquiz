@@ -26,6 +26,7 @@ import {
   themeGroups,
   type BrowseQuiz,
 } from '@/lib/quiz-browse-shape';
+import { nextAmsterdamMidnight, secondsUntilNextAmsterdamMidnight } from '@/lib/quiz-of-the-day';
 import { pickQuizOfTheDay } from '@/lib/quiz-of-the-day-pick';
 import { resolveQuizPassage } from '@/lib/quiz-passage';
 import { calculateNextStreak } from '@/lib/streak';
@@ -121,7 +122,7 @@ export default async function DashboardPage() {
 
   const { quizzes } = await loadBrowseCatalogue(userId);
   const daily = await quizOfTheDay(quizzes);
-  const popular = pickPopular(quizzes, 6);
+  const popular = pickPopular(quizzes, 8);
   const tiles = topicTiles(quizzes);
   const resume = continueInBook(quizzes);
 
@@ -136,70 +137,77 @@ export default async function DashboardPage() {
   const greeting = hour < 12 ? 'Goedemorgen' : hour < 18 ? 'Goedemiddag' : 'Goedenavond';
   const firstName = session.user.name?.trim().split(/\s+/)[0];
 
+  const now = new Date();
+  const dailyEndsAt = nextAmsterdamMidnight(now).toISOString();
+  const dailySecondsLeft = secondsUntilNextAmsterdamMidnight(now);
+
   return (
-    <div className="mx-auto box-border flex w-full max-w-[1200px] flex-col gap-7 px-4 pb-20 pt-6 m:px-8 m:pt-10">
+    <div className="mx-auto box-border flex w-full max-w-[1200px] flex-col gap-8 px-4 pb-20 pt-6 m:px-8 m:pt-10">
       <div className="flex flex-col gap-1">
-        <h1 className="m-0 text-[30px] leading-9 m:text-[40px] m:leading-[48px]">
+        <h1 className="m-0 text-[30px] leading-9 m:text-[36px] m:leading-[44px]">
           {greeting}
           {firstName ? `, ${firstName}` : ''}
         </h1>
         <p className="m-0 text-[17px] font-semibold leading-[23px] text-ink-muted">Ga verder waar je gebleven was, of begin aan iets nieuws.</p>
       </div>
 
-      <div className="grid grid-cols-1 items-start gap-x-10 gap-y-8 m:grid-cols-[minmax(0,1fr)_340px]">
-        <div className="flex min-w-0 flex-col gap-9">
-          {daily && <QuizOfTheDayCard quiz={daily} />}
-          <SeasonCard />
-          <TopicTiles tiles={tiles} />
-          {popular.length > 0 && (
-            <section className="flex flex-col gap-3.5">
-              <div className="flex items-baseline justify-between gap-3">
-                <h2 className="m-0 text-[26px] leading-8">Populaire quizzen</h2>
-                <Link href="/quizzen?filter=populair" className="whitespace-nowrap text-[15px] font-extrabold no-underline">
-                  Alle quizzen
-                </Link>
-              </div>
-              <div className="grid grid-cols-2 gap-3 m:grid-cols-3 m:gap-4">
-                {popular.map((quiz, index) => (
-                  <QuizCard
-                    key={quiz.id}
-                    href={quizHref(quiz)}
-                    title={quiz.title}
-                    reference={quiz.reference}
-                    questionCount={quiz.questionCount}
-                    kickerTone={KICKER_TONES[index % KICKER_TONES.length]}
-                    imageUrl={quiz.cover}
-                    seed={quiz.slug}
-                    played={playedOf(quiz)}
-                  />
-                ))}
-              </div>
-            </section>
-          )}
-        </div>
-
-        <aside aria-label="Jouw overzicht" className="flex min-w-0 flex-col gap-6 max-m:-order-1">
+      <div className="grid grid-cols-1 items-stretch gap-4 lg:grid-cols-[2fr_1fr] lg:gap-6">
+        {daily && <QuizOfTheDayCard quiz={daily} endsAt={dailyEndsAt} secondsLeft={dailySecondsLeft} />}
+        <div className={daily ? undefined : 'lg:col-span-2'}>
           <LevelCard
             summary={{
               level: level.level,
+              title: level.title,
               xp,
+              nextLevelXp: level.isMaxLevel ? null : level.nextLevelXp,
               progress: level.progressPercentage,
               toNext: level.isMaxLevel ? null : Math.max(0, level.nextLevelXp - xp),
               streak,
               quizzesPlayed: user?.quizzesPlayed || 0,
             }}
           />
-          {resume && (
-            <ContinueBookCard
-              next={resume.next}
-              book={resume.book}
-              played={resume.played}
-              total={resume.total}
-              allHref={`/quizzen?boek=${resume.book.slug}`}
-            />
-          )}
-        </aside>
+        </div>
       </div>
+
+      {resume && (
+        <ContinueBookCard
+          next={resume.next}
+          book={resume.book}
+          played={resume.played}
+          total={resume.total}
+          allHref={`/quizzen?boek=${resume.book.slug}`}
+        />
+      )}
+
+      <SeasonCard />
+
+      <TopicTiles tiles={tiles} />
+
+      {popular.length > 0 && (
+        <section className="flex flex-col gap-3.5">
+          <div className="flex items-baseline justify-between gap-3">
+            <h2 className="m-0 text-[22px] leading-7">Populaire quizzen</h2>
+            <Link href="/quizzen?filter=populair" className="whitespace-nowrap text-[15px] font-extrabold no-underline">
+              Alle quizzen
+            </Link>
+          </div>
+          <div className="grid grid-cols-2 gap-3 m:grid-cols-3 m:gap-4 lg:grid-cols-4">
+            {popular.map((quiz, index) => (
+              <QuizCard
+                key={quiz.id}
+                href={quizHref(quiz)}
+                title={quiz.title}
+                reference={quiz.reference}
+                questionCount={quiz.questionCount}
+                kickerTone={KICKER_TONES[index % KICKER_TONES.length]}
+                imageUrl={quiz.cover}
+                seed={quiz.slug}
+                played={playedOf(quiz)}
+              />
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

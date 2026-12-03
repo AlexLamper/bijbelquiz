@@ -19,6 +19,9 @@ export const MAIN_NAV: NavLink[] = [
   { label: 'Premium', href: '/premium' },
 ];
 
+/** The signed-in home, shown before "Quizzen" in the header and phone menu. */
+export const DASHBOARD_LINK: NavLink = { label: 'Dashboard', href: '/dashboard' };
+
 export const FOOTER_NAV: { title: string; links: NavLink[] }[] = [
   {
     title: 'Spelen',

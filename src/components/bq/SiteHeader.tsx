@@ -14,7 +14,7 @@ import { Container } from './Container';
 import { Logo } from './Logo';
 import { Modal } from './Modal';
 import { StatPill } from './Pill';
-import { ACCOUNT_NAV, MAIN_NAV, isActivePath } from './nav';
+import { ACCOUNT_NAV, DASHBOARD_LINK, MAIN_NAV, isActivePath, type NavLink } from './nav';
 
 /**
  * The 68px white header of every content page.
@@ -62,6 +62,8 @@ export function SiteHeader({ preview }: { preview?: SiteHeaderPreview }) {
   const signedIn = status === 'authenticated' && Boolean(session?.user);
   const user: HeaderUser | undefined = session?.user;
   const xp = typeof user?.xp === 'number' ? user.xp : stats?.xp;
+  // Signed-in readers get "Dashboard" in front of the public links.
+  const mainNav = signedIn ? [DASHBOARD_LINK, ...MAIN_NAV] : MAIN_NAV;
 
   React.useEffect(() => {
     setMenuOpen(false);
@@ -73,7 +75,7 @@ export function SiteHeader({ preview }: { preview?: SiteHeaderPreview }) {
         <Logo href={signedIn ? '/dashboard' : '/'} className="justify-self-start" />
 
         <nav aria-label="Hoofdmenu" className="col-start-2 hidden items-center gap-8 m:flex">
-          {MAIN_NAV.map((link) => {
+          {mainNav.map((link) => {
             const active = isActivePath(pathname, link.href, link.also);
             return (
               <Link
@@ -128,7 +130,7 @@ export function SiteHeader({ preview }: { preview?: SiteHeaderPreview }) {
         </div>
       </Container>
 
-      <MobileMenu open={menuOpen} onOpenChange={setMenuOpen} signedIn={signedIn} isAdmin={user?.role === 'admin'} name={user?.name} xp={xp} streak={stats?.streak} />
+      <MobileMenu open={menuOpen} onOpenChange={setMenuOpen} mainNav={mainNav} signedIn={signedIn} isAdmin={user?.role === 'admin'} name={user?.name} xp={xp} streak={stats?.streak} />
     </header>
   );
 }
@@ -138,6 +140,7 @@ export function SiteHeader({ preview }: { preview?: SiteHeaderPreview }) {
 interface MobileMenuProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
+  mainNav: NavLink[];
   signedIn: boolean;
   isAdmin?: boolean;
   name?: string | null;
@@ -145,7 +148,7 @@ interface MobileMenuProps {
   streak?: number;
 }
 
-function MobileMenu({ open, onOpenChange, signedIn, isAdmin, name, xp, streak }: MobileMenuProps) {
+function MobileMenu({ open, onOpenChange, mainNav, signedIn, isAdmin, name, xp, streak }: MobileMenuProps) {
   const pathname = usePathname();
   const linkClass = (active: boolean) =>
     cn(
@@ -156,7 +159,7 @@ function MobileMenu({ open, onOpenChange, signedIn, isAdmin, name, xp, streak }:
   return (
     <Modal open={open} onOpenChange={onOpenChange} title="Menu" hideTitle presentation="sheet" size="sm" className="m:hidden">
       <nav aria-label="Hoofdmenu" className="-mt-2 flex flex-col gap-1">
-        {MAIN_NAV.map((link) => (
+        {mainNav.map((link) => (
           <Link key={link.href} href={link.href} aria-current={isActivePath(pathname, link.href, link.also) ? 'page' : undefined} className={linkClass(isActivePath(pathname, link.href, link.also))}>
             {link.label}
           </Link>
@@ -176,7 +179,7 @@ function MobileMenu({ open, onOpenChange, signedIn, isAdmin, name, xp, streak }:
                 </span>
               </div>
             </div>
-            {ACCOUNT_NAV.map((link) => (
+            {ACCOUNT_NAV.filter((link) => link.href !== DASHBOARD_LINK.href).map((link) => (
               <Link key={link.href} href={link.href} className={linkClass(isActivePath(pathname, link.href))}>
                 {link.label === 'Instellingen' ? <Settings className="mr-2.5 size-5" strokeWidth={2.2} aria-hidden="true" /> : <User className="mr-2.5 size-5" strokeWidth={2.2} aria-hidden="true" />}
                 {link.label}
