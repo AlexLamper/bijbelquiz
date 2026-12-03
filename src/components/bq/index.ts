@@ -48,4 +48,4 @@ export { SiteShell, chromeFor, type ChromeMode } from './SiteShell';
 export { AdminShell, AdminPageHeader } from './AdminShell';
 export { AdminNav } from './AdminNav';
 export { ThemeToggle } from './ThemeToggle';
-export { MAIN_NAV, FOOTER_NAV, ACCOUNT_NAV, isActivePath, type NavLink } from './nav';
+export { MAIN_NAV, FOOTER_NAV, ACCOUNT_NAV, DASHBOARD_LINK, isActivePath, type NavLink } from './nav';

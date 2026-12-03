@@ -37,7 +37,7 @@ export interface BrowseQuiz {
   reference: string | null;
   questionCount: number;
   rewardXp: number;
-  /** A real cover of this quiz (thumbnail when there is one); null draws the scene. */
+  /** The quiz's nature photo (thumbnail when there is one); null only draws the fallback scene. */
   cover: string | null;
   book: BrowseBook | null;
   chapterFrom: number | null;

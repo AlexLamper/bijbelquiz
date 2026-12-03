@@ -11,25 +11,18 @@
 import mongoose from 'mongoose';
 
 import { connectDB, UserProgress } from '@/database';
-import { hasScene } from '@/components/bq/QuizScene';
-import { quizThumbnailUrl } from '@/lib/quiz-image';
+import { quizThumbnailUrl, resolveQuizImageUrl } from '@/lib/quiz-image';
 import { loadQuizIndex, type LoadQuizIndexOptions, type QuizIndexCategory, type QuizIndexQuiz } from '@/lib/quiz-index-data';
 import { browseBook, referenceFor, type BrowseQuiz } from '@/lib/quiz-browse-shape';
 
-/** The numbered placeholder covers, which say nothing about the quiz. */
-const PLACEHOLDER_COVER = /^\/images\/quizzes\/img\d+\.png$/i;
-
 /**
- * A cover only when it belongs to this quiz. The designs draw a scene for
- * every quiz; a category picture or a numbered placeholder would put the same
- * image on dozens of tiles, so those fall back to the scene. A quiz with a
- * scene of its own in the approved designs keeps that scene.
+ * The cover of a card: the thumbnail of the quiz's nature photo. `quiz.imageUrl`
+ * is already resolved by `loadQuizIndex` (see `resolveQuizImageUrl`), so every
+ * quiz has one - the hand-drawn scenes are no longer used in browse cards. A
+ * custom external cover has no thumbnail and is used as it is.
  */
-function coverOf(quiz: QuizIndexQuiz, categoryImage: string | undefined): string | null {
-  if (hasScene(quiz.title)) return null;
-  const image = quiz.imageUrl;
-  if (!image || PLACEHOLDER_COVER.test(image)) return null;
-  if (categoryImage && image === categoryImage) return null;
+function coverOf(quiz: QuizIndexQuiz): string {
+  const image = resolveQuizImageUrl(quiz);
   return quizThumbnailUrl(image) ?? image;
 }
 
@@ -69,7 +62,7 @@ export function toBrowseQuiz(
     reference: book ? referenceFor(book.title, quiz.chapterFrom, quiz.chapterTo) : categoryTitle,
     questionCount: quiz.questionCount,
     rewardXp: quiz.rewardXp ?? 50,
-    cover: coverOf(quiz, category?.imageUrl),
+    cover: coverOf(quiz),
     book,
     chapterFrom: book ? quiz.chapterFrom : null,
     chapterTo: book ? quiz.chapterTo : null,

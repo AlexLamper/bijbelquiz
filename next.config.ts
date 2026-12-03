@@ -119,6 +119,15 @@ const nextConfig: NextConfig = {
         ]
       },
       {
+        // The nature cover pool never changes in place: a replaced photo gets a
+        // new number (scripts/nature-photo-ids.json is append-only), so the
+        // files can be cached for good by browsers, the CDN and the apps.
+        source: "/images/quizzes/nature/:path*",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        ]
+      },
+      {
         // Apple refuses an association file that is not served as JSON, and
         // this one has no extension for Next to infer the type from.
         source: "/.well-known/apple-app-site-association",

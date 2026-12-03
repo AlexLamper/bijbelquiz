@@ -22,6 +22,9 @@ export const MAIN_NAV: NavLink[] = [
   { labelKey: 'bq.nav.premium', href: localizePath('/premium') },
 ];
 
+/** The signed-in home, shown before "Quizzen" in the header and phone menu. */
+export const DASHBOARD_LINK: NavLink = { labelKey: 'bq.nav.dashboard', href: localizePath('/dashboard') };
+
 /** A group `titleKey` of 'brand' renders the site's brand name. */
 export const FOOTER_NAV: { titleKey: string; links: NavLink[] }[] = [
   {
