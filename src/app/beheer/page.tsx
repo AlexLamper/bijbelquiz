@@ -188,7 +188,7 @@ export default async function AdminDashboard() {
           </StatNote>
           <ArrowLink href="/beheer/gebruikers">Alle gebruikers</ArrowLink>
         </StatCard>
-        <StatCard label="Premium" value={nl.format(countedPremium)} icon={<CrownIcon />} tone="gold">
+        <StatCard label="Premium" value={nl.format(countedPremium)} icon={<CrownIcon />} tone="gold" href="/beheer/premium">
           <StatNote>
             {pct.format(countedPremiumShare)}% van de accounts
             {internalExcluded > 0 && ` · ${internalExcluded} testaccounts niet meegeteld`}
@@ -196,6 +196,10 @@ export default async function AdminDashboard() {
           <span className="tabular text-xs font-bold leading-4 text-ink-muted">
             Proef {byKind.trial.total} · Betaald {byKind.paid.total} · Levenslang {byKind.lifetime}
             {byKind.group > 0 && ` · Groep ${byKind.group}`}
+          </span>
+          <span className="inline-flex items-center gap-1 text-xs font-extrabold text-lapis">
+            Wie heeft Premium
+            <ChevronRight className="size-3.5" strokeWidth={2.6} aria-hidden="true" />
           </span>
         </StatCard>
         <StatCard label="Actief (7 dagen)" value={nl.format(active.days7.total)} icon={<PulseIcon />} tone="lapis">
@@ -450,16 +454,19 @@ function StatCard({
   value,
   icon,
   tone,
+  href,
   children,
 }: {
   label: string;
   value: string;
   icon: React.ReactNode;
   tone: 'lapis' | 'gold';
+  /** With a link the whole card opens that page (the Premium card does). */
+  href?: string;
   children?: React.ReactNode;
 }) {
-  return (
-    <div className="flex min-w-0 flex-col gap-1.5 rounded-[16px] border border-line bg-card px-[18px] py-4">
+  const body = (
+    <>
       <span className="flex items-center justify-between gap-2">
         <span className="text-[13px] font-bold leading-[18px] text-ink-muted">{label}</span>
         <span
@@ -474,7 +481,14 @@ function StatCard({
       </span>
       <span className="tabular text-[28px] font-extrabold leading-[34px] tracking-[-0.01em] text-ink">{value}</span>
       {children}
-    </div>
+    </>
+  );
+  const shell = 'flex min-w-0 flex-col gap-1.5 rounded-[16px] border border-line bg-card px-[18px] py-4';
+  if (!href) return <div className={shell}>{body}</div>;
+  return (
+    <Link href={href} className={cn(shell, 'text-ink no-underline transition-colors hover:border-input-line hover:text-ink')}>
+      {body}
+    </Link>
   );
 }
 

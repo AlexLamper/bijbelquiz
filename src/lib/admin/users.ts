@@ -56,8 +56,12 @@ export interface AdminUserRow {
   signupMethod: MethodKey;
   lastActiveAt: string | null;
   lastSeenPlatform: PlatformKey | null;
-  /** `status`: how the account has Premium (trial, paid, lifetime, ...), in one answer; null without Premium. */
-  premium: PremiumSummary & { status: PremiumStatus | null };
+  /**
+   * `status`: how the account has Premium (trial, paid, lifetime, ...), in one
+   * answer; null without Premium. `paid`: the real money this account paid, so
+   * a list row can say whether it ever paid without a second query.
+   */
+  premium: PremiumSummary & { status: PremiumStatus | null; paid: PaidSummary };
   quizzesPlayed: number;
   xp: number;
   level: number;
@@ -154,7 +158,8 @@ export function premiumSourceFilter(source: PremiumSource, now: Date): Record<st
   }
 }
 
-function anyPremiumFilter(now: Date) {
+/** Mongo condition: the account has Premium right now, from any source. */
+export function anyPremiumFilter(now: Date) {
   return { $or: PREMIUM_SOURCES.map((source) => premiumSourceFilter(source, now)) };
 }
 
@@ -286,7 +291,7 @@ function toRow(
     signupMethod: deriveSignupMethod(user),
     lastActiveAt: iso(laterOf(user.lastActiveAt, user.lastPlayedAt)),
     lastSeenPlatform: isSignupPlatform(user.lastSeenPlatform) ? user.lastSeenPlatform : null,
-    premium: { ...summarizePremium(user, now.getTime()), status: premiumStatus(user, paid, now) },
+    premium: { ...summarizePremium(user, now.getTime()), status: premiumStatus(user, paid, now), paid },
     quizzesPlayed: user.quizzesPlayed ?? 0,
     xp: user.xp ?? 0,
     level: user.level ?? getLevelInfo(user.xp ?? 0).level,

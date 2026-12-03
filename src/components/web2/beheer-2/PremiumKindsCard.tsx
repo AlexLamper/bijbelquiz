@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-import { AdminSection, AdminSectionHead } from '@/components/web2/beheer/ui';
+import { AdminSection, AdminSectionHead, ArrowLink } from '@/components/web2/beheer/ui';
 import type { PremiumBreakdown } from '@/lib/admin/premium-status';
 import { cn } from '@/lib/utils';
 
@@ -9,7 +9,7 @@ const nl = new Intl.NumberFormat('nl-NL');
 /**
  * "Hoe hebben ze Premium?" on /beheer: every account with Premium now, by how
  * it has it - free trial, paid subscription, lifetime, group licence or given
- * by beheer. Each tile opens the user list filtered on that kind.
+ * by beheer. Each tile opens the Premium page filtered on that kind.
  */
 export function PremiumKindsCard({ breakdown }: { breakdown: PremiumBreakdown }) {
   const tiles: Array<{ kind: string; label: string; value: number; note: string; tone: string }> = [
@@ -48,12 +48,13 @@ export function PremiumKindsCard({ breakdown }: { breakdown: PremiumBreakdown })
       <AdminSectionHead
         title="Hoe hebben ze Premium?"
         description={`${nl.format(breakdown.total)} accounts met Premium, testaccounts niet meegeteld. ${nl.format(paying)} ${paying === 1 ? 'heeft' : 'hebben'} echt betaald (abonnement of levenslang); proefperiodes hebben nog niets betaald. Klik voor de lijst.`}
+        action={<ArrowLink href="/beheer/premium">Wie heeft Premium</ArrowLink>}
       />
       <div className="grid grid-cols-2 gap-3 m:grid-cols-3 min-[1101px]:grid-cols-5">
         {tiles.map((tile) => (
           <Link
             key={tile.kind}
-            href={`/beheer/gebruikers?kind=${tile.kind}&test=exclude`}
+            href={`/beheer/premium?filter=${tile.kind}&test=exclude`}
             className="flex min-w-0 flex-col gap-1 rounded-[12px] border border-line px-4 py-3 no-underline hover:border-input-line hover:bg-chip/50"
           >
             <span className="text-[13px] font-bold text-ink-muted">{tile.label}</span>

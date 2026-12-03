@@ -104,14 +104,19 @@ for accounts from before that was stored, a store subscription without any
 real store charge counts as the trial. The user detail re-reads a store
 subscription from RevenueCat before answering.
 
-The user detail also has `premium.paid`: `{ count, totalCents, lastAt,
-lastAmount, lastCurrency, lastPlan, store, stripe, lastAmountByPlan }` - real
-charges only (completed, not sandbox).
+Every user row (and the user detail) also has `premium.paid`: `{ count,
+totalCents, lastAt, lastAmount, lastCurrency, lastPlan, store, stripe,
+lastAmountByPlan }` - real charges only (completed, not sandbox). `count: 0`
+means nobody ever paid for this account, whatever its Premium says.
 
 The users list takes `kind=<kind>` as a filter. The overview has
 `premium.byKind`: `{ total, trial: { total, renews, cancelled }, paid: {
-total, yearly, monthly, other, cancelled }, lifetime, group, manual }`, test
-accounts left out.
+total, yearly, monthly, other, cancelled }, lifetime, group, manual,
+byChannel }`, test accounts left out. `byChannel` keys the purchase channel
+(`website`, `app_store`, `play_store`, `app`, plus `geen` for Premium nobody
+bought - a group licence or a grant from beheer - and `onbekend` for a
+purchase whose channel is not known) to `{ total, paying }`, where `paying` is
+the part that really paid (charged subscription or lifetime).
 
 ## 1. Overview
 
@@ -517,6 +522,54 @@ Response `200 { "ok": true, "quiz": QuizRow }`.
   }
 }
 ```
+
+## 9. Premium
+
+`GET /api/mobile/admin/premium`
+
+Who has Premium right now and how, with the account list for one bucket. Backs
+`/beheer/premium` on the website and the Premium section of the app's Beheer
+screen - both show the same thing.
+
+Query:
+
+| param | values | meaning |
+|---|---|---|
+| `filter` | `all` (default), `paid`, `trial`, `lifetime`, `group`, `manual`, `none` | which accounts the list holds; `all` is everyone with Premium, `none` everyone without |
+| `q` | text | search on name or e-mail |
+| `test` | `include` (default), `exclude`, `only` | test/reviewer accounts in the list (never in the counts) |
+| `sort` | as on the users list | default `premiumUntil` desc, or `createdAt` desc for `filter=none` |
+| `order` | `asc`, `desc` | |
+| `page`, `pageSize` | 1.., 1..100 (default 25) | |
+
+```json
+{
+  "generatedAt": "2026-12-03T09:12:00.000Z",
+  "totalAccounts": 1840,
+  "internalExcluded": 3,
+  "realAccounts": 1837,
+  "withPremium": 142,
+  "withoutPremium": 1695,
+  "paying": 118,
+  "subscriptions": 96,
+  "byKind": { "total": 142, "trial": { "...": 0 }, "paid": { "...": 0 }, "lifetime": 22, "group": 8, "manual": 12, "byChannel": { "website": { "total": 61, "paying": 55 } } },
+  "filter": "all",
+  "page": 1,
+  "pageSize": 25,
+  "total": 142,
+  "pages": 6,
+  "users": ["AdminUserRow, exactly as on the users list (2), with premium.status and premium.paid"]
+}
+```
+
+- `withPremium` equals `byKind.total`: accounts with Premium now, test
+  accounts left out. `withoutPremium` is `realAccounts - withPremium`.
+- `paying` = `byKind.paid.total + byKind.lifetime` (really paid);
+  `subscriptions` = `byKind.paid.total + byKind.trial.total` (a running
+  subscription, trials included).
+- `total` / `pages` describe the filtered list, not all accounts; the counts
+  above are always for everyone, so the tiles do not move when the list is
+  filtered or searched.
 
 ## Changes to existing app endpoints (additive)
 

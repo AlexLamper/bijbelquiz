@@ -6,6 +6,7 @@ import { MongoMemoryServer } from 'mongodb-memory-server-core';
 
 import { AnalyticsEvent, Category, Payment, Quiz, User, UserProgress, WebhookEvent, connectDB } from '@/database';
 import { getAdminOverview } from '@/lib/admin/overview';
+import { getPremiumOverview, listPremiumAccounts, premiumListQuery } from '@/lib/admin/premium-overview';
 import { classifyPayment, formatMoneyCents, paidPeriodCoversNow, summarizeRevenue } from '@/lib/admin/revenue';
 import {
   amsterdamWindowDays,
@@ -397,6 +398,111 @@ describe('/beheer overview', () => {
     assert.equal(byEmail.get('gwen@test.local')?.isPremium, false);
     const all = await User.find().select('email').lean();
     assert.equal(all.length, 13);
+  });
+});
+
+describe('/beheer/premium', () => {
+  test('the buckets add up to everyone with Premium, and the rest has none', async () => {
+    const overview = await getPremiumOverview(now);
+    assert.equal(overview.totalAccounts, 13);
+    assert.equal(overview.internalExcluded, 2);
+    assert.equal(overview.realAccounts, 11);
+    // alice (website subscription), bob (lifetime), carol (store subscription),
+    // dave (group licence), frank (given by beheer), the look-alike (website).
+    assert.equal(overview.withPremium, 6);
+    assert.equal(overview.withoutPremium, 5);
+    const { byKind } = overview;
+    assert.equal(byKind.trial.total + byKind.paid.total + byKind.lifetime + byKind.group + byKind.manual, byKind.total);
+    assert.equal(byKind.paid.total, 3);
+    assert.equal(byKind.lifetime, 1);
+    assert.equal(byKind.group, 1);
+    assert.equal(byKind.manual, 1);
+    assert.equal(byKind.trial.total, 0);
+    // Really paid: the charged subscriptions and the lifetime buyer. A group
+    // licence member and Premium given by beheer never paid.
+    assert.equal(overview.paying, 4);
+    assert.equal(overview.subscriptions, 3);
+  });
+
+  test('the purchase channel separates the website from the app', async () => {
+    const { byKind } = await getPremiumOverview(now);
+    assert.deepEqual(byKind.byChannel.website, { total: 3, paying: 3 });
+    assert.deepEqual(byKind.byChannel.app, { total: 1, paying: 1 });
+    // A group licence and a grant from beheer are no purchase at all.
+    assert.deepEqual(byKind.byChannel.geen, { total: 2, paying: 0 });
+    // Everything that was bought has a known channel here.
+    assert.deepEqual(byKind.byChannel.onbekend, { total: 0, paying: 0 });
+    assert.deepEqual(byKind.byChannel.app_store, { total: 0, paying: 0 });
+    const summed = Object.values(byKind.byChannel).reduce((total, row) => total + row.total, 0);
+    assert.equal(summed, byKind.total);
+  });
+
+  test('each bucket lists exactly its own accounts, and says what was paid', async () => {
+    const lifetime = await listPremiumAccounts('lifetime', {}, now);
+    assert.deepEqual(
+      lifetime.users.map((row) => row.email),
+      ['bob@test.local'],
+    );
+    assert.equal(lifetime.users[0].premium.status?.kind, 'lifetime');
+    assert.equal(lifetime.users[0].premium.status?.endsAt, null);
+    // 7499 came in; the 2000 refunded is off the revenue, not off this charge.
+    assert.equal(lifetime.users[0].premium.paid.count, 1);
+    assert.equal(lifetime.users[0].premium.paid.totalCents, 7499);
+
+    // Test accounts are in the list unless asked otherwise, so the reviewer's
+    // store subscription is here while the figures above stay at 3.
+    const paid = await listPremiumAccounts('paid', {}, now);
+    assert.equal(paid.total, 4);
+    assert.equal((await listPremiumAccounts('paid', { test: 'exclude' }, now)).total, 3);
+    const carol = paid.users.find((row) => row.email === 'carol@test.local')!;
+    assert.equal(carol.premium.status?.channel, 'app');
+    assert.equal(carol.premium.status?.plan, 'monthly');
+    assert.equal(carol.premium.paid.store, true);
+
+    // Given by beheer: Premium, but no money - frank's only charge is test mode.
+    const manual = await listPremiumAccounts('manual', { test: 'exclude' }, now);
+    assert.deepEqual(
+      manual.users.map((row) => row.email),
+      ['frank@test.local'],
+    );
+    assert.equal(manual.users[0].premium.paid.count, 0);
+
+    const none = await listPremiumAccounts('none', {}, now);
+    assert.equal(none.total, 5);
+    assert.deepEqual(
+      none.users.map((row) => row.email).sort(),
+      ['erin@test.local', 'gina@test.local', 'gwen@test.local', 'hank@test.local', 'ivy@test.local'],
+    );
+    assert.equal(none.users[0].premium.status, null);
+  });
+
+  test('the bucket decides the query, and a sort in the URL still wins', () => {
+    assert.deepEqual(
+      [premiumListQuery('all', {}).premium, premiumListQuery('all', {}).kind],
+      ['yes', null],
+    );
+    assert.deepEqual(
+      [premiumListQuery('trial', {}).premium, premiumListQuery('trial', {}).kind],
+      [null, 'trial'],
+    );
+    assert.equal(premiumListQuery('none', {}).premium, 'no');
+    assert.equal(premiumListQuery('paid', {}).sort, 'premiumUntil');
+    assert.equal(premiumListQuery('none', {}).sort, 'createdAt');
+    assert.equal(premiumListQuery('paid', { sort: 'name', order: 'asc' }).sort, 'name');
+  });
+
+  test('searching and hiding test accounts narrows the list, never the counts', async () => {
+    const searched = await listPremiumAccounts('all', { q: 'carol' }, now);
+    assert.equal(searched.total, 1);
+    assert.equal(searched.users[0].email, 'carol@test.local');
+    // The reviewer and the dev account hold Premium on purpose: in the list
+    // when asked for, flagged, and never in the figures above it.
+    const withTests = await listPremiumAccounts('all', { test: 'include' }, now);
+    assert.equal(withTests.total, 8);
+    assert.equal(withTests.users.filter((row) => row.isInternal).length, 2);
+    const without = await listPremiumAccounts('all', { test: 'exclude' }, now);
+    assert.equal(without.total, 6);
+    assert.equal((await getPremiumOverview(now)).withPremium, 6);
   });
 });
 

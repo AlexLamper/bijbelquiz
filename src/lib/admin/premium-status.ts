@@ -2,9 +2,23 @@ import mongoose from 'mongoose';
 
 import { Payment } from '@/database';
 import { getPremiumSnapshot, manualGrantActive } from '@/lib/premium-state';
-import { PREMIUM_KIND_LABELS, PREMIUM_KINDS, type PremiumKind } from '@/lib/admin/premium-kind-labels';
+import {
+  PREMIUM_CHANNEL_KEYS,
+  PREMIUM_CHANNEL_LABELS,
+  PREMIUM_KIND_LABELS,
+  PREMIUM_KINDS,
+  type PremiumChannelKey,
+  type PremiumKind,
+} from '@/lib/admin/premium-kind-labels';
 
-export { PREMIUM_KIND_LABELS, PREMIUM_KINDS, type PremiumKind };
+export {
+  PREMIUM_CHANNEL_KEYS,
+  PREMIUM_CHANNEL_LABELS,
+  PREMIUM_KIND_LABELS,
+  PREMIUM_KINDS,
+  type PremiumChannelKey,
+  type PremiumKind,
+};
 
 /**
  * One plain answer for beheer: HOW does this account have Premium, has money
@@ -369,6 +383,29 @@ export interface PremiumBreakdown {
   lifetime: number;
   group: number;
   manual: number;
+  /**
+   * Where the Premium was bought: the website (Stripe), the App Store or
+   * Google Play. `onbekend` holds the accounts that bought nothing - a group
+   * licence or Premium given by beheer. `paying` is the part of each that
+   * really paid (a subscription that has been charged, or lifetime).
+   */
+  byChannel: Record<PremiumChannelKey, { total: number; paying: number }>;
+}
+
+function emptyByChannel(): PremiumBreakdown['byChannel'] {
+  return Object.fromEntries(PREMIUM_CHANNEL_KEYS.map((key) => [key, { total: 0, paying: 0 }])) as PremiumBreakdown['byChannel'];
+}
+
+export function emptyPremiumBreakdown(): PremiumBreakdown {
+  return {
+    total: 0,
+    trial: { total: 0, renews: 0, cancelled: 0 },
+    paid: { total: 0, yearly: 0, monthly: 0, other: 0, cancelled: 0 },
+    lifetime: 0,
+    group: 0,
+    manual: 0,
+    byChannel: emptyByChannel(),
+  };
 }
 
 /**
@@ -382,18 +419,17 @@ export async function premiumBreakdown(
 ): Promise<PremiumBreakdown> {
   const real = users.filter((user) => !internalIds.has(String(user._id)));
   const paid = await paidSummaries(real.map((user) => String(user._id)));
-  const out: PremiumBreakdown = {
-    total: 0,
-    trial: { total: 0, renews: 0, cancelled: 0 },
-    paid: { total: 0, yearly: 0, monthly: 0, other: 0, cancelled: 0 },
-    lifetime: 0,
-    group: 0,
-    manual: 0,
-  };
+  const out = emptyPremiumBreakdown();
   for (const user of real) {
     const status = premiumStatus(user, paid.get(String(user._id)) ?? EMPTY_PAID, now);
     if (!status) continue;
     out.total += 1;
+    // Group licences and grants are no purchase; a missing channel on something
+    // that WAS bought stays "onbekend", so it stands out.
+    const channel =
+      out.byChannel[status.channel ?? (status.kind === 'group' || status.kind === 'manual' ? 'geen' : 'onbekend')];
+    channel.total += 1;
+    if (status.kind === 'paid' || status.kind === 'lifetime') channel.paying += 1;
     if (status.kind === 'trial') {
       out.trial.total += 1;
       if (status.renews === false) out.trial.cancelled += 1;
