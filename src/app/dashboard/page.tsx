@@ -8,8 +8,6 @@ import {
   ContinueBookCard,
   LevelCard,
   QuizOfTheDayCard,
-  TopicTiles,
-  type TopicTile,
 } from '@/components/web2/browsing/DashboardParts';
 import { SeasonCard } from '@/components/web2/browsing/SeasonCard';
 import { connectDB, User } from '@/database';
@@ -17,13 +15,11 @@ import { authOptions } from '@/lib/auth';
 import { getLevelInfo } from '@/lib/gamification';
 import { loadBrowseCatalogue } from '@/lib/quiz-browse';
 import {
-  bookGroups,
   continueInBook,
   pickPopular,
   playedOf,
   quizHref,
   referenceFor,
-  themeGroups,
   type BrowseQuiz,
 } from '@/lib/quiz-browse-shape';
 import { nextAmsterdamMidnight, secondsUntilNextAmsterdamMidnight } from '@/lib/quiz-of-the-day';
@@ -77,26 +73,6 @@ async function quizOfTheDay(catalogue: BrowseQuiz[]): Promise<BrowseQuiz | null>
   };
 }
 
-function topicTiles(quizzes: BrowseQuiz[]): TopicTile[] {
-  const otBooks = bookGroups(quizzes, 'OT').length;
-  const ntBooks = bookGroups(quizzes, 'NT').length;
-  const themes = themeGroups(quizzes);
-  const general = themes.find((group) => /algemeen/i.test(`${group.key} ${group.title}`));
-  const tiles: TopicTile[] = [];
-  if (otBooks > 0) tiles.push({ key: 'ot', title: 'Oude Testament', detail: `${otBooks} ${otBooks === 1 ? 'boek' : 'boeken'}`, href: '/quizzen?filter=oude-testament' });
-  if (ntBooks > 0) tiles.push({ key: 'nt', title: 'Nieuwe Testament', detail: `${ntBooks} ${ntBooks === 1 ? 'boek' : 'boeken'}`, href: '/quizzen?filter=nieuwe-testament' });
-  if (themes.length > 0) {
-    tiles.push({
-      key: 'algemeen',
-      title: 'Algemeen',
-      detail: 'Hele Bijbel',
-      href: general ? `/quizzen?thema=${encodeURIComponent(general.key)}` : '/quizzen?filter=themas',
-    });
-    tiles.push({ key: 'themas', title: "Thema's", detail: 'Per thema', href: '/quizzen?filter=themas' });
-  }
-  return tiles;
-}
-
 export default async function DashboardPage() {
   const session = await getServerSession(authOptions);
   const userId = session?.user?.id;
@@ -123,7 +99,6 @@ export default async function DashboardPage() {
   const { quizzes } = await loadBrowseCatalogue(userId);
   const daily = await quizOfTheDay(quizzes);
   const popular = pickPopular(quizzes, 8);
-  const tiles = topicTiles(quizzes);
   const resume = continueInBook(quizzes);
 
   const xp = user?.xp || 0;
@@ -151,6 +126,16 @@ export default async function DashboardPage() {
         <p className="m-0 text-[17px] font-semibold leading-[23px] text-ink-muted">Ga verder waar je gebleven was, of begin aan iets nieuws.</p>
       </div>
 
+      {resume && (
+        <ContinueBookCard
+          next={resume.next}
+          book={resume.book}
+          played={resume.played}
+          total={resume.total}
+          allHref={`/quizzen?boek=${resume.book.slug}`}
+        />
+      )}
+
       <div className="grid grid-cols-1 items-stretch gap-4 lg:grid-cols-[2fr_1fr] lg:gap-6">
         {daily && <QuizOfTheDayCard quiz={daily} endsAt={dailyEndsAt} secondsLeft={dailySecondsLeft} />}
         <div className={daily ? undefined : 'lg:col-span-2'}>
@@ -169,19 +154,7 @@ export default async function DashboardPage() {
         </div>
       </div>
 
-      {resume && (
-        <ContinueBookCard
-          next={resume.next}
-          book={resume.book}
-          played={resume.played}
-          total={resume.total}
-          allHref={`/quizzen?boek=${resume.book.slug}`}
-        />
-      )}
-
       <SeasonCard />
-
-      <TopicTiles tiles={tiles} />
 
       {popular.length > 0 && (
         <section className="flex flex-col gap-3.5">
