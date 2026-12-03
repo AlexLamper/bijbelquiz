@@ -487,7 +487,19 @@
       "waiting": "{name} is waiting for you",
       "duelLine": "Duel · {mine} - {theirs} · round {round}",
       "play": "Play",
-      "playTurnAria": "Play your turn against {name}"
+      "playTurnAria": "Play your turn against {name}",
+      "yourLevel": "Your level",
+      "levelWord": "Level",
+      "maxReached": "highest level reached",
+      "xpLeft": "{left} to go",
+      "streakOne": "{count} day in a row",
+      "streakMany": "{count} days in a row",
+      "playedCount": "{count} played",
+      "nextIn": "New quiz in {time}",
+      "lessThanMin": "less than 1m",
+      "timeHm": "{h}h {m}m",
+      "timeM": "{m}m",
+      "allIn": "All in {book}"
     },
     "browser": {
       "title": "Quizzes",

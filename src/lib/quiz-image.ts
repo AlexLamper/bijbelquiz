@@ -64,7 +64,7 @@ function bookGroupOfSlug(slug: string, bookCode?: string | null): BookGroupId | 
   if (direct) return direct.group;
   const bare = slug
     .replace(/^het-boek-/, '')
-    .replace(/-?(?:bijbelquiz-)?deel-\d+$/, '');
+    .replace(/-?(?:bijbelquiz-|bible-quiz-|quiz-)?(?:deel|part)-\d+$/, '');
   return bookBySlug(bare)?.group ?? null;
 }
 
@@ -75,7 +75,7 @@ export function natureCoverNumber(slug: string, bookCode?: string | null): numbe
   if (!group) return (hashOf(key) % NATURE_COVER_COUNT) + 1;
 
   const pool = NATURE_GROUPS[GROUP_OF_BOOK_GROUP[group]];
-  const part = key.match(/^(.*?)-?(?:bijbelquiz-)?deel-(\d+)$/);
+  const part = key.match(/^(.*?)-?(?:bijbelquiz-|bible-quiz-|quiz-)?(?:deel|part)-(\d+)$/);
   // Consecutive parts of one series walk through the pool, so two neighbours
   // never share a photo (until the pool wraps).
   const offset = part ? hashOf(part[1]) + Number(part[2]) : hashOf(key);

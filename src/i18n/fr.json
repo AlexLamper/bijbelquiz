@@ -487,7 +487,19 @@
       "waiting": "{name} vous attend",
       "duelLine": "Duel · {mine} - {theirs} · manche {round}",
       "play": "Jouer",
-      "playTurnAria": "Jouez votre tour contre {name}"
+      "playTurnAria": "Jouez votre tour contre {name}",
+      "yourLevel": "Ton niveau",
+      "levelWord": "Niveau",
+      "maxReached": "niveau maximum atteint",
+      "xpLeft": "encore {left}",
+      "streakOne": "{count} jour d'affilée",
+      "streakMany": "{count} jours d'affilée",
+      "playedCount": "{count} joués",
+      "nextIn": "Nouveau quiz dans {time}",
+      "lessThanMin": "moins d'1 min",
+      "timeHm": "{h}h {m}m",
+      "timeM": "{m}m",
+      "allIn": "Tout dans {book}"
     },
     "browser": {
       "title": "Quiz",

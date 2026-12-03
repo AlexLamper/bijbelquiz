@@ -4,12 +4,14 @@ import * as React from 'react';
 import { useRouter } from 'next/navigation';
 import { Clock } from 'lucide-react';
 
-/** "9u 12m", "12m" or "minder dan 1m" for a number of seconds. */
+import { t } from '@/i18n';
+
+/** "9u 12m", "12m" or "minder dan 1m" for a number of seconds (worded per language). */
 export function formatRemaining(seconds: number): string {
   const minutes = Math.floor(Math.max(0, seconds) / 60);
-  if (minutes < 1) return 'minder dan 1m';
+  if (minutes < 1) return t('browse.dash.lessThanMin');
   const hours = Math.floor(minutes / 60);
-  return hours > 0 ? `${hours}u ${minutes % 60}m` : `${minutes}m`;
+  return hours > 0 ? t('browse.dash.timeHm', { h: hours, m: minutes % 60 }) : t('browse.dash.timeM', { m: minutes });
 }
 
 /**
@@ -37,7 +39,7 @@ export function NextQuizCountdown({ endsAt, initialSeconds }: { endsAt: string; 
   return (
     <span className="flex items-center gap-1.5 whitespace-nowrap text-[13px] font-semibold text-ink-muted">
       <Clock className="size-3.5" strokeWidth={2.2} aria-hidden="true" />
-      Nieuwe quiz over {formatRemaining(seconds)}
+      {t('browse.dash.nextIn', { time: formatRemaining(seconds) })}
     </span>
   );
 }

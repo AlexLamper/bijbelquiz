@@ -1,14 +1,13 @@
 import * as React from 'react';
 import Link from 'next/link';
-import { BookOpen, ChevronRight, Crown, Cross, ScrollText } from 'lucide-react';
 
 import { Avatar, Button, FlameIcon, ProgressBar, QuizCover, quizMeta } from '@/components/bq';
-import { cn } from '@/lib/utils';
+import { t } from '@/i18n';
 import { playHref, type BrowseBook, type BrowseQuiz } from '@/lib/quiz-browse-shape';
 import { BookIcon, SwordsIcon } from './illustrations';
 import { NextQuizCountdown } from './NextQuizCountdown';
 
-const nl = new Intl.NumberFormat('nl-NL');
+const nl = new Intl.NumberFormat(t('bq.header.numberLocale'));
 
 /* ── Quiz van de dag ─────────────────────────────────────────────────────── */
 
@@ -17,7 +16,7 @@ export function QuizOfTheDayCard({ quiz, endsAt, secondsLeft }: { quiz: BrowseQu
   const meta = quizMeta(quiz.questionCount);
   return (
     <section
-      aria-label="Quiz van de dag"
+      aria-label={t('browse.dash.quizOfDay')}
       className="flex min-w-0 gap-4 rounded-[16px] border border-line bg-card p-4 max-m:gap-3.5 m:min-h-[180px] m:gap-6"
     >
       <span className="relative block size-[112px] shrink-0 self-start overflow-hidden rounded-[12px] m:size-[148px]">
@@ -29,7 +28,7 @@ export function QuizOfTheDayCard({ quiz, endsAt, secondsLeft }: { quiz: BrowseQu
           className="size-full !aspect-square !rounded-[12px]"
         />
         <span className="absolute bottom-2 left-2 rounded-full bg-white/95 px-2 py-[3px] text-[10px] font-black uppercase leading-none tracking-[0.06em] text-gold-text">
-          Quiz van de dag
+          {t('browse.dash.quizOfDay')}
         </span>
       </span>
       <div className="flex min-w-0 flex-1 flex-col justify-between gap-3 py-0.5">
@@ -48,54 +47,10 @@ export function QuizOfTheDayCard({ quiz, endsAt, secondsLeft }: { quiz: BrowseQu
         </div>
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
           <Button href={playHref(quiz)} size="md">
-            Speel nu
+            {t('browse.dash.playNow')}
           </Button>
           <NextQuizCountdown endsAt={endsAt} initialSeconds={secondsLeft} />
         </div>
-      </div>
-    </section>
-  );
-}
-
-/* ── Kies een onderwerp ──────────────────────────────────────────────────── */
-
-export interface TopicTile {
-  key: 'ot' | 'nt' | 'algemeen' | 'themas';
-  title: string;
-  detail: string;
-  href: string;
-}
-
-const TOPIC_LOOK: Record<TopicTile['key'], { circle: string; icon: React.ReactNode }> = {
-  ot: { circle: 'bg-green-tint text-green-text', icon: <ScrollText className="size-[18px]" strokeWidth={2.2} aria-hidden="true" /> },
-  nt: { circle: 'bg-lapis-wash text-lapis-text', icon: <Cross className="size-[18px]" strokeWidth={2.2} aria-hidden="true" /> },
-  algemeen: { circle: 'bg-gold-tint text-gold-text', icon: <BookOpen className="size-[18px]" strokeWidth={2.2} aria-hidden="true" /> },
-  themas: { circle: 'bg-coral-tint text-coral-text', icon: <Crown className="size-[18px]" strokeWidth={2.2} aria-hidden="true" /> },
-};
-
-export function TopicTiles({ tiles }: { tiles: TopicTile[] }) {
-  if (tiles.length === 0) return null;
-  return (
-    <section className="flex flex-col gap-3">
-      <h2 className="m-0 text-[22px] leading-7">Kies een onderwerp</h2>
-      <div className="grid grid-cols-1 gap-2.5 min-[480px]:grid-cols-2 m:grid-cols-4">
-        {tiles.map((tile) => {
-          const look = TOPIC_LOOK[tile.key];
-          return (
-            <Link
-              key={tile.key}
-              href={tile.href}
-              className="flex h-14 min-w-0 items-center gap-3 rounded-[14px] border border-line bg-card px-3.5 text-ink no-underline transition-colors hover:border-input-line hover:text-ink"
-            >
-              <span className={cn('flex size-9 shrink-0 items-center justify-center rounded-full', look.circle)}>{look.icon}</span>
-              <span className="flex min-w-0 flex-1 flex-col">
-                <span className="truncate text-[15px] font-extrabold leading-[19px]">{tile.title}</span>
-                <span className="truncate text-xs font-bold leading-4 text-ink-muted">{tile.detail}</span>
-              </span>
-              <ChevronRight className="size-4 shrink-0 text-ink-muted" strokeWidth={2.4} aria-hidden="true" />
-            </Link>
-          );
-        })}
       </div>
     </section>
   );
@@ -126,10 +81,10 @@ export function LevelCard({ summary }: { summary: LevelSummary }) {
   const { level, title, xp, nextLevelXp, progress, toNext, streak, quizzesPlayed } = summary;
   const fraction = Math.min(1, Math.max(0, progress / 100));
   return (
-    <section aria-label="Jouw niveau" className="flex min-w-0 items-center gap-5 rounded-[16px] border border-line bg-card p-4 m:min-h-[180px] m:px-5">
+    <section aria-label={t('browse.dash.yourLevel')} className="flex min-w-0 items-center gap-5 rounded-[16px] border border-line bg-card p-4 m:min-h-[180px] m:px-5">
       <div
         role="progressbar"
-        aria-label={toNext === null ? 'Hoogste level' : `Voortgang naar level ${level + 1}`}
+        aria-label={toNext === null ? t('browse.dash.highestLevel') : t('browse.dash.progressToLevel', { level: level + 1 })}
         aria-valuemin={0}
         aria-valuemax={100}
         aria-valuenow={Math.round(fraction * 100)}
@@ -152,31 +107,31 @@ export function LevelCard({ summary }: { summary: LevelSummary }) {
         </svg>
         <span className="absolute inset-0 flex flex-col items-center justify-center">
           <span className="font-display text-[32px] font-semibold leading-none text-lapis">{level}</span>
-          <span className="mt-0.5 text-[10px] font-extrabold uppercase tracking-[0.08em] text-ink-muted">Niveau</span>
+          <span className="mt-0.5 text-[10px] font-extrabold uppercase tracking-[0.08em] text-ink-muted">{t('browse.dash.levelWord')}</span>
         </span>
       </div>
       <div className="flex min-w-0 flex-1 flex-col gap-1">
-        <span className="text-xs font-extrabold uppercase tracking-[0.06em] text-ink-muted">Jouw niveau</span>
+        <span className="text-xs font-extrabold uppercase tracking-[0.06em] text-ink-muted">{t('browse.dash.yourLevel')}</span>
         <span className="truncate font-display text-xl font-semibold leading-6">{title}</span>
         <span className="text-[13px] font-bold text-ink-muted">
           {nextLevelXp === null ? (
             <>
-              <b className="text-ink">{nl.format(xp)}</b> XP · hoogste level bereikt
+              <b className="text-ink">{nl.format(xp)}</b> XP · {t('browse.dash.maxReached')}
             </>
           ) : (
             <>
-              <b className="text-ink">{nl.format(xp)}</b> / {nl.format(nextLevelXp)} XP · nog {nl.format(toNext ?? 0)}
+              <b className="text-ink">{nl.format(xp)}</b> / {nl.format(nextLevelXp)} XP · {t('browse.dash.xpLeft', { left: nl.format(toNext ?? 0) })}
             </>
           )}
         </span>
         <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-line-soft pt-2.5 text-[13px] font-extrabold">
           <span className="flex items-center gap-1.5">
             <FlameIcon size={16} className="shrink-0 text-coral" />
-            {nl.format(streak)} {streak === 1 ? 'dag' : 'dagen'} op rij
+            {t(streak === 1 ? 'browse.dash.streakOne' : 'browse.dash.streakMany', { count: nl.format(streak) })}
           </span>
           <span className="flex items-center gap-1.5 text-ink-muted">
             <BookIcon size={16} className="shrink-0 text-lapis" />
-            {nl.format(quizzesPlayed)} gespeeld
+            {t('browse.dash.playedCount', { count: nl.format(quizzesPlayed) })}
           </span>
         </div>
       </div>
@@ -192,17 +147,17 @@ export function LevelCard({ summary }: { summary: LevelSummary }) {
  * site keeps no half-played quizzes).
  */
 export function ContinueBookCard({ next, book, played, total, allHref, compact = false }: { next: BrowseQuiz; book: BrowseBook; played: number; total: number; allHref: string; compact?: boolean }) {
-  const detail = [book.title, next.chapterFrom ? `Hoofdstuk ${next.chapterFrom}` : null].filter(Boolean).join(' · ');
+  const detail = [book.title, next.chapterFrom ? t('browse.dash.chapter', { chapter: next.chapterFrom }) : null].filter(Boolean).join(' · ');
   return (
     <section className={compact ? 'flex w-full flex-col gap-2 min-[820px]:w-[360px] min-[820px]:shrink-0' : 'flex flex-col gap-3'}>
       <div className="flex items-baseline justify-between gap-3">
         {compact ? (
-          <h2 className="m-0 font-sans text-[13px] font-extrabold uppercase leading-5 tracking-wide text-ink-muted">Verder spelen</h2>
+          <h2 className="m-0 font-sans text-[13px] font-extrabold uppercase leading-5 tracking-wide text-ink-muted">{t('browse.dash.continue')}</h2>
         ) : (
-          <h2 className="m-0 text-[22px] leading-7">Verder spelen</h2>
+          <h2 className="m-0 text-[22px] leading-7">{t('browse.dash.continue')}</h2>
         )}
         <Link href={allHref} className={compact ? 'whitespace-nowrap text-[13px] font-extrabold no-underline' : 'whitespace-nowrap text-[15px] font-extrabold no-underline'}>
-          Alles in {book.title}
+          {t('browse.dash.allIn', { book: book.title })}
         </Link>
       </div>
       <div className={compact ? 'grid grid-cols-1' : 'grid grid-cols-1 gap-3 min-[560px]:grid-cols-2 lg:grid-cols-3'}>
@@ -215,7 +170,7 @@ export function ContinueBookCard({ next, book, played, total, allHref, compact =
             <span className="truncate font-display text-base font-semibold leading-5">{next.title}</span>
             <span className="truncate text-xs font-bold text-lapis-text">{detail}</span>
             <span className="flex items-center gap-2">
-              <ProgressBar value={total ? played / total : 0} tone="green" label={`${played} van ${total} quizzen uit ${book.title} gespeeld`} className="flex-1" />
+              <ProgressBar value={total ? played / total : 0} tone="green" label={t('browse.dash.bookProgress', { played, total, book: book.title })} className="flex-1" />
               <span className="text-xs font-extrabold text-ink-muted">
                 {played}/{total}
               </span>
@@ -240,7 +195,7 @@ export interface DuelTurn {
 export function DuelTurnCard({ duel }: { duel: DuelTurn }) {
   return (
     <section
-      aria-label={`Duel met ${duel.opponentName}, jouw beurt`}
+      aria-label={t('browse.dash.duelAria', { name: duel.opponentName })}
       className="flex items-center gap-3 rounded-[16px] border-[1.5px] border-coral-line bg-card px-4 py-3.5"
     >
       <span className="relative shrink-0">
@@ -255,15 +210,15 @@ export function DuelTurnCard({ duel }: { duel: DuelTurn }) {
       <span className="flex min-w-0 flex-grow flex-col gap-0.5">
         <span className="flex items-center gap-1.5 text-[11px] font-extrabold tracking-[0.06em] text-coral-text">
           <span aria-hidden="true" className="size-[7px] rounded-full bg-coral ring-[3px] ring-coral-tint" />
-          JOUW BEURT
+          {t('browse.dash.yourTurn')}
         </span>
-        <span className="truncate text-base font-extrabold">{duel.opponentName} wacht op jou</span>
+        <span className="truncate text-base font-extrabold">{t('browse.dash.waiting', { name: duel.opponentName })}</span>
         <span className="whitespace-nowrap text-[13px] font-semibold text-ink-muted">
-          Duel · {duel.myScore} - {duel.opponentScore} · ronde {duel.round}
+          {t('browse.dash.duelLine', { mine: duel.myScore, theirs: duel.opponentScore, round: duel.round })}
         </span>
       </span>
-      <Button href={`/duels/${duel.id}`} variant="danger" size="md" className="shrink-0" aria-label={`Speel je beurt tegen ${duel.opponentName}`}>
-        Speel
+      <Button href={`/duels/${duel.id}`} variant="danger" size="md" className="shrink-0" aria-label={t('browse.dash.playTurnAria', { name: duel.opponentName })}>
+        {t('browse.dash.play')}
       </Button>
     </section>
   );

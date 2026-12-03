@@ -519,7 +519,19 @@
       "waiting": "{name} wacht op jou",
       "duelLine": "Duel · {mine} - {theirs} · ronde {round}",
       "play": "Speel",
-      "playTurnAria": "Speel je beurt tegen {name}"
+      "playTurnAria": "Speel je beurt tegen {name}",
+      "yourLevel": "Jouw niveau",
+      "levelWord": "Niveau",
+      "maxReached": "hoogste level bereikt",
+      "xpLeft": "nog {left}",
+      "streakOne": "{count} dag op rij",
+      "streakMany": "{count} dagen op rij",
+      "playedCount": "{count} gespeeld",
+      "nextIn": "Nieuwe quiz over {time}",
+      "lessThanMin": "minder dan 1m",
+      "timeHm": "{h}u {m}m",
+      "timeM": "{m}m",
+      "allIn": "Alles in {book}"
     },
     "browser": {
       "title": "Quizzen",

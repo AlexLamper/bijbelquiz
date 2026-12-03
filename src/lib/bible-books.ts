@@ -248,6 +248,8 @@ export const BIBLE_BOOKS: BibleBook[] = [
 
 const BY_CODE = new Map(BIBLE_BOOKS.map((book) => [book.code, book]));
 const BY_SLUG = new Map(BIBLE_BOOKS.map((book) => [book.slug, book]));
+/** English book slugs ('song-of-solomon') to canonical code, for the intl quiz slugs. */
+const EN_CODE_BY_SLUG = new Map(EN_TITLES.map((title, i) => [slugify(title), EN_CODES[i]]));
 
 /** The book for a canonical code, or null for anything unrecognised. */
 export function bookByCode(code: string | null | undefined): BibleBook | null {
@@ -258,7 +260,15 @@ export function bookByCode(code: string | null | undefined): BibleBook | null {
 /** The book for a URL slug ("1-samuel"), or null for anything unrecognised. */
 export function bookBySlug(slug: string | null | undefined): BibleBook | null {
   if (!slug) return null;
-  return BY_SLUG.get(slug.toLowerCase()) ?? null;
+  const key = slug.toLowerCase();
+  const own = BY_SLUG.get(key);
+  if (own) return own;
+  // The intl quizzes of every language keep English series slugs
+  // ("isaiah-bible-quiz-part-3", "song-of-solomon-quiz-part-1"), whatever
+  // language the book names are shown in. The Dutch site never reads them.
+  if (isNlSite()) return null;
+  const code = EN_CODE_BY_SLUG.get(key);
+  return code ? BY_CODE.get(code) ?? null : null;
 }
 
 /** The book for a display name ("Daniël", "1 Korintiërs"), or null for anything unrecognised. */

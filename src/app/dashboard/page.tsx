@@ -26,12 +26,16 @@ import { nextAmsterdamMidnight, secondsUntilNextAmsterdamMidnight } from '@/lib/
 import { pickQuizOfTheDay } from '@/lib/quiz-of-the-day-pick';
 import { resolveQuizPassage } from '@/lib/quiz-passage';
 import { calculateNextStreak } from '@/lib/streak';
+import { t } from '@/i18n';
+import { isNlSite } from '@/config/site';
 
-export const metadata: Metadata = {
-  title: 'Dashboard - BijbelQuiz',
-  description: 'Jouw persoonlijke Bijbelquiz dashboard.',
-  robots: { index: false, follow: true },
-};
+export function generateMetadata(): Metadata {
+  return {
+    title: t('pages.dashboard.title'),
+    description: t('pages.dashboard.description'),
+    robots: { index: false, follow: true },
+  };
+}
 
 export const dynamic = 'force-dynamic';
 
@@ -107,9 +111,9 @@ export default async function DashboardPage() {
   // Resolved on the server in the reader's timezone, so the greeting does not
   // change between server render and hydration (the server runs in UTC).
   const hour = Number(
-    new Intl.DateTimeFormat('nl-NL', { hour: 'numeric', hour12: false, timeZone: 'Europe/Amsterdam' }).format(new Date()),
+    new Intl.DateTimeFormat(t('bq.header.numberLocale'), { hour: 'numeric', hour12: false, timeZone: isNlSite() ? 'Europe/Amsterdam' : undefined }).format(new Date()),
   );
-  const greeting = hour < 12 ? 'Goedemorgen' : hour < 18 ? 'Goedemiddag' : 'Goedenavond';
+  const greeting = hour < 12 ? t('pagesBody.dashboard.morning') : hour < 18 ? t('pagesBody.dashboard.afternoon') : t('pagesBody.dashboard.evening');
   const firstName = session.user.name?.trim().split(/\s+/)[0];
 
   const now = new Date();
@@ -124,7 +128,7 @@ export default async function DashboardPage() {
             {greeting}
             {firstName ? `, ${firstName}` : ''}
           </h1>
-          <p className="m-0 text-[17px] font-semibold leading-[23px] text-ink-muted">Ga verder waar je gebleven was, of begin aan iets nieuws.</p>
+          <p className="m-0 text-[17px] font-semibold leading-[23px] text-ink-muted">{t('pagesBody.dashboard.sub')}</p>
         </div>
         {resume && (
           <ContinueBookCard
@@ -161,9 +165,9 @@ export default async function DashboardPage() {
       {popular.length > 0 && (
         <section className="flex flex-col gap-3.5">
           <div className="flex items-baseline justify-between gap-3">
-            <h2 className="m-0 text-[22px] leading-7">Populaire quizzen</h2>
+            <h2 className="m-0 text-[22px] leading-7">{t('pagesBody.dashboard.popular')}</h2>
             <Link href="/quizzen?filter=populair" className="whitespace-nowrap text-[15px] font-extrabold no-underline">
-              Alle quizzen
+              {t('pagesBody.dashboard.allQuizzes')}
             </Link>
           </div>
           <div className="grid grid-cols-2 gap-3 m:grid-cols-3 m:gap-4 lg:grid-cols-4">
