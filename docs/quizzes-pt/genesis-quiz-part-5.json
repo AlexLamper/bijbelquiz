@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Gênesis 5: a genealogia de Adão a Noé, com as idades de cada patriarca e o desaparecimento de Enoque.",
+  "slug": "genesis-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Que nome Deus deu ao macho e à fêmea no dia em que foram criados?",
+      "explanation": "Deus os criou macho e fêmea, os abençoou e chamou o nome deles Adão.",
+      "bibleReference": "Gênesis 5:2",
+      "answers": [
+        {
+          "text": "Adão",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Enos",
+          "isCorrect": false
+        },
+        {
+          "text": "Noé",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos anos Adão tinha quando gerou Sete?",
+      "explanation": "Adão viveu cento e trinta anos e gerou um filho, a quem chamou Sete.",
+      "bibleReference": "Gênesis 5:3",
+      "answers": [
+        {
+          "text": "Cento e cinco anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Noventa anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e trinta anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cento e sessenta e dois anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos foram todos os dias que Adão viveu?",
+      "explanation": "Todos os dias que Adão viveu foram novecentos e trinta anos, e ele morreu.",
+      "bibleReference": "Gênesis 5:5",
+      "answers": [
+        {
+          "text": "Novecentos e doze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Novecentos e trinta anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Novecentos e cinco anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Novecentos e dez anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Enos gerou quando tinha noventa anos?",
+      "explanation": "Enos viveu noventa anos e gerou a Cainã.",
+      "bibleReference": "Gênesis 5:9",
+      "answers": [
+        {
+          "text": "Maalalel",
+          "isCorrect": false
+        },
+        {
+          "text": "Jarede",
+          "isCorrect": false
+        },
+        {
+          "text": "Enoque",
+          "isCorrect": false
+        },
+        {
+          "text": "Cainã",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos anos viveu Enoque?",
+      "explanation": "Todos os dias de Enoque foram trezentos sessenta e cinco anos.",
+      "bibleReference": "Gênesis 5:23",
+      "answers": [
+        {
+          "text": "Novecentos e sessenta e dois anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Trezentos anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Trezentos sessenta e cinco anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Sessenta e cinco anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Enoque desapareceu?",
+      "explanation": "Enoque caminhou com Deus e desapareceu, porque Deus o levou.",
+      "bibleReference": "Gênesis 5:24",
+      "answers": [
+        {
+          "text": "Porque Deus o levou",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque se mudou para a terra de Node",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o dilúvio o cobriu",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque caminhou para longe de Deus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos foram todos os dias de Matusalém?",
+      "explanation": "Todos os dias de Matusalém foram novecentos e sessenta e nove anos, e ele morreu.",
+      "bibleReference": "Gênesis 5:27",
+      "answers": [
+        {
+          "text": "Novecentos e trinta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Novecentos e doze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Setecentos e setenta e sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Novecentos e sessenta e nove anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que nome Lameque deu ao filho que gerou aos cento e oitenta e dois anos?",
+      "explanation": "Lameque chamou seu nome Noé, dizendo: Este nos aliviará de nossas obras.",
+      "bibleReference": "Gênesis 5:28-29",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Noé",
+          "isCorrect": true
+        },
+        {
+          "text": "Matusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Enoque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos foram todos os dias de Lameque?",
+      "explanation": "Todos os dias de Lameque foram setecentos e setenta e sete anos, e ele morreu.",
+      "bibleReference": "Gênesis 5:31",
+      "answers": [
+        {
+          "text": "Novecentos e sessenta e nove anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinhentos e noventa e cinco anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Setecentos e setenta e sete anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cento e oitenta e dois anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Noé gerou quando tinha quinhentos anos?",
+      "explanation": "Sendo Noé de quinhentos anos, gerou a Sem, Cam e a Jafé.",
+      "bibleReference": "Gênesis 5:32",
+      "answers": [
+        {
+          "text": "Sete, Enos e Cainã",
+          "isCorrect": false
+        },
+        {
+          "text": "Jarede, Enoque e Matusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Maalalel, Lameque e Matusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Sem, Cam e Jafé",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

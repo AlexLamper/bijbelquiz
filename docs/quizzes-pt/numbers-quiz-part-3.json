@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Números 3: os filhos de Arão, os levitas e os primogênitos.",
+  "slug": "numbers-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Como se chamava o primogênito de Arão?",
+      "explanation": "O versículo diz que os filhos de Arão eram Nadabe, o primogênito, Abiú, Eleazar e Itamar.",
+      "bibleReference": "Números 3:2",
+      "answers": [
+        {
+          "text": "Abiú",
+          "isCorrect": false
+        },
+        {
+          "text": "Nadabe",
+          "isCorrect": true
+        },
+        {
+          "text": "Eleazar",
+          "isCorrect": false
+        },
+        {
+          "text": "Itamar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Nadabe e Abiú morreram diante do SENHOR?",
+      "explanation": "O versículo diz que morreram quando ofereceram fogo estranho diante do SENHOR, no deserto de Sinai.",
+      "bibleReference": "Números 3:4",
+      "answers": [
+        {
+          "text": "Porque ofereceram fogo estranho",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque tocaram na arca",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque recusaram o serviço",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque entraram atrás do véu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o SENHOR tomou em lugar de todos os primogênitos dos filhos de Israel?",
+      "explanation": "O SENHOR diz que tomou os levitas em lugar dos primogênitos, e que os levitas serão dele.",
+      "bibleReference": "Números 3:12",
+      "answers": [
+        {
+          "text": "Os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os príncipes das tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os levitas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A partir de que idade os homens de Levi foram contados?",
+      "explanation": "O versículo manda contar todos os homens de um mês acima.",
+      "bibleReference": "Números 3:15",
+      "answers": [
+        {
+          "text": "De vinte anos acima",
+          "isCorrect": false
+        },
+        {
+          "text": "De trinta anos acima",
+          "isCorrect": false
+        },
+        {
+          "text": "De um mês acima",
+          "isCorrect": true
+        },
+        {
+          "text": "De um ano acima",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes era um dos filhos de Levi?",
+      "explanation": "O versículo diz que os filhos de Levi eram Gérson, Coate e Merari.",
+      "bibleReference": "Números 3:17",
+      "answers": [
+        {
+          "text": "Merari",
+          "isCorrect": true
+        },
+        {
+          "text": "Anrão",
+          "isCorrect": false
+        },
+        {
+          "text": "Izar",
+          "isCorrect": false
+        },
+        {
+          "text": "Uziel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos foram os contados das famílias de Gérson?",
+      "explanation": "O versículo diz que os contados de Gérson, de um mês acima, foram sete mil e quinhentos.",
+      "bibleReference": "Números 3:22",
+      "answers": [
+        {
+          "text": "Oito mil e seiscentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete mil e quinhentos",
+          "isCorrect": true
+        },
+        {
+          "text": "Seis mil e duzentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e dois mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas coisas estava a cargo dos filhos de Coate?",
+      "explanation": "O versículo diz que a cargo deles estarão a arca, a mesa, o candelabro, os altares, os utensílios e o véu.",
+      "bibleReference": "Números 3:31",
+      "answers": [
+        {
+          "text": "As tábuas do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "As cortinas do átrio",
+          "isCorrect": false
+        },
+        {
+          "text": "As colunas em derredor do átrio",
+          "isCorrect": false
+        },
+        {
+          "text": "A arca",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem seria o principal dos chefes dos levitas?",
+      "explanation": "O versículo diz que o principal dos chefes dos levitas será Eleazar, filho de Arão, o sacerdote.",
+      "bibleReference": "Números 3:32",
+      "answers": [
+        {
+          "text": "Eliasafe filho de Lael",
+          "isCorrect": false
+        },
+        {
+          "text": "Elisafã filho de Uziel",
+          "isCorrect": false
+        },
+        {
+          "text": "Eleazar, filho de Arão",
+          "isCorrect": true
+        },
+        {
+          "text": "Zuriel filho de Abiail",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos foram os primogênitos homens contados de um mês acima?",
+      "explanation": "O versículo diz que os contados foram vinte e dois mil duzentos setenta e três.",
+      "bibleReference": "Números 3:43",
+      "answers": [
+        {
+          "text": "Vinte e dois mil trezentos e setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e dois mil duzentos e trinta e três",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze mil duzentos setenta e três",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e dois mil duzentos setenta e três",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos siclos por cabeça seriam tomados pelos que excediam o número dos levitas?",
+      "explanation": "O versículo diz que tomarão cinco siclos por cabeça, conforme o siclo do santuário.",
+      "bibleReference": "Números 3:46-47",
+      "answers": [
+        {
+          "text": "Cinco siclos",
+          "isCorrect": true
+        },
+        {
+          "text": "Vinte siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinze siclos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Gênesis 8: o fim do dilúvio, as aves enviadas por Noé, a saída da arca e o altar ao SENHOR.",
+  "slug": "genesis-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Deus fez passar sobre a terra para que as águas diminuíssem?",
+      "explanation": "Deus fez passar um vento sobre a terra, e as águas diminuíram.",
+      "bibleReference": "Gênesis 8:1",
+      "answers": [
+        {
+          "text": "Um fogo do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma nuvem espessa",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma seca",
+          "isCorrect": false
+        },
+        {
+          "text": "Um vento",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Sobre quais montes repousou a arca?",
+      "explanation": "A arca repousou no mês sétimo, a dezessete dias do mês, sobre os montes de Ararate.",
+      "bibleReference": "Gênesis 8:4",
+      "answers": [
+        {
+          "text": "Os montes de Sefar",
+          "isCorrect": false
+        },
+        {
+          "text": "Os montes de Ararate",
+          "isCorrect": true
+        },
+        {
+          "text": "Os montes de Sinear",
+          "isCorrect": false
+        },
+        {
+          "text": "Os montes de Betel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que ave Noé enviou primeiro, depois de abrir a janela da arca?",
+      "explanation": "Noé abriu a janela e enviou o corvo, o qual saiu e esteve indo e voltando.",
+      "bibleReference": "Gênesis 8:6-7",
+      "answers": [
+        {
+          "text": "A pomba",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma águia",
+          "isCorrect": false
+        },
+        {
+          "text": "O corvo",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma andorinha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que a pomba voltou à arca na primeira vez?",
+      "explanation": "A pomba não achou onde sentar a planta de seu pé, porque as águas estavam ainda sobre toda a terra.",
+      "bibleReference": "Gênesis 8:9",
+      "answers": [
+        {
+          "text": "Porque não achou onde pousar",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ficou com fome",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o corvo a chamou de volta",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Noé a chamou pela janela",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos dias Noé esperou antes de enviar a pomba de novo?",
+      "explanation": "Noé esperou ainda outros sete dias e voltou a enviar a pomba.",
+      "bibleReference": "Gênesis 8:10",
+      "answers": [
+        {
+          "text": "Quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Outros sete dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e cinquenta dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a pomba trazia no bico quando voltou à tarde?",
+      "explanation": "A pomba voltou à tarde trazendo uma folha de oliveira tomada em seu bico.",
+      "bibleReference": "Gênesis 8:11",
+      "answers": [
+        {
+          "text": "Uma folha de videira",
+          "isCorrect": false
+        },
+        {
+          "text": "Um ramo de figueira",
+          "isCorrect": false
+        },
+        {
+          "text": "Um punhado de terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma folha de oliveira",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu quando Noé enviou a pomba pela terceira vez?",
+      "explanation": "Noé enviou a pomba, a qual não voltou mais a ele.",
+      "bibleReference": "Gênesis 8:10-12",
+      "answers": [
+        {
+          "text": "Voltou com outra folha de oliveira",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltou ferida",
+          "isCorrect": false
+        },
+        {
+          "text": "Ela não voltou mais a ele",
+          "isCorrect": true
+        },
+        {
+          "text": "Pousou sobre a arca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Deus mandou sair da arca junto com Noé?",
+      "explanation": "Deus disse: Sai da arca tu, a tua mulher, os teus filhos e as mulheres dos teus filhos contigo.",
+      "bibleReference": "Gênesis 8:16",
+      "answers": [
+        {
+          "text": "A sua mulher, os filhos e as noras",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente os seus filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os animais limpos",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos, menos a sua mulher",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Noé edificou ao SENHOR e sobre ele ofereceu holocaustos?",
+      "explanation": "Noé edificou um altar ao SENHOR e ofereceu holocaustos sobre o altar.",
+      "bibleReference": "Gênesis 8:20",
+      "answers": [
+        {
+          "text": "Uma torre",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma casa de madeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Um altar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse em seu coração depois de perceber o cheiro suave?",
+      "explanation": "O SENHOR disse: Não voltarei mais a amaldiçoar a terra por causa do ser humano.",
+      "bibleReference": "Gênesis 8:21",
+      "answers": [
+        {
+          "text": "Que voltaria a enviar um dilúvio sobre a terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não voltaria a amaldiçoar a terra por causa do ser humano",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o coração do ser humano agora era bom desde a juventude",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a sementeira e a colheita cessariam",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

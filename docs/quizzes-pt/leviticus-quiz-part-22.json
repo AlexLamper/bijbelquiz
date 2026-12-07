@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 22",
+  "description": "Dez perguntas sobre Levítico 22: as coisas sagradas e as ofertas sem defeito.",
+  "slug": "leviticus-quiz-part-22",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Do que Arão e seus filhos devem se abster, segundo Levítico 22:2?",
+      "explanation": "O versículo diz que devem se abster das coisas santas dos filhos de Israel e não profanar o santo nome do SENHOR.",
+      "bibleReference": "Levítico 22:2",
+      "answers": [
+        {
+          "text": "Do pão de cada dia no acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Das coisas santas de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos sábados e das festas do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Da terra de Canaã e de seus frutos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até quando o descendente de Arão que for leproso não comerá das coisas sagradas?",
+      "explanation": "O versículo diz que não comerá das coisas sagradas até que esteja limpo.",
+      "bibleReference": "Levítico 22:4",
+      "answers": [
+        {
+          "text": "Até o fim do mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o próximo sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Até oferecer um carneiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Até que esteja limpo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a pessoa impura deve fazer antes de comer das coisas sagradas?",
+      "explanation": "O versículo diz que ela será impura até à tarde e não comerá antes de lavar sua carne com água.",
+      "bibleReference": "Levítico 22:6",
+      "answers": [
+        {
+          "text": "Lavar sua carne com água",
+          "isCorrect": true
+        },
+        {
+          "text": "Raspar a cabeça",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferecer um bezerro",
+          "isCorrect": false
+        },
+        {
+          "text": "Passar sete dias fora do acampamento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes não comerá coisa sagrada, segundo Levítico 22:10-13?",
+      "explanation": "O versículo diz que o hóspede do sacerdote e o empregado não comerão coisa sagrada.",
+      "bibleReference": "Levítico 22:10",
+      "answers": [
+        {
+          "text": "A pessoa comprada com o dinheiro do sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "O nascido na casa do sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "O empregado do sacerdote",
+          "isCorrect": true
+        },
+        {
+          "text": "A filha viúva do sacerdote que voltou à casa do pai",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que deve acrescentar quem, por acidente, comer coisa sagrada?",
+      "explanation": "O versículo diz que acrescentará seu quinto e o dará ao sacerdote com a coisa sagrada.",
+      "bibleReference": "Levítico 22:14",
+      "answers": [
+        {
+          "text": "O dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu quinto",
+          "isCorrect": true
+        },
+        {
+          "text": "Um cordeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um décimo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como deve ser o animal oferecido em holocausto por vontade própria?",
+      "explanation": "O versículo diz que oferecerão macho sem defeito, dentre as vacas, os cordeiros ou as cabras.",
+      "bibleReference": "Levítico 22:19",
+      "answers": [
+        {
+          "text": "Macho sem defeito",
+          "isCorrect": true
+        },
+        {
+          "text": "Fêmea sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Animal que já trabalhou",
+          "isCorrect": false
+        },
+        {
+          "text": "Qualquer animal do rebanho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes animais não deve ser oferecido ao SENHOR?",
+      "explanation": "O versículo diz que cego, aleijado, mutilado, com verruga, sarnento ou com impingens não será oferecido.",
+      "bibleReference": "Levítico 22:22",
+      "answers": [
+        {
+          "text": "Um boi sem nenhum defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordeiro sem mácula alguma",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode macho sem falta alguma",
+          "isCorrect": false
+        },
+        {
+          "text": "Um animal cego ou aleijado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A partir de que dia o filhote de boi, ovelha ou cabra é aceito como oferta?",
+      "explanation": "O filhote fica sete dias mamando; do oitavo dia em diante será aceito para oferta de sacrifício.",
+      "bibleReference": "Levítico 22:27",
+      "answers": [
+        {
+          "text": "A partir do terceiro dia",
+          "isCorrect": false
+        },
+        {
+          "text": "A partir do décimo dia",
+          "isCorrect": false
+        },
+        {
+          "text": "A partir do oitavo dia",
+          "isCorrect": true
+        },
+        {
+          "text": "A partir do quarto dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando se deve comer o sacrifício de ação de graças?",
+      "explanation": "O versículo diz que será comido no mesmo dia e que nada será deixado para outro dia.",
+      "bibleReference": "Levítico 22:29-30",
+      "answers": [
+        {
+          "text": "No mesmo dia",
+          "isCorrect": true
+        },
+        {
+          "text": "No terceiro dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Dentro de sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "No dia seguinte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que o SENHOR tirou Israel da terra do Egito, segundo Levítico 22:33?",
+      "explanation": "O versículo diz que o SENHOR os tirou do Egito para ser o seu Deus.",
+      "bibleReference": "Levítico 22:33",
+      "answers": [
+        {
+          "text": "Para lhes dar um rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que construíssem uma cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que fossem sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ser o Deus deles",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

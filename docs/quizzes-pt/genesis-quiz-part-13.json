@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre Gênesis 13: a separação entre Abrão e Ló e a promessa do SENHOR a Abrão.",
+  "slug": "genesis-quiz-part-13",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Para onde Abrão subiu quando saiu do Egito?",
+      "explanation": "Gênesis 13:1 diz que Abrão subiu do Egito até o Sul de Canaã, com sua mulher, tudo o que tinha e Ló.",
+      "bibleReference": "Gênesis 13:1",
+      "answers": [
+        {
+          "text": "Até Ur dos caldeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o Sul de Canaã",
+          "isCorrect": true
+        },
+        {
+          "text": "Até a cidade de Gerar",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o monte de Seir",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde havia estado antes a tenda de Abrão, no lugar do altar que ele tinha feito?",
+      "explanation": "O texto diz que a tenda de Abrão havia estado antes entre Betel e Ai, no lugar do altar.",
+      "bibleReference": "Gênesis 13:3-4",
+      "answers": [
+        {
+          "text": "Entre Hebrom e Sodoma",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre o Egito e Zoar",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre Manre e o Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre Betel e Ai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que a terra não podia sustentar Abrão e Ló morando juntos?",
+      "explanation": "O texto diz que a riqueza deles era muita e eles não podiam morar num mesmo lugar.",
+      "bibleReference": "Gênesis 13:6",
+      "answers": [
+        {
+          "text": "Porque a riqueza deles era muita",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque faltava água na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os cananeus os expulsaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Ló quis voltar ao Egito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que povos habitavam então na terra, quando houve briga entre os pastores de Abrão e os de Ló?",
+      "explanation": "Gênesis 13:7 diz que os cananeus e os ferezeus habitavam então na terra.",
+      "bibleReference": "Gênesis 13:7",
+      "answers": [
+        {
+          "text": "Os amorreus e os heteus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os moabitas e os amonitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os cananeus e os ferezeus",
+          "isCorrect": true
+        },
+        {
+          "text": "Os filisteus e os egípcios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que razão Abrão deu a Ló para não haver briga entre eles e entre seus pastores?",
+      "explanation": "Abrão disse a Ló que não houvesse briga entre eles porque eram irmãos.",
+      "bibleReference": "Gênesis 13:8",
+      "answers": [
+        {
+          "text": "Porque eram irmãos",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque o SENHOR assim ordenou",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Ló era mais velho",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os cananeus estavam ouvindo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como era a planície do Jordão que Ló viu?",
+      "explanation": "Ló viu que toda a planície do Jordão era bem regada, como o jardim do SENHOR.",
+      "bibleReference": "Gênesis 13:10",
+      "answers": [
+        {
+          "text": "Seca e coberta de pedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Cheia de poços de betume",
+          "isCorrect": false
+        },
+        {
+          "text": "Coberta de carvalhos e de neve",
+          "isCorrect": false
+        },
+        {
+          "text": "Bem regada, como o jardim do SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Até onde Ló foi pondo suas tendas, depois de se assentar nas cidades da planície?",
+      "explanation": "O texto diz que Ló assentou nas cidades da planície e foi pondo suas tendas até Sodoma.",
+      "bibleReference": "Gênesis 13:12",
+      "answers": [
+        {
+          "text": "Até Betel",
+          "isCorrect": false
+        },
+        {
+          "text": "Até Sodoma",
+          "isCorrect": true
+        },
+        {
+          "text": "Até Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Até Ai",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como eram os homens de Sodoma, segundo o texto?",
+      "explanation": "Os homens de Sodoma eram maus e pecadores para com o SENHOR em grande maneira.",
+      "bibleReference": "Gênesis 13:13",
+      "answers": [
+        {
+          "text": "Pobres, mas justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Pastores de muito gado",
+          "isCorrect": false
+        },
+        {
+          "text": "Maus e pecadores",
+          "isCorrect": true
+        },
+        {
+          "text": "Servos fiéis de Abrão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que o SENHOR comparou a descendência de Abrão?",
+      "explanation": "O SENHOR disse que faria a descendência de Abrão como o pó da terra.",
+      "bibleReference": "Gênesis 13:16",
+      "answers": [
+        {
+          "text": "Ao pó da terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Às estrelas do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "À areia do mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Às folhas das árvores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Abrão morou e edificou um altar ao SENHOR, depois de remover sua tenda?",
+      "explanation": "Abrão veio morar nos carvalhos de Manre, que é em Hebrom, e ali edificou altar ao SENHOR.",
+      "bibleReference": "Gênesis 13:18",
+      "answers": [
+        {
+          "text": "Na planície do Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Na cidade de Zoar",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre Cades e Sur",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos carvalhos de Manre",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 10",
+  "description": "Dez perguntas sobre Êxodo 10: as pragas dos gafanhotos e das trevas, e as negociações de Faraó com Moisés.",
+  "slug": "exodus-quiz-part-10",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o SENHOR disse que Moisés deveria contar a seus filhos e netos?",
+      "explanation": "O SENHOR disse que ele contasse as coisas que fez no Egito e os sinais que realizou entre eles.",
+      "bibleReference": "Êxodo 10:2",
+      "answers": [
+        {
+          "text": "As coisas que o SENHOR fez no Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "A história de José no Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "As leis dadas no monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Os nomes das tribos de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que traria sobre o território de Faraó se ele recusasse deixar o povo ir?",
+      "explanation": "O SENHOR disse que traria gafanhotos no dia seguinte.",
+      "bibleReference": "Êxodo 10:4",
+      "answers": [
+        {
+          "text": "Rãs do rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Moscas",
+          "isCorrect": false
+        },
+        {
+          "text": "Gafanhotos",
+          "isCorrect": true
+        },
+        {
+          "text": "Pestilência",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os servos de Faraó disseram a ele?",
+      "explanation": "Os servos disseram que Faraó deixasse ir aqueles homens para servirem ao SENHOR, pois o Egito estava destruído.",
+      "bibleReference": "Êxodo 10:7",
+      "answers": [
+        {
+          "text": "Que chamasse os magos de novo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que prendesse Moisés e Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fugisse do Egito sozinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Que deixasse os homens ir",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem Moisés disse que iria servir ao SENHOR?",
+      "explanation": "Moisés disse que iriam com meninos, idosos, filhos, filhas, ovelhas e vacas.",
+      "bibleReference": "Êxodo 10:9",
+      "answers": [
+        {
+          "text": "Somente os homens, sem rebanhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos, com seus rebanhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente Moisés e Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os idosos do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR trouxe sobre a terra durante todo aquele dia e toda aquela noite?",
+      "explanation": "O texto diz que o SENHOR trouxe um vento oriental, que na manhã trouxe os gafanhotos.",
+      "bibleReference": "Êxodo 10:13",
+      "answers": [
+        {
+          "text": "Um vento ocidental",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma chuva forte",
+          "isCorrect": false
+        },
+        {
+          "text": "Um vento oriental",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma nuvem de poeira",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os gafanhotos consumiram?",
+      "explanation": "O texto diz que consumiram toda a erva da terra e todo o fruto das árvores que o granizo havia deixado.",
+      "bibleReference": "Êxodo 10:15",
+      "answers": [
+        {
+          "text": "Toda a erva e o fruto das árvores",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente os campos de linho",
+          "isCorrect": false
+        },
+        {
+          "text": "Os rebanhos de Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Todas as casas de Gósen",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde o vento ocidental lançou os gafanhotos?",
+      "explanation": "O texto diz que o SENHOR lançou os gafanhotos ao mar Vermelho.",
+      "bibleReference": "Êxodo 10:19",
+      "answers": [
+        {
+          "text": "Ao rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao mar Vermelho",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Às montanhas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Israel tinham durante as trevas?",
+      "explanation": "O texto diz que todos os filhos de Israel tinham luz em suas habitações.",
+      "bibleReference": "Êxodo 10:23",
+      "answers": [
+        {
+          "text": "Uma coluna de fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Tochas acesas",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma nuvem luminosa",
+          "isCorrect": false
+        },
+        {
+          "text": "Luz em suas habitações",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Faraó disse que devia ficar quando permitiu que fossem servir ao SENHOR?",
+      "explanation": "Faraó disse que somente ficassem as ovelhas e as vacas, e que as crianças podiam ir.",
+      "bibleReference": "Êxodo 10:24",
+      "answers": [
+        {
+          "text": "As crianças do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os idosos do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "As ovelhas e as vacas",
+          "isCorrect": true
+        },
+        {
+          "text": "As mulheres do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Faraó disse que aconteceria a Moisés se visse de novo o rosto dele?",
+      "explanation": "Faraó disse que, em qualquer dia em que Moisés visse seu rosto, morreria.",
+      "bibleReference": "Êxodo 10:28",
+      "answers": [
+        {
+          "text": "Morreria",
+          "isCorrect": true
+        },
+        {
+          "text": "Seria açoitado",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria preso",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria expulso do Egito",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

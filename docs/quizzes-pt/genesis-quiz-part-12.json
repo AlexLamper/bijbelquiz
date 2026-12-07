@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 12",
+  "description": "Dez perguntas sobre Gênesis 12: o chamado de Abrão, a viagem a Canaã e a ida ao Egito, onde Sarai é levada à casa de Faraó.",
+  "slug": "genesis-quiz-part-12",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o SENHOR mandou Abrão fazer?",
+      "explanation": "O SENHOR disse a Abrão: Sai da tua terra, e da tua parentela, e da casa de teu pai.",
+      "bibleReference": "Gênesis 12:1",
+      "answers": [
+        {
+          "text": "Construir uma arca grande",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficar em Harã com Ló",
+          "isCorrect": false
+        },
+        {
+          "text": "Descer ao Egito imediatamente",
+          "isCorrect": false
+        },
+        {
+          "text": "Sair da sua terra e da casa de seu pai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR prometeu fazer de Abrão?",
+      "explanation": "O SENHOR disse: farei de ti uma grande nação, e te abençoarei.",
+      "bibleReference": "Gênesis 12:2",
+      "answers": [
+        {
+          "text": "Um rei sobre Sinear",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma grande nação",
+          "isCorrect": true
+        },
+        {
+          "text": "Um construtor de cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Um guardião do jardim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que faria aos que amaldiçoassem Abrão?",
+      "explanation": "O SENHOR disse: amaldiçoarei os que te amaldiçoarem.",
+      "bibleReference": "Gênesis 12:3",
+      "answers": [
+        {
+          "text": "Perdoá-los",
+          "isCorrect": false
+        },
+        {
+          "text": "Fazê-los servos de Abrão",
+          "isCorrect": false
+        },
+        {
+          "text": "Amaldiçoá-los",
+          "isCorrect": true
+        },
+        {
+          "text": "Espalhá-los sobre a terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos anos Abrão tinha quando saiu de Harã?",
+      "explanation": "Abrão tinha setenta e cinco anos de idade quando saiu de Harã.",
+      "bibleReference": "Gênesis 12:4",
+      "answers": [
+        {
+          "text": "Setenta e cinco anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Setenta anos de idade",
+          "isCorrect": false
+        },
+        {
+          "text": "Oitenta e cinco anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sessenta e cinco anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foi com Abrão quando ele saiu de Harã?",
+      "explanation": "Abrão foi como o SENHOR lhe dissera, e Ló foi com ele.",
+      "bibleReference": "Gênesis 12:4",
+      "answers": [
+        {
+          "text": "Naor",
+          "isCorrect": false
+        },
+        {
+          "text": "Ló",
+          "isCorrect": true
+        },
+        {
+          "text": "Terá",
+          "isCorrect": false
+        },
+        {
+          "text": "Harã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que daria à descendência de Abrão?",
+      "explanation": "O SENHOR apareceu a Abrão e disse: À tua descendência darei esta terra.",
+      "bibleReference": "Gênesis 12:7",
+      "answers": [
+        {
+          "text": "O Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma cidade em Sinear",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo o oriente",
+          "isCorrect": false
+        },
+        {
+          "text": "Esta terra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que Abrão desceu ao Egito?",
+      "explanation": "Houve fome na terra, e Abrão desceu ao Egito para peregrinar ali, porque era grande a fome.",
+      "bibleReference": "Gênesis 12:10",
+      "answers": [
+        {
+          "text": "Para comprar ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os cananeus o expulsaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da fome",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Ló lhe pediu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Abrão pediu que Sarai dissesse?",
+      "explanation": "Abrão disse a Sarai: dize que és minha irmã, para que eu vá bem por tua causa.",
+      "bibleReference": "Gênesis 12:13",
+      "answers": [
+        {
+          "text": "Que era sua irmã",
+          "isCorrect": true
+        },
+        {
+          "text": "Que era sua filha",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era serva de Ló",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era viúva",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fez a Faraó e à sua casa por causa de Sarai?",
+      "explanation": "O SENHOR feriu a Faraó e à sua casa com grandes pragas, por causa de Sarai, mulher de Abrão.",
+      "bibleReference": "Gênesis 12:17",
+      "answers": [
+        {
+          "text": "Cobriu-os de trevas",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou fome sobre o Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixou-os mudos",
+          "isCorrect": false
+        },
+        {
+          "text": "Feriu-os com grandes pragas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu depois que Faraó deu ordem a seus homens acerca de Abrão?",
+      "explanation": "Os homens de Faraó acompanharam Abrão, sua mulher e tudo o que ele tinha.",
+      "bibleReference": "Gênesis 12:20",
+      "answers": [
+        {
+          "text": "Abrão ficou no Egito como servo de Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Acompanharam Abrão, sua mulher e seus bens",
+          "isCorrect": true
+        },
+        {
+          "text": "Abrão foi preso na casa de Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Abrão teve de deixar todos os seus bens",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

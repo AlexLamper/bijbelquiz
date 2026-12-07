@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Gênesis 7: a entrada na arca, os quarenta dias de chuva e o dilúvio sobre a terra.",
+  "slug": "genesis-quiz-part-7",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que o SENHOR mandou Noé entrar na arca com toda a sua casa?",
+      "explanation": "O SENHOR disse: a ti vi justo diante de mim nesta geração.",
+      "bibleReference": "Gênesis 7:1",
+      "answers": [
+        {
+          "text": "Porque Noé já tinha construído um altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os animais lhe pediram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o viu justo diante dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque a arca já estava cheia de água",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos de todo animal limpo o SENHOR mandou Noé tomar?",
+      "explanation": "O SENHOR disse: De todo animal limpo tomarás de sete em sete, macho e sua fêmea.",
+      "bibleReference": "Gênesis 7:2",
+      "answers": [
+        {
+          "text": "De sete em sete, macho e fêmea",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois, macho e sua fêmea",
+          "isCorrect": false
+        },
+        {
+          "text": "Apenas um casal de cada",
+          "isCorrect": false
+        },
+        {
+          "text": "De quatro em quatro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos dias e noites o SENHOR disse que faria chover sobre a terra?",
+      "explanation": "O SENHOR disse que faria chover sobre a terra quarenta dias e quarenta noites.",
+      "bibleReference": "Gênesis 7:4",
+      "answers": [
+        {
+          "text": "Sete dias e sete noites",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinze dias e quinze noites",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e cinquenta dias e noites",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias e quarenta noites",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos anos tinha Noé quando o dilúvio das águas veio sobre a terra?",
+      "explanation": "Sendo Noé de seiscentos anos, o dilúvio das águas foi sobre a terra.",
+      "bibleReference": "Gênesis 7:6",
+      "answers": [
+        {
+          "text": "Quinhentos anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seiscentos anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cento e vinte anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Novecentos e cinquenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que dia do mês segundo, no ano seiscentos da vida de Noé, foram rompidas todas as fontes do grande abismo?",
+      "explanation": "No ano seiscentos da vida de Noé, no mês segundo, no dia dezessete do mês, foram rompidas todas as fontes do grande abismo.",
+      "bibleReference": "Gênesis 7:11",
+      "answers": [
+        {
+          "text": "No dia dezessete",
+          "isCorrect": true
+        },
+        {
+          "text": "No dia primeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "No dia dez",
+          "isCorrect": false
+        },
+        {
+          "text": "No dia vinte e sete",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem fechou a porta da arca?",
+      "explanation": "Como Deus havia mandado a Noé, o SENHOR lhe fechou a porta.",
+      "bibleReference": "Gênesis 7:16",
+      "answers": [
+        {
+          "text": "Noé, por conta própria",
+          "isCorrect": false
+        },
+        {
+          "text": "Jafé, filho de Noé",
+          "isCorrect": false
+        },
+        {
+          "text": "O SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "A mulher de Noé",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que as águas fizeram com a arca quando cresceram?",
+      "explanation": "As águas cresceram e levantaram a arca, e ela se elevou sobre a terra.",
+      "bibleReference": "Gênesis 7:17",
+      "answers": [
+        {
+          "text": "Quebraram-na contra os montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Levantaram-na sobre a terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Afundaram-na no abismo",
+          "isCorrect": false
+        },
+        {
+          "text": "Levaram-na de volta à terra seca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até que altura as águas prevaleceram, cobrindo os montes?",
+      "explanation": "Quinze côvados em altura prevaleceram as águas, e foram cobertos os montes.",
+      "bibleReference": "Gênesis 7:20",
+      "answers": [
+        {
+          "text": "Trinta côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Trezentos côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinze côvados",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem restou sobre a terra depois que toda criatura foi apagada?",
+      "explanation": "Restou somente Noé e os que com ele estavam na arca.",
+      "bibleReference": "Gênesis 7:23",
+      "answers": [
+        {
+          "text": "Noé e os que estavam com ele na arca",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente os animais limpos e as aves",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os filhos de Noé, sem Noé",
+          "isCorrect": false
+        },
+        {
+          "text": "Noé e todos os seus vizinhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quantos dias prevaleceram as águas sobre a terra?",
+      "explanation": "As águas prevaleceram sobre a terra cento e cinquenta dias.",
+      "bibleReference": "Gênesis 7:24",
+      "answers": [
+        {
+          "text": "Noventa dias e noites",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias de chuva",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e cinquenta dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Seiscentos dias ao todo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

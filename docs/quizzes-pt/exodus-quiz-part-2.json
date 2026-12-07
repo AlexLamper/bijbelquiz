@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Êxodo 2: o nascimento de Moisés, a cesta entre os juncos, a fuga para Midiã e o clamor de Israel que Deus ouviu.",
+  "slug": "exodus-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por quanto tempo a mãe escondeu o menino?",
+      "explanation": "O texto diz que ela, vendo que o menino era belo, o escondeu três meses.",
+      "bibleReference": "Êxodo 2:2",
+      "answers": [
+        {
+          "text": "Três meses",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Um ano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que a mãe colocou o menino e o pôs à beira do rio?",
+      "explanation": "O texto diz que ela tomou uma cesta de juncos, vedou-a com piche e betume e colocou nela o menino.",
+      "bibleReference": "Êxodo 2:3",
+      "answers": [
+        {
+          "text": "Num barco de madeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Numa arca de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Numa cesta de juncos",
+          "isCorrect": true
+        },
+        {
+          "text": "Num cesto coberto de peles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem desceu ao rio e viu a cesta entre os juncos?",
+      "explanation": "O texto diz que a filha de Faraó desceu ao rio para lavar-se e viu a cesta.",
+      "bibleReference": "Êxodo 2:5",
+      "answers": [
+        {
+          "text": "Uma das parteiras",
+          "isCorrect": false
+        },
+        {
+          "text": "A mulher de um pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma filha do sacerdote de Midiã",
+          "isCorrect": false
+        },
+        {
+          "text": "A filha de Faraó",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a irmã do menino perguntou à filha de Faraó?",
+      "explanation": "Ela perguntou se devia chamar uma ama das hebreias para criar o menino.",
+      "bibleReference": "Êxodo 2:7",
+      "answers": [
+        {
+          "text": "Se podia levá-lo ao rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Se devia chamar uma ama hebreia para ele",
+          "isCorrect": true
+        },
+        {
+          "text": "Se devia devolvê-lo ao rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ela mesma podia ficar com ele",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que a filha de Faraó pôs no menino o nome Moisés?",
+      "explanation": "Ela lhe pôs o nome Moisés dizendo: Porque das águas o tirei.",
+      "bibleReference": "Êxodo 2:10",
+      "answers": [
+        {
+          "text": "Porque ele nasceu entre os juncos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque era filho de um levita",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o tirou das águas",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque sua mãe o escondeu três meses",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés fez com o egípcio que feria um hebreu?",
+      "explanation": "Moisés olhou para todos os lados, matou o egípcio e o escondeu na areia.",
+      "bibleReference": "Êxodo 2:11-12",
+      "answers": [
+        {
+          "text": "Matou-o e o escondeu na areia",
+          "isCorrect": true
+        },
+        {
+          "text": "Chamou os outros hebreus para ajudá-lo",
+          "isCorrect": false
+        },
+        {
+          "text": "Levou-o diante de Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou-o embora do campo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde Moisés fugiu de Faraó?",
+      "explanation": "O texto diz que Moisés fugiu de diante de Faraó e habitou na terra de Midiã.",
+      "bibleReference": "Êxodo 2:15",
+      "answers": [
+        {
+          "text": "Para a terra de Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a terra de Midiã",
+          "isCorrect": true
+        },
+        {
+          "text": "Para a terra de Gósen",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a terra de Sidom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés fez quando os pastores expulsaram as filhas do sacerdote de Midiã?",
+      "explanation": "O texto diz que Moisés se levantou, defendeu as moças e deu de beber às suas ovelhas.",
+      "bibleReference": "Êxodo 2:17",
+      "answers": [
+        {
+          "text": "Foi embora sem dizer nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltou ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediu ajuda ao pai delas",
+          "isCorrect": false
+        },
+        {
+          "text": "Levantou-se e as defendeu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que Moisés pôs em seu filho o nome Gérson?",
+      "explanation": "Moisés deu o nome Gérson porque disse: Peregrino sou em terra alheia.",
+      "bibleReference": "Êxodo 2:22",
+      "answers": [
+        {
+          "text": "Porque nasceu à beira do rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque seu pai era sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque disse: Peregrino sou em terra alheia",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Deus ouviu o clamor do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que Deus se lembrou quando ouviu o gemido dos filhos de Israel?",
+      "explanation": "O texto diz que Deus ouviu o gemido deles e se lembrou de seu pacto com Abraão, Isaque e Jacó.",
+      "bibleReference": "Êxodo 2:24",
+      "answers": [
+        {
+          "text": "De seu pacto com Abraão, Isaque e Jacó",
+          "isCorrect": true
+        },
+        {
+          "text": "Da promessa feita a Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Das palavras de José no Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos sacrifícios de seus antepassados",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

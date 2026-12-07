@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Gênesis 4: Caim e Abel, o primeiro assassinato, a descendência de Caim e o nascimento de Sete.",
+  "slug": "genesis-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual era a ocupação de Abel?",
+      "explanation": "Abel foi pastor de ovelhas, e Caim foi lavrador da terra.",
+      "bibleReference": "Gênesis 4:2",
+      "answers": [
+        {
+          "text": "Lavrador da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Construtor de cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Caçador",
+          "isCorrect": false
+        },
+        {
+          "text": "Pastor de ovelhas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Caim trouxe como oferta ao SENHOR?",
+      "explanation": "Caim trouxe do fruto da terra uma oferta ao SENHOR.",
+      "bibleReference": "Gênesis 4:3",
+      "answers": [
+        {
+          "text": "Os primogênitos das suas ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Do fruto da terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Ouro e bdélio",
+          "isCorrect": false
+        },
+        {
+          "text": "Pão e vinho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Caim reagiu quando o SENHOR não olhou com bons olhos para ele e sua oferta?",
+      "explanation": "Caim irritou-se muito, e o seu semblante descaiu.",
+      "bibleReference": "Gênesis 4:5",
+      "answers": [
+        {
+          "text": "Ofereceu outro sacrifício ao SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediu perdão ao seu irmão Abel",
+          "isCorrect": false
+        },
+        {
+          "text": "Irritou-se muito, e o semblante lhe descaiu",
+          "isCorrect": true
+        },
+        {
+          "text": "Agradeceu e foi embora tranquilo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse a Caim que estava à porta se ele não fizesse bem?",
+      "explanation": "O SENHOR disse: Se não fizeres bem, o pecado está à porta.",
+      "bibleReference": "Gênesis 4:7",
+      "answers": [
+        {
+          "text": "O pecado",
+          "isCorrect": true
+        },
+        {
+          "text": "A morte",
+          "isCorrect": false
+        },
+        {
+          "text": "A fome",
+          "isCorrect": false
+        },
+        {
+          "text": "A maldição",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Caim respondeu quando o SENHOR perguntou onde estava Abel?",
+      "explanation": "Caim respondeu: Não sei; sou eu guarda do meu irmão?",
+      "bibleReference": "Gênesis 4:9",
+      "answers": [
+        {
+          "text": "Está no campo, cuidando das ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Não sei; sou eu guarda do meu irmão?",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi para a terra de Node",
+          "isCorrect": false
+        },
+        {
+          "text": "Não o vejo desde ontem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que clamava a ele desde a terra?",
+      "explanation": "O SENHOR disse: A voz do sangue do teu irmão clama a mim desde a terra.",
+      "bibleReference": "Gênesis 4:10",
+      "answers": [
+        {
+          "text": "O gemido da terra seca",
+          "isCorrect": false
+        },
+        {
+          "text": "A oração de Eva",
+          "isCorrect": false
+        },
+        {
+          "text": "Os gritos dos animais",
+          "isCorrect": false
+        },
+        {
+          "text": "A voz do sangue do irmão de Caim",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fez para que ninguém ferisse Caim?",
+      "explanation": "O SENHOR pôs sinal em Caim, para que não o ferisse qualquer um que o achasse.",
+      "bibleReference": "Gênesis 4:15",
+      "answers": [
+        {
+          "text": "Deu-lhe uma espada acesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviou querubins para guardá-lo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pôs um sinal em Caim",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandou que ele habitasse numa cidade fortificada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que nome Caim deu à cidade que edificou?",
+      "explanation": "Caim edificou uma cidade e chamou o nome dela de Enoque, o nome de seu filho.",
+      "bibleReference": "Gênesis 4:17",
+      "answers": [
+        {
+          "text": "Enoque",
+          "isCorrect": true
+        },
+        {
+          "text": "Node",
+          "isCorrect": false
+        },
+        {
+          "text": "Irade",
+          "isCorrect": false
+        },
+        {
+          "text": "Éden",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foi Jabal?",
+      "explanation": "Ada deu à luz Jabal, o qual foi pai dos que habitam em tendas e criam gados.",
+      "bibleReference": "Gênesis 4:20",
+      "answers": [
+        {
+          "text": "O pai de todos os que manejam harpa e flauta",
+          "isCorrect": false
+        },
+        {
+          "text": "O feitor de toda obra de bronze e de ferro",
+          "isCorrect": false
+        },
+        {
+          "text": "O irmão de Caim e de Abel",
+          "isCorrect": false
+        },
+        {
+          "text": "O pai dos que habitam em tendas e criam gados",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que nome Eva deu ao filho que nasceu em lugar de Abel?",
+      "explanation": "Eva chamou seu nome Sete, porque Deus lhe deu outra descendência em lugar de Abel.",
+      "bibleReference": "Gênesis 4:25",
+      "answers": [
+        {
+          "text": "Enos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete",
+          "isCorrect": true
+        },
+        {
+          "text": "Enoque",
+          "isCorrect": false
+        },
+        {
+          "text": "Lameque",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

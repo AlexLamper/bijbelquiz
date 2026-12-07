@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 25",
+  "description": "Dez perguntas sobre Levítico 25: o ano sabático e o jubileu.",
+  "slug": "leviticus-quiz-part-25",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde o SENHOR falou a Moisés, segundo Levítico 25:1?",
+      "explanation": "O versículo diz que o SENHOR falou a Moisés no monte Sinai.",
+      "bibleReference": "Levítico 25:1",
+      "answers": [
+        {
+          "text": "No tabernáculo do testemunho",
+          "isCorrect": false
+        },
+        {
+          "text": "Na terra de Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "Na terra do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte Sinai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a terra terá no sétimo ano?",
+      "explanation": "O versículo diz que a terra terá um sábado de descanso ao SENHOR.",
+      "bibleReference": "Levítico 25:4",
+      "answers": [
+        {
+          "text": "Uma colheita dobrada",
+          "isCorrect": false
+        },
+        {
+          "text": "Um sábado de descanso",
+          "isCorrect": true
+        },
+        {
+          "text": "Um jubileu",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma oferta de cereais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos anos formam as sete semanas de anos?",
+      "explanation": "O versículo diz que sete vezes sete anos serão quarenta e nove anos.",
+      "bibleReference": "Levítico 25:8",
+      "answers": [
+        {
+          "text": "Quarenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta e nove anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que dia do mês sétimo se fará passar a trombeta de júbilo?",
+      "explanation": "O versículo diz que será aos dez do mês sétimo, o dia da expiação.",
+      "bibleReference": "Levítico 25:9",
+      "answers": [
+        {
+          "text": "Aos dez do mês",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao primeiro do mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos quinze do mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos catorze do mês",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se apregoará na terra no ano cinquenta?",
+      "explanation": "O versículo diz que santificarão o ano cinquenta e apregoarão liberdade na terra a todos os seus moradores.",
+      "bibleReference": "Levítico 25:10",
+      "answers": [
+        {
+          "text": "Guerra contra os vizinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um novo censo",
+          "isCorrect": false
+        },
+        {
+          "text": "Liberdade a todos os moradores",
+          "isCorrect": true
+        },
+        {
+          "text": "Paz entre as tribos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fará no sexto ano, para quem perguntar o que comerão no sétimo?",
+      "explanation": "O SENHOR diz que enviará sua bênção no sexto ano, e a terra dará fruto por três anos.",
+      "bibleReference": "Levítico 25:20-21",
+      "answers": [
+        {
+          "text": "Enviará maná do céu sobre eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviará chuva por quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Dobrará os rebanhos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviará sua bênção sobre a terra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que a terra não se venderá definitivamente?",
+      "explanation": "O SENHOR diz que a terra é dele e que eles são peregrinos e estrangeiros para com ele.",
+      "bibleReference": "Levítico 25:23",
+      "answers": [
+        {
+          "text": "Porque pertence aos levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque a terra é do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque os estrangeiros a possuem",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque é herança dos sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece à casa de uma cidade murada que não for resgatada dentro de um ano inteiro?",
+      "explanation": "O versículo diz que ficará para sempre com o comprador e seus descendentes e não sairá no jubileu.",
+      "bibleReference": "Levítico 25:29-30",
+      "answers": [
+        {
+          "text": "Fica com o comprador para sempre",
+          "isCorrect": true
+        },
+        {
+          "text": "Sai no jubileu sem pagamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Volta aos levitas no jubileu",
+          "isCorrect": false
+        },
+        {
+          "text": "Passa ao sacerdote no jubileu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que não se deve tomar do irmão que empobrecer e se refugiar em ti?",
+      "explanation": "O versículo diz: \"Não tomarás juros dele, nem lucro\".",
+      "bibleReference": "Levítico 25:35-36",
+      "answers": [
+        {
+          "text": "Seu animal",
+          "isCorrect": false
+        },
+        {
+          "text": "Juros e lucro",
+          "isCorrect": true
+        },
+        {
+          "text": "Sua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os israelitas não serão vendidos à maneira de servos?",
+      "explanation": "O versículo diz que são servos do SENHOR, que os tirou da terra do Egito.",
+      "bibleReference": "Levítico 25:42",
+      "answers": [
+        {
+          "text": "Porque nasceram no deserto de Sinai",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque já pagaram o resgate",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque são servos do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque são todos filhos de levitas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

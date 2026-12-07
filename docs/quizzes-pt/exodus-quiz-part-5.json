@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Êxodo 5: o primeiro pedido a Faraó, a palha negada para os tijolos e a queixa de Moisés ao SENHOR.",
+  "slug": "exodus-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Moisés e Arão pediram a Faraó em nome do SENHOR?",
+      "explanation": "Eles disseram que o SENHOR mandava deixar ir seu povo para celebrar-lhe festa no deserto.",
+      "bibleReference": "Êxodo 5:1",
+      "answers": [
+        {
+          "text": "Que deixasse o povo ir fazer festa no deserto",
+          "isCorrect": true
+        },
+        {
+          "text": "Que diminuísse a tarefa diária dos tijolos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes desse terras no próprio Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que libertasse os capatazes do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Faraó respondeu ao pedido?",
+      "explanation": "Faraó perguntou quem é o SENHOR e disse que não o conhecia, nem deixaria Israel ir.",
+      "bibleReference": "Êxodo 5:2",
+      "answers": [
+        {
+          "text": "Pediu um sinal como prova",
+          "isCorrect": false
+        },
+        {
+          "text": "Disse que responderia no dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Perguntou quem é o SENHOR e disse que não o conhecia",
+          "isCorrect": true
+        },
+        {
+          "text": "Aceitou, se voltassem em três dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés e Arão disseram que poderia vir sobre eles se não sacrificassem?",
+      "explanation": "Eles disseram que o SENHOR poderia vir sobre eles com pestilência ou com espada.",
+      "bibleReference": "Êxodo 5:3",
+      "answers": [
+        {
+          "text": "Fome e seca no país",
+          "isCorrect": false
+        },
+        {
+          "text": "Pestilência ou espada",
+          "isCorrect": true
+        },
+        {
+          "text": "Granizo ou gafanhotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Trevas ou rãs no país",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Faraó mandou que não se desse mais ao povo?",
+      "explanation": "Faraó mandou que não dessem mais palha ao povo para fazer tijolos.",
+      "bibleReference": "Êxodo 5:7",
+      "answers": [
+        {
+          "text": "Água para beber",
+          "isCorrect": false
+        },
+        {
+          "text": "Pão para comer",
+          "isCorrect": false
+        },
+        {
+          "text": "Ferramentas para o trabalho",
+          "isCorrect": false
+        },
+        {
+          "text": "Palha para fazer tijolos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o povo fez ao ficar sem palha?",
+      "explanation": "O texto diz que o povo se espalhou por toda a terra do Egito a colher restolho em lugar de palha.",
+      "bibleReference": "Êxodo 5:12",
+      "answers": [
+        {
+          "text": "Espalhou-se pelo Egito para colher restolho",
+          "isCorrect": true
+        },
+        {
+          "text": "Pediu palha emprestada aos egípcios",
+          "isCorrect": false
+        },
+        {
+          "text": "Parou de trabalhar",
+          "isCorrect": false
+        },
+        {
+          "text": "Comprou palha dos capatazes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu aos supervisores dos filhos de Israel por não cumprirem a tarefa de tijolos?",
+      "explanation": "O texto diz que os capatazes de Faraó açoitavam os supervisores dos filhos de Israel.",
+      "bibleReference": "Êxodo 5:14",
+      "answers": [
+        {
+          "text": "Foram presos",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram mortos",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram açoitados",
+          "isCorrect": true
+        },
+        {
+          "text": "Foram trocados por egípcios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que os supervisores se queixaram a Faraó?",
+      "explanation": "Eles disseram que não davam palha, mas mandavam fazer os tijolos, e que os servos eram açoitados.",
+      "bibleReference": "Êxodo 5:15-16",
+      "answers": [
+        {
+          "text": "De que os capatazes roubavam tijolos",
+          "isCorrect": false
+        },
+        {
+          "text": "De que faltava água no rio",
+          "isCorrect": false
+        },
+        {
+          "text": "De que trabalhavam também à noite",
+          "isCorrect": false
+        },
+        {
+          "text": "De que não davam palha, mas exigiam os tijolos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo Faraó, por que o povo dizia: Vamos e sacrifiquemos ao SENHOR?",
+      "explanation": "Faraó respondeu que eles estavam ociosos, sim, ociosos, e por isso diziam aquilo.",
+      "bibleReference": "Êxodo 5:17",
+      "answers": [
+        {
+          "text": "Porque estavam doentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estavam ociosos",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque temiam a espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tinham saudade de Canaã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os supervisores disseram a Moisés e a Arão ao encontrá-los?",
+      "explanation": "Eles disseram que Moisés e Arão os fizeram repulsivos diante de Faraó, dando-lhes a espada nas mãos para os matar.",
+      "bibleReference": "Êxodo 5:20-21",
+      "answers": [
+        {
+          "text": "Que agradeciam pelo que fizeram",
+          "isCorrect": false
+        },
+        {
+          "text": "Que iriam com eles ao deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os fizeram repulsivos diante de Faraó",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Deus os havia abandonado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés perguntou ao SENHOR?",
+      "explanation": "Moisés perguntou por que o SENHOR afligia aquele povo e para que o havia enviado.",
+      "bibleReference": "Êxodo 5:22",
+      "answers": [
+        {
+          "text": "Por que afligia o povo e por que o enviara",
+          "isCorrect": true
+        },
+        {
+          "text": "Quanto tempo ficariam no Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem era Faraó e onde morava",
+          "isCorrect": false
+        },
+        {
+          "text": "Como devia falar ao povo de Israel",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

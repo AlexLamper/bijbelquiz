@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Êxodo 3: a sarça ardente em Horebe, o chamado de Moisés e o nome que Deus revelou: EU SOU O QUE SOU.",
+  "slug": "exodus-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De quem Moisés apascentava as ovelhas quando chegou a Horebe?",
+      "explanation": "O texto diz que Moisés apascentava as ovelhas de Jetro, seu sogro, sacerdote de Midiã.",
+      "bibleReference": "Êxodo 3:1",
+      "answers": [
+        {
+          "text": "De Arão, seu irmão",
+          "isCorrect": false
+        },
+        {
+          "text": "De Faraó, rei do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "De Jetro, seu sogro",
+          "isCorrect": true
+        },
+        {
+          "text": "De Efrom, o heteu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se chamava o monte a que Moisés chegou?",
+      "explanation": "O texto diz que Moisés veio a Horebe, monte de Deus.",
+      "bibleReference": "Êxodo 3:1",
+      "answers": [
+        {
+          "text": "Horebe",
+          "isCorrect": true
+        },
+        {
+          "text": "Ebal",
+          "isCorrect": false
+        },
+        {
+          "text": "Hermom",
+          "isCorrect": false
+        },
+        {
+          "text": "Sião",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés viu de estranho na sarça?",
+      "explanation": "Moisés viu que a sarça ardia em fogo e não se consumia.",
+      "bibleReference": "Êxodo 3:2",
+      "answers": [
+        {
+          "text": "Ela secava diante dele",
+          "isCorrect": false
+        },
+        {
+          "text": "Ela se enchia de água",
+          "isCorrect": false
+        },
+        {
+          "text": "Ela se partia em duas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ela ardia e não se consumia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que Deus mandou Moisés tirar os calçados dos pés?",
+      "explanation": "Deus disse que o lugar em que Moisés estava era terra santa.",
+      "bibleReference": "Êxodo 3:5",
+      "answers": [
+        {
+          "text": "Porque a sarça ardia ao redor",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o lugar era terra santa",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque era dia de festa",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o chão era de pedras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Moisés cobriu o rosto?",
+      "explanation": "O texto diz que Moisés cobriu o rosto porque teve medo de olhar a Deus.",
+      "bibleReference": "Êxodo 3:6",
+      "answers": [
+        {
+          "text": "Por causa do calor do fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Por vergonha de sua língua",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque teve medo de olhar a Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque o anjo mandou",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que tipo de terra o SENHOR disse que levaria o povo?",
+      "explanation": "O SENHOR disse que o faria subir para uma terra boa e larga, que flui leite e mel.",
+      "bibleReference": "Êxodo 3:8",
+      "answers": [
+        {
+          "text": "Uma terra que flui leite e mel",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma terra de vinhas e trigais",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma terra de ouro e prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma terra de cedros e rios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés respondeu a Deus quando foi enviado a Faraó?",
+      "explanation": "Moisés disse: Quem sou eu, para que vá a Faraó e tire do Egito os filhos de Israel?",
+      "bibleReference": "Êxodo 3:11",
+      "answers": [
+        {
+          "text": "Já estou velho demais",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem sou eu, para que vá a Faraó?",
+          "isCorrect": true
+        },
+        {
+          "text": "Envia outro em meu lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "Faraó não me receberá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deus respondeu quando Moisés perguntou qual era seu nome?",
+      "explanation": "Deus respondeu a Moisés: EU SOU O QUE SOU, e mandou dizer que EU SOU o enviou.",
+      "bibleReference": "Êxodo 3:14",
+      "answers": [
+        {
+          "text": "O SENHOR dos exércitos",
+          "isCorrect": false
+        },
+        {
+          "text": "O Deus Todo-Poderoso",
+          "isCorrect": false
+        },
+        {
+          "text": "O Deus de Jetro",
+          "isCorrect": false
+        },
+        {
+          "text": "EU SOU O QUE SOU",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés e os anciãos deviam pedir ao rei do Egito?",
+      "explanation": "Eles deviam dizer que iriam caminho de três dias pelo deserto, para sacrificar ao SENHOR seu Deus.",
+      "bibleReference": "Êxodo 3:18",
+      "answers": [
+        {
+          "text": "Ir três dias de caminho pelo deserto",
+          "isCorrect": true
+        },
+        {
+          "text": "Receber terras em Gósen",
+          "isCorrect": false
+        },
+        {
+          "text": "Parar de lançar crianças no rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Entrar na casa de Faraó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que cada mulher pediria à sua vizinha, segundo o SENHOR?",
+      "explanation": "O SENHOR disse que cada mulher pediria à vizinha vasos de prata, vasos de ouro e roupas.",
+      "bibleReference": "Êxodo 3:22",
+      "answers": [
+        {
+          "text": "Pão, azeite e vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Ovelhas, vacas e jumentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vasos de prata, de ouro e roupas",
+          "isCorrect": true
+        },
+        {
+          "text": "Tijolos, palha e barro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

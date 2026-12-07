@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 24",
+  "description": "Dez perguntas sobre Levítico 24: o azeite, os pães e o castigo do blasfemador.",
+  "slug": "leviticus-quiz-part-24",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que os filhos de Israel devem trazer para a luminária?",
+      "explanation": "O versículo manda trazer azeite de olivas claro, prensado, para fazer arder as lâmpadas continuamente.",
+      "bibleReference": "Levítico 24:2",
+      "answers": [
+        {
+          "text": "Azeite de olivas prensado",
+          "isCorrect": true
+        },
+        {
+          "text": "Incenso limpo e puro",
+          "isCorrect": false
+        },
+        {
+          "text": "Farinha de trigo fina",
+          "isCorrect": false
+        },
+        {
+          "text": "Cera de abelhas pura",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem prepara as lâmpadas desde a tarde até a manhã diante do SENHOR?",
+      "explanation": "O versículo diz que Arão as preparará desde a tarde até a manhã, continuamente.",
+      "bibleReference": "Levítico 24:3",
+      "answers": [
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Arão",
+          "isCorrect": true
+        },
+        {
+          "text": "O povo todo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas tortas de boa farinha devem ser cozidas?",
+      "explanation": "O versículo diz que cozerão doze tortas, postas em duas fileiras de seis.",
+      "bibleReference": "Levítico 24:5-6",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e quatro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem comerá os pães, no lugar santo?",
+      "explanation": "O versículo diz que serão de Arão e de seus filhos, que os comerão no lugar santo.",
+      "bibleReference": "Levítico 24:9",
+      "answers": [
+        {
+          "text": "Todo o povo de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Os estrangeiros do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Os levitas do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Arão e seus filhos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como se chamava a mãe do homem que pronunciou o Nome e amaldiçoou?",
+      "explanation": "O versículo diz que sua mãe se chamava Selomite, filha de Dribi, da tribo de Dã.",
+      "bibleReference": "Levítico 24:11",
+      "answers": [
+        {
+          "text": "Selomite",
+          "isCorrect": true
+        },
+        {
+          "text": "Miriã",
+          "isCorrect": false
+        },
+        {
+          "text": "Dribi",
+          "isCorrect": false
+        },
+        {
+          "text": "Zeruá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde puseram o homem que blasfemou, até que o SENHOR sentenciasse?",
+      "explanation": "O versículo diz que o puseram no cárcere até que lhes fosse sentenciado pela palavra do SENHOR.",
+      "bibleReference": "Levítico 24:12",
+      "answers": [
+        {
+          "text": "Na tenda de Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "No cárcere",
+          "isCorrect": true
+        },
+        {
+          "text": "Na casa de Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os que ouviram o blasfemador devem fazer?",
+      "explanation": "O SENHOR manda que ponham as mãos sobre a cabeça dele e que toda a congregação o apedreje.",
+      "bibleReference": "Levítico 24:14",
+      "answers": [
+        {
+          "text": "Lavar as vestes no ribeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobrir o rosto com um pano",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferecer um cordeiro ao SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Pôr as mãos sobre a cabeça dele",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que deve fazer quem fere um animal?",
+      "explanation": "O versículo diz que quem fere um animal deverá restituí-lo, animal por animal.",
+      "bibleReference": "Levítico 24:18",
+      "answers": [
+        {
+          "text": "Pagar cinquenta siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Restituí-lo; animal por animal",
+          "isCorrect": true
+        },
+        {
+          "text": "Servir durante sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser punido à morte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se trata quem causar lesão ao próximo, segundo Levítico 24:19-20?",
+      "explanation": "O versículo diz que se fará a ele segundo a lesão que causou: fratura por fratura, olho por olho, dente por dente.",
+      "bibleReference": "Levítico 24:19-20",
+      "answers": [
+        {
+          "text": "Pagará cinquenta siclos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Será expulso do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Será feito a ele o mesmo que ele fez",
+          "isCorrect": true
+        },
+        {
+          "text": "Servirá ao lesado durante sete anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual regulamento valerá para o estrangeiro e para o natural, segundo Levítico 24:22?",
+      "explanation": "O versículo diz: \"Um mesmo regulamento tereis; como o estrangeiro, assim será o natural\".",
+      "bibleReference": "Levítico 24:22",
+      "answers": [
+        {
+          "text": "Um regulamento mais leve para o estrangeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "O mesmo regulamento para ambos",
+          "isCorrect": true
+        },
+        {
+          "text": "Um regulamento só para os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Um regulamento diferente para cada tribo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

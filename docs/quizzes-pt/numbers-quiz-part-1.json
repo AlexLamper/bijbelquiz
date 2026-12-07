@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Números 1: a contagem das tribos de Israel e o serviço dos levitas.",
+  "slug": "numbers-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde o SENHOR falou a Moisés, segundo Números 1:1?",
+      "explanation": "O versículo diz que foi no deserto de Sinai, no tabernáculo do testemunho.",
+      "bibleReference": "Números 1:1",
+      "answers": [
+        {
+          "text": "No deserto de Sinai",
+          "isCorrect": true
+        },
+        {
+          "text": "No deserto de Parã",
+          "isCorrect": false
+        },
+        {
+          "text": "Na terra de Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "Às margens do Jordão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A partir de que idade os homens eram contados?",
+      "explanation": "O versículo manda contar os de vinte anos para cima, todos os que podem sair à guerra em Israel.",
+      "bibleReference": "Números 1:3",
+      "answers": [
+        {
+          "text": "A partir de um mês",
+          "isCorrect": false
+        },
+        {
+          "text": "A partir de quinze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "A partir de vinte anos",
+          "isCorrect": true
+        },
+        {
+          "text": "A partir de trinta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era o chefe da tribo de Rúben que ficaria com Moisés e Arão?",
+      "explanation": "O versículo diz: \"Da tribo de Rúben, Elizur filho de Sedeur\".",
+      "bibleReference": "Números 1:5",
+      "answers": [
+        {
+          "text": "Naassom filho de Aminadabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Elizur filho de Sedeur",
+          "isCorrect": true
+        },
+        {
+          "text": "Natanael filho de Zuar",
+          "isCorrect": false
+        },
+        {
+          "text": "Eliabe filho de Helom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Números 1:16 descreve os homens nomeados?",
+      "explanation": "O versículo os chama de príncipes das tribos de seus pais e capitães dos milhares de Israel.",
+      "bibleReference": "Números 1:16",
+      "answers": [
+        {
+          "text": "Juízes de Israel e sacerdotes de Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Levitas e anciãos das tribos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Profetas e escribas da congregação",
+          "isCorrect": false
+        },
+        {
+          "text": "Príncipes e capitães dos milhares de Israel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos foram os contados da tribo de Judá?",
+      "explanation": "O versículo diz que os contados da tribo de Judá foram setenta e quatro mil e seiscentos.",
+      "bibleReference": "Números 1:27",
+      "answers": [
+        {
+          "text": "Setenta e quatro mil e seiscentos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cinquenta e quatro mil e quatrocentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sessenta e dois mil e setecentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta e seis mil e quinhentos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos príncipes de Israel ajudaram Moisés e Arão na contagem?",
+      "explanation": "O versículo diz que os príncipes eram doze, um por cada casa de seus pais.",
+      "bibleReference": "Números 1:44",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": true
+        },
+        {
+          "text": "Setenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual foi o total dos contados de Israel?",
+      "explanation": "O versículo diz que todos os contados foram seiscentos três mil quinhentos e cinquenta.",
+      "bibleReference": "Números 1:46",
+      "answers": [
+        {
+          "text": "Seiscentos mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinhentos e três mil quinhentos e cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Seiscentos e trinta mil quinhentos e cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Seiscentos três mil quinhentos e cinquenta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual tribo o SENHOR mandou não contar entre os filhos de Israel?",
+      "explanation": "O SENHOR diz: \"Somente não contarás a tribo de Levi\".",
+      "bibleReference": "Números 1:49",
+      "answers": [
+        {
+          "text": "A tribo de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "A tribo de Levi",
+          "isCorrect": true
+        },
+        {
+          "text": "A tribo de Dã",
+          "isCorrect": false
+        },
+        {
+          "text": "A tribo de Benjamim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece ao estranho que se chegar ao tabernáculo?",
+      "explanation": "O versículo diz que o estranho que se chegar morrerá.",
+      "bibleReference": "Números 1:51",
+      "answers": [
+        {
+          "text": "Será contado",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagará um quinto",
+          "isCorrect": false
+        },
+        {
+          "text": "Morrerá",
+          "isCorrect": true
+        },
+        {
+          "text": "Será levado a Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os levitas assentarão suas tendas ao redor do tabernáculo?",
+      "explanation": "O versículo diz que é para que não haja ira sobre a congregação dos filhos de Israel.",
+      "bibleReference": "Números 1:53",
+      "answers": [
+        {
+          "text": "Para contar o povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que não haja ira sobre a congregação",
+          "isCorrect": true
+        },
+        {
+          "text": "Para guardar o ouro do santuário",
+          "isCorrect": false
+        },
+        {
+          "text": "Para marcar o caminho da marcha",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

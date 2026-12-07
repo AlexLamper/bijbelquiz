@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 23",
+  "description": "Dez perguntas sobre Levítico 23: as solenidades do SENHOR, da Páscoa à festa das cabanas.",
+  "slug": "leviticus-quiz-part-23",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que se faz no sétimo dia, segundo Levítico 23:3?",
+      "explanation": "O versículo diz que o sétimo dia é sábado de repouso, convocação santa, e que nenhuma obra será feita.",
+      "bibleReference": "Levítico 23:3",
+      "answers": [
+        {
+          "text": "Colhe-se a primeira colheita",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferece-se um ômer de cevada",
+          "isCorrect": false
+        },
+        {
+          "text": "Nenhuma obra; é sábado de repouso",
+          "isCorrect": true
+        },
+        {
+          "text": "Reúne-se o povo para a contagem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que dia do primeiro mês é a Páscoa do SENHOR?",
+      "explanation": "O versículo diz que no primeiro mês, aos catorze do mês, entre as duas tardes, é a páscoa do SENHOR.",
+      "bibleReference": "Levítico 23:5",
+      "answers": [
+        {
+          "text": "Aos catorze do mês",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos dez do mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos quinze do mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos vinte do mês",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os israelitas trarão ao sacerdote como primícia da colheita?",
+      "explanation": "O versículo diz que trarão um ômer dos primeiros frutos da colheita, e o sacerdote o moverá diante do SENHOR.",
+      "bibleReference": "Levítico 23:10-11",
+      "answers": [
+        {
+          "text": "Um cesto de figos secos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cacho de uvas maduras",
+          "isCorrect": false
+        },
+        {
+          "text": "Um efa de azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Um ômer dos primeiros frutos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos dias serão contados até a nova oferta de cereais ao SENHOR?",
+      "explanation": "O versículo diz que contarão cinquenta dias, até o dia seguinte do sétimo sábado.",
+      "bibleReference": "Levítico 23:15-16",
+      "answers": [
+        {
+          "text": "Quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Trinta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que haverá no primeiro dia do mês sétimo, segundo Levítico 23:24?",
+      "explanation": "O versículo diz que terão sábado, uma comemoração ao som de trombetas e uma santa convocação.",
+      "bibleReference": "Levítico 23:24",
+      "answers": [
+        {
+          "text": "A solenidade das cabanas ao SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "A festa dos pães ázimos por sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "O dia das expiações do mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Comemoração ao som de trombetas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que dia do mês sétimo é o dia das expiações?",
+      "explanation": "O versículo diz que aos dez do mês sétimo será o dia das expiações.",
+      "bibleReference": "Levítico 23:27",
+      "answers": [
+        {
+          "text": "Aos dez do mês",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos quinze do mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao primeiro do mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos catorze do mês",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Levítico 23:32, como se deve descansar o sábado das expiações?",
+      "explanation": "O versículo diz que, começando aos nove do mês na tarde, descansarão de tarde a tarde.",
+      "bibleReference": "Levítico 23:32",
+      "answers": [
+        {
+          "text": "De manhã a manhã",
+          "isCorrect": false
+        },
+        {
+          "text": "Do meio-dia ao meio-dia",
+          "isCorrect": false
+        },
+        {
+          "text": "De tarde a tarde",
+          "isCorrect": true
+        },
+        {
+          "text": "Durante três dias seguidos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que festa será celebrada aos quinze dias do mês sétimo?",
+      "explanation": "O versículo diz que aos quinze dias do mês sétimo será a solenidade das cabanas ao SENHOR, por sete dias.",
+      "bibleReference": "Levítico 23:34",
+      "answers": [
+        {
+          "text": "A solenidade dos pães ázimos",
+          "isCorrect": false
+        },
+        {
+          "text": "A solenidade das cabanas",
+          "isCorrect": true
+        },
+        {
+          "text": "A Páscoa",
+          "isCorrect": false
+        },
+        {
+          "text": "O dia das expiações",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas coisas os israelitas tomarão no primeiro dia da festa das cabanas?",
+      "explanation": "O versículo diz que tomarão galhos de belas árvores, ramos de palmeiras, ramos de árvores frondosas e salgueiros dos ribeiros.",
+      "bibleReference": "Levítico 23:40",
+      "answers": [
+        {
+          "text": "Espigas de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cordas de linho",
+          "isCorrect": false
+        },
+        {
+          "text": "Cachos de uvas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ramos de palmeiras",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que Israel habita em cabanas durante sete dias?",
+      "explanation": "O versículo diz que é para que os descendentes saibam que o SENHOR fez Israel habitar em cabanas quando o tirou do Egito.",
+      "bibleReference": "Levítico 23:42-43",
+      "answers": [
+        {
+          "text": "Para que saibam que o SENHOR os fez habitar em cabanas",
+          "isCorrect": true
+        },
+        {
+          "text": "Para guardar a colheita dos frutos da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Para lembrar os sábados de cada semana",
+          "isCorrect": false
+        },
+        {
+          "text": "Para receber os estrangeiros que vivem entre eles",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

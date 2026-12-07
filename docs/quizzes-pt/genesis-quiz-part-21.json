@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 21",
+  "description": "Dez perguntas sobre Gênesis 21: o nascimento de Isaque, a expulsão de Agar e a aliança em Berseba.",
+  "slug": "genesis-quiz-part-21",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Que nome Abraão deu ao filho que Sara lhe deu à luz?",
+      "explanation": "Abraão chamou Isaque o filho que Sara lhe deu à luz.",
+      "bibleReference": "Gênesis 21:3",
+      "answers": [
+        {
+          "text": "Ismael",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaque",
+          "isCorrect": true
+        },
+        {
+          "text": "Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Naor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que idade tinha Abraão quando Isaque nasceu?",
+      "explanation": "O texto diz que Abraão tinha cem anos quando lhe nasceu Isaque.",
+      "bibleReference": "Gênesis 21:5",
+      "answers": [
+        {
+          "text": "Noventa anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Oitenta e seis anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cento e vinte anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Sara disse que Deus tinha feito com ela?",
+      "explanation": "Sara disse: Deus me fez rir, e qualquer um que o ouvir se rirá comigo.",
+      "bibleReference": "Gênesis 21:6",
+      "answers": [
+        {
+          "text": "Fez com que ela chorasse",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez com que ela se calasse",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez com que ela fugisse",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez com que ela risse",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que festa Abraão fez no dia em que Isaque foi desmamado?",
+      "explanation": "Abraão fez grande banquete no dia em que Isaque foi desmamado.",
+      "bibleReference": "Gênesis 21:8",
+      "answers": [
+        {
+          "text": "Um grande banquete",
+          "isCorrect": true
+        },
+        {
+          "text": "Um holocausto",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma festa de despedida",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma caçada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Sara pediu a Abraão depois de ver o filho de Agar ridicularizando?",
+      "explanation": "Sara disse a Abraão: Expulsa esta serva e seu filho; o filho desta serva não herdará com Isaque.",
+      "bibleReference": "Gênesis 21:9-10",
+      "answers": [
+        {
+          "text": "Que expulsasse a serva e seu filho",
+          "isCorrect": true
+        },
+        {
+          "text": "Que levasse Isaque para longe",
+          "isCorrect": false
+        },
+        {
+          "text": "Que devolvesse Agar ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pedisse perdão a Agar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Abraão deu a Agar ao despedi-la?",
+      "explanation": "Abraão tomou pão e um odre de água, deu a Agar e a despediu.",
+      "bibleReference": "Gênesis 21:14",
+      "answers": [
+        {
+          "text": "Ovelhas e vacas",
+          "isCorrect": false
+        },
+        {
+          "text": "Um asno e uma tenda",
+          "isCorrect": false
+        },
+        {
+          "text": "Prata e ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Pão e um odre de água",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Depois de ouvir a voz do jovem, o que Deus fez por Agar?",
+      "explanation": "Deus abriu os olhos de Agar, e ela viu uma fonte de água.",
+      "bibleReference": "Gênesis 21:19",
+      "answers": [
+        {
+          "text": "Enviou chuva do céu sobre o deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou um carneiro para o sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "Abriu-lhe os olhos para ver uma fonte",
+          "isCorrect": true
+        },
+        {
+          "text": "Levou-os de volta à casa de Abraão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que o filho de Agar se tornou, quando habitou no deserto?",
+      "explanation": "Ele cresceu, habitou no deserto e foi atirador de arco.",
+      "bibleReference": "Gênesis 21:20",
+      "answers": [
+        {
+          "text": "Pastor de ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Atirador de arco",
+          "isCorrect": true
+        },
+        {
+          "text": "Construtor de poços",
+          "isCorrect": false
+        },
+        {
+          "text": "Juiz do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que Abraão disse que serviriam as sete cordeiras que pôs à parte?",
+      "explanation": "Abraão disse que seriam para Abimeleque um testemunho de que ele cavou aquele poço.",
+      "bibleReference": "Gênesis 21:28-30",
+      "answers": [
+        {
+          "text": "Como presente de paz ao rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Como sacrifício no altar do poço",
+          "isCorrect": false
+        },
+        {
+          "text": "Como pagamento pela terra do poço",
+          "isCorrect": false
+        },
+        {
+          "text": "Como testemunho de que ele cavou o poço",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que aquele lugar foi chamado Berseba?",
+      "explanation": "O lugar foi chamado Berseba porque ali ambos juraram.",
+      "bibleReference": "Gênesis 21:31",
+      "answers": [
+        {
+          "text": "Porque ali ambos juraram",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ali havia sete poços",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ali Agar chorou",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ali Isaque nasceu",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

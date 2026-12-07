@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Êxodo 8: as pragas das rãs, dos piolhos e das moscas, e a barganha de Faraó com Moisés.",
+  "slug": "exodus-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Com o que o SENHOR disse que feriria o território de Faraó se ele não deixasse o povo ir?",
+      "explanation": "O SENHOR disse que feriria todo o território de Faraó com rãs.",
+      "bibleReference": "Êxodo 8:2",
+      "answers": [
+        {
+          "text": "Com granizo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com gafanhotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com rãs",
+          "isCorrect": true
+        },
+        {
+          "text": "Com trevas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que lugares da casa o SENHOR disse que as rãs entrariam?",
+      "explanation": "O SENHOR disse que as rãs entrariam em seu quarto, sobre sua cama, em seus fornos e em suas amassadeiras.",
+      "bibleReference": "Êxodo 8:3",
+      "answers": [
+        {
+          "text": "Em seus fornos e em suas amassadeiras",
+          "isCorrect": true
+        },
+        {
+          "text": "Em seus celeiros e estábulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Em seus cestos e lâmpadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Em seus tanques e poços",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Faraó pediu a Moisés e a Arão por causa das rãs?",
+      "explanation": "Faraó pediu que orassem ao SENHOR para tirar as rãs, e prometeu deixar o povo ir sacrificar.",
+      "bibleReference": "Êxodo 8:8",
+      "answers": [
+        {
+          "text": "Que multiplicassem as rãs",
+          "isCorrect": false
+        },
+        {
+          "text": "Que orassem ao SENHOR para tirar as rãs",
+          "isCorrect": true
+        },
+        {
+          "text": "Que saíssem do Egito sem demora",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sacrificassem no palácio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que Moisés disse que seria feito conforme a palavra de Faraó?",
+      "explanation": "Moisés disse que seria assim para que Faraó conhecesse que não há ninguém como o SENHOR, nosso Deus.",
+      "bibleReference": "Êxodo 8:10",
+      "answers": [
+        {
+          "text": "Para que Faraó temesse Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que os encantadores fossem humilhados",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que Israel fosse libertado logo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que Faraó soubesse que não há ninguém como o SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que fizeram os egípcios com as rãs mortas?",
+      "explanation": "O texto diz que as juntaram em amontoados e a terra cheirou mal.",
+      "bibleReference": "Êxodo 8:14",
+      "answers": [
+        {
+          "text": "Juntaram-nas em amontoados",
+          "isCorrect": true
+        },
+        {
+          "text": "Queimaram-nas no campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançaram-nas ao rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Enterraram-nas em Gósen",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "No que se tornou o pó da terra quando Arão o feriu com a vara?",
+      "explanation": "O texto diz que o pó da terra se tornou piolhos, nos homens e nos animais.",
+      "bibleReference": "Êxodo 8:17",
+      "answers": [
+        {
+          "text": "Em rãs",
+          "isCorrect": false
+        },
+        {
+          "text": "Em moscas",
+          "isCorrect": false
+        },
+        {
+          "text": "Em piolhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Em sangue",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os magos disseram a Faraó quando os encantadores não conseguiram fazer piolhos?",
+      "explanation": "Os magos disseram a Faraó: Dedo de Deus é este.",
+      "bibleReference": "Êxodo 8:18-19",
+      "answers": [
+        {
+          "text": "Isto é obra de nossos deuses",
+          "isCorrect": false
+        },
+        {
+          "text": "A terra se vingou de nós",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés é um deus para nós",
+          "isCorrect": false
+        },
+        {
+          "text": "Dedo de Deus é este",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que terra o SENHOR disse que separaria, para que nela não houvesse moscas?",
+      "explanation": "O SENHOR disse que separaria a terra de Gósen, onde seu povo habitava.",
+      "bibleReference": "Êxodo 8:22",
+      "answers": [
+        {
+          "text": "A terra de Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "A terra de Gósen",
+          "isCorrect": true
+        },
+        {
+          "text": "A terra de Midiã",
+          "isCorrect": false
+        },
+        {
+          "text": "A terra de Sidom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Moisés recusou sacrificar ao SENHOR na terra do Egito?",
+      "explanation": "Moisés disse que sacrificariam a abominação dos egípcios e perguntou se não seriam apedrejados.",
+      "bibleReference": "Êxodo 8:26",
+      "answers": [
+        {
+          "text": "Porque sacrificariam a abominação dos egípcios",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque não tinham animais para isso",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Arão estava muito doente",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o SENHOR proibira sacrificar em casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Faraó fez depois que o SENHOR tirou as moscas?",
+      "explanation": "O texto diz que Faraó agravou ainda esta vez seu coração e não deixou o povo ir.",
+      "bibleReference": "Êxodo 8:31-32",
+      "answers": [
+        {
+          "text": "Deixou o povo ir sem demora",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou matar Moisés e Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Agravou seu coração e não deixou ir o povo",
+          "isCorrect": true
+        },
+        {
+          "text": "Pediu mais um sinal ao SENHOR",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

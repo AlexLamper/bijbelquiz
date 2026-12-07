@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Êxodo 7: Arão como profeta de Moisés, a vara que virou cobra e a primeira praga: a água do rio em sangue.",
+  "slug": "exodus-quiz-part-7",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem o SENHOR disse que seria o profeta de Moisés?",
+      "explanation": "O SENHOR disse a Moisés que seu irmão Arão seria seu profeta.",
+      "bibleReference": "Êxodo 7:1",
+      "answers": [
+        {
+          "text": "Jetro, seu sogro",
+          "isCorrect": false
+        },
+        {
+          "text": "Gérson, seu filho",
+          "isCorrect": false
+        },
+        {
+          "text": "Arão, seu irmão",
+          "isCorrect": true
+        },
+        {
+          "text": "Um dos anciãos de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que idade tinha Arão quando falaram a Faraó?",
+      "explanation": "O texto diz que Moisés tinha oitenta anos e Arão, oitenta e três.",
+      "bibleReference": "Êxodo 7:7",
+      "answers": [
+        {
+          "text": "Oitenta e três anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Setenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Oitenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e vinte anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Arão fez diante de Faraó e de seus servos?",
+      "explanation": "Arão lançou sua vara diante de Faraó e de seus servos, e ela se tornou cobra.",
+      "bibleReference": "Êxodo 7:10",
+      "answers": [
+        {
+          "text": "Fez cair granizo sobre o Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Espalhou cinza para o céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Estendeu a mão sobre o mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançou a vara, que se tornou cobra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu quando as varas dos encantadores também se tornaram cobras?",
+      "explanation": "O texto diz que a vara de Arão devorou as varas deles.",
+      "bibleReference": "Êxodo 7:12",
+      "answers": [
+        {
+          "text": "As cobras deles fugiram para o rio",
+          "isCorrect": false
+        },
+        {
+          "text": "A vara de Arão devorou as varas deles",
+          "isCorrect": true
+        },
+        {
+          "text": "As cobras deles devoraram a de Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "A cobra de Arão desapareceu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o SENHOR mandou Moisés esperar Faraó pela manhã?",
+      "explanation": "O SENHOR disse que Faraó estaria saindo às águas e mandou Moisés pôr-se à beira do rio diante dele.",
+      "bibleReference": "Êxodo 7:15",
+      "answers": [
+        {
+          "text": "Na porta do palácio",
+          "isCorrect": false
+        },
+        {
+          "text": "No campo de Gósen",
+          "isCorrect": false
+        },
+        {
+          "text": "À beira do rio",
+          "isCorrect": true
+        },
+        {
+          "text": "Na casa dos encantadores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que aconteceria com a água do rio?",
+      "explanation": "O SENHOR disse que feriria com a vara a água do rio e ela se converteria em sangue.",
+      "bibleReference": "Êxodo 7:17",
+      "answers": [
+        {
+          "text": "Converter-se-ia em sangue",
+          "isCorrect": true
+        },
+        {
+          "text": "Secaria por completo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ferveria como água ao fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Se encheria de piolhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que tipos de vasos haveria sangue por todo o Egito?",
+      "explanation": "O SENHOR disse que haveria sangue tanto nos vasos de madeira como nos de pedra.",
+      "bibleReference": "Êxodo 7:19",
+      "answers": [
+        {
+          "text": "Nos de barro e nos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos de madeira e nos de pedra",
+          "isCorrect": true
+        },
+        {
+          "text": "Nos de ouro e nos de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos de couro e nos de palha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os encantadores do Egito fizeram quando a água virou sangue?",
+      "explanation": "O texto diz que os encantadores do Egito fizeram o mesmo com seus encantamentos.",
+      "bibleReference": "Êxodo 7:22",
+      "answers": [
+        {
+          "text": "Fugiram para longe do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Curaram a água do rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediram perdão ao SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Fizeram o mesmo com seus encantamentos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os egípcios fizeram para ter o que beber?",
+      "explanation": "O texto diz que fizeram poços ao redor do rio para beber, porque não podiam beber das águas do rio.",
+      "bibleReference": "Êxodo 7:24",
+      "answers": [
+        {
+          "text": "Fizeram poços ao redor do rio",
+          "isCorrect": true
+        },
+        {
+          "text": "Buscaram água em Gósen",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram buscar água no mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediram água aos israelitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos dias se cumpriram depois que o SENHOR feriu o rio?",
+      "explanation": "O texto diz que se cumpriram sete dias depois que o SENHOR feriu o rio.",
+      "bibleReference": "Êxodo 7:25",
+      "answers": [
+        {
+          "text": "Três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Setenta dias",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

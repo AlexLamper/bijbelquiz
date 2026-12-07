@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 43",
+  "description": "Dez perguntas sobre Gênesis 43: a segunda viagem ao Egito, com Benjamim, e o banquete na casa de José.",
+  "slug": "genesis-quiz-part-43",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que Jacó disse aos filhos que voltassem ao Egito?",
+      "explanation": "Quando acabaram de comer o trigo que trouxeram do Egito, o pai lhes disse que voltassem e comprassem um pouco de alimento.",
+      "bibleReference": "Gênesis 43:2",
+      "answers": [
+        {
+          "text": "Porque o trigo acabou",
+          "isCorrect": true
+        },
+        {
+          "text": "Para ver José",
+          "isCorrect": false
+        },
+        {
+          "text": "Para levar presentes a Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Para vender os asnos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Judá disse que o homem do Egito havia advertido?",
+      "explanation": "Judá disse que o homem os advertiu: Não vereis meu rosto sem vosso irmão convosco.",
+      "bibleReference": "Gênesis 43:3-5",
+      "answers": [
+        {
+          "text": "Que não receberiam trigo sem o pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Que voltassem só com dinheiro dobrado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não veriam seu rosto sem o irmão",
+          "isCorrect": true
+        },
+        {
+          "text": "Que viessem sem as ovelhas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Judá disse a seu pai que seria, se não devolvesse Benjamim?",
+      "explanation": "Judá disse que seria fiador do jovem e que, se não o devolvesse, seria culpado para o pai todos os dias.",
+      "bibleReference": "Gênesis 43:9",
+      "answers": [
+        {
+          "text": "Expulso da casa de seu pai",
+          "isCorrect": false
+        },
+        {
+          "text": "O culpado todos os dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Sem direito à herança",
+          "isCorrect": false
+        },
+        {
+          "text": "Servo de Faraó no Egito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Israel mandou levar de presente ao homem do Egito?",
+      "explanation": "Israel mandou levar um pouco de bálsamo, mel, aromas, mirra, nozes e amêndoas.",
+      "bibleReference": "Gênesis 43:11",
+      "answers": [
+        {
+          "text": "Ouro, prata e linho fino",
+          "isCorrect": false
+        },
+        {
+          "text": "Carros e camelos do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Trigo, azeite e vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Bálsamo, mel, mirra, nozes e amêndoas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que desejo Israel expressou ao mandar os filhos de volta?",
+      "explanation": "Israel disse que o Deus Todo-Poderoso lhes desse misericórdias diante daquele homem e soltasse o outro irmão e Benjamim.",
+      "bibleReference": "Gênesis 43:14",
+      "answers": [
+        {
+          "text": "Que o homem se esquecesse deles",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a fome acabasse antes da chegada",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Deus lhes desse misericórdias diante do homem",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Faraó os recebesse em Gósen",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando José disse que aqueles homens comeriam com ele?",
+      "explanation": "José disse ao mordomo que preparasse um animal, porque os homens comeriam com ele ao meio-dia.",
+      "bibleReference": "Gênesis 43:16",
+      "answers": [
+        {
+          "text": "Ao meio-dia",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao amanhecer",
+          "isCorrect": false
+        },
+        {
+          "text": "À noite",
+          "isCorrect": false
+        },
+        {
+          "text": "No dia seguinte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os irmãos tiveram medo ao ser levados à casa de José?",
+      "explanation": "Pensaram que foram levados ali por causa do dinheiro que voltou nos sacos, para serem atacados e tomados por servos, com seus asnos.",
+      "bibleReference": "Gênesis 43:18",
+      "answers": [
+        {
+          "text": "Porque viram Benjamim ser preso",
+          "isCorrect": false
+        },
+        {
+          "text": "Pensaram que era pelo dinheiro dos sacos",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque o mordomo estava armado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tinham perdido os asnos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o mordomo respondeu sobre o dinheiro achado nos sacos?",
+      "explanation": "O mordomo disse: Paz a vós, não temais; vosso Deus e o Deus de vosso pai vos deu o tesouro em vossos sacos.",
+      "bibleReference": "Gênesis 43:23",
+      "answers": [
+        {
+          "text": "Que fora um engano do mordomo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Faraó o perdoava a eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Que já fora cobrado antes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o Deus deles lhes deu o tesouro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que José fez ao ver Benjamim, seu irmão?",
+      "explanation": "José se apressou, comovido por causa de seu irmão, procurou onde chorar e entrou em sua câmara e chorou ali.",
+      "bibleReference": "Gênesis 43:29-30",
+      "answers": [
+        {
+          "text": "Entrou em sua câmara e chorou",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandou prendê-lo",
+          "isCorrect": false
+        },
+        {
+          "text": "Riu e voltou ao banquete",
+          "isCorrect": false
+        },
+        {
+          "text": "Levou-o logo a Faraó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas vezes a porção de Benjamim era maior que a dos outros?",
+      "explanation": "A porção de Benjamim era cinco vezes maior que a de qualquer um dos outros.",
+      "bibleReference": "Gênesis 43:34",
+      "answers": [
+        {
+          "text": "Duas vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Três vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco vezes",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez vezes",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

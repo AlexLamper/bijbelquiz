@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Êxodo 1: os descendentes de Jacó no Egito, a dura servidão, as parteiras Sifrá e Puá e a ordem de Faraó.",
+  "slug": "exodus-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantas pessoas descenderam do corpo de Jacó, segundo o texto?",
+      "explanation": "O texto diz que todas as pessoas que descenderam do corpo de Jacó foram setenta.",
+      "bibleReference": "Êxodo 1:5",
+      "answers": [
+        {
+          "text": "Setenta pessoas",
+          "isCorrect": true
+        },
+        {
+          "text": "Doze pessoas",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta pessoas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem pessoas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz sobre o novo rei que se levantou sobre o Egito?",
+      "explanation": "O texto diz que se levantou um novo rei sobre o Egito, que não conhecia José.",
+      "bibleReference": "Êxodo 1:8",
+      "answers": [
+        {
+          "text": "Que ele era descendente de Jacó",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele havia sido servo de José",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele não conhecia José",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele veio de Canaã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que receio o rei do Egito expressou sobre os israelitas?",
+      "explanation": "O rei disse que, em caso de guerra, eles poderiam aliar-se aos inimigos, lutar contra os egípcios e sair da terra.",
+      "bibleReference": "Êxodo 1:10",
+      "answers": [
+        {
+          "text": "Que faltasse comida em todo o Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se aliassem aos inimigos em caso de guerra",
+          "isCorrect": true
+        },
+        {
+          "text": "Que adorassem os deuses de outros povos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o rio deixasse de correr no verão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que cidades de armazenamento os israelitas edificaram para Faraó?",
+      "explanation": "O texto diz que eles edificaram a Faraó as cidades de armazenamento Pitom e Ramessés.",
+      "bibleReference": "Êxodo 1:11",
+      "answers": [
+        {
+          "text": "Gósen e Midiã",
+          "isCorrect": false
+        },
+        {
+          "text": "Atade e Manre",
+          "isCorrect": false
+        },
+        {
+          "text": "Sidom e Macpela",
+          "isCorrect": false
+        },
+        {
+          "text": "Pitom e Ramessés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que trabalho os egípcios amargaram a vida dos israelitas?",
+      "explanation": "O texto diz que amargaram a vida deles com dura servidão, fazendo barro e tijolos e em todo trabalho do campo.",
+      "bibleReference": "Êxodo 1:14",
+      "answers": [
+        {
+          "text": "Em fazer barro e tijolos",
+          "isCorrect": true
+        },
+        {
+          "text": "Em escavar poços no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Em cortar madeira nas montanhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Em tecer linho para os palácios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se chamavam as parteiras das hebreias a quem o rei do Egito falou?",
+      "explanation": "O texto diz que uma das parteiras se chamava Sifrá e a outra, Puá.",
+      "bibleReference": "Êxodo 1:15",
+      "answers": [
+        {
+          "text": "Miriã e Débora",
+          "isCorrect": false
+        },
+        {
+          "text": "Raquel e Lia",
+          "isCorrect": false
+        },
+        {
+          "text": "Sifrá e Puá",
+          "isCorrect": true
+        },
+        {
+          "text": "Ada e Zilá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que as parteiras não fizeram o que o rei do Egito mandou?",
+      "explanation": "O texto diz que as parteiras temeram a Deus e preservaram a vida dos meninos.",
+      "bibleReference": "Êxodo 1:17",
+      "answers": [
+        {
+          "text": "Porque as hebreias as ameaçaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o rei havia morrido",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os egípcios as proibiram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque temeram a Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que as parteiras responderam a Faraó?",
+      "explanation": "Elas disseram que as hebreias eram fortes e davam à luz antes que a parteira chegasse.",
+      "bibleReference": "Êxodo 1:19",
+      "answers": [
+        {
+          "text": "Que os meninos nasciam mortos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que as hebreias davam à luz antes de a parteira chegar",
+          "isCorrect": true
+        },
+        {
+          "text": "Que as hebreias haviam fugido do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que as hebreias escondiam os meninos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deus fez às parteiras por elas o terem temido?",
+      "explanation": "O texto diz que, por as parteiras terem temido a Deus, ele constituiu famílias a elas.",
+      "bibleReference": "Êxodo 1:21",
+      "answers": [
+        {
+          "text": "Deu-lhes prata e ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez delas mulheres livres",
+          "isCorrect": false
+        },
+        {
+          "text": "Constituiu famílias a elas",
+          "isCorrect": true
+        },
+        {
+          "text": "Levou-as para Canaã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que ordem Faraó deu a todo o seu povo?",
+      "explanation": "Faraó mandou lançar no rio todo filho que nascesse e preservar a vida de toda filha.",
+      "bibleReference": "Êxodo 1:22",
+      "answers": [
+        {
+          "text": "Lançar no rio todo filho que nascesse",
+          "isCorrect": true
+        },
+        {
+          "text": "Expulsar os hebreus do país",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregar as crianças às parteiras",
+          "isCorrect": false
+        },
+        {
+          "text": "Queimar as casas dos hebreus",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

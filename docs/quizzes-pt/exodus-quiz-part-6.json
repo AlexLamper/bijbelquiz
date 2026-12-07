@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre Êxodo 6: as promessas do SENHOR a Israel, a objeção de Moisés e a lista das famílias de Rúben, Simeão e Levi.",
+  "slug": "exodus-quiz-part-6",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Sob que nome o SENHOR disse que apareceu a Abraão, Isaque e Jacó?",
+      "explanation": "O SENHOR disse que apareceu a eles sob o nome de Deus Todo-Poderoso.",
+      "bibleReference": "Êxodo 6:3",
+      "answers": [
+        {
+          "text": "Deus Todo-Poderoso",
+          "isCorrect": true
+        },
+        {
+          "text": "EU-SOU",
+          "isCorrect": false
+        },
+        {
+          "text": "Senhor dos exércitos",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus de Canaã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que estabeleceu em seu pacto com os patriarcas?",
+      "explanation": "O SENHOR disse que estabeleceu seu pacto de dar-lhes a terra de Canaã.",
+      "bibleReference": "Êxodo 6:4",
+      "answers": [
+        {
+          "text": "Dar-lhes a terra do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Dar-lhes a terra de Midiã",
+          "isCorrect": false
+        },
+        {
+          "text": "Dar-lhes a terra de Canaã",
+          "isCorrect": true
+        },
+        {
+          "text": "Dar-lhes a terra de Gósen",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o SENHOR disse que resgataria Israel?",
+      "explanation": "O SENHOR disse que os resgataria com braço estendido e com grandes juízos.",
+      "bibleReference": "Êxodo 6:6",
+      "answers": [
+        {
+          "text": "Com carros e cavalos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com muitos soldados e escudos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o sangue de cordeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Com braço estendido e com grandes juízos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que os filhos de Israel não escutavam Moisés?",
+      "explanation": "O texto diz que eles não escutavam por causa da angústia de espírito e da dura servidão.",
+      "bibleReference": "Êxodo 6:9",
+      "answers": [
+        {
+          "text": "Porque não confiavam em Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da angústia e da dura servidão",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Faraó os havia proibido",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estavam em viagem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Moisés disse que Faraó não o escutaria?",
+      "explanation": "Moisés disse que os filhos de Israel não o escutavam, e que ele era incircunciso de lábios.",
+      "bibleReference": "Êxodo 6:12",
+      "answers": [
+        {
+          "text": "Porque era estrangeiro em Midiã",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque era velho demais",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele era incircunciso de lábios",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque nunca havia falado com Faraó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes é um dos filhos de Rúben, primogênito de Israel?",
+      "explanation": "O texto lista os filhos de Rúben: Enoque, Palu, Hezrom e Carmi.",
+      "bibleReference": "Êxodo 6:14",
+      "answers": [
+        {
+          "text": "Palu",
+          "isCorrect": true
+        },
+        {
+          "text": "Jemuel",
+          "isCorrect": false
+        },
+        {
+          "text": "Libni",
+          "isCorrect": false
+        },
+        {
+          "text": "Anrão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos anos viveu Levi?",
+      "explanation": "O texto diz que os anos da vida de Levi foram cento e trinta e sete anos.",
+      "bibleReference": "Êxodo 6:16",
+      "answers": [
+        {
+          "text": "Cento e trinta e três anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e trinta e sete anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cento e vinte anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e quarenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foram os filhos de Anrão e de sua tia Joquebede?",
+      "explanation": "O texto diz que Joquebede deu à luz Arão e Moisés.",
+      "bibleReference": "Êxodo 6:20",
+      "answers": [
+        {
+          "text": "Nadabe e Abiú",
+          "isCorrect": false
+        },
+        {
+          "text": "Corá e Nefegue",
+          "isCorrect": false
+        },
+        {
+          "text": "Gérson e Coate",
+          "isCorrect": false
+        },
+        {
+          "text": "Arão e Moisés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem Arão tomou por mulher?",
+      "explanation": "O texto diz que Arão tomou por mulher Eliseba, filha de Aminadabe e irmã de Naassom.",
+      "bibleReference": "Êxodo 6:23",
+      "answers": [
+        {
+          "text": "Joquebede",
+          "isCorrect": false
+        },
+        {
+          "text": "Zípora",
+          "isCorrect": false
+        },
+        {
+          "text": "Eliseba",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma das filhas de Putiel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foi o filho que a mulher de Eleazar deu à luz?",
+      "explanation": "O texto diz que Eleazar, filho de Arão, tomou mulher das filhas de Putiel, e ela lhe deu à luz Fineias.",
+      "bibleReference": "Êxodo 6:25",
+      "answers": [
+        {
+          "text": "Fineias",
+          "isCorrect": true
+        },
+        {
+          "text": "Itamar",
+          "isCorrect": false
+        },
+        {
+          "text": "Nadabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Abiú",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

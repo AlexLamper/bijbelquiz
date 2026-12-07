@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 27",
+  "description": "Dez perguntas sobre Levítico 27: votos, avaliações e dízimos.",
+  "slug": "leviticus-quiz-part-27",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual é a avaliação de um menino de um mês até cinco anos?",
+      "explanation": "O versículo diz que a avaliação do menino será de cinco siclos de prata.",
+      "bibleReference": "Levítico 27:6",
+      "answers": [
+        {
+          "text": "Vinte siclos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Três siclos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco siclos de prata",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez siclos de prata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual é a avaliação do homem de mais de sessenta anos?",
+      "explanation": "O versículo diz que, para o homem de sessenta anos acima, a avaliação será de quinze siclos.",
+      "bibleReference": "Levítico 27:7",
+      "answers": [
+        {
+          "text": "Cinco siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinze siclos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que acontece se quem fez o voto for mais pobre que a avaliação?",
+      "explanation": "O versículo diz que comparecerá ante o sacerdote, que lhe porá valor conforme a capacidade do votante.",
+      "bibleReference": "Levítico 27:8",
+      "answers": [
+        {
+          "text": "O sacerdote lhe porá valor",
+          "isCorrect": true
+        },
+        {
+          "text": "Perderá o direito ao voto",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagará o dobro da avaliação",
+          "isCorrect": false
+        },
+        {
+          "text": "Os levitas pagarão por ele",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece se alguém trocar um animal consagrado por outro?",
+      "explanation": "O versículo diz que o animal e o dado em troca serão sagrados.",
+      "bibleReference": "Levítico 27:10",
+      "answers": [
+        {
+          "text": "Só o novo será sagrado",
+          "isCorrect": false
+        },
+        {
+          "text": "Os dois serão sagrados",
+          "isCorrect": true
+        },
+        {
+          "text": "O sacerdote devolve o primeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Perde o direito ao animal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto se acrescenta à avaliação para resgatar um animal impuro?",
+      "explanation": "O versículo diz que acrescentarão seu quinto sobre a avaliação.",
+      "bibleReference": "Levítico 27:11-13",
+      "answers": [
+        {
+          "text": "A metade",
+          "isCorrect": false
+        },
+        {
+          "text": "O dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu quinto",
+          "isCorrect": true
+        },
+        {
+          "text": "Um décimo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto vale, na avaliação, um ômer de semeadura de cevada?",
+      "explanation": "O versículo diz que um ômer de semeadura de cevada se avaliará em cinquenta siclos de prata.",
+      "bibleReference": "Levítico 27:16",
+      "answers": [
+        {
+          "text": "Quinze siclos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta siclos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem siclos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta siclos de prata",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos óbolos tem o siclo do santuário?",
+      "explanation": "O versículo diz que o siclo tem vinte óbolos.",
+      "bibleReference": "Levítico 27:25",
+      "answers": [
+        {
+          "text": "Dez óbolos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte óbolos",
+          "isCorrect": true
+        },
+        {
+          "text": "Quarenta óbolos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem óbolos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o versículo 26 diz sobre o primogênito dos animais?",
+      "explanation": "O versículo diz que ninguém o santificará, porque é do SENHOR.",
+      "bibleReference": "Levítico 27:26",
+      "answers": [
+        {
+          "text": "É do SENHOR, e ninguém o santificará",
+          "isCorrect": true
+        },
+        {
+          "text": "Pode ser trocado por um animal bom",
+          "isCorrect": false
+        },
+        {
+          "text": "É dado aos levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pode ser vendido ao melhor preço",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem pertencem todos os dízimos da terra, das sementes e dos frutos das árvores?",
+      "explanation": "O versículo diz que pertencem ao SENHOR e são coisas consagradas a ele.",
+      "bibleReference": "Levítico 27:30",
+      "answers": [
+        {
+          "text": "Aos levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos pobres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual parte do gado e das ovelhas, de tudo o que passa sob a vara, é consagrada ao SENHOR?",
+      "explanation": "O versículo diz que a décima parte será consagrada ao SENHOR.",
+      "bibleReference": "Levítico 27:32",
+      "answers": [
+        {
+          "text": "A quinta parte",
+          "isCorrect": false
+        },
+        {
+          "text": "A décima parte",
+          "isCorrect": true
+        },
+        {
+          "text": "A metade",
+          "isCorrect": false
+        },
+        {
+          "text": "A sétima parte",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

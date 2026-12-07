@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Êxodo 4: os sinais da vara e da mão, as dúvidas de Moisés, Arão como porta-voz e a volta ao Egito.",
+  "slug": "exodus-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que aconteceu quando Moisés lançou a vara em terra?",
+      "explanation": "O texto diz que a vara se tornou uma cobra e que Moisés fugia dela.",
+      "bibleReference": "Êxodo 4:3",
+      "answers": [
+        {
+          "text": "Virou uma pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Pegou fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Tornou-se uma cobra",
+          "isCorrect": true
+        },
+        {
+          "text": "Sumiu na terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como ficou a mão de Moisés quando ele a tirou do peito pela primeira vez?",
+      "explanation": "O texto diz que sua mão estava leprosa como a neve.",
+      "bibleReference": "Êxodo 4:6",
+      "answers": [
+        {
+          "text": "Leprosa como a neve",
+          "isCorrect": true
+        },
+        {
+          "text": "Vermelha como sangue",
+          "isCorrect": false
+        },
+        {
+          "text": "Seca como pó",
+          "isCorrect": false
+        },
+        {
+          "text": "Ardendo em fogo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceria com a água do rio que Moisés derramasse em terra?",
+      "explanation": "O SENHOR disse que as águas tomadas do rio se tornariam sangue na terra.",
+      "bibleReference": "Êxodo 4:9",
+      "answers": [
+        {
+          "text": "Secaria logo",
+          "isCorrect": false
+        },
+        {
+          "text": "Tornar-se-ia sangue",
+          "isCorrect": true
+        },
+        {
+          "text": "Viraria barro",
+          "isCorrect": false
+        },
+        {
+          "text": "Congelaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que dificuldade Moisés alegou ao SENHOR?",
+      "explanation": "Moisés disse que era lento no falar e incômodo de língua.",
+      "bibleReference": "Êxodo 4:10",
+      "answers": [
+        {
+          "text": "Que era velho demais",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não conhecia o caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o povo já o odiava",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era lento no falar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem o SENHOR disse que falaria bem e sairia ao encontro de Moisés?",
+      "explanation": "O SENHOR disse que Arão, irmão de Moisés e levita, falava bem e sairia para recebê-lo.",
+      "bibleReference": "Êxodo 4:14",
+      "answers": [
+        {
+          "text": "Arão, seu irmão",
+          "isCorrect": true
+        },
+        {
+          "text": "Jetro, seu sogro",
+          "isCorrect": false
+        },
+        {
+          "text": "Zípora, sua mulher",
+          "isCorrect": false
+        },
+        {
+          "text": "Josué, seu ajudante",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jetro respondeu quando Moisés pediu para voltar a seus irmãos no Egito?",
+      "explanation": "O texto diz que Jetro respondeu a Moisés: Vai em paz.",
+      "bibleReference": "Êxodo 4:18",
+      "answers": [
+        {
+          "text": "Fica conosco",
+          "isCorrect": false
+        },
+        {
+          "text": "Leva meus pastores contigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Vai em paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Não vás, é perigoso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que faria ao coração de Faraó?",
+      "explanation": "O SENHOR disse que endureceria o coração de Faraó, de modo que ele não deixaria o povo ir.",
+      "bibleReference": "Êxodo 4:21",
+      "answers": [
+        {
+          "text": "Abrandaria seu coração",
+          "isCorrect": false
+        },
+        {
+          "text": "Encheria seu coração de medo",
+          "isCorrect": false
+        },
+        {
+          "text": "Mudaria seu coração em um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Endureceria seu coração",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés devia dizer a Faraó sobre Israel?",
+      "explanation": "Moisés devia dizer que, segundo o SENHOR, Israel é seu filho, seu primogênito.",
+      "bibleReference": "Êxodo 4:22",
+      "answers": [
+        {
+          "text": "Que Israel é seu servo fiel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Israel é seu filho, seu primogênito",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Israel é seu rebanho escolhido",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Israel é sua herança entre os povos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Zípora fez com uma pedra afiada?",
+      "explanation": "O texto diz que Zípora agarrou uma pedra afiada e cortou o prepúcio de seu filho.",
+      "bibleReference": "Êxodo 4:25",
+      "answers": [
+        {
+          "text": "Cortou o prepúcio de seu filho",
+          "isCorrect": true
+        },
+        {
+          "text": "Quebrou a vara de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Acendeu um fogo no caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "Matou um cordeiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o povo reagiu ao ouvir que o SENHOR os havia visitado?",
+      "explanation": "O texto diz que o povo creu, inclinou-se e adorou.",
+      "bibleReference": "Êxodo 4:31",
+      "answers": [
+        {
+          "text": "Murmurou contra Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugiu com medo",
+          "isCorrect": false
+        },
+        {
+          "text": "Creu, inclinou-se e adorou",
+          "isCorrect": true
+        },
+        {
+          "text": "Recusou-se a ouvir Arão",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

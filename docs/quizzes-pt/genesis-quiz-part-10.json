@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 10",
+  "description": "Dez perguntas sobre Gênesis 10: as gerações dos filhos de Noé: Jafé, Cam e Sem, e a dispersão dos povos.",
+  "slug": "genesis-quiz-part-10",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual destes é um dos filhos de Jafé?",
+      "explanation": "Os filhos de Jafé foram Gômer, Magogue, Madai, Javã, Tubal, Meseque e Tiras.",
+      "bibleReference": "Gênesis 10:2",
+      "answers": [
+        {
+          "text": "Cuxe",
+          "isCorrect": false
+        },
+        {
+          "text": "Gômer",
+          "isCorrect": true
+        },
+        {
+          "text": "Arfaxade",
+          "isCorrect": false
+        },
+        {
+          "text": "Mizraim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais foram os filhos de Cam?",
+      "explanation": "Os filhos de Cam foram Cuxe, Mizraim, Pute e Canaã.",
+      "bibleReference": "Gênesis 10:6",
+      "answers": [
+        {
+          "text": "Gômer, Magogue, Madai e Javã",
+          "isCorrect": false
+        },
+        {
+          "text": "Elão, Assur, Arfaxade e Lude",
+          "isCorrect": false
+        },
+        {
+          "text": "Sebá, Havilá, Sabtá e Raamá",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuxe, Mizraim, Pute e Canaã",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem foi vigoroso caçador diante do SENHOR?",
+      "explanation": "Ninrode, filho de Cuxe, foi vigoroso caçador diante do SENHOR.",
+      "bibleReference": "Gênesis 10:8-9",
+      "answers": [
+        {
+          "text": "Ninrode",
+          "isCorrect": true
+        },
+        {
+          "text": "Assur",
+          "isCorrect": false
+        },
+        {
+          "text": "Héber",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelegue",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas cidades foi a cabeceira do reino de Ninrode?",
+      "explanation": "A cabeceira do reino de Ninrode foi Babel, Ereque, Acade e Calné, na terra de Sinear.",
+      "bibleReference": "Gênesis 10:10",
+      "answers": [
+        {
+          "text": "Nínive",
+          "isCorrect": false
+        },
+        {
+          "text": "Calá",
+          "isCorrect": false
+        },
+        {
+          "text": "Babel",
+          "isCorrect": true
+        },
+        {
+          "text": "Resém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem saiu da terra de Sinear e edificou Nínive?",
+      "explanation": "Assur saiu daquela terra e edificou Nínive, Reobote-Ir e Calá.",
+      "bibleReference": "Gênesis 10:11",
+      "answers": [
+        {
+          "text": "Ninrode",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuxe",
+          "isCorrect": false
+        },
+        {
+          "text": "Héber",
+          "isCorrect": false
+        },
+        {
+          "text": "Assur",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De qual descendente de Mizraim saíram os filisteus?",
+      "explanation": "Mizraim gerou Casluim, de onde saíram os filisteus.",
+      "bibleReference": "Gênesis 10:13-14",
+      "answers": [
+        {
+          "text": "Ludim",
+          "isCorrect": false
+        },
+        {
+          "text": "Casluim",
+          "isCorrect": true
+        },
+        {
+          "text": "Naftuim",
+          "isCorrect": false
+        },
+        {
+          "text": "Patrusim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foi o primogênito de Canaã?",
+      "explanation": "Canaã gerou Sidom, seu primogênito, e Hete.",
+      "bibleReference": "Gênesis 10:15",
+      "answers": [
+        {
+          "text": "Sidom",
+          "isCorrect": true
+        },
+        {
+          "text": "Hete",
+          "isCorrect": false
+        },
+        {
+          "text": "Mizraim",
+          "isCorrect": false
+        },
+        {
+          "text": "Sabá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem é chamado de pai de todos os filhos de Héber e irmão mais velho de Jafé?",
+      "explanation": "Nasceram filhos a Sem, pai de todos os filhos de Héber e irmão mais velho de Jafé.",
+      "bibleReference": "Gênesis 10:21",
+      "answers": [
+        {
+          "text": "Cam",
+          "isCorrect": false
+        },
+        {
+          "text": "Arfaxade",
+          "isCorrect": false
+        },
+        {
+          "text": "Sem",
+          "isCorrect": true
+        },
+        {
+          "text": "Salá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que um dos filhos de Héber recebeu o nome de Pelegue?",
+      "explanation": "O nome de um dos filhos de Héber foi Pelegue, porque em seus dias foi repartida a terra.",
+      "bibleReference": "Gênesis 10:25",
+      "answers": [
+        {
+          "text": "Porque nasceu na cidade de Babel",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque em seus dias foi repartida a terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque era vigoroso caçador",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque habitava na terra de Sinear",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz sobre as famílias de Noé no final do capítulo?",
+      "explanation": "Destas famílias foram divididos os povos na terra depois do dilúvio.",
+      "bibleReference": "Gênesis 10:32",
+      "answers": [
+        {
+          "text": "Delas se formou um só povo com uma só língua",
+          "isCorrect": false
+        },
+        {
+          "text": "Todas habitaram na terra de Sinear",
+          "isCorrect": false
+        },
+        {
+          "text": "Todas foram destruídas depois do dilúvio",
+          "isCorrect": false
+        },
+        {
+          "text": "Delas foram divididos os povos na terra depois do dilúvio",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

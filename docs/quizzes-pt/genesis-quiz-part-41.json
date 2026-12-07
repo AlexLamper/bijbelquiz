@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 41",
+  "description": "Dez perguntas sobre Gênesis 41: os sonhos de Faraó, a interpretação de José e sua elevação sobre o Egito.",
+  "slug": "genesis-quiz-part-41",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "No primeiro sonho de Faraó, o que subia do rio?",
+      "explanation": "Do rio subiam sete vacas, belas à vista e muito gordas, que pastavam entre os juncos.",
+      "bibleReference": "Gênesis 41:1-2",
+      "answers": [
+        {
+          "text": "Sete espigas cheias",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete peixes grandes",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete vacas belas e gordas",
+          "isCorrect": true
+        },
+        {
+          "text": "Doze vacas magras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu quando Faraó contou seus sonhos aos magos e sábios do Egito?",
+      "explanation": "Não havia quem os interpretasse a Faraó.",
+      "bibleReference": "Gênesis 41:8",
+      "answers": [
+        {
+          "text": "Ninguém conseguiu interpretá-los",
+          "isCorrect": true
+        },
+        {
+          "text": "Todos concordaram que significavam guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Disseram que não eram sonhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandaram chamar o copeiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem lembrou a Faraó do jovem hebreu que interpretava sonhos?",
+      "explanation": "O chefe dos copeiros falou a Faraó do jovem hebreu que lhes interpretou os sonhos na prisão.",
+      "bibleReference": "Gênesis 41:9-12",
+      "answers": [
+        {
+          "text": "O chefe dos padeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "O capitão da guarda",
+          "isCorrect": false
+        },
+        {
+          "text": "O chefe do cárcere",
+          "isCorrect": false
+        },
+        {
+          "text": "O chefe dos copeiros",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que José fez antes de vir diante de Faraó?",
+      "explanation": "José rapou a barba, mudou de roupas e veio a Faraó.",
+      "bibleReference": "Gênesis 41:14",
+      "answers": [
+        {
+          "text": "Ofereceu um sacrifício a Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Rapou a barba e mudou de roupas",
+          "isCorrect": true
+        },
+        {
+          "text": "Cobriu o rosto com um véu",
+          "isCorrect": false
+        },
+        {
+          "text": "Lavou os pés dos servos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que José respondeu quando Faraó disse que ele ouvia sonhos para os interpretar?",
+      "explanation": "José disse: Não está em mim; Deus será o que responda paz a Faraó.",
+      "bibleReference": "Gênesis 41:15-16",
+      "answers": [
+        {
+          "text": "Que Deus responderia a Faraó",
+          "isCorrect": true
+        },
+        {
+          "text": "Que sabia interpretar todos os sonhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que precisava de sete dias para responder",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os magos deviam interpretar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo José, o que representavam as sete vacas magras e feias e as sete espigas miúdas?",
+      "explanation": "José disse que as sete vacas magras e feias e as sete espigas miúdas seriam sete anos de fome.",
+      "bibleReference": "Gênesis 41:27",
+      "answers": [
+        {
+          "text": "Sete reis do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete cidades de Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete anos de fome",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete rios do Egito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que parte da terra do Egito José aconselhou Faraó a tomar nos sete anos de fartura?",
+      "explanation": "José disse que Faraó tomasse a quinta parte da terra do Egito nos sete anos da fartura.",
+      "bibleReference": "Gênesis 41:34",
+      "answers": [
+        {
+          "text": "A décima parte",
+          "isCorrect": false
+        },
+        {
+          "text": "A metade",
+          "isCorrect": false
+        },
+        {
+          "text": "A terça parte",
+          "isCorrect": false
+        },
+        {
+          "text": "A quinta parte",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que Faraó disse que seria maior que José?",
+      "explanation": "Faraó disse que José seria sobre sua casa e que somente no trono ele seria maior que José.",
+      "bibleReference": "Gênesis 41:40",
+      "answers": [
+        {
+          "text": "No comando do exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente no trono",
+          "isCorrect": true
+        },
+        {
+          "text": "Na sabedoria e no saber",
+          "isCorrect": false
+        },
+        {
+          "text": "Na idade e na força",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que nome Faraó deu a José?",
+      "explanation": "Faraó chamou o nome de José de Zefenate-Paneia.",
+      "bibleReference": "Gênesis 41:45",
+      "answers": [
+        {
+          "text": "Azenate, o nome da esposa",
+          "isCorrect": false
+        },
+        {
+          "text": "Potífera, o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Zefenate-Paneia",
+          "isCorrect": true
+        },
+        {
+          "text": "Manassés, o primogênito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que nome José deu ao seu primogênito?",
+      "explanation": "José chamou o nome do primogênito Manassés, porque disse que Deus o fez esquecer todo o seu sofrimento.",
+      "bibleReference": "Gênesis 41:50-51",
+      "answers": [
+        {
+          "text": "Manassés",
+          "isCorrect": true
+        },
+        {
+          "text": "Efraim",
+          "isCorrect": false
+        },
+        {
+          "text": "Azenate",
+          "isCorrect": false
+        },
+        {
+          "text": "Benjamim",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

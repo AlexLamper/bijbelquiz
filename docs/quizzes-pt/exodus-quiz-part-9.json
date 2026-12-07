@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre Êxodo 9: as pragas sobre o gado, as feridas e o granizo, e a confissão de Faraó.",
+  "slug": "exodus-quiz-part-9",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual destes animais o SENHOR citou entre os gados que seriam atingidos pela pestilência?",
+      "explanation": "O SENHOR citou cavalos, asnos, camelos, vacas e ovelhas.",
+      "bibleReference": "Êxodo 9:3",
+      "answers": [
+        {
+          "text": "Camelos",
+          "isCorrect": true
+        },
+        {
+          "text": "Porcos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cães",
+          "isCorrect": false
+        },
+        {
+          "text": "Águias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com o gado dos filhos de Israel?",
+      "explanation": "O texto diz que do gado dos filhos de Israel não morreu um.",
+      "bibleReference": "Êxodo 9:6",
+      "answers": [
+        {
+          "text": "Morreu a metade",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi levado por Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Nenhum animal morreu",
+          "isCorrect": true
+        },
+        {
+          "text": "Adoeceu e depois se curou",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés espalhou até o céu diante de Faraó?",
+      "explanation": "O texto diz que Moisés espalhou até o céu a cinza tomada de um forno.",
+      "bibleReference": "Êxodo 9:10",
+      "answers": [
+        {
+          "text": "Água do rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinza de um forno",
+          "isCorrect": true
+        },
+        {
+          "text": "Areia do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Sangue dos animais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os magos não podiam estar diante de Moisés?",
+      "explanation": "O texto diz que os magos não podiam estar diante de Moisés por causa das feridas.",
+      "bibleReference": "Êxodo 9:11",
+      "answers": [
+        {
+          "text": "Por causa do granizo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tinham fugido",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Faraó os expulsara",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa das feridas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para que o SENHOR disse que havia posto Faraó naquele lugar?",
+      "explanation": "O SENHOR disse que o pôs para declarar nele seu poder e para que seu Nome fosse contado em toda a terra.",
+      "bibleReference": "Êxodo 9:16",
+      "answers": [
+        {
+          "text": "Para declarar nele seu poder",
+          "isCorrect": true
+        },
+        {
+          "text": "Para ser rei do Egito para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que Israel o servisse",
+          "isCorrect": false
+        },
+        {
+          "text": "Para guardar o gado do Egito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando o SENHOR disse que faria chover granizo?",
+      "explanation": "O SENHOR disse que no dia seguinte, a estas horas, faria chover granizo muito grave.",
+      "bibleReference": "Êxodo 9:18",
+      "answers": [
+        {
+          "text": "Dentro de sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Naquela mesma noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Amanhã, a estas horas",
+          "isCorrect": true
+        },
+        {
+          "text": "Daqui a três dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que fez o servo de Faraó que temeu a palavra do SENHOR?",
+      "explanation": "O texto diz que ele fez fugir seus criados e seu gado para casa.",
+      "bibleReference": "Êxodo 9:20",
+      "answers": [
+        {
+          "text": "Foi pedir perdão a Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Soltou os israelitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixou seus criados no campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Recolheu seus criados e seu gado em casa",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que estava misturado com o granizo?",
+      "explanation": "O texto diz que houve granizo e fogo misturado com o granizo.",
+      "bibleReference": "Êxodo 9:24",
+      "answers": [
+        {
+          "text": "Neve",
+          "isCorrect": false
+        },
+        {
+          "text": "Fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Cinza",
+          "isCorrect": false
+        },
+        {
+          "text": "Sangue",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Faraó disse a Moisés e a Arão depois do granizo?",
+      "explanation": "Faraó disse: Pequei esta vez: o SENHOR é justo, e eu e meu povo ímpios.",
+      "bibleReference": "Êxodo 9:27",
+      "answers": [
+        {
+          "text": "Que Moisés era um profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seus magos eram mais fortes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pecou e que o SENHOR é justo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Israel merecia ser livre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais plantas não foram feridas pelo granizo, por serem tardias?",
+      "explanation": "O texto diz que o trigo e o centeio não foram feridos, porque eram tardios.",
+      "bibleReference": "Êxodo 9:31-32",
+      "answers": [
+        {
+          "text": "O trigo e o centeio",
+          "isCorrect": true
+        },
+        {
+          "text": "O linho e a cevada",
+          "isCorrect": false
+        },
+        {
+          "text": "Todas as árvores",
+          "isCorrect": false
+        },
+        {
+          "text": "As videiras",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
