@@ -1,0 +1,242 @@
+{
+  "title": "1 Crônicas Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre 1 Crônicas 1: a lista de nomes desde Adão, os filhos de Noé, os de Abraão e os reis de Edom.",
+  "slug": "1-chronicles-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual é o primeiro nome da genealogia no início do capítulo?",
+      "explanation": "A genealogia começa com Adão, seguido de Sete e Enos.",
+      "bibleReference": "1 Crônicas 1:1",
+      "answers": [
+        {
+          "text": "Adão",
+          "isCorrect": true
+        },
+        {
+          "text": "Noé",
+          "isCorrect": false
+        },
+        {
+          "text": "Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Enoque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem, gerado por Cuxe, começou a ser poderoso na terra?",
+      "explanation": "Cuxe gerou Ninrode, que começou a ser poderoso na terra.",
+      "bibleReference": "1 Crônicas 1:10",
+      "answers": [
+        {
+          "text": "Havilá",
+          "isCorrect": false
+        },
+        {
+          "text": "Sabtecá",
+          "isCorrect": false
+        },
+        {
+          "text": "Ninrode",
+          "isCorrect": true
+        },
+        {
+          "text": "Raamá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De qual povo, segundo o texto, saíram os filisteus?",
+      "explanation": "Entre os descendentes de Misraim estão os casluítas, e deles saíram os filisteus.",
+      "bibleReference": "1 Crônicas 1:11-12",
+      "answers": [
+        {
+          "text": "Dos jebuseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos casluítas",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos amorreus",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos heveus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual filho de Héber recebeu esse nome porque em seus dias a terra foi dividida?",
+      "explanation": "A Héber nasceram dois filhos: um se chamou Pelegue, pois em seus dias a terra foi dividida.",
+      "bibleReference": "1 Crônicas 1:19",
+      "answers": [
+        {
+          "text": "Joctã",
+          "isCorrect": false
+        },
+        {
+          "text": "Reú",
+          "isCorrect": false
+        },
+        {
+          "text": "Serugue",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelegue",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem foi o primogênito de Ismael?",
+      "explanation": "O primogênito de Ismael foi Nebaiote; depois vieram Quedar, Adbeel e Mibsão.",
+      "bibleReference": "1 Crônicas 1:29",
+      "answers": [
+        {
+          "text": "Quedar",
+          "isCorrect": false
+        },
+        {
+          "text": "Adbeel",
+          "isCorrect": false
+        },
+        {
+          "text": "Nebaiote",
+          "isCorrect": true
+        },
+        {
+          "text": "Mibsão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era Quetura, mãe de Zinrã, Jocsã, Medã e Midiã?",
+      "explanation": "Quetura era concubina de Abraão e deu à luz Zinrã, Jocsã, Medã, Midiã, Isbaque e Suá.",
+      "bibleReference": "1 Crônicas 1:32",
+      "answers": [
+        {
+          "text": "Concubina de Abraão",
+          "isCorrect": true
+        },
+        {
+          "text": "Mulher de Ismael",
+          "isCorrect": false
+        },
+        {
+          "text": "Filha de Esaú",
+          "isCorrect": false
+        },
+        {
+          "text": "Irmã de Lotã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais foram os filhos de Isaque?",
+      "explanation": "Abraão gerou Isaque, e os filhos de Isaque foram Esaú e Israel.",
+      "bibleReference": "1 Crônicas 1:34",
+      "answers": [
+        {
+          "text": "Isaque e Ismael",
+          "isCorrect": false
+        },
+        {
+          "text": "Elifaz e Reuel",
+          "isCorrect": false
+        },
+        {
+          "text": "Seir e Lotã",
+          "isCorrect": false
+        },
+        {
+          "text": "Esaú e Israel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem foi o primeiro rei que reinou na terra de Edom, antes de qualquer rei sobre os filhos de Israel?",
+      "explanation": "Entre os reis de Edom, o primeiro mencionado é Belá, filho de Beor, cuja cidade se chamava Dinabá.",
+      "bibleReference": "1 Crônicas 1:43",
+      "answers": [
+        {
+          "text": "Jobabe, filho de Zerá",
+          "isCorrect": false
+        },
+        {
+          "text": "Belá, filho de Beor",
+          "isCorrect": true
+        },
+        {
+          "text": "Husão, da terra dos temanitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Hadade, filho de Bedade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual rei de Edom feriu os midianitas no campo de Moabe?",
+      "explanation": "Hadade, filho de Bedade, reinou em lugar de Husão e feriu os midianitas no campo de Moabe; sua cidade se chamava Avite.",
+      "bibleReference": "1 Crônicas 1:46",
+      "answers": [
+        {
+          "text": "Hadade, filho de Bedade",
+          "isCorrect": true
+        },
+        {
+          "text": "Husão",
+          "isCorrect": false
+        },
+        {
+          "text": "Sanlá, de Masreca",
+          "isCorrect": false
+        },
+        {
+          "text": "Baal-Hanã, filho de Acbor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De onde era o rei Saul que reinou em Edom depois de Sanlá?",
+      "explanation": "Sanlá morreu, e reinou em seu lugar Saul de Reobote, que está junto ao rio.",
+      "bibleReference": "1 Crônicas 1:48",
+      "answers": [
+        {
+          "text": "De Masreca",
+          "isCorrect": false
+        },
+        {
+          "text": "De Bozra",
+          "isCorrect": false
+        },
+        {
+          "text": "De Reobote",
+          "isCorrect": true
+        },
+        {
+          "text": "De Avite",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

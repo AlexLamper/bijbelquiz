@@ -1,0 +1,242 @@
+{
+  "title": "1 Crônicas Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre 1 Crônicas 7: os filhos de Issacar, Benjamim, Naftali, Manassés, Efraim e Aser, com seus guerreiros contados.",
+  "slug": "1-chronicles-quiz-part-7",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual destes nomes está entre os filhos de Issacar?",
+      "explanation": "Os filhos de Issacar foram quatro: Tolá, Pua, Jasube e Sinrom.",
+      "bibleReference": "1 Crônicas 7:1",
+      "answers": [
+        {
+          "text": "Belá",
+          "isCorrect": false
+        },
+        {
+          "text": "Jaziel",
+          "isCorrect": false
+        },
+        {
+          "text": "Jasube",
+          "isCorrect": true
+        },
+        {
+          "text": "Imná",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos guerreiros dos descendentes de Tolá foram contados no tempo de Davi?",
+      "explanation": "De Tolá foram contados por suas genealogias, no tempo de Davi, vinte e dois mil seiscentos homens guerreiros.",
+      "bibleReference": "1 Crônicas 7:2",
+      "answers": [
+        {
+          "text": "Vinte e dois mil seiscentos",
+          "isCorrect": true
+        },
+        {
+          "text": "Doze mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte mil e duzentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta e cinco mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais foram os três filhos de Benjamim?",
+      "explanation": "Os filhos de Benjamim foram três: Belá, Bequer e Jediael.",
+      "bibleReference": "1 Crônicas 7:6",
+      "answers": [
+        {
+          "text": "Tolá, Pua e Jasube",
+          "isCorrect": false
+        },
+        {
+          "text": "Esbom, Uzi e Uziel",
+          "isCorrect": false
+        },
+        {
+          "text": "Imná, Isvá e Isvi",
+          "isCorrect": false
+        },
+        {
+          "text": "Belá, Bequer e Jediael",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De quem Manassés teve Asriel?",
+      "explanation": "Asriel nasceu da concubina síria de Manassés, que também deu à luz Maquir, pai de Gileade.",
+      "bibleReference": "1 Crônicas 7:14",
+      "answers": [
+        {
+          "text": "De uma concubina moabita",
+          "isCorrect": false
+        },
+        {
+          "text": "De uma concubina síria",
+          "isCorrect": true
+        },
+        {
+          "text": "De uma filha de Maquir",
+          "isCorrect": false
+        },
+        {
+          "text": "De uma mulher de Gate",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem teve somente filhas?",
+      "explanation": "Maquir tomou por mulher a irmã de Hupim e Supim; o segundo se chamava Zelofeade, e Zelofeade teve somente filhas.",
+      "bibleReference": "1 Crônicas 7:15",
+      "answers": [
+        {
+          "text": "Zelofeade",
+          "isCorrect": true
+        },
+        {
+          "text": "Maquir",
+          "isCorrect": false
+        },
+        {
+          "text": "Asriel",
+          "isCorrect": false
+        },
+        {
+          "text": "Bedã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem matou os filhos de Efraim, que desceram para tomar seus gados?",
+      "explanation": "Os homens de Gate, naturais daquela terra, mataram os que desceram para tomar seus gados.",
+      "bibleReference": "1 Crônicas 7:21",
+      "answers": [
+        {
+          "text": "Os homens de Betel",
+          "isCorrect": false
+        },
+        {
+          "text": "Os hagarenos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os homens de Gate",
+          "isCorrect": true
+        },
+        {
+          "text": "Os homens de Megido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Efraim deu o nome de Berias ao filho que nasceu depois?",
+      "explanation": "Efraim chamou o filho de Berias, pois o desastre havia ocorrido em sua casa.",
+      "bibleReference": "1 Crônicas 7:23",
+      "answers": [
+        {
+          "text": "Porque ele nasceu em Bete-Horom",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o desastre havia ocorrido em sua casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ele foi o primeiro filho de Efraim",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque sua mulher o deu à luz com dores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual filha de Efraim edificou Bete-Horom, a baixa e a alta?",
+      "explanation": "A filha de Efraim, Seerá, edificou Bete-Horom, a baixa e a alta, como também Uzém-Seerá.",
+      "bibleReference": "1 Crônicas 7:24",
+      "answers": [
+        {
+          "text": "Hamolequete",
+          "isCorrect": false
+        },
+        {
+          "text": "Maaca",
+          "isCorrect": false
+        },
+        {
+          "text": "Suá",
+          "isCorrect": false
+        },
+        {
+          "text": "Seerá",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem foi o filho de Num, na linhagem de Efraim?",
+      "explanation": "Na linhagem de Efraim vem seu filho Num e seu filho Josué.",
+      "bibleReference": "1 Crônicas 7:27",
+      "answers": [
+        {
+          "text": "Elisama",
+          "isCorrect": false
+        },
+        {
+          "text": "Amiúde",
+          "isCorrect": false
+        },
+        {
+          "text": "Josué",
+          "isCorrect": true
+        },
+        {
+          "text": "Laadã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens foram contados no exército para a guerra entre os filhos de Aser?",
+      "explanation": "Todos estes foram filhos de Aser, e foram contados no exército para a guerra em número de vinte e seis mil homens.",
+      "bibleReference": "1 Crônicas 7:40",
+      "answers": [
+        {
+          "text": "Vinte e seis mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Dezessete mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Oitenta mil",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
