@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 24",
+  "description": "Dez perguntas sobre Josué 24: a assembleia em Siquém, a escolha de servir ao SENHOR e a morte de Josué.",
+  "slug": "joshua-quiz-part-24",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde Josué juntou todas as tribos de Israel?",
+      "explanation": "Josué 24:1 diz que Josué juntou todas as tribos de Israel em Siquém.",
+      "bibleReference": "Josué 24:1",
+      "answers": [
+        {
+          "text": "Em Siquém",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Siló",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Gilgal",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Betel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era Terá, segundo as palavras que Josué transmitiu da parte do SENHOR?",
+      "explanation": "Josué disse que Terá era pai de Abraão e de Naor, e que seus pais serviam a deuses estranhos.",
+      "bibleReference": "Josué 24:2",
+      "answers": [
+        {
+          "text": "O pai de Isaque e de Esaú",
+          "isCorrect": false
+        },
+        {
+          "text": "O pai de Moisés e de Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "O pai de Abraão e de Naor",
+          "isCorrect": true
+        },
+        {
+          "text": "O irmão de Naor e de Balaão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR pôs entre Israel e os egípcios quando os israelitas clamaram a ele?",
+      "explanation": "Quando eles clamaram ao SENHOR, ele pôs escuridão entre eles e os egípcios e fez vir sobre os egípcios o mar, que os cobriu.",
+      "bibleReference": "Josué 24:7",
+      "answers": [
+        {
+          "text": "Uma muralha de pedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Escuridão",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma nuvem de gafanhotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um rio de fogo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Balaque, filho de Zipor, mandou chamar para que amaldiçoasse Israel?",
+      "explanation": "Balaque, rei dos moabitas, mandou chamar Balaão, filho de Beor, para que amaldiçoasse Israel.",
+      "bibleReference": "Josué 24:9",
+      "answers": [
+        {
+          "text": "Hamor, pai de Siquém",
+          "isCorrect": false
+        },
+        {
+          "text": "Eleazar, filho de Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Naor, irmão de Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Balaão, filho de Beor",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR enviou diante de Israel para expulsar os dois reis dos amorreus?",
+      "explanation": "O SENHOR enviou vespas diante deles, e não foi com espada nem com arco que expulsaram os dois reis dos amorreus.",
+      "bibleReference": "Josué 24:12",
+      "answers": [
+        {
+          "text": "Gafanhotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Granizo",
+          "isCorrect": false
+        },
+        {
+          "text": "Escuridão",
+          "isCorrect": false
+        },
+        {
+          "text": "Vespas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Josué declarou sobre si mesmo e sua casa ao pedir que o povo escolhesse a quem servir?",
+      "explanation": "Josué disse: \"eu e minha casa serviremos ao SENHOR\".",
+      "bibleReference": "Josué 24:15",
+      "answers": [
+        {
+          "text": "Que ele e sua casa serviriam aos deuses dos amorreus",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele e sua casa serviriam ao SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele e sua casa deixariam a decisão ao povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele e sua casa voltariam ao Egito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Josué disse que o SENHOR é, ao avisar que o povo não poderia servi-lo?",
+      "explanation": "Josué disse que não poderiam servir ao SENHOR, porque ele é Deus santo e Deus zeloso.",
+      "bibleReference": "Josué 24:19",
+      "answers": [
+        {
+          "text": "Deus distante e calado",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus cansado e esquecido",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus santo e zeloso",
+          "isCorrect": true
+        },
+        {
+          "text": "Deus invisível e fraco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Josué tomou e levantou debaixo de um carvalho, como testemunha contra o povo?",
+      "explanation": "Josué tomou uma grande pedra e a levantou debaixo de um carvalho junto ao santuário do SENHOR, como testemunha contra o povo.",
+      "bibleReference": "Josué 24:26-27",
+      "answers": [
+        {
+          "text": "Uma grande pedra",
+          "isCorrect": true
+        },
+        {
+          "text": "Um altar de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma estaca de madeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma coluna de ouro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que idade morreu Josué, filho de Num?",
+      "explanation": "Josué 24:29 diz que Josué, filho de Num, servo do SENHOR, morreu com cento e dez anos.",
+      "bibleReference": "Josué 24:29",
+      "answers": [
+        {
+          "text": "Cem anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e dez anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cento e vinte anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Noventa anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que enterraram em Siquém, na parte do campo que Jacó comprou dos filhos de Hamor?",
+      "explanation": "Enterraram em Siquém os ossos de José, que os filhos de Israel haviam trazido do Egito.",
+      "bibleReference": "Josué 24:32",
+      "answers": [
+        {
+          "text": "Os ossos de Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Os ossos de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Os ossos de Eleazar",
+          "isCorrect": false
+        },
+        {
+          "text": "Os ossos de José",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 23",
+  "description": "Dez perguntas sobre Josué 23: o discurso de despedida de Josué, velho e cheio de dias.",
+  "slug": "joshua-quiz-part-23",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Como Josué se descreveu ao chamar todo Israel, seus anciãos, príncipes, juízes e oficiais?",
+      "explanation": "Josué disse a todos: \"Eu sou já velho e cheio de dias\".",
+      "bibleReference": "Josué 23:1-2",
+      "answers": [
+        {
+          "text": "Doente e sem forças para a guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Jovem e pronto para novas batalhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cansado e desejoso de voltar a Siló",
+          "isCorrect": false
+        },
+        {
+          "text": "Velho e cheio de dias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo Josué, quem lutou por Israel contra todas aquelas nações?",
+      "explanation": "Josué disse que o SENHOR, o Deus deles, lutou por eles.",
+      "bibleReference": "Josué 23:3",
+      "answers": [
+        {
+          "text": "Os juízes e os oficiais de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "O SENHOR, o Deus deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Os levitas que acompanhavam a arca",
+          "isCorrect": false
+        },
+        {
+          "text": "Os homens de guerra de Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até onde ia a terra das nações que Josué repartiu por sorteio, em herança para as tribos?",
+      "explanation": "Josué disse que repartiu essas nações em herança, desde o Jordão até o grande mar, até onde o sol se põe.",
+      "bibleReference": "Josué 23:4",
+      "answers": [
+        {
+          "text": "Desde o Jordão até o grande mar",
+          "isCorrect": true
+        },
+        {
+          "text": "Desde o Egito até o rio Eufrates",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde Siló até o monte Sinai",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde Hebrom até as montanhas de Seir",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Josué mandou que guardassem e fizessem, sem se apartar nem à direita nem à esquerda?",
+      "explanation": "Josué mandou que guardassem e fizessem tudo o que está escrito no livro da lei de Moisés.",
+      "bibleReference": "Josué 23:6",
+      "answers": [
+        {
+          "text": "Tudo o que os anciãos decidissem em juízo",
+          "isCorrect": false
+        },
+        {
+          "text": "Tudo o que os sacerdotes ensinassem em Siló",
+          "isCorrect": false
+        },
+        {
+          "text": "Tudo o que está escrito no livro da lei de Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Tudo o que os pais deles haviam costumado fazer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Pelo nome de quem Josué mandou que não jurassem?",
+      "explanation": "Josué mandou que não fizessem menção nem jurassem pelo nome dos deuses das nações que restaram.",
+      "bibleReference": "Josué 23:7",
+      "answers": [
+        {
+          "text": "Pelo nome de Moisés, servo do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo nome dos anciãos e dos príncipes de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo nome dos deuses das nações",
+          "isCorrect": true
+        },
+        {
+          "text": "Pelo nome dos antepassados de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Josué, um homem de Israel perseguirá a quantos, porque o SENHOR luta por eles?",
+      "explanation": "Josué disse que um homem deles perseguirá a mil, porque o SENHOR luta por eles.",
+      "bibleReference": "Josué 23:10",
+      "answers": [
+        {
+          "text": "Mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Josué disse que deviam fazer, ao pedir que cuidassem muito de suas almas?",
+      "explanation": "Josué disse que cuidassem muito por suas almas, que amassem o SENHOR, seu Deus.",
+      "bibleReference": "Josué 23:11",
+      "answers": [
+        {
+          "text": "Construir mais cidades fortes",
+          "isCorrect": false
+        },
+        {
+          "text": "Amar o SENHOR, seu Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Lembrar os nomes das tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "Escrever a lei em pedras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceria se Israel se apegasse ao que restava daquelas nações e se casasse com elas?",
+      "explanation": "O SENHOR não expulsaria mais aquelas nações de diante deles; elas lhes seriam laço, tropeço, açoite e espinhos, até que perecessem da boa terra.",
+      "bibleReference": "Josué 23:12-13",
+      "answers": [
+        {
+          "text": "O SENHOR as expulsaria ainda mais depressa e com menos esforço de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Essas nações passariam a servir ao SENHOR junto com os israelitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Essas nações se tornariam aliadas fiéis de Israel para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "O SENHOR não as expulsaria mais, e elas seriam laço, tropeço, açoite e espinhos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Josué mandou que reconhecessem de todo o coração e de toda a alma?",
+      "explanation": "Josué disse que reconhecessem que não se perdeu uma palavra de todas as boas palavras do SENHOR; todas vieram, nenhuma se perdeu.",
+      "bibleReference": "Josué 23:14",
+      "answers": [
+        {
+          "text": "Que nenhuma das boas palavras do SENHOR se perdeu",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o SENHOR já os havia deixado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Josué viveria ainda muitos anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que as nações restantes eram invencíveis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que provocaria o furor do SENHOR contra Israel, segundo Josué?",
+      "explanation": "Se transgredissem o pacto do SENHOR, indo e honrando deuses alheios e inclinando-se a eles, o furor do SENHOR se inflamaria e logo pereceriam da boa terra.",
+      "bibleReference": "Josué 23:16",
+      "answers": [
+        {
+          "text": "Deixar de repartir a terra por sorte",
+          "isCorrect": false
+        },
+        {
+          "text": "Demorar a voltar para suas tendas",
+          "isCorrect": false
+        },
+        {
+          "text": "Transgredir o pacto e honrar deuses alheios",
+          "isCorrect": true
+        },
+        {
+          "text": "Esquecer de reunir-se em Siló",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

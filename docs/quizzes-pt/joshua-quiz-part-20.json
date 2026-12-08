@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 20",
+  "description": "Dez perguntas sobre Josué 20: as cidades de refúgio para quem matasse alguém por acidente.",
+  "slug": "joshua-quiz-part-20",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o SENHOR mandou Josué dizer aos filhos de Israel?",
+      "explanation": "O SENHOR mandou que Josué dissesse aos israelitas que assinalassem as cidades de refúgio, das quais ele falara por Moisés.",
+      "bibleReference": "Josué 20:2",
+      "answers": [
+        {
+          "text": "Que assinalassem as cidades de refúgio",
+          "isCorrect": true
+        },
+        {
+          "text": "Que erguessem um altar junto ao Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Que repartissem os últimos despojos entre as tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fizessem aliança com os moradores da terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem podia se acolher nas cidades de refúgio?",
+      "explanation": "Podia se acolher ali o homicida que matasse alguém por acidente e não de propósito.",
+      "bibleReference": "Josué 20:3",
+      "answers": [
+        {
+          "text": "Quem tivesse roubado para sustentar a família",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem fugisse de uma dívida com seu vizinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem matasse alguém por acidente e não de propósito",
+          "isCorrect": true
+        },
+        {
+          "text": "Quem matasse alguém com inimizade antiga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem as cidades de refúgio protegiam o homicida?",
+      "explanation": "As cidades serviriam de refúgio do vingador do morto.",
+      "bibleReference": "Josué 20:3",
+      "answers": [
+        {
+          "text": "Dos anciãos da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Do vingador do morto",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos sacerdotes de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos inimigos estrangeiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Diante de quem o refugiado expunha sua causa, à porta da cidade?",
+      "explanation": "O refugiado se apresentava à porta da cidade e dizia suas causas, ouvindo-o os anciãos daquela cidade.",
+      "bibleReference": "Josué 20:4",
+      "answers": [
+        {
+          "text": "Diante do sacerdote de Siló",
+          "isCorrect": false
+        },
+        {
+          "text": "Diante do próprio Josué",
+          "isCorrect": false
+        },
+        {
+          "text": "Diante do vingador do morto",
+          "isCorrect": false
+        },
+        {
+          "text": "Diante dos anciãos daquela cidade",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que a cidade não entregaria o homicida ao vingador do morto?",
+      "explanation": "Ele havia ferido seu próximo por acidente e não tinha tido inimizade com ele antes.",
+      "bibleReference": "Josué 20:5",
+      "answers": [
+        {
+          "text": "Porque o vingador do morto não era da mesma tribo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o homicida havia pago uma multa em prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o morto já tinha perdoado o homicida em vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque feriu o próximo por acidente, sem inimizade antes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Até quando o homicida ficaria na cidade de refúgio antes de voltar para casa?",
+      "explanation": "Ele ficaria até comparecer em juízo diante do ajuntamento e até a morte do grande sacerdote daquele tempo.",
+      "bibleReference": "Josué 20:6",
+      "answers": [
+        {
+          "text": "Até a morte de Josué, filho de Num",
+          "isCorrect": false
+        },
+        {
+          "text": "Até a morte do grande sacerdote daquele tempo",
+          "isCorrect": true
+        },
+        {
+          "text": "Até o fim do ano seguinte ao ocorrido",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o vingador do morto desistir de persegui-lo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual cidade da Galileia, no monte de Naftali, foi assinalada como cidade de refúgio?",
+      "explanation": "Josué 20:7 diz que assinalaram Quedes, na Galileia, no monte de Naftali.",
+      "bibleReference": "Josué 20:7",
+      "answers": [
+        {
+          "text": "Siquém",
+          "isCorrect": false
+        },
+        {
+          "text": "Bezer",
+          "isCorrect": false
+        },
+        {
+          "text": "Quedes",
+          "isCorrect": true
+        },
+        {
+          "text": "Golã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que outro nome tinha Hebrom, no monte de Judá?",
+      "explanation": "Josué 20:7 diz que Quiriate-Arba é Hebrom, no monte de Judá.",
+      "bibleReference": "Josué 20:7",
+      "answers": [
+        {
+          "text": "Quiriate-Arba",
+          "isCorrect": true
+        },
+        {
+          "text": "Quiriate-Jearim",
+          "isCorrect": false
+        },
+        {
+          "text": "Quiriate-Sefer",
+          "isCorrect": false
+        },
+        {
+          "text": "Quiriate-Baal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que tribo pertencia Golã, em Basã, entre as cidades de refúgio do outro lado do Jordão?",
+      "explanation": "Josué 20:8 diz que Golã em Basã era da tribo de Manassés.",
+      "bibleReference": "Josué 20:8",
+      "answers": [
+        {
+          "text": "À tribo de Gade",
+          "isCorrect": false
+        },
+        {
+          "text": "À tribo de Manassés",
+          "isCorrect": true
+        },
+        {
+          "text": "À tribo de Rúben",
+          "isCorrect": false
+        },
+        {
+          "text": "À tribo de Naftali",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Além dos filhos de Israel, quem mais podia se acolher nessas cidades?",
+      "explanation": "As cidades foram assinaladas para todos os filhos de Israel e para o estrangeiro que morasse entre eles.",
+      "bibleReference": "Josué 20:9",
+      "answers": [
+        {
+          "text": "Qualquer inimigo de Israel que viesse da guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os levitas que moravam em Siló",
+          "isCorrect": false
+        },
+        {
+          "text": "Qualquer um que tivesse matado de propósito",
+          "isCorrect": false
+        },
+        {
+          "text": "O estrangeiro que morasse entre eles",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

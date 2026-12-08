@@ -1,0 +1,242 @@
+{
+  "title": "Rute Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Rute 1: Noemi volta de Moabe a Belém e Rute decide ficar com ela.",
+  "slug": "ruth-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que o homem de Belém de Judá foi viver nos campos de Moabe com a mulher e os dois filhos?",
+      "explanation": "Nos dias dos juízes houve fome na terra, e um homem de Belém de Judá foi peregrinar nos campos de Moabe.",
+      "bibleReference": "Rute 1:1",
+      "answers": [
+        {
+          "text": "Porque houve fome na terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque queria fugir de uma guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o rei o havia expulsado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tinha herdado terras em Moabe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se chamavam os dois filhos de Elimeleque e Noemi?",
+      "explanation": "Os nomes de seus dois filhos eram Malom e Quiliom.",
+      "bibleReference": "Rute 1:2",
+      "answers": [
+        {
+          "text": "Obede e Jessé",
+          "isCorrect": false
+        },
+        {
+          "text": "Hofni e Fineias",
+          "isCorrect": false
+        },
+        {
+          "text": "Malom e Quiliom",
+          "isCorrect": true
+        },
+        {
+          "text": "Perez e Hezrom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se chamavam as duas mulheres de Moabe com quem os filhos se casaram?",
+      "explanation": "Os filhos tomaram mulheres de Moabe: o nome de uma era Orfa, e o da outra, Rute.",
+      "bibleReference": "Rute 1:4",
+      "answers": [
+        {
+          "text": "Raquel e Lia",
+          "isCorrect": false
+        },
+        {
+          "text": "Orfa e Rute",
+          "isCorrect": true
+        },
+        {
+          "text": "Ana e Penina",
+          "isCorrect": false
+        },
+        {
+          "text": "Noemi e Mara",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Noemi decidiu voltar dos campos de Moabe?",
+      "explanation": "Ela ouviu no campo de Moabe que o SENHOR havia visitado seu povo para dar-lhes pão.",
+      "bibleReference": "Rute 1:6",
+      "answers": [
+        {
+          "text": "Porque seus parentes em Belém a chamaram de volta",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque queria casar-se de novo em Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque as terras de Moabe haviam secado de vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o SENHOR havia visitado seu povo, dando-lhes pão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Noemi pediu às duas noras no caminho?",
+      "explanation": "Noemi disse às noras: \"Andai, voltai-vos cada uma à casa de sua mãe\".",
+      "bibleReference": "Rute 1:8",
+      "answers": [
+        {
+          "text": "Que a esperassem em Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a levassem de volta a Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Que cada uma voltasse à casa de sua mãe",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se casassem com seus parentes em Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Noemi, para onde Orfa tinha voltado?",
+      "explanation": "Noemi disse que a cunhada de Rute se voltou a seu povo e a seus deuses.",
+      "bibleReference": "Rute 1:15",
+      "answers": [
+        {
+          "text": "Para seu povo e seus deuses",
+          "isCorrect": true
+        },
+        {
+          "text": "Para a casa de Elimeleque",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os campos de Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a terra de Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Rute disse a Noemi sobre o povo e o Deus de Noemi?",
+      "explanation": "Rute respondeu: \"Teu povo será meu povo, e teu Deus meu Deus\".",
+      "bibleReference": "Rute 1:16",
+      "answers": [
+        {
+          "text": "Teu povo me recebeu, e teu Deus me abençoou",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltarei ao meu povo e ao meu Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Teu povo será meu povo, mas meu Deus continuará o mesmo",
+          "isCorrect": false
+        },
+        {
+          "text": "Teu povo será meu povo, e teu Deus meu Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Rute disse que faria separação entre ela e Noemi?",
+      "explanation": "Rute disse que somente a morte faria separação entre ela e Noemi.",
+      "bibleReference": "Rute 1:17",
+      "answers": [
+        {
+          "text": "Uma nova viagem",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente a morte",
+          "isCorrect": true
+        },
+        {
+          "text": "Um novo casamento",
+          "isCorrect": false
+        },
+        {
+          "text": "A fome",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que nome Noemi pediu que lhe dessem, quando chegou a Belém?",
+      "explanation": "Ela disse: \"Não me chameis Noemi, mas sim me chamai Mara\", porque o Todo-Poderoso a pôs em grande amargura.",
+      "bibleReference": "Rute 1:19-20",
+      "answers": [
+        {
+          "text": "Orfa",
+          "isCorrect": false
+        },
+        {
+          "text": "Rute",
+          "isCorrect": false
+        },
+        {
+          "text": "Mara",
+          "isCorrect": true
+        },
+        {
+          "text": "Raquel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que época Noemi e Rute chegaram a Belém?",
+      "explanation": "Elas chegaram a Belém no princípio da colheita das cevadas.",
+      "bibleReference": "Rute 1:22",
+      "answers": [
+        {
+          "text": "No princípio da colheita das cevadas",
+          "isCorrect": true
+        },
+        {
+          "text": "No fim da colheita dos trigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Na festa do SENHOR em Siló",
+          "isCorrect": false
+        },
+        {
+          "text": "No tempo da vindima",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

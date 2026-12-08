@@ -1,0 +1,242 @@
+{
+  "title": "Juízes Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Juízes 4: Débora, Baraque, Sísera e Jael.",
+  "slug": "judges-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Como se chamava o capitão do exército de Jabim, rei de Canaã?",
+      "explanation": "Jabim reinou em Hazor, e o capitão de seu exército se chamava Sísera.",
+      "bibleReference": "Juízes 4:2",
+      "answers": [
+        {
+          "text": "Sísera",
+          "isCorrect": true
+        },
+        {
+          "text": "Baraque",
+          "isCorrect": false
+        },
+        {
+          "text": "Héber",
+          "isCorrect": false
+        },
+        {
+          "text": "Sangar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos carros de ferro tinha aquele que afligiu em grande maneira os filhos de Israel por vinte anos?",
+      "explanation": "Os filhos de Israel clamaram ao SENHOR porque aquele tinha novecentos carros de ferro.",
+      "bibleReference": "Juízes 4:3",
+      "answers": [
+        {
+          "text": "Quinhentos carros",
+          "isCorrect": false
+        },
+        {
+          "text": "Trezentos carros",
+          "isCorrect": false
+        },
+        {
+          "text": "Novecentos carros",
+          "isCorrect": true
+        },
+        {
+          "text": "Mil carros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Débora, a profetisa, se sentava, e os filhos de Israel subiam a ela a juízo?",
+      "explanation": "Débora se sentava debaixo da palmeira de Débora, entre Ramá e Betel, no monte de Efraim.",
+      "bibleReference": "Juízes 4:4-5",
+      "answers": [
+        {
+          "text": "À porta da cidade de Hazor",
+          "isCorrect": false
+        },
+        {
+          "text": "Debaixo da palmeira entre Ramá e Betel",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto ao ribeiro de Quisom, em Naftali",
+          "isCorrect": false
+        },
+        {
+          "text": "No alto do monte de Tabor, em Zebulom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde Débora mandou Baraque ajuntar gente?",
+      "explanation": "Débora disse que o SENHOR mandara: \"Vai, e ajunta gente no monte de Tabor\".",
+      "bibleReference": "Juízes 4:6",
+      "answers": [
+        {
+          "text": "Para a cidade de Hazor",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Harosete das Nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a cidade de Megido",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o monte de Tabor",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Baraque respondeu a Débora?",
+      "explanation": "Baraque respondeu: \"Se tu fores comigo, eu irei: mas se não fores comigo, não irei\".",
+      "bibleReference": "Juízes 4:8",
+      "answers": [
+        {
+          "text": "Que iria sozinho com dez mil homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não podia deixar Quedes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que esperaria a ordem de Jabim",
+          "isCorrect": false
+        },
+        {
+          "text": "Que só iria se ela fosse com ele",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Débora disse que o SENHOR faria com Sísera?",
+      "explanation": "Débora disse que por mão de mulher o SENHOR venderia a Sísera.",
+      "bibleReference": "Juízes 4:9",
+      "answers": [
+        {
+          "text": "Entregaria Sísera nas mãos de Héber",
+          "isCorrect": false
+        },
+        {
+          "text": "Venderia Sísera por mão de mulher",
+          "isCorrect": true
+        },
+        {
+          "text": "Esconderia Sísera no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixaria Sísera fugir para Hazor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Sísera fez quando o SENHOR o derrotou diante de Baraque?",
+      "explanation": "Sísera desceu do carro e fugiu a pé.",
+      "bibleReference": "Juízes 4:15",
+      "answers": [
+        {
+          "text": "Ficou lutando até o fim",
+          "isCorrect": false
+        },
+        {
+          "text": "Rendeu-se a Baraque",
+          "isCorrect": false
+        },
+        {
+          "text": "Desceu do carro e fugiu a pé",
+          "isCorrect": true
+        },
+        {
+          "text": "Escondeu-se debaixo do carro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que tenda Sísera se refugiou?",
+      "explanation": "Sísera se refugiou à tenda de Jael, mulher de Héber queneu, pois havia paz entre Jabim e a casa de Héber.",
+      "bibleReference": "Juízes 4:17",
+      "answers": [
+        {
+          "text": "Na tenda de Jael",
+          "isCorrect": true
+        },
+        {
+          "text": "Na tenda de Débora",
+          "isCorrect": false
+        },
+        {
+          "text": "Na tenda de Abinoão",
+          "isCorrect": false
+        },
+        {
+          "text": "Na tenda de Hobabe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jael deu a Sísera quando ele pediu um pouco de água, porque tinha sede?",
+      "explanation": "Jael abriu um odre de leite e lhe deu de beber.",
+      "bibleReference": "Juízes 4:19",
+      "answers": [
+        {
+          "text": "Água",
+          "isCorrect": false
+        },
+        {
+          "text": "Leite",
+          "isCorrect": true
+        },
+        {
+          "text": "Vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Mel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jael matou Sísera enquanto ele dormia?",
+      "explanation": "Jael tomou uma estaca da tenda e uma marreta e meteu-lhe a estaca pela têmpora.",
+      "bibleReference": "Juízes 4:21",
+      "answers": [
+        {
+          "text": "Feriu-o com uma espada que achou na tenda",
+          "isCorrect": false
+        },
+        {
+          "text": "Atingiu-o com uma pedra pesada na cabeça",
+          "isCorrect": false
+        },
+        {
+          "text": "Cortou-lhe o pescoço com uma faca afiada",
+          "isCorrect": false
+        },
+        {
+          "text": "Cravou-lhe uma estaca da tenda pela têmpora",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

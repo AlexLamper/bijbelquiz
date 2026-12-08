@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 18",
+  "description": "Dez perguntas sobre Josué 18: as sete tribos que faltavam, a descrição da terra em Siló e a herança de Benjamim.",
+  "slug": "joshua-quiz-part-18",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde toda a congregação dos filhos de Israel se reuniu e assentou o tabernáculo do testemunho?",
+      "explanation": "Josué 18:1 diz que toda a congregação se juntou em Siló e ali assentou o tabernáculo do testemunho.",
+      "bibleReference": "Josué 18:1",
+      "answers": [
+        {
+          "text": "Em Gilgal",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Siquém",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Siló",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Betel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas tribos ainda não tinham recebido a repartição de sua possessão?",
+      "explanation": "Josué 18:2 diz que haviam restado sete tribos às quais ainda não haviam repartido sua possessão.",
+      "bibleReference": "Josué 18:2",
+      "answers": [
+        {
+          "text": "Sete tribos",
+          "isCorrect": true
+        },
+        {
+          "text": "Três tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze tribos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Do que Josué acusou o povo ao perguntar \"Até quando\"?",
+      "explanation": "Josué perguntou até quando eles seriam negligentes para ir possuir a terra que o SENHOR, Deus de seus pais, lhes deu.",
+      "bibleReference": "Josué 18:3",
+      "answers": [
+        {
+          "text": "De demorarem a oferecer sacrifícios no tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "De se recusarem a lutar contra os cananeus restantes",
+          "isCorrect": false
+        },
+        {
+          "text": "De não obedecerem aos levitas em Siló",
+          "isCorrect": false
+        },
+        {
+          "text": "De serem negligentes para possuir a terra que o SENHOR lhes deu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens de cada tribo Josué pediu que fossem designados para percorrer e descrever a terra?",
+      "explanation": "Josué pediu que assinalassem três homens de cada tribo para percorrer a terra e descrevê-la.",
+      "bibleReference": "Josué 18:4",
+      "answers": [
+        {
+          "text": "Dois homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Três homens",
+          "isCorrect": true
+        },
+        {
+          "text": "Cinco homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze homens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os levitas não receberiam uma parte da terra entre as tribos?",
+      "explanation": "Josué disse que os levitas não têm parte entre eles porque o sacerdócio do SENHOR é a herança deles.",
+      "bibleReference": "Josué 18:7",
+      "answers": [
+        {
+          "text": "Porque eram poucos demais para ocupar uma região",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o sacerdócio do SENHOR é a herança deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Moisés já lhes dera terra do outro lado do Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ficariam servindo como soldados em Siló",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que os homens registraram a descrição da terra, dividida por cidades em sete partes?",
+      "explanation": "Os homens passaram pela terra, demarcando-a por cidades em sete partes em um livro, e voltaram a Josué em Siló.",
+      "bibleReference": "Josué 18:9",
+      "answers": [
+        {
+          "text": "Em uma pedra grande",
+          "isCorrect": false
+        },
+        {
+          "text": "Em uma pele de carneiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Em uma tábua de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um livro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Entre quais tribos saiu o termo da porção sorteada para Benjamim?",
+      "explanation": "Josué 18:11 diz que o termo da porção de Benjamim saiu entre os filhos de Judá e os filhos de José.",
+      "bibleReference": "Josué 18:11",
+      "answers": [
+        {
+          "text": "Entre os filhos de Judá e os filhos de José",
+          "isCorrect": true
+        },
+        {
+          "text": "Entre os filhos de Rúben e os filhos de Gade",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre os filhos de Simeão e os filhos de Dã",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre os filhos de Zebulom e os filhos de Issacar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quriate-Baal, cidade dos filhos de Judá, é também chamada de qual outro nome?",
+      "explanation": "Josué 18:14 diz que Quriate-Baal é Quriate-Jearim, cidade dos filhos de Judá.",
+      "bibleReference": "Josué 18:14",
+      "answers": [
+        {
+          "text": "Quriate-Arba",
+          "isCorrect": false
+        },
+        {
+          "text": "Quriate-Sefer",
+          "isCorrect": false
+        },
+        {
+          "text": "Quriate-Jearim",
+          "isCorrect": true
+        },
+        {
+          "text": "Bete-Horom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que rio fechava o termo da herança de Benjamim ao lado do oriente?",
+      "explanation": "Josué 18:20 diz que o Jordão acaba o termo da herança de Benjamim ao lado do oriente.",
+      "bibleReference": "Josué 18:20",
+      "answers": [
+        {
+          "text": "O ribeiro de Quisom",
+          "isCorrect": false
+        },
+        {
+          "text": "O rio Arnom",
+          "isCorrect": false
+        },
+        {
+          "text": "O rio Jaboque",
+          "isCorrect": false
+        },
+        {
+          "text": "O Jordão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Na lista de cidades de Benjamim, Jebus é o mesmo lugar que qual cidade?",
+      "explanation": "Josué 18:28 diz que, entre as cidades de Benjamim, Jebus é Jerusalém.",
+      "bibleReference": "Josué 18:28",
+      "answers": [
+        {
+          "text": "Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Jerusalém",
+          "isCorrect": true
+        },
+        {
+          "text": "Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Gaza",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

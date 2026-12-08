@@ -1,0 +1,242 @@
+{
+  "title": "Juízes Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Juízes 2: o anjo em Boquim, a morte de Josué e o ciclo de pecado e livramento sob os juízes.",
+  "slug": "judges-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Para onde subiu o anjo do SENHOR vindo de Gilgal?",
+      "explanation": "O anjo do SENHOR subiu de Gilgal a Boquim e falou ao povo.",
+      "bibleReference": "Juízes 2:1",
+      "answers": [
+        {
+          "text": "A Siló",
+          "isCorrect": false
+        },
+        {
+          "text": "A Betel",
+          "isCorrect": false
+        },
+        {
+          "text": "A Boquim",
+          "isCorrect": true
+        },
+        {
+          "text": "A Hebrom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo disse que Israel devia derrubar?",
+      "explanation": "O anjo lembrou que não fizessem aliança com os moradores da terra e que derrubassem seus altares.",
+      "bibleReference": "Juízes 2:2",
+      "answers": [
+        {
+          "text": "Os altares dos moradores da terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Os muros das cidades fortificadas",
+          "isCorrect": false
+        },
+        {
+          "text": "As torres dos reis cananeus",
+          "isCorrect": false
+        },
+        {
+          "text": "As estátuas dos antigos juízes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o povo reagiu quando o anjo falou essas palavras a todos os filhos de Israel?",
+      "explanation": "O povo chorou em alta voz.",
+      "bibleReference": "Juízes 2:4",
+      "answers": [
+        {
+          "text": "Pegou em armas contra o anjo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou calado e foi embora",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugiu para as montanhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Chorou em alta voz",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo o povo serviu ao SENHOR?",
+      "explanation": "O povo serviu ao SENHOR todo o tempo de Josué e todo o tempo dos anciãos que viveram muito depois dele.",
+      "bibleReference": "Juízes 2:7",
+      "answers": [
+        {
+          "text": "Somente enquanto Moisés esteve vivo no meio deles",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo o tempo de Josué e dos anciãos depois dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Só até repartirem toda a terra entre as tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "Apenas até a morte de Josué, filho de Num",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que geração se levantou depois daquela que foi recolhida com seus pais?",
+      "explanation": "Levantou-se outra geração, que não conhecia o SENHOR nem a obra que ele havia feito por Israel.",
+      "bibleReference": "Juízes 2:10",
+      "answers": [
+        {
+          "text": "Uma geração que guardava a lei com fidelidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma geração que não conhecia o SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma geração que só queria voltar ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma geração que tinha sido escolhida para ser juíza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que deuses os filhos de Israel serviram quando abandonaram o SENHOR?",
+      "explanation": "Eles abandonaram o SENHOR e adoraram a Baal e a Astarote.",
+      "bibleReference": "Juízes 2:13",
+      "answers": [
+        {
+          "text": "A Camos e a Moloque",
+          "isCorrect": false
+        },
+        {
+          "text": "A Dagom e a Quemos",
+          "isCorrect": false
+        },
+        {
+          "text": "A Milcom e a Rimom",
+          "isCorrect": false
+        },
+        {
+          "text": "A Baal e a Astarote",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fez quando sua fúria se acendeu contra Israel?",
+      "explanation": "Ele os entregou nas mãos de saqueadores que os despojaram e os vendeu nas mãos de seus inimigos ao redor.",
+      "bibleReference": "Juízes 2:14",
+      "answers": [
+        {
+          "text": "Entregou-os a saqueadores e os vendeu a seus inimigos",
+          "isCorrect": true
+        },
+        {
+          "text": "Enviou profetas para ensiná-los de novo",
+          "isCorrect": false
+        },
+        {
+          "text": "Escondeu-lhes o tabernáculo do testemunho",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou-os de volta para a terra do Egito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o SENHOR livrava Israel enquanto o juiz vivia?",
+      "explanation": "O SENHOR se arrependia por causa do gemido deles diante dos que os oprimiam e afligiam.",
+      "bibleReference": "Juízes 2:18",
+      "answers": [
+        {
+          "text": "Por causa dos sacrifícios que fizeram em Boquim",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da fidelidade dos que adoravam a Baal",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa do gemido deles diante dos opressores",
+          "isCorrect": true
+        },
+        {
+          "text": "Por causa das riquezas que ofereciam ao SENHOR",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecia quando o juiz morria?",
+      "explanation": "Quando o juiz morria, eles se voltavam para trás e se corrompiam mais que seus pais, seguindo outros deuses.",
+      "bibleReference": "Juízes 2:19",
+      "answers": [
+        {
+          "text": "Escolhiam outro juiz no mesmo dia da morte",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuavam e choravam diante do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Expulsavam, então, as nações que restavam",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltavam atrás e se corrompiam mais que seus pais",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que o SENHOR deixou, sem expulsar, as nações que Josué deixou ao morrer?",
+      "explanation": "O SENHOR as deixou para provar Israel, para ver se guardaria o caminho do SENHOR andando por ele, como seus pais o guardaram.",
+      "bibleReference": "Juízes 2:22-23",
+      "answers": [
+        {
+          "text": "Porque Josué prometeu que viveriam em paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Para provar se Israel guardaria o caminho do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque faltavam armas e carros de guerra a Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que Israel reinasse sobre elas em plena paz",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

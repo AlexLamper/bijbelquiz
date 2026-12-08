@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 21",
+  "description": "Dez perguntas sobre Josué 21: as vilas dadas aos levitas, as cidades de refúgio e o cumprimento das promessas do SENHOR.",
+  "slug": "joshua-quiz-part-21",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem veio a Eleazar, a Josué e aos principais das tribos, em Siló?",
+      "explanation": "Josué 21:1-2 diz que os principais dos pais dos levitas vieram a Eleazar, a Josué e aos chefes das tribos e falaram com eles em Siló.",
+      "bibleReference": "Josué 21:1-2",
+      "answers": [
+        {
+          "text": "Os príncipes de Judá e de Simeão",
+          "isCorrect": false
+        },
+        {
+          "text": "Os principais dos pais dos levitas",
+          "isCorrect": true
+        },
+        {
+          "text": "Os rubenitas e os gaditas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anciãos de Benjamim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os levitas lembraram que o SENHOR mandara por Moisés?",
+      "explanation": "Eles disseram que o SENHOR mandou por Moisés que lhes dessem vilas para habitar, com seus campos para os animais.",
+      "bibleReference": "Josué 21:2",
+      "answers": [
+        {
+          "text": "Que lhes dessem a terra de Canaã inteira",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes dessem ouro e prata do despojo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes dessem um monte para erguer o tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes dessem vilas para habitar, com campos para os animais",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De quais tribos vieram as vilas dadas aos filhos de Arão, o sacerdote?",
+      "explanation": "Os filhos de Arão receberam vilas pela tribo de Judá, pela de Simeão e pela de Benjamim.",
+      "bibleReference": "Josué 21:4",
+      "answers": [
+        {
+          "text": "De Efraim, de Dã e da meia tribo de Manassés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Issacar, de Aser e de Naftali",
+          "isCorrect": false
+        },
+        {
+          "text": "De Judá, de Simeão e de Benjamim",
+          "isCorrect": true
+        },
+        {
+          "text": "De Rúben, de Gade e de Zebulom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas vilas se deram aos filhos de Merari, por suas famílias?",
+      "explanation": "Aos filhos de Merari se deram doze vilas, pelas tribos de Rúben, de Gade e de Zebulom.",
+      "bibleReference": "Josué 21:7",
+      "answers": [
+        {
+          "text": "Doze vilas",
+          "isCorrect": true
+        },
+        {
+          "text": "Quatro vilas",
+          "isCorrect": false
+        },
+        {
+          "text": "Nove vilas",
+          "isCorrect": false
+        },
+        {
+          "text": "Treze vilas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem deram o campo da cidade de Hebrom e suas aldeias, como possessão?",
+      "explanation": "O campo da cidade e suas aldeias foram dados a Calebe, filho de Jefoné, por sua possessão.",
+      "bibleReference": "Josué 21:12",
+      "answers": [
+        {
+          "text": "A Calebe, filho de Jefoné",
+          "isCorrect": true
+        },
+        {
+          "text": "A Eleazar, o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "A Josué, filho de Num",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos filhos de Anaque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual das vilas dadas aos coatitas no monte de Efraim era vila de refúgio para os homicidas?",
+      "explanation": "Deram-lhes Siquém, vila de refúgio para os homicidas, no monte de Efraim.",
+      "bibleReference": "Josué 21:21",
+      "answers": [
+        {
+          "text": "Gezer",
+          "isCorrect": false
+        },
+        {
+          "text": "Bete-Horom",
+          "isCorrect": false
+        },
+        {
+          "text": "Siquém",
+          "isCorrect": true
+        },
+        {
+          "text": "Quibzaim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que vila de refúgio, em Basã, foi dada aos gersonitas pela meia tribo de Manassés?",
+      "explanation": "Aos filhos de Gérson, da meia tribo de Manassés, deram a vila de refúgio Golã em Basã, e também Beesterá.",
+      "bibleReference": "Josué 21:27",
+      "answers": [
+        {
+          "text": "Ramote",
+          "isCorrect": false
+        },
+        {
+          "text": "Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Maanaim",
+          "isCorrect": false
+        },
+        {
+          "text": "Golã",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantas vilas, ao todo, os levitas receberam em meio à possessão dos filhos de Israel?",
+      "explanation": "Todas as vilas dos levitas em meio à possessão dos filhos de Israel foram quarenta e oito vilas com seus campos.",
+      "bibleReference": "Josué 21:41",
+      "answers": [
+        {
+          "text": "Quarenta vilas",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta e oito vilas",
+          "isCorrect": true
+        },
+        {
+          "text": "Trinta e seis vilas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta e duas vilas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR deu a Israel ao redor, conforme havia jurado a seus pais?",
+      "explanation": "O SENHOR lhes deu repouso ao redor, conforme tudo o que havia jurado a seus pais.",
+      "bibleReference": "Josué 21:44",
+      "answers": [
+        {
+          "text": "Um rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Um exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Repouso",
+          "isCorrect": true
+        },
+        {
+          "text": "Muralhas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz sobre as boas coisas que o SENHOR falou à casa de Israel?",
+      "explanation": "Não faltou palavra de todas as boas coisas que o SENHOR falou à casa de Israel; tudo se cumpriu.",
+      "bibleReference": "Josué 21:45",
+      "answers": [
+        {
+          "text": "Não faltou nenhuma palavra; tudo se cumpriu",
+          "isCorrect": true
+        },
+        {
+          "text": "Metade delas ficou para a geração seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Cumpriram-se, mas só depois da morte de Josué",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram esquecidas pela geração seguinte",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
