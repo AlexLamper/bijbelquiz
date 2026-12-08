@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Josué 4: as doze pedras do memorial e o acampamento em Gilgal.",
+  "slug": "joshua-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De onde os doze homens deviam tomar as doze pedras?",
+      "explanation": "Deviam tomar as pedras do meio do Jordão, do lugar onde estavam firmes os pés dos sacerdotes.",
+      "bibleReference": "Josué 4:3",
+      "answers": [
+        {
+          "text": "Das montanhas ao redor de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Do meio do Jordão, onde estavam os pés dos sacerdotes",
+          "isCorrect": true
+        },
+        {
+          "text": "Do acampamento que haviam deixado em Sitim",
+          "isCorrect": false
+        },
+        {
+          "text": "Das ruínas do muro da cidade de Jericó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que cada um dos doze homens devia tomar sobre o ombro?",
+      "explanation": "Cada um devia tomar uma pedra sobre o ombro, conforme o número das tribos dos filhos de Israel.",
+      "bibleReference": "Josué 4:5",
+      "answers": [
+        {
+          "text": "Uma espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordão de escarlate",
+          "isCorrect": false
+        },
+        {
+          "text": "Um jarro de água",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma pedra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para que as pedras serviriam aos filhos de Israel, segundo o versículo 7?",
+      "explanation": "As pedras seriam um memorial para sempre aos filhos de Israel, lembrando que as águas do Jordão foram interrompidas diante da arca.",
+      "bibleReference": "Josué 4:7",
+      "answers": [
+        {
+          "text": "Seriam um memorial para sempre",
+          "isCorrect": true
+        },
+        {
+          "text": "Seriam o altar dos sacrifícios",
+          "isCorrect": false
+        },
+        {
+          "text": "Seriam o fundamento de uma cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Seriam uma marca da fronteira",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Cerca de quantos homens armados passaram diante do SENHOR para a batalha, nas campinas de Jericó?",
+      "explanation": "O texto diz que cerca de quarenta mil homens prontamente armados passaram diante do SENHOR para a batalha.",
+      "bibleReference": "Josué 4:13",
+      "answers": [
+        {
+          "text": "Cerca de quatro mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de doze mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de quarenta mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Cerca de cem mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fez a Josué naquele dia, à vista de todo Israel?",
+      "explanation": "O SENHOR engrandeceu Josué à vista de todo Israel, e o povo o temeu como havia temido Moisés.",
+      "bibleReference": "Josué 4:14",
+      "answers": [
+        {
+          "text": "Fez dele rei sobre a cidade de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Engrandeceu Josué, e o povo o temeu como a Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Deu-lhe a vara e a espada de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou que ele fosse o sumo sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com as águas do Jordão quando os sacerdotes subiram do meio do rio?",
+      "explanation": "Quando os pés dos sacerdotes chegaram ao seco, as águas voltaram ao seu lugar, correndo como antes sobre todas as suas margens.",
+      "bibleReference": "Josué 4:18",
+      "answers": [
+        {
+          "text": "Ficaram amontoadas por muitos dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Secaram e nunca mais voltaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Viraram um grande lago em Gilgal",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltaram ao seu lugar e correram como antes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde o povo assentou o acampamento ao subir do Jordão, no dia dez do mês primeiro?",
+      "explanation": "O povo assentou o acampamento em Gilgal, ao lado oriental de Jericó.",
+      "bibleReference": "Josué 4:19",
+      "answers": [
+        {
+          "text": "Em Gilgal, ao lado oriental de Jericó",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Sitim, onde estavam antes",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte Nebo, em Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Adã, ao lado de Zaretã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Israel deviam dizer aos filhos que perguntassem o significado das pedras?",
+      "explanation": "Deviam responder que Israel passou em seco por este Jordão.",
+      "bibleReference": "Josué 4:21-22",
+      "answers": [
+        {
+          "text": "Que as pedras vieram do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ali se enterrou Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Israel passou em seco por este Jordão",
+          "isCorrect": true
+        },
+        {
+          "text": "Que as pedras guardavam a lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com qual outro acontecimento o texto compara o secar das águas do Jordão?",
+      "explanation": "O texto diz que foi como o SENHOR fez no mar Vermelho, que secou diante deles até que passaram.",
+      "bibleReference": "Josué 4:23",
+      "answers": [
+        {
+          "text": "Com o maná que caiu no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o que o SENHOR fez no mar Vermelho",
+          "isCorrect": true
+        },
+        {
+          "text": "Com a queda das muralhas de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Com as pragas que feriram o Egito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que o SENHOR secou o Jordão, segundo o último versículo?",
+      "explanation": "Para que todos os povos da terra conheçam a mão do SENHOR, que é forte, e para que o povo tema o SENHOR todos os dias.",
+      "bibleReference": "Josué 4:24",
+      "answers": [
+        {
+          "text": "Para que os cananeus fugissem de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que Josué fosse nomeado juiz de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que o povo construísse barcos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que os povos conheçam que a mão do SENHOR é forte",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

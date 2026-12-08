@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre Números 6: a lei do nazireu e a bênção que Arão e seus filhos deviam dizer ao povo.",
+  "slug": "numbers-quiz-part-6",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que o nazireu devia se abster durante o seu nazireado?",
+      "explanation": "O nazireu devia se abster de vinho e de bebida forte, e não comer uvas, nem frescas nem secas.",
+      "bibleReference": "Números 6:3",
+      "answers": [
+        {
+          "text": "De carne e de pão fermentado",
+          "isCorrect": false
+        },
+        {
+          "text": "De azeite e de farinha",
+          "isCorrect": false
+        },
+        {
+          "text": "De vinho, de bebida forte e de uvas",
+          "isCorrect": true
+        },
+        {
+          "text": "De sal e de mel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o nazireu não podia passar sobre a cabeça durante todo o tempo do voto?",
+      "explanation": "Durante todo o voto de nazireado, não passaria navalha sobre a cabeça, até se cumprirem os dias de sua separação.",
+      "bibleReference": "Números 6:5",
+      "answers": [
+        {
+          "text": "A navalha",
+          "isCorrect": true
+        },
+        {
+          "text": "O azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Um véu",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma coroa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem o nazireu não podia se contaminar quando morressem?",
+      "explanation": "O nazireu não podia se contaminar por seu pai, sua mãe, seu irmão ou sua irmã quando morressem.",
+      "bibleReference": "Números 6:7",
+      "answers": [
+        {
+          "text": "Somente dos estrangeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "De ninguém, se fossem da sua família",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Do pai, da mãe, do irmão e da irmã",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o nazireu trazia ao sacerdote no oitavo dia, depois que alguém morria de repente junto a ele?",
+      "explanation": "No dia oitavo ele trazia duas rolinhas ou dois pombinhos ao sacerdote, à porta do tabernáculo do testemunho.",
+      "bibleReference": "Números 6:9-10",
+      "answers": [
+        {
+          "text": "Dois cordeiros de um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas rolinhas ou dois pombinhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Um novilho e um carneiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode e uma cabra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecia com os dias anteriores de um nazireado contaminado?",
+      "explanation": "Os dias primeiros eram anulados, porque o nazireado tinha sido contaminado.",
+      "bibleReference": "Números 6:12",
+      "answers": [
+        {
+          "text": "Eram contados em dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "Eram somados ao voto seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Eram perdoados sem oferta",
+          "isCorrect": false
+        },
+        {
+          "text": "Eram anulados",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o nazireu oferecia como sacrifício pacífico ao cumprir o seu tempo?",
+      "explanation": "Como sacrifício pacífico, o nazireu oferecia um carneiro sem defeito.",
+      "bibleReference": "Números 6:13-14",
+      "answers": [
+        {
+          "text": "Um bezerro sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Um carneiro sem defeito",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma cordeira de um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode macho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o nazireu fazia com os cabelos da cabeça de seu nazireado?",
+      "explanation": "O nazireu rapava a cabeça à porta do tabernáculo e punha os cabelos sobre o fogo que estava debaixo do sacrifício pacífico.",
+      "bibleReference": "Números 6:18",
+      "answers": [
+        {
+          "text": "Punha-os sobre o fogo do sacrifício pacífico",
+          "isCorrect": true
+        },
+        {
+          "text": "Enterrava-os fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregava-os ao sacerdote para guardar",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançava-os na água santa do vaso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o nazireu podia fazer depois de cumpridas as ofertas?",
+      "explanation": "Depois da oferta movida, o nazireu podia beber vinho.",
+      "bibleReference": "Números 6:20",
+      "answers": [
+        {
+          "text": "Entrar no lugar santíssimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Beber vinho",
+          "isCorrect": true
+        },
+        {
+          "text": "Deixar o acampamento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo a bênção, o que o SENHOR deve pôr naquele sobre quem levanta o seu rosto?",
+      "explanation": "Na bênção, o SENHOR levanta o seu rosto sobre a pessoa e põe nela paz.",
+      "bibleReference": "Números 6:26",
+      "answers": [
+        {
+          "text": "Paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Alegria",
+          "isCorrect": false
+        },
+        {
+          "text": "Riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "Sabedoria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Arão e seus filhos porão sobre os filhos de Israel, para que o SENHOR os abençoe?",
+      "explanation": "O SENHOR diz que porão o seu nome sobre os filhos de Israel, e ele os abençoará.",
+      "bibleReference": "Números 6:27",
+      "answers": [
+        {
+          "text": "Uma coroa de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "A água santa",
+          "isCorrect": false
+        },
+        {
+          "text": "O azeite da unção",
+          "isCorrect": false
+        },
+        {
+          "text": "O nome do SENHOR",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

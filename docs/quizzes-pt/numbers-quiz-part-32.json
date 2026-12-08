@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 32",
+  "description": "Dez perguntas sobre Números 32: o pedido de Rúben e Gade, a resposta de Moisés e as cidades que construíram.",
+  "slug": "numbers-quiz-part-32",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quais tribos tinham uma muito grande abundância de gado?",
+      "explanation": "Os filhos de Rúben e os filhos de Gade tinham uma muito grande abundância de gado.",
+      "bibleReference": "Números 32:1",
+      "answers": [
+        {
+          "text": "Judá e Benjamim",
+          "isCorrect": false
+        },
+        {
+          "text": "Rúben e Gade",
+          "isCorrect": true
+        },
+        {
+          "text": "Efraim e Manassés",
+          "isCorrect": false
+        },
+        {
+          "text": "Simeão e Levi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Gade e de Rúben pediram a Moisés?",
+      "explanation": "Eles pediram que a terra fosse dada a seus servos em herança, e que Moisés não os fizesse passar o Jordão.",
+      "bibleReference": "Números 32:5",
+      "answers": [
+        {
+          "text": "Que lhes desse cidades na terra de Canaã, além do Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os deixasse voltar ao Egito, onde viviam antes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes desse mais um ano de descanso no deserto, antes da guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a terra fosse dada a eles e que não passassem o Jordão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Moisés reagiu primeiro ao pedido deles?",
+      "explanation": "Moisés respondeu: Virão vossos irmãos à guerra, e vós ficareis aqui?",
+      "bibleReference": "Números 32:6",
+      "answers": [
+        {
+          "text": "Perguntou se seus irmãos iriam à guerra e eles ficariam ali",
+          "isCorrect": true
+        },
+        {
+          "text": "Concordou logo e deu-lhes a terra sem dizer nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou que fossem falar com Josué antes de decidir",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediu que oferecessem um holocausto antes de falar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até que vale subiram os homens enviados desde Cades-Barneia para ver a terra?",
+      "explanation": "Moisés lembrou que os homens subiram até o vale de Escol e, depois de ver a terra, desanimaram os filhos de Israel.",
+      "bibleReference": "Números 32:9",
+      "answers": [
+        {
+          "text": "Ao vale de Acor",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao vale de Elá",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao vale de Escol",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao vale de Josafá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foi excetuado da geração que não veria a terra, por ter seguido por completo ao SENHOR?",
+      "explanation": "O SENHOR jurou que aqueles homens não veriam a terra, exceto Calebe, filho de Jefoné, e Josué, filho de Num, que seguiram por completo ao SENHOR.",
+      "bibleReference": "Números 32:11-12",
+      "answers": [
+        {
+          "text": "Moisés e Eleazar",
+          "isCorrect": false
+        },
+        {
+          "text": "Calebe e Josué",
+          "isCorrect": true
+        },
+        {
+          "text": "Maquir e Jair",
+          "isCorrect": false
+        },
+        {
+          "text": "Fineias e Eleazar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quantos anos o SENHOR fez Israel andar errante pelo deserto?",
+      "explanation": "O furor do SENHOR os fez andar errantes quarenta anos pelo deserto, até acabar toda aquela geração.",
+      "bibleReference": "Números 32:13",
+      "answers": [
+        {
+          "text": "Doze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Onze anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Gade e de Rúben disseram que edificariam ali?",
+      "explanation": "Eles disseram: Edificaremos aqui currais para nosso gado, e cidades para nossas crianças.",
+      "bibleReference": "Números 32:16",
+      "answers": [
+        {
+          "text": "Currais para o gado e cidades para as crianças",
+          "isCorrect": true
+        },
+        {
+          "text": "Altares e muros para o tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Casas de pedra para os levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Torres de guarda e poços",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés disse que aconteceria se eles não cumprissem o combinado?",
+      "explanation": "Moisés disse que, se não o fizessem, teriam pecado ao SENHOR, e o seu pecado os alcançaria.",
+      "bibleReference": "Números 32:23",
+      "answers": [
+        {
+          "text": "Perderiam todo o seu gado no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Seriam mandados de volta ao Egito pelo SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Teriam de oferecer mil cordeiros em holocausto",
+          "isCorrect": false
+        },
+        {
+          "text": "Teriam pecado contra o SENHOR, e o pecado os alcançaria",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem recebeu, junto com os gaditas e os rubenitas, o reino de Seom e o reino de Ogue?",
+      "explanation": "Moisés deu o reino de Seom e o reino de Ogue aos filhos de Gade, aos filhos de Rúben e à meia tribo de Manassés, filho de José.",
+      "bibleReference": "Números 32:33",
+      "answers": [
+        {
+          "text": "A tribo inteira de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "A tribo inteira de Simeão",
+          "isCorrect": false
+        },
+        {
+          "text": "A meia tribo de Manassés",
+          "isCorrect": true
+        },
+        {
+          "text": "A tribo inteira de Dã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que nome Jair, filho de Manassés, pôs às aldeias que tomou?",
+      "explanation": "Jair, filho de Manassés, tomou as aldeias e pôs-lhes por nome Havote-Jair.",
+      "bibleReference": "Números 32:41",
+      "answers": [
+        {
+          "text": "Havote-Jair",
+          "isCorrect": true
+        },
+        {
+          "text": "Quenate",
+          "isCorrect": false
+        },
+        {
+          "text": "Noba",
+          "isCorrect": false
+        },
+        {
+          "text": "Gileade",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

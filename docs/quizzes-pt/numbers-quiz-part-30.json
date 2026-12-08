@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 30",
+  "description": "Dez perguntas sobre Números 30: as leis sobre votos e juramentos, e o papel do pai e do marido.",
+  "slug": "numbers-quiz-part-30",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quem Moisés falou, dizendo: \"Isto é o que o SENHOR mandou\"?",
+      "explanation": "O texto diz que Moisés falou aos príncipes das tribos dos filhos de Israel.",
+      "bibleReference": "Números 30:1",
+      "answers": [
+        {
+          "text": "Somente aos levitas que serviam no tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos sacerdotes, os filhos de Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos comandantes de mil e de cem do exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos príncipes das tribos dos filhos de Israel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que deve fazer quem faz um voto ao SENHOR ou um juramento?",
+      "explanation": "O texto diz que quem faz voto ou juramento não violará sua palavra, mas fará conforme tudo o que saiu de sua boca.",
+      "bibleReference": "Números 30:2",
+      "answers": [
+        {
+          "text": "Desfazer o voto no dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Fazer conforme tudo o que saiu de sua boca",
+          "isCorrect": true
+        },
+        {
+          "text": "Cumprir apenas a metade",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagar um cordeiro para ser liberado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Uma jovem faz um voto na casa de seu pai. Se o pai ouvir e se calar, o que acontece?",
+      "explanation": "Se o pai ouvir os votos e se calar, todos os votos dela e toda obrigação com que ligou sua alma serão firmes.",
+      "bibleReference": "Números 30:3-4",
+      "answers": [
+        {
+          "text": "Todos os votos dela serão firmes",
+          "isCorrect": true
+        },
+        {
+          "text": "Os votos dela serão anulados",
+          "isCorrect": false
+        },
+        {
+          "text": "Ela terá de refazê-los diante de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente o primeiro voto será firme",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece se o pai vedar os votos da filha no dia em que os ouvir?",
+      "explanation": "Se o pai lhe vedar no dia em que ouvir, os votos não serão firmes, e o SENHOR a perdoará, porque o pai lhe vedou.",
+      "bibleReference": "Números 30:5",
+      "answers": [
+        {
+          "text": "Os votos continuam valendo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ela será punida",
+          "isCorrect": false
+        },
+        {
+          "text": "Os votos não serão firmes",
+          "isCorrect": true
+        },
+        {
+          "text": "Os votos passam a seu marido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Uma mulher casada fez um voto. Se o marido o vedar ao ouvi-lo, o que acontece com o voto?",
+      "explanation": "Se o marido, ao ouvir, lhe vedar, o voto que ela fez será nulo, e o SENHOR a perdoará.",
+      "bibleReference": "Números 30:6-8",
+      "answers": [
+        {
+          "text": "Será firme",
+          "isCorrect": false
+        },
+        {
+          "text": "Será nulo",
+          "isCorrect": true
+        },
+        {
+          "text": "Passa a ser dívida de seu pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Só vale depois de sete dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz sobre o voto de uma viúva ou de uma repudiada?",
+      "explanation": "O texto diz que todo voto de viúva, ou repudiada, com que ligar sua alma, será firme.",
+      "bibleReference": "Números 30:9",
+      "answers": [
+        {
+          "text": "Será firme",
+          "isCorrect": true
+        },
+        {
+          "text": "Será nulo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dependerá da vontade de seu pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Precisará da aprovação dos príncipes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem confirmará ou anulará todo voto da mulher casada que a obrigue a afligir a alma?",
+      "explanation": "O texto diz que seu marido confirmará ou anulará todo voto, ou juramento, de afligir a alma.",
+      "bibleReference": "Números 30:13",
+      "answers": [
+        {
+          "text": "Seu pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Os príncipes das tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "O sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu marido",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que significa o marido se calar de dia em dia diante dos votos da mulher?",
+      "explanation": "Se o marido se calar de dia em dia, confirmou todos os votos e obrigações dela, porque se calou no dia em que os ouviu.",
+      "bibleReference": "Números 30:14",
+      "answers": [
+        {
+          "text": "Que ele os anulou",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele os adiou por uma semana",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele confirmou todos os votos dela",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele pecou contra o SENHOR",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece se o marido anular os votos depois de tê-los ouvido?",
+      "explanation": "Se o marido os anular depois de havê-los ouvido, ele levará o pecado dela.",
+      "bibleReference": "Números 30:15",
+      "answers": [
+        {
+          "text": "Ele levará o pecado dela",
+          "isCorrect": true
+        },
+        {
+          "text": "Ele será perdoado de imediato",
+          "isCorrect": false
+        },
+        {
+          "text": "Ela levará o pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "O voto se torna firme",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Entre quem são as ordenanças que o SENHOR mandou a Moisés no fim do capítulo?",
+      "explanation": "Essas ordenanças tratam da relação entre o homem e sua mulher, e entre o pai e sua filha, durante sua juventude em casa do pai.",
+      "bibleReference": "Números 30:16",
+      "answers": [
+        {
+          "text": "Entre o rei e os seus súditos em Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre o sacerdote e o levita no tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre o amo e o seu servo em sua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre o homem e sua mulher, e entre o pai e sua filha",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Deuteronômio Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Deuteronômio 2: a passagem pelas terras de Esaú, Moabe e Amom e a vitória sobre Seom, rei de Hesbom.",
+  "slug": "deuteronomy-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Que monte os israelitas rodearam por muitos dias?",
+      "explanation": "O texto diz que voltaram ao deserto, caminho do mar Vermelho, e rodearam o monte de Seir por muitos dias.",
+      "bibleReference": "Deuteronômio 2:1",
+      "answers": [
+        {
+          "text": "O monte Hermom",
+          "isCorrect": false
+        },
+        {
+          "text": "O monte Pisga",
+          "isCorrect": false
+        },
+        {
+          "text": "O monte Nebo",
+          "isCorrect": false
+        },
+        {
+          "text": "O monte de Seir",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que o SENHOR mandou não se meter com os filhos de Esaú?",
+      "explanation": "O SENHOR disse que não lhes daria nem a pisadura da planta de um pé da terra de Esaú, pois deu o monte de Seir por herança a Esaú.",
+      "bibleReference": "Deuteronômio 2:5",
+      "answers": [
+        {
+          "text": "Porque ele deu o monte de Seir por herança a Esaú",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque eles eram mais numerosos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque eram aliados dos egípcios",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Israel havia prometido paz a eles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Israel devia obter alimentos e água dos filhos de Esaú?",
+      "explanation": "O SENHOR mandou comprar deles por dinheiro os alimentos e também a água.",
+      "bibleReference": "Deuteronômio 2:6",
+      "answers": [
+        {
+          "text": "Tomando-os à força",
+          "isCorrect": false
+        },
+        {
+          "text": "Trocando-os por gado",
+          "isCorrect": false
+        },
+        {
+          "text": "Comprando-os por dinheiro",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedindo-os como presente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o SENHOR deu Ar por herança?",
+      "explanation": "O SENHOR disse que não daria a Israel a terra de Moabe, porque deu Ar por herança aos filhos de Ló.",
+      "bibleReference": "Deuteronômio 2:9",
+      "answers": [
+        {
+          "text": "Aos filhos de Esaú",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos filhos de Ló",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos anaquins",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos horeus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como os moabitas chamavam o povo grande, numeroso e alto como gigantes que habitou antes em Ar?",
+      "explanation": "O texto diz que os emins habitaram ali antes, e que os moabitas os chamam emins.",
+      "bibleReference": "Deuteronômio 2:10-11",
+      "answers": [
+        {
+          "text": "Emins",
+          "isCorrect": true
+        },
+        {
+          "text": "Zanzumins",
+          "isCorrect": false
+        },
+        {
+          "text": "Horeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Aveus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos anos passaram desde Cades-Barneia até atravessarem o ribeiro de Zerede?",
+      "explanation": "Os dias de Cades-Barneia até passarem o ribeiro de Zerede foram trinta e oito anos, até acabar toda a geração dos homens de guerra.",
+      "bibleReference": "Deuteronômio 2:14",
+      "answers": [
+        {
+          "text": "Vinte e oito anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta e oito anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta e oito anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que ribeiro o SENHOR mandou passar, quando entregou Seom, rei de Hesbom, nas mãos de Israel?",
+      "explanation": "O SENHOR disse: Levantai-vos, parti, e passai o ribeiro de Arnom; dei em tua mão a Seom, rei de Hesbom.",
+      "bibleReference": "Deuteronômio 2:24",
+      "answers": [
+        {
+          "text": "O ribeiro de Zerede",
+          "isCorrect": false
+        },
+        {
+          "text": "O ribeiro de Jaboque",
+          "isCorrect": false
+        },
+        {
+          "text": "O ribeiro de Arnom",
+          "isCorrect": true
+        },
+        {
+          "text": "O rio Jordão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que tipo de mensagem foi enviada a Seom, rei de Hesbom, desde o deserto de Quedemote?",
+      "explanation": "Foram enviados mensageiros do deserto de Quedemote a Seom com palavras de paz.",
+      "bibleReference": "Deuteronômio 2:26",
+      "answers": [
+        {
+          "text": "Uma declaração de guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Palavras de paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Um tributo em ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pedido de aliança contra Moabe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Seom, rei de Hesbom, não quis deixar Israel passar por seu território?",
+      "explanation": "Seom não quis que passassem porque o SENHOR havia endurecido seu espírito e obstinado seu coração, para entregá-lo na mão de Israel.",
+      "bibleReference": "Deuteronômio 2:30",
+      "answers": [
+        {
+          "text": "Porque o SENHOR endureceu seu espírito e obstinou seu coração",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque já tinha uma aliança com os filhos de Esaú",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque temia os amonitas e seu exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ninguém lhe pediu passagem pelo território",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que lugar Seom saiu ao encontro de Israel, com todo seu povo, para lutar?",
+      "explanation": "Seom saiu ao encontro deles, com todo seu povo, para lutar em Jaza.",
+      "bibleReference": "Deuteronômio 2:32",
+      "answers": [
+        {
+          "text": "Em Edrei",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Hesbom",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Jaza",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Aroer",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Números 5: a purificação do acampamento, a compensação das ofensas e a lei do ciúme.",
+  "slug": "numbers-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem o SENHOR mandou expulsar do acampamento?",
+      "explanation": "O SENHOR mandou expulsar todo leproso, todos os que sofrem de corrimento e todo contaminado sobre morto.",
+      "bibleReference": "Números 5:2",
+      "answers": [
+        {
+          "text": "Todos os que não eram da tribo de Levi e não serviam ali",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo leproso, quem tinha corrimento e quem se contaminou por morto",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente os estrangeiros e os escravos que moravam entre eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que tinham quebrado o sábado ou desobedecido a Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que esses homens e mulheres deviam ser lançados fora do acampamento?",
+      "explanation": "Deviam ser lançados fora para que não contaminassem o acampamento daqueles entre os quais o SENHOR habita.",
+      "bibleReference": "Números 5:3",
+      "answers": [
+        {
+          "text": "Para serem castigados diante de todo o povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que os levitas guardassem o acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que ninguém visse a sua vergonha",
+          "isCorrect": false
+        },
+        {
+          "text": "Para não contaminarem o acampamento onde o SENHOR habita",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que quem pecava devia acrescentar, além de compensar inteiramente a sua ofensa?",
+      "explanation": "Quem pecasse devia confessar o pecado, compensar a ofensa inteiramente e acrescentar o seu quinto.",
+      "bibleReference": "Números 5:7",
+      "answers": [
+        {
+          "text": "O seu quinto",
+          "isCorrect": true
+        },
+        {
+          "text": "O seu décimo",
+          "isCorrect": false
+        },
+        {
+          "text": "O dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "Metade do valor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem seria dada a indenização se o ofendido não tivesse parente para recebê-la?",
+      "explanation": "Se o homem não tivesse parente a quem ressarcir a ofensa, a indenização seria dada ao SENHOR, ao sacerdote.",
+      "bibleReference": "Números 5:8",
+      "answers": [
+        {
+          "text": "Aos levitas do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos príncipes das tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao SENHOR, ao sacerdote",
+          "isCorrect": true
+        },
+        {
+          "text": "À congregação de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que oferta o marido trazia ao sacerdote junto com a sua mulher?",
+      "explanation": "O marido trazia um décimo de um efa de farinha de cevada, sem azeite nem incenso, como oferta de ciúme.",
+      "bibleReference": "Números 5:15",
+      "answers": [
+        {
+          "text": "Um décimo de um efa de farinha de cevada",
+          "isCorrect": true
+        },
+        {
+          "text": "Um novilho sem defeito e um carneiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas rolinhas e dois pombinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordeiro de um ano sem defeito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote lançava na água santa, que estava num vaso de barro?",
+      "explanation": "O sacerdote tomava água santa em um vaso de barro e lançava nela o pó do chão do tabernáculo.",
+      "bibleReference": "Números 5:17",
+      "answers": [
+        {
+          "text": "A cinza do altar",
+          "isCorrect": false
+        },
+        {
+          "text": "O azeite da unção",
+          "isCorrect": false
+        },
+        {
+          "text": "O pó do chão do tabernáculo",
+          "isCorrect": true
+        },
+        {
+          "text": "Um punhado de sal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote fazia com a cabeça da mulher diante do SENHOR?",
+      "explanation": "O sacerdote fazia a mulher ficar em pé diante do SENHOR e descobria a sua cabeça.",
+      "bibleReference": "Números 5:18",
+      "answers": [
+        {
+          "text": "Ungia com azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobria com um véu",
+          "isCorrect": false
+        },
+        {
+          "text": "Raspava",
+          "isCorrect": false
+        },
+        {
+          "text": "Descobria",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a mulher respondia depois das maldições do juramento?",
+      "explanation": "Depois das palavras de maldição, a mulher dizia: Amém, Amém.",
+      "bibleReference": "Números 5:21-22",
+      "answers": [
+        {
+          "text": "Eu sou inocente",
+          "isCorrect": false
+        },
+        {
+          "text": "Amém, Amém",
+          "isCorrect": true
+        },
+        {
+          "text": "Eu confesso o meu pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o SENHOR me perdoe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote fazia com as maldições que escrevia em um livro?",
+      "explanation": "O sacerdote escrevia as maldições em um livro e as apagava com as águas amargas.",
+      "bibleReference": "Números 5:23",
+      "answers": [
+        {
+          "text": "Queimava-as sobre o altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardava-as no tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Apagava-as com as águas amargas",
+          "isCorrect": true
+        },
+        {
+          "text": "Lia-as diante de toda a congregação",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceria à mulher se ela não fosse imunda, mas estivesse limpa?",
+      "explanation": "Se a mulher não fosse imunda, mas estivesse limpa, seria livre e seria fértil.",
+      "bibleReference": "Números 5:28",
+      "answers": [
+        {
+          "text": "Seria livre e seria fértil",
+          "isCorrect": true
+        },
+        {
+          "text": "Seria expulsa do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagaria um quinto ao marido",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu ventre se incharia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

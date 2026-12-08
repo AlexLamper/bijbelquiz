@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 35",
+  "description": "Dez perguntas sobre Números 35: as cidades dos levitas, as seis cidades de refúgio e as leis sobre o homicida.",
+  "slug": "numbers-quiz-part-35",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que os filhos de Israel deviam dar aos levitas da possessão de sua herança?",
+      "explanation": "O SENHOR mandou dar aos levitas cidades em que habitassem, e também os campos ao redor dessas cidades.",
+      "bibleReference": "Números 35:2",
+      "answers": [
+        {
+          "text": "Um território único junto ao Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Metade do gado de cada uma das tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cidades para habitar, com campos ao redor delas",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente campos para o gado, sem cidades",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos côvados, a partir do muro da cidade, mediam os campos ao redor?",
+      "explanation": "Os campos das cidades dos levitas seriam de mil côvados ao redor, desde o muro da cidade para fora.",
+      "bibleReference": "Números 35:4",
+      "answers": [
+        {
+          "text": "Quinhentos côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil côvados",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez mil côvados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas das cidades dadas aos levitas seriam cidades de refúgio?",
+      "explanation": "Das cidades dadas aos levitas, seis seriam de refúgio, para que o homicida se acolhesse ali.",
+      "bibleReference": "Números 35:6",
+      "answers": [
+        {
+          "text": "Três cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis cidades",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantas cidades, ao todo, os levitas receberiam, com seus campos?",
+      "explanation": "O texto diz que todas as cidades dadas aos levitas seriam quarenta e oito, com seus campos.",
+      "bibleReference": "Números 35:7",
+      "answers": [
+        {
+          "text": "Quarenta e oito cidades",
+          "isCorrect": true
+        },
+        {
+          "text": "Quarenta cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta e seis cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta e seis cidades",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para quem serviam as cidades de refúgio?",
+      "explanation": "O SENHOR mandou assinalar cidades de refúgio, para onde fugisse o homicida que ferisse alguém de morte por acidente.",
+      "bibleReference": "Números 35:11",
+      "answers": [
+        {
+          "text": "Para quem ferisse alguém de morte por ódio",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os levitas que fugissem da guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Para quem ferisse alguém de morte por acidente",
+          "isCorrect": true
+        },
+        {
+          "text": "Para quem quebrasse um voto feito ao SENHOR",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como as seis cidades de refúgio deviam ser distribuídas?",
+      "explanation": "O texto diz que três cidades seriam dadas desta parte do Jordão e três na terra de Canaã.",
+      "bibleReference": "Números 35:14",
+      "answers": [
+        {
+          "text": "Três deste lado do Jordão e três na terra de Canaã",
+          "isCorrect": true
+        },
+        {
+          "text": "Todas as seis deste lado do Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas deste lado do Jordão e quatro em Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco na terra de Canaã e uma deste lado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecia a quem ferisse alguém com um instrumento de ferro e a pessoa morresse?",
+      "explanation": "Se alguém ferisse com instrumento de ferro e a pessoa morresse, era homicida; o homicida morreria.",
+      "bibleReference": "Números 35:16",
+      "answers": [
+        {
+          "text": "Fugia para uma cidade de refúgio",
+          "isCorrect": false
+        },
+        {
+          "text": "Era homicida, e o homicida morreria",
+          "isCorrect": true
+        },
+        {
+          "text": "Pagava um preço ao parente",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficava livre de culpa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até quando o homicida livrado pela congregação devia morar na cidade de refúgio?",
+      "explanation": "Ele moraria na cidade de refúgio até que morresse o sumo sacerdote, ungido com o azeite santo.",
+      "bibleReference": "Números 35:25",
+      "answers": [
+        {
+          "text": "Por sete anos, a contar da sua fuga",
+          "isCorrect": false
+        },
+        {
+          "text": "Até que o parente do morto morresse",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o ano do jubileu dos filhos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Até que morresse o sumo sacerdote",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz sobre o testemunho de uma só testemunha?",
+      "explanation": "O texto diz que o homicida morrerá por dito de testemunhas, mas uma só testemunha não fará fé contra alguma pessoa para que morra.",
+      "bibleReference": "Números 35:30",
+      "answers": [
+        {
+          "text": "Uma só testemunha não basta para fazer alguém morrer",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma só testemunha basta para condenar à morte",
+          "isCorrect": false
+        },
+        {
+          "text": "Só testemunhas levitas são aceitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Testemunhas não valem em caso de morte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o povo não devia contaminar a terra onde habitava?",
+      "explanation": "O SENHOR disse: Não contamineis a terra onde habitais, em meio da qual eu habito, pois eu, o SENHOR, habito em meio dos filhos de Israel.",
+      "bibleReference": "Números 35:34",
+      "answers": [
+        {
+          "text": "Porque a terra pertencia aos levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Moisés havia pedido",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o SENHOR habita em meio dos filhos de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque os inimigos estavam por perto",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

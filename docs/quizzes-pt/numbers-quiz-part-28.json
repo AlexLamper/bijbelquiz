@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 28",
+  "description": "Dez perguntas sobre Números 28: as ofertas diárias, do sábado e do mês, a páscoa e a solenidade dos pães ázimos.",
+  "slug": "numbers-quiz-part-28",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantos cordeiros de um ano, sem mácula, formam o holocausto contínuo de cada dia?",
+      "explanation": "O texto manda oferecer ao SENHOR dois cordeiros sem mácula, de um ano, cada dia, como holocausto contínuo.",
+      "bibleReference": "Números 28:3",
+      "answers": [
+        {
+          "text": "Um cordeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois cordeiros",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete cordeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze cordeiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Um cordeiro era oferecido pela manhã. Quando devia ser oferecido o outro cordeiro?",
+      "explanation": "O texto diz que um cordeiro seria oferecido pela manhã e o outro entre as duas tardes.",
+      "bibleReference": "Números 28:4",
+      "answers": [
+        {
+          "text": "Ao meio-dia do mesmo dia",
+          "isCorrect": false
+        },
+        {
+          "text": "À meia-noite desse mesmo dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Na manhã do dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre as duas tardes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com que se amassava a boa farinha da oferta de cereais que acompanhava os cordeiros diários?",
+      "explanation": "A décima de um efa de boa farinha era amassada com uma quarta parte de um him de azeite prensado.",
+      "bibleReference": "Números 28:5",
+      "answers": [
+        {
+          "text": "Com azeite prensado",
+          "isCorrect": true
+        },
+        {
+          "text": "Com mel",
+          "isCorrect": false
+        },
+        {
+          "text": "Com água do poço",
+          "isCorrect": false
+        },
+        {
+          "text": "Com vinho novo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "No dia de sábado, quanto de flor de farinha amassada com azeite se oferecia como oferta de cereais?",
+      "explanation": "No sábado, além dos dois cordeiros, ofereciam-se dois décimos de efa de flor de farinha amassada com azeite.",
+      "bibleReference": "Números 28:9",
+      "answers": [
+        {
+          "text": "Um décimo de efa",
+          "isCorrect": false
+        },
+        {
+          "text": "Três décimos de efa",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois décimos de efa",
+          "isCorrect": true
+        },
+        {
+          "text": "Meio efa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que animais eram oferecidos em holocausto ao SENHOR no princípio de cada mês?",
+      "explanation": "Nos princípios dos meses ofereciam-se dois bezerros, um carneiro e sete cordeiros de ano sem defeito.",
+      "bibleReference": "Números 28:11",
+      "answers": [
+        {
+          "text": "Dois bezerros, um carneiro e sete cordeiros",
+          "isCorrect": true
+        },
+        {
+          "text": "Um bezerro, dois carneiros e três cordeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete bezerros, um carneiro e dois cordeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode, um carneiro e doze cordeiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto vinho de libação se oferecia com cada bezerro na oferta de cada mês?",
+      "explanation": "As libações de vinho eram de meio him com cada bezerro, o terço de um him com cada carneiro e a quarta parte de um him com cada cordeiro.",
+      "bibleReference": "Números 28:14",
+      "answers": [
+        {
+          "text": "A quarta parte de um him",
+          "isCorrect": false
+        },
+        {
+          "text": "O terço de um him",
+          "isCorrect": false
+        },
+        {
+          "text": "Um him inteiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Meio him",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que animal era oferecido em expiação ao SENHOR, além do holocausto contínuo?",
+      "explanation": "O texto diz que um bode macho se ofereceria ao SENHOR em expiação, além do holocausto contínuo com sua libação.",
+      "bibleReference": "Números 28:15",
+      "answers": [
+        {
+          "text": "Uma pomba",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode macho",
+          "isCorrect": true
+        },
+        {
+          "text": "Um novilho",
+          "isCorrect": false
+        },
+        {
+          "text": "Um jumento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que dia do primeiro mês será a páscoa do SENHOR?",
+      "explanation": "O texto diz que no mês primeiro, aos catorze do mês, será a páscoa do SENHOR.",
+      "bibleReference": "Números 28:16",
+      "answers": [
+        {
+          "text": "Ao primeiro dia do mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos dez do mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos catorze do mês",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao último dia do mês",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quantos dias se comerão pães ázimos na solenidade que começa aos quinze do mês?",
+      "explanation": "O texto diz que, aos quinze dias do mês, é a solenidade, e que por sete dias se comerão pães ázimos.",
+      "bibleReference": "Números 28:17",
+      "answers": [
+        {
+          "text": "Por sete dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Por um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Por três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Por quarenta dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se devia oferecer ao SENHOR no dia das primícias, em suas semanas?",
+      "explanation": "No dia das primícias, quando ofereciam oferta de cereais novos ao SENHOR em suas semanas, havia santa convocação sem obra servil.",
+      "bibleReference": "Números 28:26",
+      "answers": [
+        {
+          "text": "Os primogênitos dos rebanhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma oferta de cereais novos",
+          "isCorrect": true
+        },
+        {
+          "text": "Um jumento resgatado",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinho e azeite de todos os anos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

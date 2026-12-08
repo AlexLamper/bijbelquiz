@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 12",
+  "description": "Dez perguntas sobre Números 12: Miriã e Arão falam contra Moisés, e o SENHOR responde.",
+  "slug": "numbers-quiz-part-12",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que Miriã e Arão falaram contra Moisés?",
+      "explanation": "Eles falaram contra Moisés por causa da mulher cuxita que ele havia tomado por esposa.",
+      "bibleReference": "Números 12:1",
+      "answers": [
+        {
+          "text": "Por causa da mulher cuxita que ele havia tomado",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ele comandava sozinho o acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele não os deixava entrar na tenda",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele tinha escolhido Josué",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Miriã e Arão perguntaram?",
+      "explanation": "Eles perguntaram se o SENHOR havia falado somente por Moisés e se não havia falado também por eles.",
+      "bibleReference": "Números 12:2",
+      "answers": [
+        {
+          "text": "Se Moisés ainda era fiel ao SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Se o SENHOR ainda estava no tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Se o SENHOR não havia falado também por eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Se poderiam entrar na terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o texto descreve Moisés?",
+      "explanation": "Moisés era um homem muito manso, mais que todos os homens que havia sobre a terra.",
+      "bibleReference": "Números 12:3",
+      "answers": [
+        {
+          "text": "Muito forte, mais que todos os homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Muito rico, mais que todos os homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Muito sábio, mais que todos os homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Muito manso, mais que todos os homens",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que o SENHOR desceu e se pôs à entrada da tenda?",
+      "explanation": "O SENHOR desceu na coluna da nuvem e se pôs à entrada da tenda.",
+      "bibleReference": "Números 12:5",
+      "answers": [
+        {
+          "text": "Num fogo sobre o monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Na coluna da nuvem",
+          "isCorrect": true
+        },
+        {
+          "text": "Num vento forte",
+          "isCorrect": false
+        },
+        {
+          "text": "Numa tempestade de granizo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR disse que falaria a um profeta?",
+      "explanation": "O SENHOR disse que apareceria ao profeta em visão e falaria com ele em sonhos.",
+      "bibleReference": "Números 12:6",
+      "answers": [
+        {
+          "text": "Face a face, às claras e não por figuras",
+          "isCorrect": false
+        },
+        {
+          "text": "Por meio de um anjo na tenda",
+          "isCorrect": false
+        },
+        {
+          "text": "Aparecendo em visão e falando em sonhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Pela voz do sacerdote da tenda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR disse que fala com Moisés?",
+      "explanation": "O SENHOR disse que fala com Moisés face a face, às claras e não por figuras.",
+      "bibleReference": "Números 12:7-8",
+      "answers": [
+        {
+          "text": "Face a face, às claras e não por figuras",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente em sonhos, como a qualquer profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente em visões, como a qualquer profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Por meio de Arão e de Miriã, na tenda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu a Miriã quando a nuvem se afastou da tenda?",
+      "explanation": "A nuvem se afastou da tenda e Miriã ficou leprosa como a neve.",
+      "bibleReference": "Números 12:10",
+      "answers": [
+        {
+          "text": "Ficou cega e sem ver nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou leprosa como a neve",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficou muda e sem falar",
+          "isCorrect": false
+        },
+        {
+          "text": "Caiu morta diante da tenda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés pediu ao SENHOR em favor de Miriã?",
+      "explanation": "Moisés clamou ao SENHOR: Rogo-te, ó Deus, que a sares agora.",
+      "bibleReference": "Números 12:13",
+      "answers": [
+        {
+          "text": "Que a castigasse mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a deixasse esquecida",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a levasse de volta ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a sarasse",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por quantos dias Miriã ficou fora do acampamento?",
+      "explanation": "Miriã foi expulsa do acampamento por sete dias.",
+      "bibleReference": "Números 12:14-15",
+      "answers": [
+        {
+          "text": "Três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Doze dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde o povo partiu de Hazerote?",
+      "explanation": "Depois o povo partiu de Hazerote e assentou o acampamento no deserto de Parã.",
+      "bibleReference": "Números 12:16",
+      "answers": [
+        {
+          "text": "Para o deserto de Sinai",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o deserto de Parã",
+          "isCorrect": true
+        },
+        {
+          "text": "Para o monte do SENHOR",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

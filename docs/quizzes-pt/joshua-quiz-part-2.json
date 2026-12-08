@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Josué 2: os dois espias em Jericó e o pacto com Raabe.",
+  "slug": "joshua-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De onde Josué enviou secretamente dois espias?",
+      "explanation": "Josué, filho de Num, enviou dois espias desde Sitim, para reconhecer a terra e Jericó.",
+      "bibleReference": "Josué 2:1",
+      "answers": [
+        {
+          "text": "De Gilgal",
+          "isCorrect": false
+        },
+        {
+          "text": "De Sitim",
+          "isCorrect": true
+        },
+        {
+          "text": "De Hesbom",
+          "isCorrect": false
+        },
+        {
+          "text": "De Basã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se chamava a mulher em cuja casa os espias passaram a noite?",
+      "explanation": "Os espias entraram na casa de uma mulher prostituta chamada Raabe.",
+      "bibleReference": "Josué 2:1",
+      "answers": [
+        {
+          "text": "Débora",
+          "isCorrect": false
+        },
+        {
+          "text": "Rute",
+          "isCorrect": false
+        },
+        {
+          "text": "Miriã",
+          "isCorrect": false
+        },
+        {
+          "text": "Raabe",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o rei de Jericó ficou sabendo?",
+      "explanation": "Avisaram ao rei de Jericó que homens dos filhos de Israel haviam vindo naquela noite para espiar a terra.",
+      "bibleReference": "Josué 2:2",
+      "answers": [
+        {
+          "text": "Que homens de Israel tinham vindo espiar a terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Josué, filho de Num, tinha morrido",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o rio Jordão havia secado de repente",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Israel pedia paz ao povo de Jericó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Raabe escondeu os dois homens?",
+      "explanation": "Ela os fez subir ao terraço e os escondeu entre talos de linho.",
+      "bibleReference": "Josué 2:6",
+      "answers": [
+        {
+          "text": "No poço do pátio",
+          "isCorrect": false
+        },
+        {
+          "text": "Atrás da porta da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "No terraço, entre talos de linho",
+          "isCorrect": true
+        },
+        {
+          "text": "Em um jarro de azeite",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Raabe disse ter ouvido que o SENHOR fez no mar Vermelho?",
+      "explanation": "Raabe diz que ouviram que o SENHOR fez secar as águas do mar Vermelho diante deles, quando saíram do Egito.",
+      "bibleReference": "Josué 2:10",
+      "answers": [
+        {
+          "text": "Fez cair fogo do céu sobre o mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez secar as águas do mar Vermelho",
+          "isCorrect": true
+        },
+        {
+          "text": "Enviou gafanhotos sobre a terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez as águas virarem sangue",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Raabe afirmou sobre o SENHOR, o Deus dos espias?",
+      "explanation": "Raabe disse que o SENHOR é Deus acima nos céus e abaixo na terra.",
+      "bibleReference": "Josué 2:11",
+      "answers": [
+        {
+          "text": "Que ele é o Deus apenas dos montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é o deus de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é um deus entre muitos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é Deus acima nos céus e abaixo na terra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Raabe pediu em troca da misericórdia que fez aos espias?",
+      "explanation": "Ela pediu que salvassem a vida de seu pai, de sua mãe, de seus irmãos e irmãs e de todos os que fossem seus.",
+      "bibleReference": "Josué 2:12-13",
+      "answers": [
+        {
+          "text": "Que salvassem a vida de sua família",
+          "isCorrect": true
+        },
+        {
+          "text": "Que lhe dessem ouro e prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a levassem para Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a fizessem rainha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Raabe fez os espias saírem de sua casa?",
+      "explanation": "Ela os fez descer com uma corda pela janela, pois sua casa estava junto ao muro.",
+      "bibleReference": "Josué 2:15",
+      "answers": [
+        {
+          "text": "Pela porta da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Por um túnel",
+          "isCorrect": false
+        },
+        {
+          "text": "Por uma corda, pela janela",
+          "isCorrect": true
+        },
+        {
+          "text": "Em um carro coberto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Raabe devia atar à janela como sinal?",
+      "explanation": "Os espias disseram que ela devia atar à janela um cordão de escarlate.",
+      "bibleReference": "Josué 2:18",
+      "answers": [
+        {
+          "text": "Uma bandeira branca",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordão de escarlate",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma tocha acesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pano de linho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os dois espias disseram a Josué ao voltar?",
+      "explanation": "Disseram que o SENHOR entregou toda aquela terra em suas mãos e que todos os moradores estavam apavorados por causa deles.",
+      "bibleReference": "Josué 2:24",
+      "answers": [
+        {
+          "text": "Que a terra era impossível de conquistar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Raabe se recusou a ajudá-los e os entregou",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o rei de Jericó pedia um acordo de paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o SENHOR entregou a terra e todos estavam apavorados",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

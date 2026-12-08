@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 14",
+  "description": "Dez perguntas sobre Números 14: a rebelião do povo, a intercessão de Moisés e o castigo de quarenta anos.",
+  "slug": "numbers-quiz-part-14",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que toda a multidão disse a Moisés e a Arão?",
+      "explanation": "Todos os filhos de Israel disseram que melhor seria se tivessem morrido na terra do Egito ou neste deserto.",
+      "bibleReference": "Números 14:2",
+      "answers": [
+        {
+          "text": "Que Moisés devia voltar sozinho ao monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que melhor seria terem morrido no Egito ou no deserto",
+          "isCorrect": true
+        },
+        {
+          "text": "Que deviam atacar logo a terra de Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "Que queriam ficar para sempre no deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que diziam uns aos outros?",
+      "explanation": "Diziam uns aos outros: Façamos um capitão, e voltemos ao Egito.",
+      "bibleReference": "Números 14:4",
+      "answers": [
+        {
+          "text": "Elejamos Arão como rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperemos o SENHOR no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Subamos logo ao monte e lutemos",
+          "isCorrect": false
+        },
+        {
+          "text": "Façamos um capitão, e voltemos ao Egito",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem rasgou as roupas e disse que a terra era em grande maneira boa?",
+      "explanation": "Josué, filho de Num, e Calebe, filho de Jefoné, rasgaram as roupas e disseram que a terra era em grande maneira boa.",
+      "bibleReference": "Números 14:6-7",
+      "answers": [
+        {
+          "text": "Josué e Calebe",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés e Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Gadiel e Setur",
+          "isCorrect": false
+        },
+        {
+          "text": "Palti e Amiel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Josué e Calebe disseram que não deviam temer o povo da terra?",
+      "explanation": "Disseram que o amparo do povo da terra se havia afastado e que o SENHOR estava com eles.",
+      "bibleReference": "Números 14:9",
+      "answers": [
+        {
+          "text": "Porque os filhos de Israel eram poucos e muito fracos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os filhos de Israel estavam todos desarmados",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o amparo deles se afastou e o SENHOR estava com Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque o povo da terra já tinha fugido para o deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a multidão falou de fazer a Josué e a Calebe?",
+      "explanation": "A multidão falou de apedrejá-los com pedras.",
+      "bibleReference": "Números 14:10",
+      "answers": [
+        {
+          "text": "Expulsá-los do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Prendê-los",
+          "isCorrect": false
+        },
+        {
+          "text": "Apedrejá-los",
+          "isCorrect": true
+        },
+        {
+          "text": "Entregá-los aos cananeus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Moisés descreveu o SENHOR ao interceder pelo povo?",
+      "explanation": "Moisés disse que o SENHOR é tardio de ira e grande em misericórdia, que perdoa a iniquidade e a rebelião.",
+      "bibleReference": "Números 14:18",
+      "answers": [
+        {
+          "text": "Tardio de ira e grande em misericórdia",
+          "isCorrect": true
+        },
+        {
+          "text": "Rápido em ira e pequeno em paciência",
+          "isCorrect": false
+        },
+        {
+          "text": "Cheio de ira e lento em perdoar",
+          "isCorrect": false
+        },
+        {
+          "text": "Justo, mas sem perdão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o SENHOR disse que levaria o seu servo Calebe à terra?",
+      "explanation": "O SENHOR disse que houve em Calebe outro espírito e que ele cumpriu de ir após o SENHOR.",
+      "bibleReference": "Números 14:24",
+      "answers": [
+        {
+          "text": "Porque foi o primeiro a chegar ao vale",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque era o chefe da tribo de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque pediu perdão em nome do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque nele houve outro espírito e foi após o SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por quantos anos os filhos andariam pastoreando no deserto?",
+      "explanation": "Os filhos andariam pastoreando no deserto quarenta anos.",
+      "bibleReference": "Números 14:33",
+      "answers": [
+        {
+          "text": "Dez anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Vinte anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o povo disse que seria presa, mas o SENHOR disse que introduziria na terra?",
+      "explanation": "O SENHOR disse que introduziria os meninos, de quem diziam que seriam presa, e eles conheceriam a terra.",
+      "bibleReference": "Números 14:31",
+      "answers": [
+        {
+          "text": "Os meninos",
+          "isCorrect": true
+        },
+        {
+          "text": "Os anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os capitães",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até onde os amalequitas e os cananeus perseguiram os que subiram ao monte?",
+      "explanation": "Os amalequitas e os cananeus os feriram e os derrotaram, perseguindo-os até Hormá.",
+      "bibleReference": "Números 14:45",
+      "answers": [
+        {
+          "text": "Até Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Até Hormá",
+          "isCorrect": true
+        },
+        {
+          "text": "Até Cades",
+          "isCorrect": false
+        },
+        {
+          "text": "Até Taberá",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

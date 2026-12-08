@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 20",
+  "description": "Dez perguntas sobre Números 20: a água da rocha em Cades, a recusa de Edom e a morte de Arão.",
+  "slug": "numbers-quiz-part-20",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem morreu e foi sepultada em Cades, quando Israel chegou ao deserto de Zim?",
+      "explanation": "O texto diz que em Cades morreu Miriã e ali foi sepultada.",
+      "bibleReference": "Números 20:1",
+      "answers": [
+        {
+          "text": "Joquebede",
+          "isCorrect": false
+        },
+        {
+          "text": "Zípora",
+          "isCorrect": false
+        },
+        {
+          "text": "Sera",
+          "isCorrect": false
+        },
+        {
+          "text": "Miriã",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que o povo se juntou contra Moisés e Arão?",
+      "explanation": "O povo se juntou contra eles porque não havia água para a congregação.",
+      "bibleReference": "Números 20:2",
+      "answers": [
+        {
+          "text": "Porque não havia água",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque não havia pão",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Arão tinha morrido",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Edom os atacou",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR mandou Moisés e Arão fazerem à rocha?",
+      "explanation": "O SENHOR disse que falassem à rocha, e ela daria a sua água.",
+      "bibleReference": "Números 20:8",
+      "answers": [
+        {
+          "text": "Ferir a rocha com a vara",
+          "isCorrect": false
+        },
+        {
+          "text": "Rodear a rocha sete vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Falar à rocha, diante dos olhos do povo",
+          "isCorrect": true
+        },
+        {
+          "text": "Derramar azeite sobre a rocha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas vezes Moisés feriu a rocha com sua vara?",
+      "explanation": "Moisés levantou sua mão e feriu a rocha com sua vara duas vezes.",
+      "bibleReference": "Números 20:11",
+      "answers": [
+        {
+          "text": "Uma vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas vezes",
+          "isCorrect": true
+        },
+        {
+          "text": "Três vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete vezes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse a Moisés e a Arão por não terem crido nele?",
+      "explanation": "O SENHOR disse que não poriam aquela congregação na terra que lhes deu.",
+      "bibleReference": "Números 20:12",
+      "answers": [
+        {
+          "text": "Que perderiam a vara",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seriam expulsos do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não levariam a congregação à terra prometida",
+          "isCorrect": true
+        },
+        {
+          "text": "Que seriam feridos pelas serpentes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés mandou pedir ao rei de Edom?",
+      "explanation": "Os embaixadores pediram para passar pela terra de Edom, indo pelo caminho real.",
+      "bibleReference": "Números 20:14-17",
+      "answers": [
+        {
+          "text": "Que deixasse Israel passar por sua terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Que lhes desse pão e água sem custo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se juntasse a Israel contra Arade",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes emprestasse seus exércitos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Edom respondeu ao pedido?",
+      "explanation": "Edom respondeu: Não passarás por minha terra, de outra maneira sairei contra ti armado.",
+      "bibleReference": "Números 20:18",
+      "answers": [
+        {
+          "text": "Que podiam passar se pagassem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que podiam passar apenas à noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Que podiam passar sem beber de seus poços",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não passariam e que sairia armado contra Israel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A que monte os filhos de Israel chegaram, partindo de Cades?",
+      "explanation": "Partidos de Cades, os filhos de Israel vieram ao monte de Hor.",
+      "bibleReference": "Números 20:22",
+      "answers": [
+        {
+          "text": "Ao monte Abarim",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao monte de Hor",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao monte Pisga",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao monte Sinai",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem recebeu as roupas de Arão, no monte de Hor?",
+      "explanation": "Moisés fez desnudar Arão de suas roupas e vestiu-as a Eleazar, seu filho.",
+      "bibleReference": "Números 20:26-28",
+      "answers": [
+        {
+          "text": "Moisés, seu irmão",
+          "isCorrect": false
+        },
+        {
+          "text": "Josué, filho de Num",
+          "isCorrect": false
+        },
+        {
+          "text": "Coré, filho de Izar",
+          "isCorrect": false
+        },
+        {
+          "text": "Eleazar, seu filho",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por quantos dias as famílias de Israel fizeram luto por Arão?",
+      "explanation": "Toda a congregação, vendo que Arão era morto, fez-lhe luto por trinta dias.",
+      "bibleReference": "Números 20:29",
+      "answers": [
+        {
+          "text": "Por sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Por quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Por trinta dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Por três dias",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

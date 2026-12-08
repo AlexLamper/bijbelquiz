@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 29",
+  "description": "Dez perguntas sobre Números 29: as ofertas do sétimo mês: as trombetas, o dia de afligir a alma e a solenidade de sete dias.",
+  "slug": "numbers-quiz-part-29",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que marcava o primeiro dia do sétimo mês, além da santa convocação?",
+      "explanation": "O texto diz que no primeiro dia do sétimo mês haveria santa convocação, sem obra servil, e que seria dia de soar as trombetas.",
+      "bibleReference": "Números 29:1",
+      "answers": [
+        {
+          "text": "Era dia de jejum e silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Era dia de colher cereais novos",
+          "isCorrect": false
+        },
+        {
+          "text": "Era dia de soar as trombetas",
+          "isCorrect": true
+        },
+        {
+          "text": "Era dia de comer pães ázimos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que animais eram oferecidos em holocausto no primeiro dia do sétimo mês?",
+      "explanation": "O holocausto desse dia era de um bezerro, um carneiro e sete cordeiros de ano sem defeito.",
+      "bibleReference": "Números 29:2",
+      "answers": [
+        {
+          "text": "Um bezerro, um carneiro e sete cordeiros de ano sem defeito",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois bezerros, um carneiro e sete cordeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Treze bezerros, dois carneiros e catorze cordeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode, dois carneiros e catorze cordeiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto de boa farinha amassada com azeite se oferecia com cada bezerro?",
+      "explanation": "A oferta de cereais era de três décimos de efa com cada bezerro, dois décimos com cada carneiro e um décimo com cada cordeiro.",
+      "bibleReference": "Números 29:3",
+      "answers": [
+        {
+          "text": "Um décimo de efa",
+          "isCorrect": false
+        },
+        {
+          "text": "Três décimos de efa",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois décimos de efa",
+          "isCorrect": false
+        },
+        {
+          "text": "Meio efa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o povo devia fazer no dia dez do sétimo mês?",
+      "explanation": "No dia dez do sétimo mês haveria santa convocação; o povo afligiria suas almas e não faria nenhuma obra.",
+      "bibleReference": "Números 29:7",
+      "answers": [
+        {
+          "text": "Soar as trombetas e celebrar uma festa",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferecer treze bezerros",
+          "isCorrect": false
+        },
+        {
+          "text": "Morar em cabanas por sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Afligir as suas almas e não fazer obra alguma",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por quantos dias se celebra a solenidade ao SENHOR a partir dos quinze dias do sétimo mês?",
+      "explanation": "O texto diz que aos quinze dias do sétimo mês haveria santa convocação e se celebraria solenidade ao SENHOR por sete dias.",
+      "bibleReference": "Números 29:12",
+      "answers": [
+        {
+          "text": "Por um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Por sete dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Por três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Por catorze dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos bezerros eram oferecidos em holocausto no primeiro dia da solenidade de sete dias?",
+      "explanation": "No primeiro dia ofereciam-se treze bezerros, dois carneiros e catorze cordeiros de um ano sem defeito.",
+      "bibleReference": "Números 29:13",
+      "answers": [
+        {
+          "text": "Treze bezerros",
+          "isCorrect": true
+        },
+        {
+          "text": "Doze bezerros",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete bezerros",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatorze bezerros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos bezerros eram oferecidos no quinto dia da solenidade?",
+      "explanation": "No quinto dia ofereciam-se nove bezerros, dois carneiros e catorze cordeiros de ano sem defeito.",
+      "bibleReference": "Números 29:26",
+      "answers": [
+        {
+          "text": "Onze bezerros",
+          "isCorrect": false
+        },
+        {
+          "text": "Treze bezerros",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro bezerros",
+          "isCorrect": false
+        },
+        {
+          "text": "Nove bezerros",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que animais eram oferecidos em holocausto no oitavo dia?",
+      "explanation": "No oitavo dia havia solenidade, e ofereciam-se em holocausto um novilho, um carneiro e sete cordeiros de um ano, sem defeito.",
+      "bibleReference": "Números 29:35-36",
+      "answers": [
+        {
+          "text": "Sete bezerros, dois carneiros e catorze cordeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode macho, dois carneiros e sete cordeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Um novilho, um carneiro e sete cordeiros",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois novilhos, dois carneiros e sete cordeiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Essas ofertas das solenidades deviam ser feitas além de quê?",
+      "explanation": "O texto diz que essas coisas seriam oferecidas ao SENHOR em suas solenidades, além de seus votos e de suas ofertas livres.",
+      "bibleReference": "Números 29:39",
+      "answers": [
+        {
+          "text": "Além dos votos e das ofertas livres",
+          "isCorrect": true
+        },
+        {
+          "text": "Além do dízimo dos levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Além da oferta do sábado apenas",
+          "isCorrect": false
+        },
+        {
+          "text": "Além do sangue dos primogênitos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Moisés falou aos filhos de Israel, no final do capítulo?",
+      "explanation": "O texto diz que Moisés falou aos filhos de Israel conforme tudo o que o SENHOR lhe havia mandado.",
+      "bibleReference": "Números 29:40",
+      "answers": [
+        {
+          "text": "Somente o que o povo havia pedido",
+          "isCorrect": false
+        },
+        {
+          "text": "Apenas aos sacerdotes, em segredo",
+          "isCorrect": false
+        },
+        {
+          "text": "Só sobre as ofertas do sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Conforme tudo o que o SENHOR lhe havia mandado",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

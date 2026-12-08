@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre Números 13: os doze homens enviados a reconhecer Canaã e o relato que trouxeram.",
+  "slug": "numbers-quiz-part-13",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o SENHOR mandou Moisés enviar à terra de Canaã?",
+      "explanation": "O SENHOR mandou enviar um homem de cada tribo, cada um líder entre eles.",
+      "bibleReference": "Números 13:2",
+      "answers": [
+        {
+          "text": "Doze sacerdotes escolhidos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois homens de cada tribo",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Um homem de cada tribo, cada um líder",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem foi enviado da tribo de Judá?",
+      "explanation": "Da tribo de Judá foi Calebe, filho de Jefoné.",
+      "bibleReference": "Números 13:6",
+      "answers": [
+        {
+          "text": "Calebe, filho de Jefoné",
+          "isCorrect": true
+        },
+        {
+          "text": "Samua, filho de Zacur",
+          "isCorrect": false
+        },
+        {
+          "text": "Palti, filho de Rafu",
+          "isCorrect": false
+        },
+        {
+          "text": "Gadiel, filho de Sodi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que nome Moisés pôs a Oseias, filho de Num?",
+      "explanation": "Moisés pôs a Oseias, filho de Num, o nome de Josué.",
+      "bibleReference": "Números 13:16",
+      "answers": [
+        {
+          "text": "Calebe",
+          "isCorrect": false
+        },
+        {
+          "text": "Jigeal",
+          "isCorrect": false
+        },
+        {
+          "text": "Josué",
+          "isCorrect": true
+        },
+        {
+          "text": "Nabi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por onde Moisés mandou os homens subirem à terra de Canaã?",
+      "explanation": "Moisés mandou que subissem pelo sul e subissem ao monte.",
+      "bibleReference": "Números 13:17",
+      "answers": [
+        {
+          "text": "Pelo mar e pela costa",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo sul, e ao monte",
+          "isCorrect": true
+        },
+        {
+          "text": "Pelo oriente, junto ao Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo norte, pelo deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que tempo foram os homens reconhecer a terra?",
+      "explanation": "Era o tempo das primeiras uvas.",
+      "bibleReference": "Números 13:20",
+      "answers": [
+        {
+          "text": "No tempo das primeiras uvas",
+          "isCorrect": true
+        },
+        {
+          "text": "No tempo da colheita do trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "No tempo das chuvas",
+          "isCorrect": false
+        },
+        {
+          "text": "No tempo da páscoa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que cortaram no ribeiro de Escol, que dois homens trouxeram numa vara?",
+      "explanation": "Cortaram ali um ramo com um cacho de uvas, que dois levaram em uma vara.",
+      "bibleReference": "Números 13:23",
+      "answers": [
+        {
+          "text": "Um ramo de oliveira com azeitonas",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma palma com tâmaras",
+          "isCorrect": false
+        },
+        {
+          "text": "Um ramo com um cacho de uvas",
+          "isCorrect": true
+        },
+        {
+          "text": "Um feixe de trigo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto tempo depois voltaram de reconhecer a terra?",
+      "explanation": "Eles voltaram de reconhecer a terra ao fim de quarenta dias.",
+      "bibleReference": "Números 13:25",
+      "answers": [
+        {
+          "text": "Ao fim de dez dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao fim de vinte dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao fim de sessenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao fim de quarenta dias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os homens disseram a Moisés sobre a terra?",
+      "explanation": "Disseram que a terra certamente flui leite e mel, e mostraram o seu fruto.",
+      "bibleReference": "Números 13:27",
+      "answers": [
+        {
+          "text": "Que não tinha água",
+          "isCorrect": false
+        },
+        {
+          "text": "Que certamente flui leite e mel",
+          "isCorrect": true
+        },
+        {
+          "text": "Que era deserta e sem frutos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que estava vazia de habitantes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Calebe disse depois de fazer calar o povo diante de Moisés?",
+      "explanation": "Calebe disse: Subamos logo, e passemos a ela; que mais poderemos que ela.",
+      "bibleReference": "Números 13:30",
+      "answers": [
+        {
+          "text": "Subamos logo, e passemos a ela",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltemos ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperemos no deserto de Parã",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviemos mais homens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que os homens disseram que se pareciam, aos olhos dos filhos de Anaque?",
+      "explanation": "Disseram que, à sua aparência, eram como gafanhotos, e assim pareciam também aos filhos de Anaque.",
+      "bibleReference": "Números 13:33",
+      "answers": [
+        {
+          "text": "A formigas",
+          "isCorrect": false
+        },
+        {
+          "text": "A crianças",
+          "isCorrect": false
+        },
+        {
+          "text": "A gafanhotos",
+          "isCorrect": true
+        },
+        {
+          "text": "A ovelhas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

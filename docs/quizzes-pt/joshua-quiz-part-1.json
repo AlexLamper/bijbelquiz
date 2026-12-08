@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Josué 1: a ordem do SENHOR a Josué para passar o Jordão e a coragem para guardar a lei.",
+  "slug": "joshua-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Depois da morte de quem o SENHOR falou a Josué, filho de Num?",
+      "explanation": "O texto diz que, depois da morte de Moisés, servo do SENHOR, o SENHOR falou a Josué, assistente de Moisés.",
+      "bibleReference": "Josué 1:1",
+      "answers": [
+        {
+          "text": "De Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "De Calebe",
+          "isCorrect": false
+        },
+        {
+          "text": "De Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR mandou Josué e todo o povo fazerem?",
+      "explanation": "O SENHOR mandou Josué se levantar e passar o Jordão, com todo o povo, para a terra que dava aos filhos de Israel.",
+      "bibleReference": "Josué 1:2",
+      "answers": [
+        {
+          "text": "Passar o Jordão para a terra que ele dava",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltar ao deserto de Sitim",
+          "isCorrect": false
+        },
+        {
+          "text": "Construir uma cidade nova",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperar mais quarenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até que rio o território prometido se estenderia, segundo o versículo 4?",
+      "explanation": "O território iria do deserto e do Líbano até o grande rio Eufrates.",
+      "bibleReference": "Josué 1:4",
+      "answers": [
+        {
+          "text": "Até o rio Nilo, no Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o rio Arnom, em Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o grande rio Eufrates",
+          "isCorrect": true
+        },
+        {
+          "text": "Até o ribeiro de Cedrom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR prometeu a Josué no versículo 5?",
+      "explanation": "O SENHOR prometeu que ninguém poderia resistir a Josué em todos os dias de sua vida e que estaria com ele como esteve com Moisés.",
+      "bibleReference": "Josué 1:5",
+      "answers": [
+        {
+          "text": "Que ele seria rei de todo o Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ninguém lhe resistiria e que o SENHOR estaria com ele",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele viveria cento e vinte anos de idade",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele nunca precisaria lutar contra ninguém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Josué devia fazer com o livro da lei, de dia e de noite?",
+      "explanation": "O livro da lei não se apartaria de sua boca, e ele meditaria nele de dia e de noite.",
+      "bibleReference": "Josué 1:8",
+      "answers": [
+        {
+          "text": "Meditar nele",
+          "isCorrect": true
+        },
+        {
+          "text": "Escondê-lo na arca",
+          "isCorrect": false
+        },
+        {
+          "text": "Copiá-lo em pedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregá-lo aos anciãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Josué não devia temer nem desmaiar?",
+      "explanation": "O SENHOR disse que seria com Josué onde quer que ele fosse.",
+      "bibleReference": "Josué 1:9",
+      "answers": [
+        {
+          "text": "Porque os inimigos eram poucos e fracos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o povo era muito numeroso",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque a terra estava vazia de habitantes",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o SENHOR seria com ele onde quer que fosse",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Josué mandou o povo preparar antes de passar o Jordão?",
+      "explanation": "Josué mandou que o povo se abastecesse de comida, porque dentro de três dias passaria o Jordão.",
+      "bibleReference": "Josué 1:11",
+      "answers": [
+        {
+          "text": "Armas de bronze para a batalha",
+          "isCorrect": false
+        },
+        {
+          "text": "Barcos para fazer a travessia",
+          "isCorrect": false
+        },
+        {
+          "text": "Comida, pois passariam o Jordão em três dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedras para erguer um altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Josué falou no versículo 12?",
+      "explanation": "Josué falou aos rubenitas, aos gaditas e à meia tribo de Manassés.",
+      "bibleReference": "Josué 1:12",
+      "answers": [
+        {
+          "text": "Aos sacerdotes e levitas que levavam a arca",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos rubenitas, aos gaditas e à meia tribo de Manassés",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos dois espias que voltaram de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos anciãos de Judá e de Benjamim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que devia ficar na terra do outro lado do Jordão, enquanto os valentes passavam armados?",
+      "explanation": "Suas mulheres, seus meninos e seus animais ficariam na terra que Moisés lhes deu desse lado do Jordão.",
+      "bibleReference": "Josué 1:14",
+      "answers": [
+        {
+          "text": "As tendas e as armas dos valentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes e a arca",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anciãos e os oficiais",
+          "isCorrect": false
+        },
+        {
+          "text": "As mulheres, os meninos e os animais",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o povo prometeu a Josué?",
+      "explanation": "O povo respondeu que faria tudo o que Josué mandasse e o obedeceria como obedeceu a Moisés.",
+      "bibleReference": "Josué 1:16-17",
+      "answers": [
+        {
+          "text": "Obedecê-lo como obedeceram a Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Escolher um novo líder",
+          "isCorrect": false
+        },
+        {
+          "text": "Eleger outro rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltar ao Egito se perdessem",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

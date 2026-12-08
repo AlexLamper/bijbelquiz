@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 11",
+  "description": "Dez perguntas sobre Números 11: o povo que se queixa, os setenta anciãos, Eldade e Medade e as codornizes.",
+  "slug": "numbers-quiz-part-11",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Que nome recebeu o lugar onde o fogo do SENHOR se acendeu contra o povo?",
+      "explanation": "Aquele lugar se chamou Taberá, porque o fogo do SENHOR se acendeu neles.",
+      "bibleReference": "Números 11:3",
+      "answers": [
+        {
+          "text": "Quibrote-Hataavá",
+          "isCorrect": false
+        },
+        {
+          "text": "Taberá",
+          "isCorrect": true
+        },
+        {
+          "text": "Hazerote",
+          "isCorrect": false
+        },
+        {
+          "text": "Escol",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Israel, chorando, diziam que queriam comer?",
+      "explanation": "Os filhos de Israel choraram e disseram: Quem nos dera comer carne!",
+      "bibleReference": "Números 11:4",
+      "answers": [
+        {
+          "text": "Pão fresco",
+          "isCorrect": false
+        },
+        {
+          "text": "Mel do campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Figos secos",
+          "isCorrect": false
+        },
+        {
+          "text": "Carne",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual destes alimentos o povo recordava do Egito?",
+      "explanation": "O povo recordava o peixe, os pepinos, os melões, os alhos-porós, as cebolas e os alhos.",
+      "bibleReference": "Números 11:5",
+      "answers": [
+        {
+          "text": "Pepinos",
+          "isCorrect": true
+        },
+        {
+          "text": "Lentilhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Tâmaras",
+          "isCorrect": false
+        },
+        {
+          "text": "Azeitonas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que se parecia o maná?",
+      "explanation": "O maná era como semente de coentro, e a sua cor era como a cor de bdélio.",
+      "bibleReference": "Números 11:7",
+      "answers": [
+        {
+          "text": "Com grãos de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com sementes de mostarda",
+          "isCorrect": false
+        },
+        {
+          "text": "Com semente de coentro",
+          "isCorrect": true
+        },
+        {
+          "text": "Com folhas de cevada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés disse ao SENHOR sobre o povo?",
+      "explanation": "Moisés disse que não podia suportar sozinho todo aquele povo, porque era pesado demais para ele.",
+      "bibleReference": "Números 11:14",
+      "answers": [
+        {
+          "text": "Que não podia suportar sozinho todo o povo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o povo já tinha o bastante para comer",
+          "isCorrect": false
+        },
+        {
+          "text": "Que preferia voltar ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o povo era pequeno demais para a terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos anciãos de Israel o SENHOR mandou Moisés ajuntar?",
+      "explanation": "O SENHOR mandou ajuntar setenta homens dos anciãos de Israel.",
+      "bibleReference": "Números 11:16",
+      "answers": [
+        {
+          "text": "Doze anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta anciãos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo o SENHOR disse que o povo comeria carne?",
+      "explanation": "O povo comeria carne por um mês inteiro, até que lhe saísse pelas narinas e sentisse repulsa dela.",
+      "bibleReference": "Números 11:19-20",
+      "answers": [
+        {
+          "text": "Apenas cinco dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez dias seguidos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um mês inteiro",
+          "isCorrect": true
+        },
+        {
+          "text": "Um ano inteiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais dois homens ficaram no acampamento e profetizaram lá?",
+      "explanation": "Dois homens, Eldade e Medade, ficaram no acampamento, e o espírito repousou sobre eles; profetizaram no acampamento.",
+      "bibleReference": "Números 11:26",
+      "answers": [
+        {
+          "text": "Josué e Hobabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Eldade e Medade",
+          "isCorrect": true
+        },
+        {
+          "text": "Arão e Miriã",
+          "isCorrect": false
+        },
+        {
+          "text": "Calebe e Josué",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o vento do SENHOR trouxe do mar e deixou sobre o acampamento?",
+      "explanation": "Saiu um vento do SENHOR que trouxe codornizes do mar e as deixou sobre o acampamento.",
+      "bibleReference": "Números 11:31",
+      "answers": [
+        {
+          "text": "Gafanhotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Peixes grandes",
+          "isCorrect": false
+        },
+        {
+          "text": "Pombas brancas",
+          "isCorrect": false
+        },
+        {
+          "text": "Codornizes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que aquele lugar recebeu o nome de Quibrote-Hataavá?",
+      "explanation": "O lugar recebeu esse nome porque ali sepultaram o povo que teve o desejo.",
+      "bibleReference": "Números 11:34",
+      "answers": [
+        {
+          "text": "Porque ali sepultaram o povo que teve o desejo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ali caiu o fogo do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ali o povo recolheu codornizes",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ali Moisés reuniu os anciãos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

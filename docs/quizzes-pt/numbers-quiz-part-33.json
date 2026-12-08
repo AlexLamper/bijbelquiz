@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 33",
+  "description": "Dez perguntas sobre Números 33: as jornadas de Israel desde o Egito até os campos de Moabe e as ordens para a terra de Canaã.",
+  "slug": "numbers-quiz-part-33",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem escreveu as saídas dos filhos de Israel conforme suas jornadas, por ordem do SENHOR?",
+      "explanation": "O texto diz que Moisés escreveu suas saídas conforme suas jornadas, por ordem do SENHOR.",
+      "bibleReference": "Números 33:2",
+      "answers": [
+        {
+          "text": "Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Josué",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Eleazar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que lugar os filhos de Israel partiram aos quinze dias do mês primeiro?",
+      "explanation": "O texto diz que de Ramessés partiram no mês primeiro, aos quinze dias do mês.",
+      "bibleReference": "Números 33:3",
+      "answers": [
+        {
+          "text": "De Ramessés",
+          "isCorrect": true
+        },
+        {
+          "text": "De Mara",
+          "isCorrect": false
+        },
+        {
+          "text": "De Elim",
+          "isCorrect": false
+        },
+        {
+          "text": "De Refidim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos dias de caminho andaram pelo deserto de Etã antes de assentar em Mara?",
+      "explanation": "Depois de passar pelo meio do mar, andaram caminho de três dias pelo deserto de Etã e assentaram em Mara.",
+      "bibleReference": "Números 33:8",
+      "answers": [
+        {
+          "text": "Um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Três dias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que havia em Elim?",
+      "explanation": "Em Elim havia doze fontes de águas e setenta palmeiras, e ali assentaram.",
+      "bibleReference": "Números 33:9",
+      "answers": [
+        {
+          "text": "Sete poços e doze palmeiras",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze fontes de águas e setenta palmeiras",
+          "isCorrect": true
+        },
+        {
+          "text": "Um rio e um monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze palmeiras e setenta fontes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que lugar o povo não teve água para beber?",
+      "explanation": "O texto diz que assentaram em Refidim, onde o povo não teve águas para beber.",
+      "bibleReference": "Números 33:14",
+      "answers": [
+        {
+          "text": "Em Elim",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Sucote",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Etã",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Refidim",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que monte morreu Arão, o sacerdote, conforme o dito do SENHOR?",
+      "explanation": "Arão subiu ao monte de Hor, conforme o dito do SENHOR, e ali morreu.",
+      "bibleReference": "Números 33:38",
+      "answers": [
+        {
+          "text": "No monte de Hor",
+          "isCorrect": true
+        },
+        {
+          "text": "No monte de Séfer",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Cades",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Eziom-Geber",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que idade tinha Arão quando morreu no monte de Hor?",
+      "explanation": "O texto diz que Arão tinha cento e vinte e três anos quando morreu no monte de Hor.",
+      "bibleReference": "Números 33:39",
+      "answers": [
+        {
+          "text": "Cento e vinte anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e vinte e três anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cento e vinte e sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e trinta e três anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem ouviu que os filhos de Israel haviam chegado?",
+      "explanation": "O cananeu, rei de Arade, que habitava ao sul na terra de Canaã, ouviu como haviam vindo os filhos de Israel.",
+      "bibleReference": "Números 33:40",
+      "answers": [
+        {
+          "text": "O rei de Edom e seus príncipes",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei de Moabe e seu povo",
+          "isCorrect": false
+        },
+        {
+          "text": "O cananeu, rei de Arade",
+          "isCorrect": true
+        },
+        {
+          "text": "Os príncipes de Midiã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR mandou fazer com os moradores da terra depois que passassem o Jordão?",
+      "explanation": "O SENHOR mandou expulsar todos os moradores daquela terra, destruir suas imagens esculpidas e de fundição e arruinar seus altares pagãos.",
+      "bibleReference": "Números 33:51-52",
+      "answers": [
+        {
+          "text": "Fazer aliança com eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Expulsá-los de diante deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Casar-se com eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixá-los viver entre eles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como os filhos de Israel herdariam a terra, segundo o SENHOR?",
+      "explanation": "O SENHOR disse que herdariam a terra por sortes, por suas famílias, onde a sorte saísse para cada um.",
+      "bibleReference": "Números 33:54",
+      "answers": [
+        {
+          "text": "Por sortes, por suas famílias",
+          "isCorrect": true
+        },
+        {
+          "text": "Pela escolha de cada príncipe",
+          "isCorrect": false
+        },
+        {
+          "text": "Por ordem de idade das tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por decisão do rei de Canaã",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

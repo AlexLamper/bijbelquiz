@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 22",
+  "description": "Dez perguntas sobre Números 22: Balaque, Balaão e a jumenta que falou.",
+  "slug": "numbers-quiz-part-22",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem era rei de Moabe naquele tempo?",
+      "explanation": "O texto diz que Balaque, filho de Zipor, era então rei de Moabe.",
+      "bibleReference": "Números 22:4",
+      "answers": [
+        {
+          "text": "Balaão, filho de Beor",
+          "isCorrect": false
+        },
+        {
+          "text": "Seom, rei dos amorreus",
+          "isCorrect": false
+        },
+        {
+          "text": "Balaque, filho de Zipor",
+          "isCorrect": true
+        },
+        {
+          "text": "Ogue, rei de Basã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Balaque mandou mensageiros pedirem a Balaão?",
+      "explanation": "Balaque pediu a Balaão que amaldiçoasse o povo que havia saído do Egito.",
+      "bibleReference": "Números 22:5-6",
+      "answers": [
+        {
+          "text": "Que amaldiçoasse o povo de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Que abençoasse o exército de Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fizesse um sacrifício em Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ensinasse a lei de Moabe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Deus disse a Balaão que não amaldiçoasse o povo?",
+      "explanation": "Deus disse a Balaão: Não vás com eles, nem amaldiçoes ao povo; porque é bendito.",
+      "bibleReference": "Números 22:12",
+      "answers": [
+        {
+          "text": "Porque o povo era muito numeroso",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Balaque tinha mentido",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Balaão era muito jovem",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o povo é bendito",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Balaão respondeu quando Balaque lhe prometeu grande honra?",
+      "explanation": "Balaão disse que, ainda que Balaque lhe desse sua casa cheia de prata e ouro, não poderia transgredir a palavra do SENHOR.",
+      "bibleReference": "Números 22:17-18",
+      "answers": [
+        {
+          "text": "Que aceitaria se Balaque dobrasse a oferta",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não poderia transgredir a palavra do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Que iria depois de oferecer sacrifícios",
+          "isCorrect": false
+        },
+        {
+          "text": "Que mandaria outro em seu lugar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem viu o anjo do SENHOR no caminho antes de Balaão?",
+      "explanation": "A jumenta viu o anjo do SENHOR, que estava no caminho com sua espada exposta, e desviou-se.",
+      "bibleReference": "Números 22:22-23",
+      "answers": [
+        {
+          "text": "Os dois servos de Balaão",
+          "isCorrect": false
+        },
+        {
+          "text": "Os príncipes de Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "O próprio Balaque",
+          "isCorrect": false
+        },
+        {
+          "text": "A jumenta de Balaão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a jumenta fez no lugar estreito, onde não havia caminho para desviar-se?",
+      "explanation": "Ao ver o anjo, a jumenta lançou-se debaixo de Balaão.",
+      "bibleReference": "Números 22:26-27",
+      "answers": [
+        {
+          "text": "Lançou-se debaixo de Balaão",
+          "isCorrect": true
+        },
+        {
+          "text": "Saiu correndo pelo campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pulou a parede",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltou para a cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fez para que a jumenta pudesse falar com Balaão?",
+      "explanation": "O texto diz que o SENHOR abriu a boca da jumenta.",
+      "bibleReference": "Números 22:28",
+      "answers": [
+        {
+          "text": "Enviou um anjo à jumenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Deu a Balaão um novo bordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Abriu a boca da jumenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Cobriu os olhos de Balaão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Balaão viu quando o SENHOR lhe abriu os olhos?",
+      "explanation": "O SENHOR abriu os olhos a Balaão, e ele viu o anjo do SENHOR no caminho, com a espada nua na mão.",
+      "bibleReference": "Números 22:31",
+      "answers": [
+        {
+          "text": "Uma serpente no caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "O anjo do SENHOR com a espada",
+          "isCorrect": true
+        },
+        {
+          "text": "Os príncipes de Moabe em fuga",
+          "isCorrect": false
+        },
+        {
+          "text": "Um muro de fogo ao redor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo do SENHOR disse a Balaão, ao mandá-lo ir com aqueles homens?",
+      "explanation": "O anjo disse: Vai com esses homens: porém a palavra que eu te disser, essa falarás.",
+      "bibleReference": "Números 22:35",
+      "answers": [
+        {
+          "text": "Que falasse só o que ele dissesse",
+          "isCorrect": true
+        },
+        {
+          "text": "Que voltasse para sua terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que oferecesse sete bezerros",
+          "isCorrect": false
+        },
+        {
+          "text": "Que amaldiçoasse o povo de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Aonde Balaque levou Balaão no dia seguinte, de onde ele viu a extremidade do povo?",
+      "explanation": "Balaque fez Balaão subir aos lugares altos de Baal, e dali viu a extremidade do povo.",
+      "bibleReference": "Números 22:41",
+      "answers": [
+        {
+          "text": "Ao cume de Pisga",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos lugares altos de Baal",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao monte de Hor",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao vale de Zerede",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

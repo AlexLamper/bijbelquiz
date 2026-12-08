@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 18",
+  "description": "Dez perguntas sobre Números 18: os deveres e as porções dos sacerdotes e levitas.",
+  "slug": "numbers-quiz-part-18",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o SENHOR disse que Arão, seus filhos e a casa de seu pai levariam?",
+      "explanation": "O SENHOR disse que levariam o pecado do santuário e o pecado de seu sacerdócio.",
+      "bibleReference": "Números 18:1",
+      "answers": [
+        {
+          "text": "O peso das tendas do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "O pecado do santuário",
+          "isCorrect": true
+        },
+        {
+          "text": "As primícias da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "A herança das tribos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que os levitas não deviam se aproximar, para que não morressem?",
+      "explanation": "Os levitas não chegariam aos utensílios santos nem ao altar, para que não morressem.",
+      "bibleReference": "Números 18:3",
+      "answers": [
+        {
+          "text": "Do acampamento dos filhos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos poços e das vinhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Da porta do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos utensílios santos e do altar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR descreveu os levitas, ao falar com Arão?",
+      "explanation": "O SENHOR disse que os levitas eram dados a Arão e seus filhos como presente da parte do SENHOR, para servir no tabernáculo.",
+      "bibleReference": "Números 18:6",
+      "answers": [
+        {
+          "text": "Um presente da parte do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Um castigo pelo pecado do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um resgate pelos primogênitos",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma oferta queimada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceria ao estranho que se aproximasse do serviço do sacerdócio?",
+      "explanation": "O SENHOR disse que o estranho que se aproximar morrerá.",
+      "bibleReference": "Números 18:7",
+      "answers": [
+        {
+          "text": "Pagaria cinco siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria expulso do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Morreria",
+          "isCorrect": true
+        },
+        {
+          "text": "Seria contado entre os levitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto devia custar, segundo o texto, o resgate de um primogênito de um mês?",
+      "explanation": "O resgate seria por preço de cinco siclos, ao siclo do santuário.",
+      "bibleReference": "Números 18:15-16",
+      "answers": [
+        {
+          "text": "Cinco siclos",
+          "isCorrect": true
+        },
+        {
+          "text": "Um siclo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta siclos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se devia fazer com o sangue do primogênito de vaca, de ovelha ou de cabra?",
+      "explanation": "Esses primogênitos não se resgatavam: o sangue se espargia sobre o altar e a gordura se queimava.",
+      "bibleReference": "Números 18:17",
+      "answers": [
+        {
+          "text": "Derramá-lo fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardá-lo para o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Misturá-lo com água para os levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Espargi-lo sobre o altar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR chamou a aliança sobre as ofertas elevadas, dadas a Arão e sua descendência?",
+      "explanation": "O SENHOR disse que era um pacto de sal perpétuo diante dele.",
+      "bibleReference": "Números 18:19",
+      "answers": [
+        {
+          "text": "Um pacto de paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pacto de sal perpétuo",
+          "isCorrect": true
+        },
+        {
+          "text": "Um pacto de sangue",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pacto de fogo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse a Arão que era a sua parte e a sua herança?",
+      "explanation": "O SENHOR disse: Eu sou tua parte e tua herança em meio dos filhos de Israel.",
+      "bibleReference": "Números 18:20",
+      "answers": [
+        {
+          "text": "As cidades de Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "Os campos de Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "O próprio SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "A terra de Canaã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR deu aos filhos de Levi por herança, por seu ministério?",
+      "explanation": "O SENHOR deu aos filhos de Levi todos os dízimos em Israel por herança.",
+      "bibleReference": "Números 18:21",
+      "answers": [
+        {
+          "text": "Todos os dízimos de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Os rebanhos de cada tribo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um terço da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Os despojos de guerra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os levitas podiam comer o dízimo em qualquer lugar, com sua família?",
+      "explanation": "O texto diz que é sua remuneração por seu ministério no tabernáculo do testemunho.",
+      "bibleReference": "Números 18:31",
+      "answers": [
+        {
+          "text": "Porque eram donos da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque era sua remuneração",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque tinham pago ao sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o povo os escolheu",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

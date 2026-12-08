@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 34",
+  "description": "Dez perguntas sobre Números 34: os limites da terra de Canaã, as tribos que já tinham herança e os príncipes que a repartiriam.",
+  "slug": "numbers-quiz-part-34",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde começa o lado do sul da terra de Canaã, segundo o SENHOR?",
+      "explanation": "O texto diz que o lado do sul vai desde o deserto de Zim até os termos de Edom.",
+      "bibleReference": "Números 34:3",
+      "answers": [
+        {
+          "text": "No deserto de Zim, até os termos de Edom",
+          "isCorrect": true
+        },
+        {
+          "text": "No grande mar, até Hamate",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Hazar-Enã, até o mar de Quinerete",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Hamate, até o monte de Hor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que será o termo ocidental da terra?",
+      "explanation": "O texto diz que o termo ocidental será o grande mar.",
+      "bibleReference": "Números 34:6",
+      "answers": [
+        {
+          "text": "O rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "O mar de Quinerete",
+          "isCorrect": false
+        },
+        {
+          "text": "O deserto de Zim",
+          "isCorrect": false
+        },
+        {
+          "text": "O grande mar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que monte o termo do norte assinala, a partir do grande mar?",
+      "explanation": "O termo do norte vai desde o grande mar até o monte de Hor.",
+      "bibleReference": "Números 34:7",
+      "answers": [
+        {
+          "text": "O monte Pisga",
+          "isCorrect": false
+        },
+        {
+          "text": "O monte de Hor",
+          "isCorrect": true
+        },
+        {
+          "text": "O monte Hermom",
+          "isCorrect": false
+        },
+        {
+          "text": "O monte Nebo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até onde chegam as saídas do termo oriental depois de descer ao Jordão?",
+      "explanation": "O termo desce ao Jordão, e suas saídas serão ao mar Salgado.",
+      "bibleReference": "Números 34:12",
+      "answers": [
+        {
+          "text": "Até o grande mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Até Cades-Barneia",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o mar Salgado",
+          "isCorrect": true
+        },
+        {
+          "text": "Até Hamate",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quantas tribos o SENHOR mandou dar por sorte a terra de Canaã?",
+      "explanation": "Moisés disse que essa terra herdariam por sorte, e que o SENHOR mandou dá-la às nove tribos e à meia tribo.",
+      "bibleReference": "Números 34:13",
+      "answers": [
+        {
+          "text": "Às doze tribos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Às nove tribos e à meia tribo",
+          "isCorrect": true
+        },
+        {
+          "text": "A sete tribos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "A duas tribos e meia de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que tribos já haviam tomado sua herança desta parte do Jordão, ao oriente?",
+      "explanation": "As tribos de Rúben, de Gade e a meia tribo de Manassés tomaram sua herança ao oriente do Jordão de Jericó.",
+      "bibleReference": "Números 34:14-15",
+      "answers": [
+        {
+          "text": "Judá, Simeão, Benjamim e Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "Efraim, Dã, Aser e Zebulom",
+          "isCorrect": false
+        },
+        {
+          "text": "Issacar, Zebulom, Naftali e Dã",
+          "isCorrect": false
+        },
+        {
+          "text": "Rúben, Gade e a meia tribo de Manassés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem são os homens que possuirão a terra para os filhos de Israel?",
+      "explanation": "O texto diz que os homens que possuirão a terra são Eleazar, o sacerdote, e Josué, filho de Num.",
+      "bibleReference": "Números 34:17",
+      "answers": [
+        {
+          "text": "Moisés e Arão, o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés e Eleazar, o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Eleazar, o sacerdote, e Josué",
+          "isCorrect": true
+        },
+        {
+          "text": "Arão, o sacerdote, e Josué",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual dos homens nomeados era da tribo de Judá?",
+      "explanation": "Da tribo de Judá foi nomeado Calebe, filho de Jefoné.",
+      "bibleReference": "Números 34:19",
+      "answers": [
+        {
+          "text": "Calebe, filho de Jefoné",
+          "isCorrect": true
+        },
+        {
+          "text": "Haniel, filho de Éfode",
+          "isCorrect": false
+        },
+        {
+          "text": "Buqui, filho de Jogli",
+          "isCorrect": false
+        },
+        {
+          "text": "Paltiel, filho de Azã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual dos homens nomeados era da tribo de Benjamim?",
+      "explanation": "Da tribo de Benjamim foi nomeado Elidade, filho de Quislom.",
+      "bibleReference": "Números 34:21",
+      "answers": [
+        {
+          "text": "Quemuel, filho de Siftã",
+          "isCorrect": false
+        },
+        {
+          "text": "Elizafã, filho de Parnaque",
+          "isCorrect": false
+        },
+        {
+          "text": "Aiúde, filho de Selomi",
+          "isCorrect": false
+        },
+        {
+          "text": "Elidade, filho de Quislom",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Até a costa de que mar desce o termo oriental, a leste de Aim?",
+      "explanation": "O termo baixa de Sefã a Ribla, ao oriente de Aim, e chega à costa do mar de Quinerete, ao oriente.",
+      "bibleReference": "Números 34:11",
+      "answers": [
+        {
+          "text": "Até a costa do mar de Quinerete",
+          "isCorrect": true
+        },
+        {
+          "text": "Até a costa do grande mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Até a costa do mar Vermelho",
+          "isCorrect": false
+        },
+        {
+          "text": "Até a costa do mar de Basã",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

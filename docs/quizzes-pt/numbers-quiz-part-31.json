@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 31",
+  "description": "Dez perguntas sobre Números 31: a vingança contra Midiã, a purificação dos guerreiros e a divisão da presa.",
+  "slug": "numbers-quiz-part-31",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Contra quem o SENHOR mandou Moisés fazer a vingança dos filhos de Israel?",
+      "explanation": "O SENHOR disse a Moisés que fizesse a vingança dos filhos de Israel sobre os midianitas.",
+      "bibleReference": "Números 31:2",
+      "answers": [
+        {
+          "text": "Os midianitas",
+          "isCorrect": true
+        },
+        {
+          "text": "Os amorreus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os amonitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os moabitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens ao todo foram enviados à guerra?",
+      "explanation": "Foram dados mil de cada tribo, doze mil a ponto de guerra.",
+      "bibleReference": "Números 31:5",
+      "answers": [
+        {
+          "text": "Seis mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foi à guerra com os santos instrumentos e as trombetas na mão?",
+      "explanation": "Moisés enviou os mil de cada tribo, e Fineias, filho de Eleazar, o sacerdote, foi com os santos instrumentos e as trombetas.",
+      "bibleReference": "Números 31:6",
+      "answers": [
+        {
+          "text": "Josué, filho de Num",
+          "isCorrect": false
+        },
+        {
+          "text": "Fineias, filho de Eleazar",
+          "isCorrect": true
+        },
+        {
+          "text": "Calebe, filho de Jefoné",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos príncipes da congregação",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foi morto à espada entre os mortos de Midiã, além dos cinco reis?",
+      "explanation": "Entre os mortos estavam os cinco reis de Midiã, e também Balaão, filho de Beor, que foi morto à espada.",
+      "bibleReference": "Números 31:8",
+      "answers": [
+        {
+          "text": "Fineias, filho de Eleazar",
+          "isCorrect": false
+        },
+        {
+          "text": "Eleazar, o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos comandantes de cem",
+          "isCorrect": false
+        },
+        {
+          "text": "Balaão, filho de Beor",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Contra quem Moisés se irou quando eles voltaram da guerra?",
+      "explanation": "Moisés irou-se contra os capitães do exército, os comandantes de mil e de cem, que voltavam da guerra.",
+      "bibleReference": "Números 31:14",
+      "answers": [
+        {
+          "text": "Contra Eleazar, o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra os capitães do exército",
+          "isCorrect": true
+        },
+        {
+          "text": "Contra os príncipes da congregação",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra Fineias, filho de Eleazar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quantos dias quem matou alguém devia ficar fora do acampamento?",
+      "explanation": "Moisés mandou que ficassem fora do acampamento sete dias, os que houvessem matado pessoa ou tocado um morto.",
+      "bibleReference": "Números 31:19",
+      "answers": [
+        {
+          "text": "Um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que parte da presa dos homens de guerra devia ser separada para o SENHOR?",
+      "explanation": "Dos homens de guerra, o tributo para o SENHOR seria um de quinhentos, tanto das pessoas como dos bois, dos asnos e das ovelhas.",
+      "bibleReference": "Números 31:28",
+      "answers": [
+        {
+          "text": "Um de cada quinhentos",
+          "isCorrect": true
+        },
+        {
+          "text": "Um de cada cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Um de cada dez",
+          "isCorrect": false
+        },
+        {
+          "text": "Um de cada cem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas ovelhas havia, no total, na presa tomada pelos homens de guerra?",
+      "explanation": "O texto diz que a presa foi de seiscentas e setenta e cinco mil ovelhas.",
+      "bibleReference": "Números 31:32",
+      "answers": [
+        {
+          "text": "Quinhentas e sessenta e cinco mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta e duas mil e seiscentas",
+          "isCorrect": false
+        },
+        {
+          "text": "Seiscentas e setenta e cinco mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Trinta e duas mil e quinhentas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem recebeu um de cada cinquenta da metade pertencente aos filhos de Israel?",
+      "explanation": "Da metade para os filhos de Israel, Moisés tomou um de cada cinquenta e deu-os aos levitas, que tinham a guarda do tabernáculo do SENHOR.",
+      "bibleReference": "Números 31:47",
+      "answers": [
+        {
+          "text": "Os príncipes da congregação de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Os comandantes de mil e de cem",
+          "isCorrect": false
+        },
+        {
+          "text": "Os homens de guerra que lutaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Os levitas, guardas do tabernáculo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quanto ouro, em siclos, os comandantes de mil e de cem ofereceram ao SENHOR?",
+      "explanation": "Todo o ouro da oferta dos comandantes de mil e de cem foi de dezesseis mil setecentos e cinquenta siclos.",
+      "bibleReference": "Números 31:52",
+      "answers": [
+        {
+          "text": "Dezesseis mil setecentos e cinquenta siclos",
+          "isCorrect": true
+        },
+        {
+          "text": "Dezesseis mil e setecentos siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze mil setecentos e cinquenta siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta e cinco mil e quinhentos siclos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

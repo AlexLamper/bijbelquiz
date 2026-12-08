@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Números 7: as ofertas dos príncipes na dedicação do altar, uma tribo a cada dia.",
+  "slug": "numbers-quiz-part-7",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que os príncipes de Israel trouxeram diante do tabernáculo como oferta?",
+      "explanation": "Trouxeram seis carros cobertos e doze bois, um carro por cada dois príncipes e um boi por cada príncipe.",
+      "bibleReference": "Números 7:2-3",
+      "answers": [
+        {
+          "text": "Doze carros e seis bois",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis carros cobertos e doze bois",
+          "isCorrect": true
+        },
+        {
+          "text": "Seis carros e seis bois",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois carros e doze bois",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés deu aos filhos de Gérson, conforme o seu ministério?",
+      "explanation": "Moisés deu aos filhos de Gérson dois carros e quatro bois.",
+      "bibleReference": "Números 7:7",
+      "answers": [
+        {
+          "text": "Quatro carros e oito bois",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis carros e doze bois",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois carros e quatro bois",
+          "isCorrect": true
+        },
+        {
+          "text": "Um carro e dois bois",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Moisés não deu carros nem bois aos filhos de Coate?",
+      "explanation": "Aos filhos de Coate ele não deu, porque levavam sobre si, nos ombros, o serviço do santuário.",
+      "bibleReference": "Números 7:9",
+      "answers": [
+        {
+          "text": "Porque levavam o serviço do santuário nos ombros",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque eram poucos e não precisavam deles",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque eram poucos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Itamar não quis dar-lhes carros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem ofereceu a sua oferta no primeiro dia, da tribo de Judá?",
+      "explanation": "No primeiro dia ofereceu Naassom, filho de Aminadabe, da tribo de Judá.",
+      "bibleReference": "Números 7:12",
+      "answers": [
+        {
+          "text": "Natanael, filho de Zuar",
+          "isCorrect": false
+        },
+        {
+          "text": "Eliabe, filho de Helom",
+          "isCorrect": false
+        },
+        {
+          "text": "Elizur, filho de Sedeur",
+          "isCorrect": false
+        },
+        {
+          "text": "Naassom, filho de Aminadabe",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quanto pesava o prato de prata que cada príncipe oferecia?",
+      "explanation": "O prato de prata de cada oferta tinha o peso de cento e trinta siclos.",
+      "bibleReference": "Números 7:13",
+      "answers": [
+        {
+          "text": "Setenta siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e trinta siclos",
+          "isCorrect": true
+        },
+        {
+          "text": "Duzentos siclos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Do que estava cheia a colher de ouro de dez siclos?",
+      "explanation": "A colher de ouro de dez siclos estava cheia de incenso.",
+      "bibleReference": "Números 7:14",
+      "answers": [
+        {
+          "text": "De incenso",
+          "isCorrect": true
+        },
+        {
+          "text": "De azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "De vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "De água",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que cada príncipe oferecia para expiação?",
+      "explanation": "Cada príncipe oferecia um bode macho para expiação.",
+      "bibleReference": "Números 7:16",
+      "answers": [
+        {
+          "text": "Um bezerro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um carneiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordeiro de um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode macho",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem ofereceu no décimo segundo dia, como príncipe dos filhos de Naftali?",
+      "explanation": "No décimo segundo dia ofereceu Aira, filho de Enã, príncipe dos filhos de Naftali.",
+      "bibleReference": "Números 7:78",
+      "answers": [
+        {
+          "text": "Pagiel, filho de Ocrã",
+          "isCorrect": false
+        },
+        {
+          "text": "Aira, filho de Enã",
+          "isCorrect": true
+        },
+        {
+          "text": "Aiezer, filho de Amisadai",
+          "isCorrect": false
+        },
+        {
+          "text": "Gamaliel, filho de Pedazur",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos siclos pesava todo o ouro das doze colheres?",
+      "explanation": "Todo o ouro das colheres pesava cento e vinte siclos, ao siclo do santuário.",
+      "bibleReference": "Números 7:86",
+      "answers": [
+        {
+          "text": "Cento e vinte siclos",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois mil e quatrocentos siclos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De onde Moisés ouvia a Voz que lhe falava, quando entrava no tabernáculo do testemunho?",
+      "explanation": "Moisés ouvia a Voz que lhe falava de cima do propiciatório, entre os dois querubins.",
+      "bibleReference": "Números 7:89",
+      "answers": [
+        {
+          "text": "De cima do altar dos holocaustos, no átrio",
+          "isCorrect": false
+        },
+        {
+          "text": "Da coluna de nuvem, à entrada da tenda",
+          "isCorrect": false
+        },
+        {
+          "text": "De cima do propiciatório, entre os dois querubins",
+          "isCorrect": true
+        },
+        {
+          "text": "De dentro do candelabro, perto da mesa",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

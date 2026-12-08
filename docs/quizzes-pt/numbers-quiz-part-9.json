@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre Números 9: a páscoa no deserto de Sinai, a segunda páscoa e a nuvem sobre o tabernáculo.",
+  "slug": "numbers-quiz-part-9",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Em que deserto o SENHOR falou a Moisés sobre a páscoa, no segundo ano da saída do Egito?",
+      "explanation": "O SENHOR falou a Moisés no deserto de Sinai, no segundo ano da saída do Egito, no mês primeiro.",
+      "bibleReference": "Números 9:1",
+      "answers": [
+        {
+          "text": "No deserto de Parã",
+          "isCorrect": false
+        },
+        {
+          "text": "No deserto de Zim",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Cades",
+          "isCorrect": false
+        },
+        {
+          "text": "No deserto de Sinai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que dia do primeiro mês os filhos de Israel deviam fazer a páscoa?",
+      "explanation": "A páscoa devia ser feita no décimo quarto dia do mês, entre as duas tardes.",
+      "bibleReference": "Números 9:3",
+      "answers": [
+        {
+          "text": "No primeiro dia",
+          "isCorrect": false
+        },
+        {
+          "text": "No décimo quarto dia",
+          "isCorrect": true
+        },
+        {
+          "text": "No décimo quinto dia",
+          "isCorrect": false
+        },
+        {
+          "text": "No vigésimo dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que alguns homens não puderam fazer a páscoa naquele dia?",
+      "explanation": "Eles estavam impuros por causa de um morto e não puderam fazer a páscoa naquele dia.",
+      "bibleReference": "Números 9:6",
+      "answers": [
+        {
+          "text": "Estavam impuros por causa de um morto",
+          "isCorrect": true
+        },
+        {
+          "text": "Estavam doentes e não podiam andar",
+          "isCorrect": false
+        },
+        {
+          "text": "Não tinham cordeiros para o sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés os havia proibido de fazê-la",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés respondeu a esses homens?",
+      "explanation": "Moisés respondeu que esperassem, pois ouviria o que o SENHOR mandaria a respeito deles.",
+      "bibleReference": "Números 9:8",
+      "answers": [
+        {
+          "text": "Que fizessem a páscoa assim mesmo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que voltassem às suas tendas e se purificassem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que esperassem, para ouvir o que o SENHOR mandaria",
+          "isCorrect": true
+        },
+        {
+          "text": "Que fossem perguntar ao sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que mês faria a páscoa quem estivesse impuro por causa de morto ou em viagem longe?",
+      "explanation": "Esses faziam a páscoa no mês segundo, aos catorze dias do mês, entre as duas tardes.",
+      "bibleReference": "Números 9:10-11",
+      "answers": [
+        {
+          "text": "No mês terceiro",
+          "isCorrect": false
+        },
+        {
+          "text": "No mês sétimo",
+          "isCorrect": false
+        },
+        {
+          "text": "No mês segundo",
+          "isCorrect": true
+        },
+        {
+          "text": "No mês décimo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que se comia a páscoa?",
+      "explanation": "A páscoa era comida com pães ázimos e ervas amargas.",
+      "bibleReference": "Números 9:11",
+      "answers": [
+        {
+          "text": "Com pães ázimos e ervas amargas",
+          "isCorrect": true
+        },
+        {
+          "text": "Com pão fermentado e figos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com azeite e incenso",
+          "isCorrect": false
+        },
+        {
+          "text": "Com vinho e uvas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecia à pessoa que estava limpa, não estava de viagem e deixava de fazer a páscoa?",
+      "explanation": "Essa pessoa seria eliminada de seus povos e levaria o seu pecado.",
+      "bibleReference": "Números 9:13",
+      "answers": [
+        {
+          "text": "Fazia a páscoa no mês seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferecia um cordeiro de expiação",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagava um quinto a mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Era eliminada de seus povos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a lei dizia sobre o peregrino que morava com eles e quisesse fazer a páscoa?",
+      "explanation": "Haveria o mesmo rito para o peregrino e para o natural da terra.",
+      "bibleReference": "Números 9:14",
+      "answers": [
+        {
+          "text": "Não podia participar, por ser estrangeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Seguia o mesmo rito do natural da terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Fazia a páscoa sozinho, em outro mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagava uma oferta maior que a dos naturais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como parecia a nuvem sobre o tabernáculo, à tarde, até a manhã?",
+      "explanation": "À tarde, havia sobre o tabernáculo como uma aparência de fogo, até a manhã.",
+      "bibleReference": "Números 9:15-16",
+      "answers": [
+        {
+          "text": "Como uma aparência de fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Como uma coluna de fumaça",
+          "isCorrect": false
+        },
+        {
+          "text": "Como uma estrela brilhante",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um arco de cores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que faziam os filhos de Israel no lugar onde a nuvem parava?",
+      "explanation": "No lugar onde a nuvem parava, ali os filhos de Israel se alojavam.",
+      "bibleReference": "Números 9:17",
+      "answers": [
+        {
+          "text": "Continuavam a marcha até a manhã",
+          "isCorrect": false
+        },
+        {
+          "text": "Alojavam-se ali",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandavam um mensageiro a Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltavam ao lugar anterior",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

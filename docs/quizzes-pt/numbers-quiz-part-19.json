@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 19",
+  "description": "Dez perguntas sobre Números 19: a novilha vermelha e a água de separação.",
+  "slug": "numbers-quiz-part-19",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Que animal o SENHOR mandou os filhos de Israel trazerem?",
+      "explanation": "O SENHOR mandou trazer uma novilha vermelha, sem defeito, sem mancha e sobre a qual não se tivesse posto jugo.",
+      "bibleReference": "Números 19:2",
+      "answers": [
+        {
+          "text": "Um carneiro sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode vermelho",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma novilha vermelha",
+          "isCorrect": true
+        },
+        {
+          "text": "Um touro novo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem a novilha devia ser entregue?",
+      "explanation": "A novilha seria dada ao sacerdote Eleazar, que a tiraria para fora do acampamento.",
+      "bibleReference": "Números 19:3",
+      "answers": [
+        {
+          "text": "Ao sacerdote Eleazar",
+          "isCorrect": true
+        },
+        {
+          "text": "A Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao sacerdote Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "A um homem limpo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote devia lançar em meio do fogo em que a novilha ardia?",
+      "explanation": "O sacerdote tomaria pau de cedro, hissopo e escarlata e os lançaria em meio do fogo.",
+      "bibleReference": "Números 19:6",
+      "answers": [
+        {
+          "text": "Incenso, azeite e farinha de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pau de cedro, hissopo e escarlata",
+          "isCorrect": true
+        },
+        {
+          "text": "Sal, trigo, cevada e vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Ouro, prata, bronze e ferro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote devia fazer depois de queimar a novilha, antes de entrar no acampamento?",
+      "explanation": "O sacerdote lavaria suas roupas e também sua carne com água, e depois entraria no acampamento.",
+      "bibleReference": "Números 19:7",
+      "answers": [
+        {
+          "text": "Oferecer outro sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficar sete dias fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferecer incenso no altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Lavar suas roupas e seu corpo com água",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde um homem limpo devia pôr as cinzas da novilha?",
+      "explanation": "Um homem limpo recolheria as cinzas e as poria fora do acampamento, em lugar limpo.",
+      "bibleReference": "Números 19:9",
+      "answers": [
+        {
+          "text": "Dentro do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Fora do acampamento",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao lado do altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Na tenda do sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quantos dias seria impuro quem tocasse um morto de qualquer pessoa humana?",
+      "explanation": "O texto diz que quem tocar morto de qualquer pessoa humana será impuro sete dias.",
+      "bibleReference": "Números 19:11",
+      "answers": [
+        {
+          "text": "Um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Trinta dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceria à pessoa que tocasse em um morto e não se purificasse?",
+      "explanation": "Ela contaminaria o tabernáculo do SENHOR e seria eliminada de Israel.",
+      "bibleReference": "Números 19:13",
+      "answers": [
+        {
+          "text": "Pagaria cinco siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria levada ao sacerdote Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria obrigada a oferecer uma novilha",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria eliminada de Israel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que tornava impuro um vaso aberto, dentro de uma tenda onde alguém morreu?",
+      "explanation": "Todo vaso aberto, sobre o qual não houver tampa bem ajustada, será impuro.",
+      "bibleReference": "Números 19:14-15",
+      "answers": [
+        {
+          "text": "Não ter tampa bem ajustada",
+          "isCorrect": true
+        },
+        {
+          "text": "Ser feito de barro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ter sido lavado com água",
+          "isCorrect": false
+        },
+        {
+          "text": "Estar perto do fogo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em quais dias o homem limpo devia espargir a água sobre o impuro?",
+      "explanation": "O homem limpo espargiria sobre o impuro ao terceiro e ao sétimo dia.",
+      "bibleReference": "Números 19:19",
+      "answers": [
+        {
+          "text": "Ao terceiro e ao sétimo dia",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao primeiro e ao quarto dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente ao sétimo dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao segundo e ao quinto dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até quando seria impuro quem tocasse a água da separação?",
+      "explanation": "O texto diz que quem tocar a água da separação será impuro até à tarde.",
+      "bibleReference": "Números 19:21",
+      "answers": [
+        {
+          "text": "Por sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o terceiro dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Até à tarde",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

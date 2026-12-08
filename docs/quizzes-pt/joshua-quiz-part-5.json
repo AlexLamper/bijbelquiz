@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Josué 5: a circuncisão em Gilgal, a páscoa e o Príncipe do exército do SENHOR.",
+  "slug": "joshua-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que aconteceu com o coração dos reis dos amorreus e dos cananeus quando ouviram que o SENHOR secou o Jordão?",
+      "explanation": "O coração deles desfaleceu, e não houve mais espírito neles diante dos filhos de Israel.",
+      "bibleReference": "Josué 5:1",
+      "answers": [
+        {
+          "text": "Endureceu, e eles se prepararam para a guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Encheu-se de alegria",
+          "isCorrect": false
+        },
+        {
+          "text": "Desfaleceu, e eles perderam o ânimo",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltou-se para o SENHOR e eles pediram paz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR mandou Josué fazer, para circuncidar os filhos de Israel?",
+      "explanation": "O SENHOR mandou Josué fazer facas afiadas e circuncidar de novo os filhos de Israel.",
+      "bibleReference": "Josué 5:2",
+      "answers": [
+        {
+          "text": "Fazer facas afiadas",
+          "isCorrect": true
+        },
+        {
+          "text": "Construir um altar de pedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Chamar os sacerdotes ao tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Reunir os anciãos de cada tribo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem não estava circuncidado entre o povo, segundo o versículo 5?",
+      "explanation": "Todo o povo que nasceu no deserto pelo caminho, depois da saída do Egito, não estava circuncidado.",
+      "bibleReference": "Josué 5:5",
+      "answers": [
+        {
+          "text": "Os homens de guerra que saíram do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Os nascidos no deserto depois da saída do Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente os sacerdotes e os levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os estrangeiros que viviam entre eles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto tempo os filhos de Israel andaram pelo deserto?",
+      "explanation": "O texto diz que andaram pelo deserto por quarenta anos.",
+      "bibleReference": "Josué 5:6",
+      "answers": [
+        {
+          "text": "Sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que o lugar foi chamado Gilgal, segundo o versículo 9?",
+      "explanation": "O SENHOR disse a Josué que naquele dia havia tirado do povo a humilhação do Egito, e por isso o lugar foi chamado Gilgal.",
+      "bibleReference": "Josué 5:9",
+      "answers": [
+        {
+          "text": "Porque o SENHOR tirou deles a humilhação do Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ali nasceu Josué",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ali se erigiram as doze pedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ali caíram os muros de Jericó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando os filhos de Israel celebraram a páscoa em Gilgal?",
+      "explanation": "Celebraram a páscoa aos catorze dias do mês, pela tarde, nas planícies de Jericó.",
+      "bibleReference": "Josué 5:10",
+      "answers": [
+        {
+          "text": "Aos sete dias do mês, de manhã",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos catorze dias do mês, pela tarde",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos dez dias do mês, à meia-noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos trinta dias do mês, ao meio-dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com o maná depois que o povo começou a comer do fruto da terra?",
+      "explanation": "O maná cessou no dia seguinte, e os filhos de Israel nunca mais tiveram maná.",
+      "bibleReference": "Josué 5:12",
+      "answers": [
+        {
+          "text": "Passou a cair em dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "Passou a cair só aos sábados",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi guardado na arca",
+          "isCorrect": false
+        },
+        {
+          "text": "Cessou, e nunca mais o tiveram",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o homem que Josué viu perto de Jericó tinha na mão?",
+      "explanation": "Josué viu um homem diante dele com uma espada nua na mão.",
+      "bibleReference": "Josué 5:13",
+      "answers": [
+        {
+          "text": "Um cajado",
+          "isCorrect": false
+        },
+        {
+          "text": "Um arco e flechas",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma espada nua",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma tocha acesa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o homem disse ser?",
+      "explanation": "O homem respondeu que era o Príncipe do exército do SENHOR, que vinha agora.",
+      "bibleReference": "Josué 5:14",
+      "answers": [
+        {
+          "text": "Um espia do rei de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "O Príncipe do exército do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sacerdote de Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "Um inimigo de Josué",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Príncipe do exército do SENHOR mandou Josué fazer, porque o lugar era santo?",
+      "explanation": "Mandou que tirasse os sapatos dos pés, porque o lugar onde estava era santo, e Josué assim fez.",
+      "bibleReference": "Josué 5:15",
+      "answers": [
+        {
+          "text": "Tirar os sapatos dos pés",
+          "isCorrect": true
+        },
+        {
+          "text": "Cobrir o rosto com um pano",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferecer um holocausto",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltar ao acampamento",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

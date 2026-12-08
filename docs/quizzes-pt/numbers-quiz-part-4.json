@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Números 4: o serviço dos filhos de Coate, de Gérson e de Merari no tabernáculo e a contagem dos levitas.",
+  "slug": "numbers-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Que idade tinham os homens levitas contados para o serviço no tabernáculo do testemunho?",
+      "explanation": "O texto manda contar os que têm de trinta anos acima até cinquenta anos, todos os que entram em companhia para servir no tabernáculo.",
+      "bibleReference": "Números 4:2-3",
+      "answers": [
+        {
+          "text": "De vinte a cinquenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "De trinta a sessenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "De quarenta a sessenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "De trinta a cinquenta anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que peça Arão e seus filhos desarmavam para cobrir com ela a arca do testemunho quando o acampamento se mudava?",
+      "explanation": "Quando o acampamento se houvesse de mudar, Arão e seus filhos desarmariam o véu da tenda e cobririam com ele a arca do testemunho.",
+      "bibleReference": "Números 4:5",
+      "answers": [
+        {
+          "text": "O véu da tenda",
+          "isCorrect": true
+        },
+        {
+          "text": "A cortina da porta do átrio",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pano de carmesim colorido",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pano de linho branco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que pano era estendido sobre o altar depois de tirada a cinza?",
+      "explanation": "Depois de tirarem a cinza do altar, estendiam sobre ele um pano de púrpura.",
+      "bibleReference": "Números 4:13",
+      "answers": [
+        {
+          "text": "Um pano branco",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pano verde",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pano de púrpura",
+          "isCorrect": true
+        },
+        {
+          "text": "Um pano de linho fino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceria aos filhos de Coate se tocassem coisa santa?",
+      "explanation": "Os filhos de Coate não deviam tocar coisa santa, porque morreriam.",
+      "bibleReference": "Números 4:15",
+      "answers": [
+        {
+          "text": "Seriam expulsos do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Morreriam",
+          "isCorrect": true
+        },
+        {
+          "text": "Perderiam o seu ofício",
+          "isCorrect": false
+        },
+        {
+          "text": "Teriam de oferecer um cordeiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem tinha a seu cargo o azeite da luminária e o incenso aromático?",
+      "explanation": "Ao cargo de Eleazar, filho de Arão o sacerdote, estavam o azeite da luminária, o incenso aromático, a oferta de cereais contínua e o azeite da unção.",
+      "bibleReference": "Números 4:16",
+      "answers": [
+        {
+          "text": "Itamar",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Gérson",
+          "isCorrect": false
+        },
+        {
+          "text": "Eleazar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que as famílias dos filhos de Gérson levavam?",
+      "explanation": "Os filhos de Gérson levavam as cortinas do tabernáculo e do átrio, a cortina da porta e as cordas.",
+      "bibleReference": "Números 4:24-26",
+      "answers": [
+        {
+          "text": "As cortinas e a cortina da porta do átrio",
+          "isCorrect": true
+        },
+        {
+          "text": "As tábuas do tabernáculo e suas barras",
+          "isCorrect": false
+        },
+        {
+          "text": "A arca do testemunho e a mesa da proposição",
+          "isCorrect": false
+        },
+        {
+          "text": "O candelabro da luminária e o altar de ouro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o dever de cargo dos filhos de Merari?",
+      "explanation": "Os filhos de Merari tinham a seu cargo as tábuas do tabernáculo, suas barras, colunas e bases.",
+      "bibleReference": "Números 4:31",
+      "answers": [
+        {
+          "text": "As cortinas do átrio e a cortina da porta",
+          "isCorrect": false
+        },
+        {
+          "text": "A arca, a mesa, o candelabro e os altares",
+          "isCorrect": false
+        },
+        {
+          "text": "As tábuas do tabernáculo, suas barras, colunas e bases",
+          "isCorrect": true
+        },
+        {
+          "text": "O azeite da luminária e o incenso aromático",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Sob a mão de quem estava a responsabilidade das famílias dos filhos de Gérson?",
+      "explanation": "A responsabilidade das famílias dos filhos de Gérson estava sob a mão de Itamar, filho de Arão o sacerdote.",
+      "bibleReference": "Números 4:28",
+      "answers": [
+        {
+          "text": "Eleazar",
+          "isCorrect": false
+        },
+        {
+          "text": "Itamar",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Coate",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos foram contados das famílias de Coate?",
+      "explanation": "Os contados das famílias de Coate foram dois mil setecentos e cinquenta.",
+      "bibleReference": "Números 4:34-36",
+      "answers": [
+        {
+          "text": "Dois mil setecentos e cinquenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois mil seiscentos e trinta",
+          "isCorrect": false
+        },
+        {
+          "text": "Três mil e duzentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Oito mil quinhentos e oitenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos foram todos os contados dos levitas para servir no tabernáculo?",
+      "explanation": "Todos os contados dos levitas foram oito mil quinhentos e oitenta.",
+      "bibleReference": "Números 4:46-48",
+      "answers": [
+        {
+          "text": "Dois mil setecentos e cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Três mil e duzentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Oito mil quinhentos e oitenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Seiscentos mil",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

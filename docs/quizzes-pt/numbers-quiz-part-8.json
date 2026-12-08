@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Números 8: o candelabro, a purificação e a oferta dos levitas ao SENHOR e a idade do seu serviço.",
+  "slug": "numbers-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantas lâmpadas deviam iluminar a frente do candelabro?",
+      "explanation": "O SENHOR disse a Arão que as sete lâmpadas iluminariam a frente do candelabro.",
+      "bibleReference": "Números 8:2",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": true
+        },
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que era feito o candelabro, segundo o modelo que o SENHOR mostrou a Moisés?",
+      "explanation": "O candelabro era de ouro lavrado a martelo, desde o pé até as flores.",
+      "bibleReference": "Números 8:4",
+      "answers": [
+        {
+          "text": "De prata lavrada a martelo",
+          "isCorrect": false
+        },
+        {
+          "text": "De bronze fundido",
+          "isCorrect": false
+        },
+        {
+          "text": "De madeira",
+          "isCorrect": false
+        },
+        {
+          "text": "De ouro lavrado a martelo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se espargia sobre os levitas para expiá-los?",
+      "explanation": "Para expiar os levitas, Moisés devia espargir sobre eles a água da expiação.",
+      "bibleReference": "Números 8:7",
+      "answers": [
+        {
+          "text": "O sangue de um novilho",
+          "isCorrect": false
+        },
+        {
+          "text": "A água da expiação",
+          "isCorrect": true
+        },
+        {
+          "text": "O azeite da unção",
+          "isCorrect": false
+        },
+        {
+          "text": "A cinza do altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Israel faziam quando os levitas estavam diante do SENHOR?",
+      "explanation": "Os filhos de Israel punham as suas mãos sobre os levitas.",
+      "bibleReference": "Números 8:10",
+      "answers": [
+        {
+          "text": "Lavavam os pés dos levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ungiam as cabeças deles com azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Punham as mãos sobre os levitas",
+          "isCorrect": true
+        },
+        {
+          "text": "Entregavam a eles a primeira parte da colheita",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que sacrifícios eram feitos com os dois novilhos?",
+      "explanation": "Os levitas punham as mãos sobre as cabeças dos novilhos; um era oferecido por expiação e o outro em holocausto.",
+      "bibleReference": "Números 8:12",
+      "answers": [
+        {
+          "text": "Ambos em sacrifício pacífico",
+          "isCorrect": false
+        },
+        {
+          "text": "Um por expiação e o outro em holocausto",
+          "isCorrect": true
+        },
+        {
+          "text": "Ambos por expiação do pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "Ambos em oferta de movimento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em lugar de quem o SENHOR tomou os levitas?",
+      "explanation": "O SENHOR tomou os levitas em lugar de todos os primogênitos dos filhos de Israel.",
+      "bibleReference": "Números 8:16",
+      "answers": [
+        {
+          "text": "Dos filhos de Arão, os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos chefes das tribos e dos príncipes",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos estrangeiros que moravam entre eles",
+          "isCorrect": false
+        },
+        {
+          "text": "De todos os primogênitos dos filhos de Israel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quando o SENHOR santificou para si os primogênitos de Israel?",
+      "explanation": "O SENHOR os santificou para si desde o dia em que feriu todo primogênito na terra do Egito.",
+      "bibleReference": "Números 8:17",
+      "answers": [
+        {
+          "text": "No dia em que feriu todo primogênito na terra do Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "No dia em que os levitas foram contados",
+          "isCorrect": false
+        },
+        {
+          "text": "No dia em que o altar foi ungido",
+          "isCorrect": false
+        },
+        {
+          "text": "No dia em que o tabernáculo foi levantado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que resultado o SENHOR queria quando os levitas reconciliassem os filhos de Israel?",
+      "explanation": "Os levitas serviam e reconciliavam os filhos de Israel, para que não houvesse praga quando se aproximassem do santuário.",
+      "bibleReference": "Números 8:19",
+      "answers": [
+        {
+          "text": "Que ninguém precisasse oferecer holocaustos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o povo pudesse entrar no lugar santíssimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não houvesse praga ao se aproximarem do santuário",
+          "isCorrect": true
+        },
+        {
+          "text": "Que as lâmpadas do candelabro nunca se apagassem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem ofereceu os levitas em oferta diante do SENHOR e fez expiação por eles?",
+      "explanation": "Os levitas se purificaram e lavaram as roupas, e Arão os ofereceu diante do SENHOR e fez expiação por eles.",
+      "bibleReference": "Números 8:21",
+      "answers": [
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Os filhos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Um jovem levita",
+          "isCorrect": false
+        },
+        {
+          "text": "Arão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A partir de que idade os levitas entravam para fazer o seu ofício no serviço do tabernáculo?",
+      "explanation": "O SENHOR disse que de vinte e cinco anos para cima eles entrariam para fazer o seu ofício no serviço do tabernáculo.",
+      "bibleReference": "Números 8:24",
+      "answers": [
+        {
+          "text": "De quinze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "De vinte e cinco anos",
+          "isCorrect": true
+        },
+        {
+          "text": "De vinte anos",
+          "isCorrect": false
+        },
+        {
+          "text": "De quarenta anos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

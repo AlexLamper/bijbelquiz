@@ -1,0 +1,242 @@
+{
+  "title": "Deuteronômio Quiz bíblico - Capítulo 24",
+  "description": "Dez perguntas sobre Deuteronômio 24: o divórcio, o penhor, o salário do empregado, a responsabilidade de cada um e o que se deixava no campo.",
+  "slug": "deuteronomy-quiz-part-24",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o homem devia entregar à mulher que o desagradasse, ao despedi-la?",
+      "explanation": "O texto diz que lhe escreveria uma carta de divórcio, a entregaria em sua mão e a despediria de sua casa.",
+      "bibleReference": "Deuteronômio 24:1",
+      "answers": [
+        {
+          "text": "Um cesto de primícias",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem peças de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma carta de divórcio",
+          "isCorrect": true
+        },
+        {
+          "text": "Um cordeiro para o altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem não podia tomar de volta a mulher que depois fora contaminada?",
+      "explanation": "O versículo diz que o primeiro marido, que a despediu, não poderia tomá-la de volta, pois é abominação diante do SENHOR.",
+      "bibleReference": "Deuteronômio 24:4",
+      "answers": [
+        {
+          "text": "O primeiro marido, que a despediu",
+          "isCorrect": true
+        },
+        {
+          "text": "O juiz que julgou o caso",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anciãos da cidade dela",
+          "isCorrect": false
+        },
+        {
+          "text": "O sacerdote levita do lugar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo o homem recém-casado ficava livre da guerra?",
+      "explanation": "O texto diz que ficaria livre em sua casa por um ano, para alegrar a sua mulher.",
+      "bibleReference": "Deuteronômio 24:5",
+      "answers": [
+        {
+          "text": "Por um mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Por sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Por três anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por um ano",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que não se podia tomar em penhor?",
+      "explanation": "O versículo proíbe tomar em penhor a pedra de moinho, porque seria penhorar a vida.",
+      "bibleReference": "Deuteronômio 24:6",
+      "answers": [
+        {
+          "text": "Uma jarra de azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "A pedra de moinho",
+          "isCorrect": true
+        },
+        {
+          "text": "Um cinto de couro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cesto de frutas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecia a quem furtasse um dos filhos de Israel e o vendesse?",
+      "explanation": "O texto diz que o ladrão morreria, e assim tirariam o mal do meio do povo.",
+      "bibleReference": "Deuteronômio 24:7",
+      "answers": [
+        {
+          "text": "Pagaria o dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "Morreria",
+          "isCorrect": true
+        },
+        {
+          "text": "Seria açoitado",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria expulso do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem o povo devia se lembrar, pelo que o SENHOR lhe fez no caminho depois de saírem do Egito?",
+      "explanation": "O versículo manda lembrar o que o SENHOR fez a Miriã no caminho, depois que saíram do Egito.",
+      "bibleReference": "Deuteronômio 24:9",
+      "answers": [
+        {
+          "text": "De Corá",
+          "isCorrect": false
+        },
+        {
+          "text": "De Calebe",
+          "isCorrect": false
+        },
+        {
+          "text": "De Datã",
+          "isCorrect": false
+        },
+        {
+          "text": "De Miriã",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quando se devia devolver ao pobre o penhor que fosse a sua roupa?",
+      "explanation": "O texto manda devolver o penhor quando o sol se pusesse, para que ele dormisse em sua roupa.",
+      "bibleReference": "Deuteronômio 24:12-13",
+      "answers": [
+        {
+          "text": "Quando o sol se pusesse",
+          "isCorrect": true
+        },
+        {
+          "text": "Na manhã seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Depois de sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "No fim do mês",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceria a quem não pagasse o salário do empregado pobre no mesmo dia?",
+      "explanation": "O versículo diz que o empregado clamaria contra ele ao SENHOR, e isso seria pecado.",
+      "bibleReference": "Deuteronômio 24:15",
+      "answers": [
+        {
+          "text": "Seria multado em cem peças de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "O juiz o expulsaria da cidade e dos campos",
+          "isCorrect": false
+        },
+        {
+          "text": "O empregado clamaria ao SENHOR contra ele, e seria pecado",
+          "isCorrect": true
+        },
+        {
+          "text": "O empregado trabalharia de graça por um ano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Pelo pecado de quem cada um morreria, segundo o texto?",
+      "explanation": "O versículo diz que os pais não morrem pelos filhos, nem os filhos pelos pais, mas cada um morre por seu pecado.",
+      "bibleReference": "Deuteronômio 24:16",
+      "answers": [
+        {
+          "text": "Pelo pecado de seus pais",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo pecado de seus filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo pecado de toda a cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Por seu próprio pecado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para quem devia ficar o feixe esquecido no campo, durante a colheita?",
+      "explanation": "O texto manda não voltar para pegá-lo, pois seria para o estrangeiro, o órfão e a viúva.",
+      "bibleReference": "Deuteronômio 24:19",
+      "answers": [
+        {
+          "text": "Para o estrangeiro, o órfão e a viúva",
+          "isCorrect": true
+        },
+        {
+          "text": "Para os sacerdotes da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os juízes e os anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o rei e os seus oficiais",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

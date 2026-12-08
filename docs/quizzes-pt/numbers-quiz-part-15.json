@@ -1,0 +1,242 @@
+{
+  "title": "Números Quiz bíblico - Capítulo 15",
+  "description": "Dez perguntas sobre Números 15: as ofertas e leis, o pecado por ignorância, o homem do sábado e as franjas.",
+  "slug": "numbers-quiz-part-15",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quanto de boa farinha era a oferta de cereais para cada carneiro?",
+      "explanation": "Para cada carneiro fazia-se oferta de cereais de dois décimos de efa de boa farinha, amassada com o terço de um him de azeite.",
+      "bibleReference": "Números 15:6",
+      "answers": [
+        {
+          "text": "Um décimo de efa",
+          "isCorrect": false
+        },
+        {
+          "text": "Três décimos de efa",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois décimos de efa",
+          "isCorrect": true
+        },
+        {
+          "text": "Meio efa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto azeite se misturava à farinha da oferta de cereais para o novilho?",
+      "explanation": "Para o novilho, a farinha era amassada com a metade de um him de azeite.",
+      "bibleReference": "Números 15:8-9",
+      "answers": [
+        {
+          "text": "A metade de um him",
+          "isCorrect": true
+        },
+        {
+          "text": "A quarta parte de um him",
+          "isCorrect": false
+        },
+        {
+          "text": "O terço de um him",
+          "isCorrect": false
+        },
+        {
+          "text": "Um him inteiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a lei dizia sobre o peregrino que morava com eles?",
+      "explanation": "Haveria um mesmo estatuto para a congregação e para o peregrino que morava com eles.",
+      "bibleReference": "Números 15:15-16",
+      "answers": [
+        {
+          "text": "Estava dispensado das ofertas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagava o dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "Só podia oferecer cereais",
+          "isCorrect": false
+        },
+        {
+          "text": "Tinha o mesmo estatuto que a congregação",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que deviam oferecer da primeira parte que amassassem?",
+      "explanation": "Da primeira parte que amassassem, deviam oferecer um bolo como oferta.",
+      "bibleReference": "Números 15:19-20",
+      "answers": [
+        {
+          "text": "Um cordeiro de um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bolo como oferta",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma libação de vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cesto de uvas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que toda a congregação oferecia quando pecava involuntariamente por ignorância?",
+      "explanation": "A congregação oferecia um novilho em holocausto, com oferta de cereais e libação, e um bode macho em expiação.",
+      "bibleReference": "Números 15:24",
+      "answers": [
+        {
+          "text": "Um novilho em holocausto e um bode macho em expiação",
+          "isCorrect": true
+        },
+        {
+          "text": "Um bezerro e um carneiro em oferta de movimento",
+          "isCorrect": false
+        },
+        {
+          "text": "Um carneiro e um bezerro em sacrifício pacífico",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas rolinhas em holocausto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que uma pessoa que pecasse por ignorância oferecia por expiação?",
+      "explanation": "Se uma pessoa pecasse por ignorância, oferecia uma cabra de um ano por expiação.",
+      "bibleReference": "Números 15:27",
+      "answers": [
+        {
+          "text": "Um novilho de um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode macho de um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Um carneiro de um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma cabra de um ano",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que acontecia à pessoa que fazia algo com mão soberba?",
+      "explanation": "Quem fazia algo com mão soberba blasfemava contra o SENHOR e seria eliminado do meio de seu povo.",
+      "bibleReference": "Números 15:30",
+      "answers": [
+        {
+          "text": "Oferecia uma cabra e era perdoada",
+          "isCorrect": false
+        },
+        {
+          "text": "Era eliminada do meio de seu povo",
+          "isCorrect": true
+        },
+        {
+          "text": "Perdia o direito de oferecer holocaustos",
+          "isCorrect": false
+        },
+        {
+          "text": "Era obrigada a trazer um novilho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que um homem estava fazendo quando os filhos de Israel o acharam no deserto?",
+      "explanation": "Acharam um homem que recolhia lenha em dia de sábado.",
+      "bibleReference": "Números 15:32",
+      "answers": [
+        {
+          "text": "Acendendo um fogo no acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Fabricando um ídolo de metal",
+          "isCorrect": false
+        },
+        {
+          "text": "Recolhendo lenha em dia de sábado",
+          "isCorrect": true
+        },
+        {
+          "text": "Cozendo pão para a família",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o homem foi posto no cárcere?",
+      "explanation": "Puseram-no no cárcere porque não estava declarado o que lhe fariam.",
+      "bibleReference": "Números 15:33-34",
+      "answers": [
+        {
+          "text": "Porque não estava declarado o que fariam com ele",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque tentou fugir do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ofendeu o sacerdote diante de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque confessou o seu erro a Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que deviam pôr em cada franja dos arremates das suas roupas?",
+      "explanation": "Deviam pôr em cada franja dos arremates um cordão de azul, para lembrar todos os mandamentos do SENHOR.",
+      "bibleReference": "Números 15:38-39",
+      "answers": [
+        {
+          "text": "Um fio de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordão de azul",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma borla de púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordão de carmesim",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
