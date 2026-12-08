@@ -1,0 +1,242 @@
+{
+  "title": "1 Reis Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre 1 Reis 4: os oficiais, a riqueza e a sabedoria do reino de Salomão.",
+  "slug": "1-kings-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem era sobre o exército no reino de Salomão?",
+      "explanation": "Benaia, filho de Joiada, era sobre o exército.",
+      "bibleReference": "1 Reis 4:4",
+      "answers": [
+        {
+          "text": "Josafá, filho de Ailude",
+          "isCorrect": false
+        },
+        {
+          "text": "Azarias, filho de Natã",
+          "isCorrect": false
+        },
+        {
+          "text": "Benaia, filho de Joiada",
+          "isCorrect": true
+        },
+        {
+          "text": "Zabude, filho de Natã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era sobre o tributo, entre os príncipes de Salomão?",
+      "explanation": "Adonirão, filho de Abda, era sobre o tributo.",
+      "bibleReference": "1 Reis 4:6",
+      "answers": [
+        {
+          "text": "Adonirão, filho de Abda",
+          "isCorrect": true
+        },
+        {
+          "text": "Aisar, o mordomo",
+          "isCorrect": false
+        },
+        {
+          "text": "Eliorefe, filho de Sisa",
+          "isCorrect": false
+        },
+        {
+          "text": "Aías, filho de Sisa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos governadores Salomão tinha sobre todo Israel?",
+      "explanation": "Salomão tinha doze governadores sobre todo Israel, que mantinham o rei e a sua casa.",
+      "bibleReference": "1 Reis 4:7",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem tomou por mulher Basemate, filha de Salomão?",
+      "explanation": "Aimaás, em Naftali, tomou por mulher Basemate, filha de Salomão.",
+      "bibleReference": "1 Reis 4:15",
+      "answers": [
+        {
+          "text": "Baaná, filho de Husai",
+          "isCorrect": false
+        },
+        {
+          "text": "Aimaás",
+          "isCorrect": true
+        },
+        {
+          "text": "Geber, filho de Uri",
+          "isCorrect": false
+        },
+        {
+          "text": "Josafá, filho de Parua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que o texto compara a multidão de Judá e de Israel?",
+      "explanation": "Judá e Israel eram muitos, como a areia que está junto ao mar em multidão.",
+      "bibleReference": "1 Reis 4:20",
+      "answers": [
+        {
+          "text": "Às estrelas do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos gafanhotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao pó da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "À areia junto ao mar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos coros de farinha refinada formavam a provisão diária de Salomão?",
+      "explanation": "A provisão de Salomão era, cada dia, trinta coros de farinha refinada.",
+      "bibleReference": "1 Reis 4:22",
+      "answers": [
+        {
+          "text": "Trinta coros",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez coros",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte coros",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem coros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Debaixo de que viviam seguros Judá e Israel, desde Dã até Berseba?",
+      "explanation": "Cada um vivia seguro debaixo de sua parreira e debaixo de sua figueira.",
+      "bibleReference": "1 Reis 4:25",
+      "answers": [
+        {
+          "text": "Debaixo de sua oliveira e de sua palmeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Debaixo de suas tendas",
+          "isCorrect": false
+        },
+        {
+          "text": "Debaixo de sua parreira e de sua figueira",
+          "isCorrect": true
+        },
+        {
+          "text": "Debaixo dos muros de suas cidades",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos cavalos Salomão tinha em seus estábulos para suas carruagens?",
+      "explanation": "Salomão tinha quarenta mil cavalos em seus estábulos para suas carruagens.",
+      "bibleReference": "1 Reis 4:26",
+      "answers": [
+        {
+          "text": "Quatro mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Setenta mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas parábolas Salomão propôs?",
+      "explanation": "Salomão propôs três mil parábolas, e seus versos foram mil e cinco.",
+      "bibleReference": "1 Reis 4:32",
+      "answers": [
+        {
+          "text": "Trezentas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Três mil",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que vinham pessoas de todos os povos e reis da terra até Salomão?",
+      "explanation": "Vinham de todos os povos ouvir a sabedoria de Salomão, de todos os reis da terra onde havia chegado a fama dela.",
+      "bibleReference": "1 Reis 4:34",
+      "answers": [
+        {
+          "text": "Para ouvir a sabedoria de Salomão",
+          "isCorrect": true
+        },
+        {
+          "text": "Para fazer guerra contra Salomão",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ver o templo pronto",
+          "isCorrect": false
+        },
+        {
+          "text": "Para trocar cavalos e carros",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

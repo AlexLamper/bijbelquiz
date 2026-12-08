@@ -1,0 +1,242 @@
+{
+  "title": "2 Reis Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre 2 Reis 1: Acazias, o profeta Elias e o fogo que desceu do céu.",
+  "slug": "2-kings-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que aconteceu com Moabe depois da morte de Acabe?",
+      "explanation": "O texto diz que, depois da morte de Acabe, Moabe se rebelou contra Israel.",
+      "bibleReference": "2 Reis 1:1",
+      "answers": [
+        {
+          "text": "Fez aliança com Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi conquistada por Acazias",
+          "isCorrect": false
+        },
+        {
+          "text": "Rebelou-se contra Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Passou a pagar tributo a Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Acazias ficou doente?",
+      "explanation": "Acazias caiu pela sacada de uma sala da casa que tinha em Samaria e ficou enfermo.",
+      "bibleReference": "2 Reis 1:2",
+      "answers": [
+        {
+          "text": "Caiu pela sacada de uma sala de sua casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi ferido numa batalha contra Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Caiu de seu carro",
+          "isCorrect": false
+        },
+        {
+          "text": "Adoeceu depois de uma longa viagem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Acazias mandou consultar para saber se sararia?",
+      "explanation": "Acazias enviou mensageiros para consultar Baal-Zebube, deus de Ecrom, sobre sua enfermidade.",
+      "bibleReference": "2 Reis 1:2",
+      "answers": [
+        {
+          "text": "O SENHOR, Deus de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Baal-Zebube, deus de Ecrom",
+          "isCorrect": true
+        },
+        {
+          "text": "O profeta Eliseu",
+          "isCorrect": false
+        },
+        {
+          "text": "Um sacerdote de Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem mandou Elias subir ao encontro dos mensageiros do rei de Samaria?",
+      "explanation": "O anjo do SENHOR falou a Elias e mandou que subisse ao encontro dos mensageiros.",
+      "bibleReference": "2 Reis 1:3",
+      "answers": [
+        {
+          "text": "O rei Acazias",
+          "isCorrect": false
+        },
+        {
+          "text": "Um capitão de cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos filhos dos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "O anjo do SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como os mensageiros descreveram a roupa do homem que os encontrou?",
+      "explanation": "Disseram que era um homem vestido de pelos, com os lombos cingidos por um cinto de couro, e o rei reconheceu Elias.",
+      "bibleReference": "2 Reis 1:8",
+      "answers": [
+        {
+          "text": "Vestido de linho branco, com um manto vermelho",
+          "isCorrect": false
+        },
+        {
+          "text": "Vestido de saco, com os pés descalços",
+          "isCorrect": false
+        },
+        {
+          "text": "Vestido com roupas reais, com uma coroa",
+          "isCorrect": false
+        },
+        {
+          "text": "Vestido de pelos, com um cinto de couro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Elias disse que desceria do céu sobre o primeiro capitão de cinquenta?",
+      "explanation": "Elias respondeu: Se eu sou homem de Deus, desça fogo do céu, e consuma-te com teus cinquenta.",
+      "bibleReference": "2 Reis 1:10",
+      "answers": [
+        {
+          "text": "Granizo",
+          "isCorrect": false
+        },
+        {
+          "text": "Fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma nuvem escura",
+          "isCorrect": false
+        },
+        {
+          "text": "Um vento forte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o terceiro capitão de cinquenta fez ao subir até Elias?",
+      "explanation": "O terceiro capitão ficou de joelhos diante de Elias e rogou que sua vida e a dos cinquenta fossem preciosas aos olhos dele.",
+      "bibleReference": "2 Reis 1:13",
+      "answers": [
+        {
+          "text": "Ficou de joelhos e rogou pela vida deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Ordenou que seus homens o prendessem",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugiu para Samaria com seus cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofereceu ouro a Elias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo do SENHOR disse a Elias sobre o terceiro capitão?",
+      "explanation": "O anjo disse a Elias: Desce com ele; não tenhas dele medo. Então Elias se levantou e desceu com ele ao rei.",
+      "bibleReference": "2 Reis 1:15",
+      "answers": [
+        {
+          "text": "Que ficasse no monte e não descesse",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pedisse fogo do céu outra vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Que descesse com ele e não tivesse medo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que fugisse para o deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Elias disse ao rei Acazias, em nome do SENHOR, sobre o leito em que ele subiu?",
+      "explanation": "Elias disse que Acazias não desceria do leito em que subiu, mas certamente morreria.",
+      "bibleReference": "2 Reis 1:16",
+      "answers": [
+        {
+          "text": "Que logo se levantaria curado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não desceria dele e morreria",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o venderia a seus inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o deixaria a seu filho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jorão reinou no lugar de Acazias?",
+      "explanation": "Acazias morreu conforme a palavra do SENHOR, e Jorão reinou em seu lugar porque Acazias não tinha filho.",
+      "bibleReference": "2 Reis 1:17",
+      "answers": [
+        {
+          "text": "Porque Acazias fugiu para Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Elias o ungiu rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o povo expulsou Acazias",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Acazias não tinha filho",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

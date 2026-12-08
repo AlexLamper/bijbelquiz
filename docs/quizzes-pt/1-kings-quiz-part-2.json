@@ -1,0 +1,242 @@
+{
+  "title": "1 Reis Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre 1 Reis 2: as últimas ordens de Davi a Salomão e como Salomão firma o reino.",
+  "slug": "1-kings-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Segundo Davi, onde estava escrito o que Salomão devia guardar e observar?",
+      "explanation": "Davi mandou Salomão guardar a ordenança do SENHOR, da maneira que está escrito na lei de Moisés.",
+      "bibleReference": "1 Reis 2:3",
+      "answers": [
+        {
+          "text": "Nas palavras de Natã",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos cânticos de Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas palavras de Abiatar",
+          "isCorrect": false
+        },
+        {
+          "text": "Na lei de Moisés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quais dois generais do exército Joabe tinha matado, derramando em paz o sangue de guerra?",
+      "explanation": "Davi lembrou que Joabe matou Abner, filho de Ner, e Amasa, filho de Jéter.",
+      "bibleReference": "1 Reis 2:5",
+      "answers": [
+        {
+          "text": "Absalão e Abner",
+          "isCorrect": false
+        },
+        {
+          "text": "Abner e Amasa",
+          "isCorrect": true
+        },
+        {
+          "text": "Simei e Amasa",
+          "isCorrect": false
+        },
+        {
+          "text": "Benaia e Abner",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Davi mandou que Salomão fizesse misericórdia, para que fossem dos convidados à sua mesa?",
+      "explanation": "Davi mandou fazer misericórdia aos filhos de Barzilai, o gileadita, porque vieram a ele quando fugia de Absalão.",
+      "bibleReference": "1 Reis 2:7",
+      "answers": [
+        {
+          "text": "Aos filhos de Barzilai, o gileadita",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos filhos de Joabe, filho de Zeruia",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos filhos de Simei, filho de Gera",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos filhos de Abiatar, o sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos anos Davi reinou em Hebrom?",
+      "explanation": "Davi reinou quarenta anos sobre Israel: sete anos em Hebrom e trinta e três em Jerusalém.",
+      "bibleReference": "1 Reis 2:11",
+      "answers": [
+        {
+          "text": "Três anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Adonias pediu a Bate-Seba que falasse ao rei Salomão?",
+      "explanation": "Adonias pediu que Bate-Seba falasse ao rei para que lhe desse Abisague, a sunamita, por mulher.",
+      "bibleReference": "1 Reis 2:17",
+      "answers": [
+        {
+          "text": "Que lhe devolvesse o trono",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhe desse Abisague, a sunamita, por mulher",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o nomeasse general do exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhe desse a cidade de Hebrom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o rei Salomão fez sentar sua mãe, quando ela veio falar com ele?",
+      "explanation": "O rei fez pôr uma cadeira à mãe do rei, a qual se sentou à sua direita.",
+      "bibleReference": "1 Reis 2:19",
+      "answers": [
+        {
+          "text": "À sua esquerda",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos seus pés",
+          "isCorrect": false
+        },
+        {
+          "text": "Atrás do trono",
+          "isCorrect": false
+        },
+        {
+          "text": "À sua direita",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para onde Salomão mandou o sacerdote Abiatar ir?",
+      "explanation": "O rei disse a Abiatar: Vai-te a Anatote, a tuas propriedades.",
+      "bibleReference": "1 Reis 2:26",
+      "answers": [
+        {
+          "text": "Para Gibeão",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Anatote",
+          "isCorrect": true
+        },
+        {
+          "text": "Para Belém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Joabe respondeu quando Benaia lhe disse que o rei mandava que ele saísse do tabernáculo?",
+      "explanation": "Joabe disse: Não, mas sim aqui morrerei.",
+      "bibleReference": "1 Reis 2:30",
+      "answers": [
+        {
+          "text": "Não, mas sim aqui morrerei",
+          "isCorrect": true
+        },
+        {
+          "text": "Sairei, mas poupem a minha casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Levem-me até o rei Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Chamem Abiatar para falar por mim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que ribeiro Salomão proibiu Simei de atravessar, sob pena de morte?",
+      "explanation": "O rei disse a Simei que, no dia em que saísse e passasse o ribeiro de Cedrom, sem dúvida morreria.",
+      "bibleReference": "1 Reis 2:37",
+      "answers": [
+        {
+          "text": "O rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "O ribeiro de Cedrom",
+          "isCorrect": true
+        },
+        {
+          "text": "O ribeiro de Arnom",
+          "isCorrect": false
+        },
+        {
+          "text": "O ribeiro de Quisom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o rei mandou para ferir Simei no final do capítulo?",
+      "explanation": "O rei mandou Benaia, filho de Joiada, que saiu para ferir Simei, e ele morreu.",
+      "bibleReference": "1 Reis 2:46",
+      "answers": [
+        {
+          "text": "Zadoque, o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Joabe, filho de Zeruia",
+          "isCorrect": false
+        },
+        {
+          "text": "Abiatar, o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Benaia, filho de Joiada",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

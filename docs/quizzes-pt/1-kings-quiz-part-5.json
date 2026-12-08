@@ -1,0 +1,242 @@
+{
+  "title": "1 Reis Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre 1 Reis 5: Salomão e Hirão combinam o cedro e a mão de obra para edificar a casa do SENHOR.",
+  "slug": "1-kings-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que cidade Hirão era rei?",
+      "explanation": "O versículo diz que Hirão era rei de Tiro e enviou seus servos a Salomão.",
+      "bibleReference": "1 Reis 5:1",
+      "answers": [
+        {
+          "text": "De Tiro",
+          "isCorrect": true
+        },
+        {
+          "text": "De Sídon",
+          "isCorrect": false
+        },
+        {
+          "text": "De Gate",
+          "isCorrect": false
+        },
+        {
+          "text": "De Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que, segundo Salomão, Davi não pôde edificar uma casa ao nome do SENHOR?",
+      "explanation": "Salomão disse que seu pai Davi não pôde edificar por causa das guerras que o cercaram.",
+      "bibleReference": "1 Reis 5:3",
+      "answers": [
+        {
+          "text": "Por falta de madeira de cedro para a obra",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa das guerras que o cercaram",
+          "isCorrect": true
+        },
+        {
+          "text": "Por ordem expressa do rei Hirão",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa de uma doença grave",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem, segundo Salomão, sabia cortar a madeira melhor que ninguém entre eles?",
+      "explanation": "Salomão disse que ninguém entre eles sabia cortar a madeira como os sidônios.",
+      "bibleReference": "1 Reis 5:6",
+      "answers": [
+        {
+          "text": "Os egípcios",
+          "isCorrect": false
+        },
+        {
+          "text": "Os filisteus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os heveus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sidônios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Hirão reagiu quando ouviu as palavras de Salomão?",
+      "explanation": "Hirão alegrou-se em grande maneira e disse: Bendito seja hoje o SENHOR, que deu filho sábio a Davi.",
+      "bibleReference": "1 Reis 5:7",
+      "answers": [
+        {
+          "text": "Ficou irado e recusou o pedido",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediu em troca cidades na Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Alegrou-se muito e bendisse o SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Calou-se e mandou consultar os sábios de Tiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Hirão disse que a madeira seria levada desde o Líbano até o lugar indicado por Salomão?",
+      "explanation": "Hirão disse que seus servos a levariam do Líbano ao mar e que ele a poria em balsas pelo mar.",
+      "bibleReference": "1 Reis 5:9",
+      "answers": [
+        {
+          "text": "Em balsas pelo mar",
+          "isCorrect": true
+        },
+        {
+          "text": "Em carros puxados por bois",
+          "isCorrect": false
+        },
+        {
+          "text": "No lombo de camelos",
+          "isCorrect": false
+        },
+        {
+          "text": "Em navios de ouro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Salomão dava a Hirão cada ano para o sustento de sua família?",
+      "explanation": "Salomão dava a Hirão vinte mil coros de trigo e vinte coros de azeite puro cada ano.",
+      "bibleReference": "1 Reis 5:11",
+      "answers": [
+        {
+          "text": "Ouro e prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinho e mel",
+          "isCorrect": false
+        },
+        {
+          "text": "Bois e ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Trigo e azeite puro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Hirão e Salomão fizeram entre ambos, havendo paz entre eles?",
+      "explanation": "Havia paz entre Hirão e Salomão, e fizeram aliança entre ambos.",
+      "bibleReference": "1 Reis 5:12",
+      "answers": [
+        {
+          "text": "Dividiram as terras de Tiro e de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Declararam guerra um ao outro",
+          "isCorrect": false
+        },
+        {
+          "text": "Fizeram aliança",
+          "isCorrect": true
+        },
+        {
+          "text": "Trocaram cidades",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Depois de um mês no Líbano, quantos meses cada grupo de trabalhadores ficava em suas casas?",
+      "explanation": "Os homens iam ao Líbano de dez mil em dez mil, cada mês por seu turno: um mês no Líbano e dois meses em suas casas.",
+      "bibleReference": "1 Reis 5:14",
+      "answers": [
+        {
+          "text": "Três meses",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois meses",
+          "isCorrect": true
+        },
+        {
+          "text": "Seis meses",
+          "isCorrect": false
+        },
+        {
+          "text": "Onze meses",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos cortadores Salomão tinha no monte?",
+      "explanation": "Salomão tinha setenta mil que levavam as cargas e oitenta mil cortadores no monte.",
+      "bibleReference": "1 Reis 5:15",
+      "answers": [
+        {
+          "text": "Cem mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Oitenta mil",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o rei mandou que trouxessem para os alicerces da casa?",
+      "explanation": "O rei mandou que trouxessem grandes pedras, pedras de grande valor, para os alicerces da casa.",
+      "bibleReference": "1 Reis 5:17",
+      "answers": [
+        {
+          "text": "Grandes pedras, de grande valor",
+          "isCorrect": true
+        },
+        {
+          "text": "Grandes troncos de madeira de faia",
+          "isCorrect": false
+        },
+        {
+          "text": "Blocos de bronze fundido",
+          "isCorrect": false
+        },
+        {
+          "text": "Tijolos de barro cozido",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

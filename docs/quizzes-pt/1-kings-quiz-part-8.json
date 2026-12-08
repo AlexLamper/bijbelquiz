@@ -1,0 +1,242 @@
+{
+  "title": "1 Reis Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre 1 Reis 8: a arca é levada ao templo e Salomão faz a oração de dedicação.",
+  "slug": "1-kings-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De onde Salomão mandou trazer a arca do pacto do SENHOR?",
+      "explanation": "Salomão juntou os anciãos para trazer a arca do pacto da cidade de Davi, que é Sião.",
+      "bibleReference": "1 Reis 8:1",
+      "answers": [
+        {
+          "text": "Da cidade de Gibeão, onde ficava o altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Da cidade de Hebrom, onde Davi reinou sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Da cidade de Davi, que é Sião",
+          "isCorrect": true
+        },
+        {
+          "text": "Da cidade de Tiro, onde Hirão era rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que havia dentro da arca, segundo o texto?",
+      "explanation": "Na arca nenhuma coisa havia, a não ser as duas tábuas de pedra que Moisés pôs ali em Horebe.",
+      "bibleReference": "1 Reis 8:9",
+      "answers": [
+        {
+          "text": "As tábuas e a vara de Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente as duas tábuas de pedra",
+          "isCorrect": true
+        },
+        {
+          "text": "As tábuas e um vaso de maná",
+          "isCorrect": false
+        },
+        {
+          "text": "As tábuas e o livro da lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que impediu os sacerdotes de ministrar quando saíram do santuário?",
+      "explanation": "Os sacerdotes não puderam ministrar por causa da nuvem, porque a glória do SENHOR havia enchido a casa.",
+      "bibleReference": "1 Reis 8:11",
+      "answers": [
+        {
+          "text": "A nuvem que encheu a casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Um grande terremoto no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma ordem do rei Salomão",
+          "isCorrect": false
+        },
+        {
+          "text": "A multidão de gente do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o SENHOR a Davi, quem edificaria a casa a seu nome?",
+      "explanation": "O SENHOR disse a Davi que ele não edificaria a casa, mas seu filho, que sairia de seus lombos.",
+      "bibleReference": "1 Reis 8:19",
+      "answers": [
+        {
+          "text": "Hirão, rei de Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anciãos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "O sacerdote Zadoque",
+          "isCorrect": false
+        },
+        {
+          "text": "O filho de Davi",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que, segundo Salomão, não pode conter Deus, quanto menos a casa que ele edificou?",
+      "explanation": "Salomão disse que os céus, e até o céu dos céus, não podem conter Deus, quanto menos aquela casa.",
+      "bibleReference": "1 Reis 8:27",
+      "answers": [
+        {
+          "text": "Os céus e o céu dos céus",
+          "isCorrect": true
+        },
+        {
+          "text": "As montanhas e os mares",
+          "isCorrect": false
+        },
+        {
+          "text": "Os cedros do Líbano",
+          "isCorrect": false
+        },
+        {
+          "text": "A arca e os querubins",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Salomão pediu que Deus atendesse o estrangeiro que viesse orar voltado para a casa?",
+      "explanation": "Salomão pediu isso para que todos os povos da terra conheçam o nome de Deus e o temam como o povo Israel.",
+      "bibleReference": "1 Reis 8:43",
+      "answers": [
+        {
+          "text": "Para que o estrangeiro pagasse tributo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que o estrangeiro governasse Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que todos os povos conheçam o nome de Deus e o temam",
+          "isCorrect": true
+        },
+        {
+          "text": "Para que Israel servisse aos estrangeiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Salomão disse sobre pecar, ao orar a Deus?",
+      "explanation": "Salomão disse: ninguém há que não peque.",
+      "bibleReference": "1 Reis 8:46",
+      "answers": [
+        {
+          "text": "Somente os estrangeiros pecam",
+          "isCorrect": false
+        },
+        {
+          "text": "Os justos nunca pecam",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os sacerdotes ficam livres do pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "Ninguém há que não peque",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Salomão disse que não falhou, ao abençoar a congregação?",
+      "explanation": "Salomão disse que nenhuma palavra falhou de todas as boas promessas que o SENHOR falou por meio de Moisés.",
+      "bibleReference": "1 Reis 8:56",
+      "answers": [
+        {
+          "text": "Nenhuma de suas boas promessas",
+          "isCorrect": true
+        },
+        {
+          "text": "Nenhum dos carros de guerra do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Nenhuma pedra dos alicerces do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nenhum sacrifício feito pelo povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos bois Salomão sacrificou como sacrifícios pacíficos?",
+      "explanation": "Salomão sacrificou vinte e dois mil bois e cento e vinte mil ovelhas como sacrifícios pacíficos.",
+      "bibleReference": "1 Reis 8:63",
+      "answers": [
+        {
+          "text": "Quarenta e dois mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e dois mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Cento e dois mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze mil e duzentos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o povo voltou às suas moradas, depois de despedido no oitavo dia?",
+      "explanation": "O povo foi para suas moradas alegre e jubiloso de coração por todo o bem que o SENHOR havia feito a Davi e a Israel.",
+      "bibleReference": "1 Reis 8:66",
+      "answers": [
+        {
+          "text": "Cansado e em silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Temeroso por causa da nuvem",
+          "isCorrect": false
+        },
+        {
+          "text": "Irado contra o rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Alegre e jubiloso de coração",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

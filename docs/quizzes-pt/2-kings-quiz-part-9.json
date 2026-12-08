@@ -1,0 +1,242 @@
+{
+  "title": "2 Reis Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre 2 Reis 9: Jeú ungido rei, a morte de Jorão e o fim de Jezabel.",
+  "slug": "2-kings-quiz-part-9",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o jovem profeta devia levar na mão para Ramote de Gileade?",
+      "explanation": "Eliseu mandou que ele tomasse uma vasilha de azeite em sua mão e fosse a Ramote de Gileade.",
+      "bibleReference": "2 Reis 9:1",
+      "answers": [
+        {
+          "text": "Uma espada de ferro",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma coroa de ouro do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma vasilha de azeite",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma trombeta de prata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era o pai de Jeú, a quem o jovem devia ungir?",
+      "explanation": "O texto diz: Jeú, filho de Josafá, filho de Ninsi.",
+      "bibleReference": "2 Reis 9:2",
+      "answers": [
+        {
+          "text": "Josafá",
+          "isCorrect": true
+        },
+        {
+          "text": "Acabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Jorão",
+          "isCorrect": false
+        },
+        {
+          "text": "Hazael",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que faria com a casa de Acabe?",
+      "explanation": "O SENHOR disse que toda a casa de Acabe pereceria e que ele exterminaria de Acabe todo macho.",
+      "bibleReference": "2 Reis 9:7-8",
+      "answers": [
+        {
+          "text": "Pouparia a casa de Acabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Faria perecer toda a casa de Acabe",
+          "isCorrect": true
+        },
+        {
+          "text": "Deixaria um filho de Acabe reinar",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandaria a casa de Acabe para a Síria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que aconteceria com Jezabel no campo de Jezreel?",
+      "explanation": "O SENHOR disse que os cães comeriam Jezabel no campo de Jezreel e que não haveria quem a sepultasse.",
+      "bibleReference": "2 Reis 9:10",
+      "answers": [
+        {
+          "text": "Seria expulsa do campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria queimada no fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria levada cativa",
+          "isCorrect": false
+        },
+        {
+          "text": "Os cães a comeriam",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como os servos de Jeú chamaram o jovem que o havia procurado?",
+      "explanation": "Eles perguntaram a Jeú: Há paz? Para que entrou a ti aquele louco?",
+      "bibleReference": "2 Reis 9:11",
+      "answers": [
+        {
+          "text": "Profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Mensageiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Enganador",
+          "isCorrect": false
+        },
+        {
+          "text": "Louco",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os homens fizeram com suas roupas quando souberam que Jeú era rei?",
+      "explanation": "Eles tomaram prontamente sua roupa e a puseram cada um debaixo de Jeú, num trono alto, e tocaram trombeta.",
+      "bibleReference": "2 Reis 9:13",
+      "answers": [
+        {
+          "text": "Rasgaram-nas diante de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Puseram-nas debaixo dele, num trono alto",
+          "isCorrect": true
+        },
+        {
+          "text": "Queimaram-nas fora da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Deram-nas ao jovem profeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Jeú e Jorão se encontraram?",
+      "explanation": "Jorão e Acazias saíram a encontrar Jeú e o acharam na propriedade de Nabote de Jezreel.",
+      "bibleReference": "2 Reis 9:21",
+      "answers": [
+        {
+          "text": "Na propriedade de Nabote de Jezreel",
+          "isCorrect": true
+        },
+        {
+          "text": "Diante dos muros de Ramote de Gileade",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto ao rio Jordão, perto de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "À porta da cidade de Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jeú feriu Jorão?",
+      "explanation": "Jeú flechou seu arco e feriu Jorão entre as costas; a seta saiu por seu coração e ele caiu em seu carro.",
+      "bibleReference": "2 Reis 9:24",
+      "answers": [
+        {
+          "text": "Com uma lança no peito",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a espada na cabeça",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma flecha entre as costas",
+          "isCorrect": true
+        },
+        {
+          "text": "Derrubando-o do carro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jezabel fez quando soube que Jeú vinha a Jezreel?",
+      "explanation": "Quando Jezabel o ouviu, adornou seus olhos, enfeitou sua cabeça e ficou observando numa janela.",
+      "bibleReference": "2 Reis 9:30",
+      "answers": [
+        {
+          "text": "Fugiu para Megido com seus eunucos",
+          "isCorrect": false
+        },
+        {
+          "text": "Adornou os olhos e enfeitou a cabeça",
+          "isCorrect": true
+        },
+        {
+          "text": "Escondeu-se na casa do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou fechar as portas da cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acharam de Jezabel quando foram sepultá-la?",
+      "explanation": "Não acharam dela mais que o crânio, os pés e as palmas das mãos.",
+      "bibleReference": "2 Reis 9:35",
+      "answers": [
+        {
+          "text": "Apenas as suas roupas reais e joias",
+          "isCorrect": false
+        },
+        {
+          "text": "Nada, nem sequer o seu corpo",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente o seu anel e a sua coroa",
+          "isCorrect": false
+        },
+        {
+          "text": "Só o crânio, os pés e as palmas das mãos",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "1 Reis Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre 1 Reis 1: Davi envelhece, Adonias tenta reinar e Salomão é ungido rei em Giom.",
+  "slug": "1-kings-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual era o problema do rei Davi quando ficou velho, segundo o início do capítulo?",
+      "explanation": "O rei Davi era velho, de idade avançada, e mesmo coberto de roupas não se aquecia.",
+      "bibleReference": "1 Reis 1:1",
+      "answers": [
+        {
+          "text": "Não se aquecia, mesmo coberto de roupas",
+          "isCorrect": true
+        },
+        {
+          "text": "Não conseguia mais falar com seus servos",
+          "isCorrect": false
+        },
+        {
+          "text": "Havia perdido a visão por completo",
+          "isCorrect": false
+        },
+        {
+          "text": "Estava preso ao leito por causa de uma ferida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que moça foi encontrada por todo o termo de Israel para aquecer o rei Davi?",
+      "explanation": "Buscaram uma moça formosa por todo o termo de Israel e acharam Abisague, a sunamita.",
+      "bibleReference": "1 Reis 1:3",
+      "answers": [
+        {
+          "text": "Bate-Seba, a mãe de Salomão",
+          "isCorrect": false
+        },
+        {
+          "text": "Hagite, a mãe de Adonias",
+          "isCorrect": false
+        },
+        {
+          "text": "Abisague, a sunamita",
+          "isCorrect": true
+        },
+        {
+          "text": "Zeruia, a mãe de Joabe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens Adonias preparou para correrem adiante dele?",
+      "explanation": "Adonias disse: Eu reinarei; e preparou carros, cavaleiros e cinquenta homens que corressem adiante dele.",
+      "bibleReference": "1 Reis 1:5",
+      "answers": [
+        {
+          "text": "Trinta homens a pé",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta homens",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem homens armados",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte homens de confiança",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais dois homens ajudavam Adonias?",
+      "explanation": "Adonias tinha tratos com Joabe, filho de Zeruia, e com Abiatar, sacerdote, que o ajudavam.",
+      "bibleReference": "1 Reis 1:7",
+      "answers": [
+        {
+          "text": "Zadoque, o sacerdote, e Natã, o profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Benaia, filho de Joiada, e Simei",
+          "isCorrect": false
+        },
+        {
+          "text": "Reí e Jônatas, filho de Abiatar",
+          "isCorrect": false
+        },
+        {
+          "text": "Joabe e o sacerdote Abiatar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Natã mandou Bate-Seba lembrar ao rei Davi?",
+      "explanation": "Natã mandou dizer ao rei que ele havia jurado que Salomão, seu filho, reinaria depois dele e se sentaria em seu trono.",
+      "bibleReference": "1 Reis 1:13",
+      "answers": [
+        {
+          "text": "Que ele jurou que Salomão reinaria depois dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Adonias reinaria depois dele",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o reino seria dividido entre os filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Joabe comandaria o exército para sempre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que animal Davi mandou que Salomão fosse levado a Giom?",
+      "explanation": "Davi mandou que fizessem Salomão subir em sua mula e o levassem a Giom.",
+      "bibleReference": "1 Reis 1:33",
+      "answers": [
+        {
+          "text": "Num cavalo de guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Num carro do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Num camelo",
+          "isCorrect": false
+        },
+        {
+          "text": "Na mula do rei",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que Zadoque, o sacerdote, ungiu Salomão?",
+      "explanation": "Zadoque tomou o chifre do azeite do tabernáculo e ungiu Salomão.",
+      "bibleReference": "1 Reis 1:39",
+      "answers": [
+        {
+          "text": "Com água do ribeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o azeite do tabernáculo",
+          "isCorrect": true
+        },
+        {
+          "text": "Com sangue de um touro",
+          "isCorrect": false
+        },
+        {
+          "text": "Com incenso do altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem, ao ouvir o som da trombeta, perguntou por que a cidade se alvoroçava com estrondo?",
+      "explanation": "Ao ouvir a trombeta, Joabe perguntou: Por que se alvoroça a cidade com estrondo?",
+      "bibleReference": "1 Reis 1:41",
+      "answers": [
+        {
+          "text": "Adonias",
+          "isCorrect": false
+        },
+        {
+          "text": "Zadoque",
+          "isCorrect": false
+        },
+        {
+          "text": "Joabe",
+          "isCorrect": true
+        },
+        {
+          "text": "Benaia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Adonias fez quando temeu a presença de Salomão?",
+      "explanation": "Adonias, temendo Salomão, levantou-se, foi-se e agarrou as pontas do altar.",
+      "bibleReference": "1 Reis 1:50",
+      "answers": [
+        {
+          "text": "Fugiu para Gate",
+          "isCorrect": false
+        },
+        {
+          "text": "Prostrou-se diante do trono",
+          "isCorrect": false
+        },
+        {
+          "text": "Escondeu-se em Giom",
+          "isCorrect": false
+        },
+        {
+          "text": "Agarrou as pontas do altar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o rei Salomão disse a Adonias depois que ele foi trazido do altar?",
+      "explanation": "Salomão mandou trazer Adonias do altar e lhe disse: Vai-te à tua casa.",
+      "bibleReference": "1 Reis 1:53",
+      "answers": [
+        {
+          "text": "Fica em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Vai-te à tua casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Serve-me como sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Parte para Hebrom",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

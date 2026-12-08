@@ -1,0 +1,242 @@
+{
+  "title": "2 Reis Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre 2 Reis 2: Elias levado ao céu, Eliseu e as águas curadas de Jericó.",
+  "slug": "2-kings-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que modo o SENHOR quis levar Elias ao céu?",
+      "explanation": "O texto diz que o SENHOR quis erguer Elias num turbilhão ao céu.",
+      "bibleReference": "2 Reis 2:1",
+      "answers": [
+        {
+          "text": "Numa nuvem escura",
+          "isCorrect": false
+        },
+        {
+          "text": "Por uma escada de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Em meio a um terremoto",
+          "isCorrect": false
+        },
+        {
+          "text": "Num turbilhão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Eliseu respondeu quando Elias lhe disse que ficasse para trás?",
+      "explanation": "Eliseu disse: Vive o SENHOR, e vive tua alma, que não te deixarei.",
+      "bibleReference": "2 Reis 2:2",
+      "answers": [
+        {
+          "text": "Que juraria não deixá-lo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que voltaria para Gilgal",
+          "isCorrect": false
+        },
+        {
+          "text": "Que esperaria os filhos dos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que iria sozinho a Jericó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Elias fez com o manto à beira do Jordão?",
+      "explanation": "Elias tomou seu manto, dobrou-o e feriu as águas, que se apartaram para um lado e para o outro.",
+      "bibleReference": "2 Reis 2:8",
+      "answers": [
+        {
+          "text": "Estendeu-o sobre as águas e se sentou",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançou-o ao rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Dobrou-o e feriu as águas",
+          "isCorrect": true
+        },
+        {
+          "text": "Cobriu o rosto de Eliseu com ele",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Eliseu pediu a Elias antes de este ser tirado dele?",
+      "explanation": "Eliseu pediu que a porção dobrada do espírito de Elias fosse sobre ele.",
+      "bibleReference": "2 Reis 2:9",
+      "answers": [
+        {
+          "text": "Que o levasse junto ao céu",
+          "isCorrect": false
+        },
+        {
+          "text": "A porção dobrada do espírito de Elias",
+          "isCorrect": true
+        },
+        {
+          "text": "Muito ouro e prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Que curasse os filhos dos profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que separou Elias e Eliseu enquanto andavam e falavam?",
+      "explanation": "Um carro de fogo com cavalos de fogo separou os dois, e Elias subiu ao céu num turbilhão.",
+      "bibleReference": "2 Reis 2:11",
+      "answers": [
+        {
+          "text": "Uma nuvem de fumaça e de fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um rio que subiu de repente",
+          "isCorrect": false
+        },
+        {
+          "text": "Um carro de fogo com cavalos de fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Um grupo de anjos do céu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Eliseu disse quando feriu as águas do Jordão com o manto de Elias?",
+      "explanation": "Eliseu feriu as águas e disse: Onde está o SENHOR, o Deus de Elias? E as águas se apartaram.",
+      "bibleReference": "2 Reis 2:14",
+      "answers": [
+        {
+          "text": "Onde está o SENHOR, o Deus de Elias?",
+          "isCorrect": true
+        },
+        {
+          "text": "Vive o SENHOR, que me enviou a Betel",
+          "isCorrect": false
+        },
+        {
+          "text": "Pede o que queres que eu faça por ti",
+          "isCorrect": false
+        },
+        {
+          "text": "Meu pai, meu pai!",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo os cinquenta homens enviados buscaram Elias sem o achar?",
+      "explanation": "Os cinquenta homens buscaram Elias três dias, mas não o acharam.",
+      "bibleReference": "2 Reis 2:17",
+      "answers": [
+        {
+          "text": "Um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Três dias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Eliseu mandou trazer para sarar as águas ruins da cidade?",
+      "explanation": "Eliseu pediu uma botija nova com sal, lançou o sal nos mananciais e disse que o SENHOR sarou aquelas águas.",
+      "bibleReference": "2 Reis 2:20-21",
+      "answers": [
+        {
+          "text": "Uma vasilha de azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma botija nova com sal",
+          "isCorrect": true
+        },
+        {
+          "text": "Um machado de ferro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pouco de farinha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos meninos as duas ursas despedaçaram depois que zombaram de Eliseu?",
+      "explanation": "Duas ursas saíram da floresta e despedaçaram quarenta e dois meninos.",
+      "bibleReference": "2 Reis 2:23-24",
+      "answers": [
+        {
+          "text": "Vinte e dois meninos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta e dois meninos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cinquenta meninos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze meninos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde Eliseu foi depois de Betel, antes de voltar a Samaria?",
+      "explanation": "Depois de Betel, Eliseu foi ao monte de Carmelo e dali voltou a Samaria.",
+      "bibleReference": "2 Reis 2:25",
+      "answers": [
+        {
+          "text": "À cidade de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "À cidade de Gilgal",
+          "isCorrect": false
+        },
+        {
+          "text": "À cidade de Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao monte de Carmelo",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

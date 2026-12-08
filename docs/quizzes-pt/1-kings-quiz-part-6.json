@@ -1,0 +1,242 @@
+{
+  "title": "1 Reis Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre 1 Reis 6: a construção da casa do SENHOR, suas medidas, o revestimento e os querubins.",
+  "slug": "1-kings-quiz-part-6",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Em que ano depois que os filhos de Israel saíram do Egito Salomão começou a edificar a casa do SENHOR?",
+      "explanation": "Foi no ano quatrocentos oitenta depois que os filhos de Israel saíram do Egito que ele começou a edificar a casa.",
+      "bibleReference": "1 Reis 6:1",
+      "answers": [
+        {
+          "text": "No ano quarenta",
+          "isCorrect": false
+        },
+        {
+          "text": "No ano quatrocentos oitenta",
+          "isCorrect": true
+        },
+        {
+          "text": "No ano duzentos e oitenta",
+          "isCorrect": false
+        },
+        {
+          "text": "No ano setecentos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos côvados de comprimento tinha a casa que o rei Salomão edificou ao SENHOR?",
+      "explanation": "A casa teve sessenta côvados de comprimento, vinte de largura e trinta de altura.",
+      "bibleReference": "1 Reis 6:2",
+      "answers": [
+        {
+          "text": "Oitenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e vinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Sessenta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como foi feita a casa, quanto às pedras que usaram?",
+      "explanation": "A casa foi fabricada de pedras que traziam já acabadas, de modo que não se ouviram martelos nem machados na casa.",
+      "bibleReference": "1 Reis 6:7",
+      "answers": [
+        {
+          "text": "Com tijolos de barro cozido",
+          "isCorrect": false
+        },
+        {
+          "text": "Com blocos de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Com pedras que traziam já acabadas",
+          "isCorrect": true
+        },
+        {
+          "text": "Com pedras cortadas na própria casa a golpes de martelo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR prometeu a Salomão, se ele andasse em seus estatutos e guardasse seus mandamentos?",
+      "explanation": "O SENHOR disse que firmaria sua palavra a Davi, habitaria em meio dos filhos de Israel e não deixaria seu povo.",
+      "bibleReference": "1 Reis 6:12-13",
+      "answers": [
+        {
+          "text": "Habitar em meio dos filhos de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Dar-lhe todos os reinos da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Dar-lhe o dobro do ouro de Ofir",
+          "isCorrect": false
+        },
+        {
+          "text": "Tirar o povo para outra terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que a casa estava coberta por dentro, de modo que nenhuma pedra se via?",
+      "explanation": "A casa estava coberta de cedro por dentro, com entalhaduras de frutos silvestres e botões de flores; nenhuma pedra se via.",
+      "bibleReference": "1 Reis 6:18",
+      "answers": [
+        {
+          "text": "Com cedro",
+          "isCorrect": true
+        },
+        {
+          "text": "Com tapeçarias bordadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Com peles de animais",
+          "isCorrect": false
+        },
+        {
+          "text": "Com bronze polido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que objeto seria posto no compartimento interno da casa?",
+      "explanation": "Salomão adornou o compartimento interno para pôr ali a arca do pacto do SENHOR.",
+      "bibleReference": "1 Reis 6:19",
+      "answers": [
+        {
+          "text": "A mesa dos pães",
+          "isCorrect": false
+        },
+        {
+          "text": "A arca do pacto do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Os candelabros de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "O altar de bronze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que madeira Salomão fez os dois querubins do compartimento interno?",
+      "explanation": "Salomão fez no compartimento interno dois querubins de madeira de oliva, cada um de dez côvados de altura.",
+      "bibleReference": "1 Reis 6:23",
+      "answers": [
+        {
+          "text": "Madeira de cedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Madeira de cipreste",
+          "isCorrect": false
+        },
+        {
+          "text": "Bronze fundido",
+          "isCorrect": false
+        },
+        {
+          "text": "Madeira de oliva",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que figuras Salomão esculpiu em todas as paredes da casa ao redor?",
+      "explanation": "Ele esculpiu todas as paredes ao redor de figuras de querubins, de palmas e de botões de flores.",
+      "bibleReference": "1 Reis 6:29",
+      "answers": [
+        {
+          "text": "Leões, bois e carros",
+          "isCorrect": false
+        },
+        {
+          "text": "Estrelas, luas e espigas",
+          "isCorrect": false
+        },
+        {
+          "text": "Querubins, palmas e botões de flores",
+          "isCorrect": true
+        },
+        {
+          "text": "Águias, serpentes e romãs",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que madeira eram as duas portas da entrada do templo, segundo o versículo 34?",
+      "explanation": "As duas portas eram de madeira de faia, e cada uma tinha dois lados redondos.",
+      "bibleReference": "1 Reis 6:34",
+      "answers": [
+        {
+          "text": "De madeira de cedro",
+          "isCorrect": false
+        },
+        {
+          "text": "De bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "De ouro maciço",
+          "isCorrect": false
+        },
+        {
+          "text": "De madeira de faia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em quantos anos Salomão edificou a casa do SENHOR?",
+      "explanation": "A casa foi acabada no décimo primeiro ano, no mês de Bul; Salomão a edificou em sete anos.",
+      "bibleReference": "1 Reis 6:38",
+      "answers": [
+        {
+          "text": "Em sete anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Em dois anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Em treze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Em vinte anos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

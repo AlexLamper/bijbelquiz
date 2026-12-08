@@ -1,0 +1,242 @@
+{
+  "title": "2 Samuel Quiz bíblico - Capítulo 10",
+  "description": "Dez perguntas sobre 2 Samuel 10: o rei Hanum e os servos de Davi humilhados, a aliança com os sírios, a vitória de Joabe e a paz de Israel com os reis vizinhos.",
+  "slug": "2-samuel-quiz-part-10",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem passou a reinar sobre os filhos de Amom depois que o rei deles morreu?",
+      "explanation": "Depois que o rei dos filhos de Amom morreu, reinou em seu lugar Hanum, seu filho.",
+      "bibleReference": "2 Samuel 10:1",
+      "answers": [
+        {
+          "text": "Hadadezer, rei dos sírios",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobaque, general do exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Hanum, filho do rei morto",
+          "isCorrect": true
+        },
+        {
+          "text": "Joabe, chefe de Davi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Davi enviou seus servos à terra dos filhos de Amom?",
+      "explanation": "Davi enviou seus servos para consolar Hanum pela morte de seu pai.",
+      "bibleReference": "2 Samuel 10:2",
+      "answers": [
+        {
+          "text": "Para consolar Hanum pela morte do pai dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Para exigir o pagamento de tributo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para pedir ajuda numa guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Para escolher uma esposa para Davi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Hanum fez com os servos de Davi?",
+      "explanation": "Hanum rapou a metade da barba dos servos de Davi, cortou-lhes as roupas pela metade e os despachou.",
+      "bibleReference": "2 Samuel 10:4",
+      "answers": [
+        {
+          "text": "Mandou prendê-los e matá-los a todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Tomou os presentes e os mandou embora sem nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixou-os sem comida por três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Rapou-lhes metade da barba e cortou-lhes as roupas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde Davi mandou os homens humilhados ficarem até que a barba crescesse de novo?",
+      "explanation": "O rei mandou que ficassem em Jericó até que a barba voltasse a nascer, e então regressassem.",
+      "bibleReference": "2 Samuel 10:5",
+      "answers": [
+        {
+          "text": "Em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Jericó",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Gilgal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens a pé os amonitas alugaram dos sírios de Reobe e de Zobá?",
+      "explanation": "Os filhos de Amom alugaram aos sírios de Reobe e de Zobá vinte mil homens a pé.",
+      "bibleReference": "2 Samuel 10:6",
+      "answers": [
+        {
+          "text": "Vinte mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Setecentos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando Davi soube que os amonitas haviam alugado os sírios, quem ele enviou com todo o exército dos valentes?",
+      "explanation": "Quando Davi ouviu isso, enviou Joabe com todo o exército dos valentes.",
+      "bibleReference": "2 Samuel 10:7",
+      "answers": [
+        {
+          "text": "Itai",
+          "isCorrect": false
+        },
+        {
+          "text": "Amasa",
+          "isCorrect": false
+        },
+        {
+          "text": "Joabe",
+          "isCorrect": true
+        },
+        {
+          "text": "Benaia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Joabe entregou o restante do povo para enfrentar os amonitas?",
+      "explanation": "Joabe entregou o que restou do povo nas mãos de Abisai, seu irmão, e o pôs em ordem para encontrar os amonitas.",
+      "bibleReference": "2 Samuel 10:10",
+      "answers": [
+        {
+          "text": "A Hadadezer, rei dos sírios",
+          "isCorrect": false
+        },
+        {
+          "text": "A Sobaque, general dos sírios",
+          "isCorrect": false
+        },
+        {
+          "text": "A Hanum, rei dos amonitas",
+          "isCorrect": false
+        },
+        {
+          "text": "A Abisai, seu irmão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que fizeram os amonitas ao verem que os sírios tinham fugido?",
+      "explanation": "Os filhos de Amom, vendo que os sírios haviam fugido, fugiram também diante de Abisai e entraram na cidade.",
+      "bibleReference": "2 Samuel 10:14",
+      "answers": [
+        {
+          "text": "Renderam-se a Davi sem lutar",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugiram também e entraram na cidade",
+          "isCorrect": true
+        },
+        {
+          "text": "Atacaram Joabe pela retaguarda",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediram paz aos reis sírios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era o general do exército de Hadadezer que comandou os sírios em Helã?",
+      "explanation": "Hadadezer fez os sírios virem a Helã, tendo por chefe Sobaque, general do seu exército.",
+      "bibleReference": "2 Samuel 10:16",
+      "answers": [
+        {
+          "text": "Hanum, filho de Naás",
+          "isCorrect": false
+        },
+        {
+          "text": "Naás, rei dos amonitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Joabe, irmão de Abisai",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobaque",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que fizeram os reis que serviam a Hadadezer ao se verem derrotados diante de Israel?",
+      "explanation": "Todos os reis que assistiam a Hadadezer fizeram paz com Israel e o serviram.",
+      "bibleReference": "2 Samuel 10:19",
+      "answers": [
+        {
+          "text": "Fizeram paz com Israel e o serviram",
+          "isCorrect": true
+        },
+        {
+          "text": "Fugiram para o deserto de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Juntaram-se aos amonitas em Rabá",
+          "isCorrect": false
+        },
+        {
+          "text": "Mataram Hadadezer em Helã",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "2 Reis Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre 2 Reis 8: a mulher sunamita, Ben-Hadade, Hazael e os reis de Judá.",
+  "slug": "2-kings-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Eliseu disse que o SENHOR chamou para vir sobre a terra por sete anos?",
+      "explanation": "Eliseu disse à mulher que o SENHOR chamou a fome, a qual viria sobre a terra por sete anos.",
+      "bibleReference": "2 Reis 8:1",
+      "answers": [
+        {
+          "text": "A guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "A fome",
+          "isCorrect": true
+        },
+        {
+          "text": "A peste",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma praga de gafanhotos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que terra a mulher viveu durante os sete anos?",
+      "explanation": "A mulher partiu com sua família e viveu na terra dos filisteus durante sete anos.",
+      "bibleReference": "2 Reis 8:2",
+      "answers": [
+        {
+          "text": "Na terra dos moabitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Na cidade de Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Na terra dos edomitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Na terra dos filisteus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o rei mandou fazer em favor da mulher quando ela lhe contou?",
+      "explanation": "O rei deu à mulher um eunuco e mandou restituir tudo o que era dela, e todos os frutos das terras desde o dia em que partiu.",
+      "bibleReference": "2 Reis 8:6",
+      "answers": [
+        {
+          "text": "Restituir tudo o que era dela e os frutos",
+          "isCorrect": true
+        },
+        {
+          "text": "Dar-lhe a metade das terras do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagar-lhe em prata pela casa e terras",
+          "isCorrect": false
+        },
+        {
+          "text": "Mudá-la para morar no palácio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos camelos carregados Hazael levou como presente a Eliseu?",
+      "explanation": "Hazael tomou um presente de todos os bens de Damasco, quarenta camelos carregados.",
+      "bibleReference": "2 Reis 8:9",
+      "answers": [
+        {
+          "text": "Dez camelos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte camelos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta camelos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem camelos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Eliseu chorou diante de Hazael?",
+      "explanation": "Eliseu disse que chorava porque sabia o mal que Hazael faria aos filhos de Israel.",
+      "bibleReference": "2 Reis 8:11-12",
+      "answers": [
+        {
+          "text": "Porque sabia o mal que ele faria a Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Ben-Hadade estava para morrer",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Hazael o havia ameaçado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque a fome voltaria a Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR mostrou a Eliseu sobre Hazael?",
+      "explanation": "Eliseu respondeu que o SENHOR lhe mostrou que Hazael seria rei da Síria.",
+      "bibleReference": "2 Reis 8:13",
+      "answers": [
+        {
+          "text": "Que ele seria leproso",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele seria rei de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele morreria em Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele seria rei da Síria",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Hazael fez no dia seguinte ao voltar ao seu senhor?",
+      "explanation": "Hazael tomou um pano grosso, molhou-o em água e o estendeu sobre o rosto de Ben-Hadade, que morreu.",
+      "bibleReference": "2 Reis 8:14-15",
+      "answers": [
+        {
+          "text": "Feriu o rei com a espada à noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobriu o rosto do rei com um pano molhado",
+          "isCorrect": true
+        },
+        {
+          "text": "Envenenou a comida do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugiu de Damasco com o presente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jeorão, filho de Josafá, andou no caminho da casa de Acabe?",
+      "explanation": "Jeorão andou no caminho dos reis de Israel porque uma filha de Acabe era sua mulher.",
+      "bibleReference": "2 Reis 8:18",
+      "answers": [
+        {
+          "text": "Porque Acabe o criou desde menino",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque seu pai Josafá o ordenou",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque uma filha de Acabe era sua mulher",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Atalia o obrigou a isso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com Edom no tempo de Jeorão?",
+      "explanation": "Edom se rebelou de sob o domínio de Judá e pôs rei sobre si.",
+      "bibleReference": "2 Reis 8:20",
+      "answers": [
+        {
+          "text": "Rebelou-se e pôs rei sobre si",
+          "isCorrect": true
+        },
+        {
+          "text": "Fez as pazes com o rei Jeorão",
+          "isCorrect": false
+        },
+        {
+          "text": "Passou a pagar tributo a Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez aliança com o rei da Síria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era a mãe de Acazias, que começou a reinar em Jerusalém aos vinte e dois anos?",
+      "explanation": "O nome da mãe de Acazias foi Atalia, filha de Onri, rei de Israel.",
+      "bibleReference": "2 Reis 8:26",
+      "answers": [
+        {
+          "text": "Jezabel",
+          "isCorrect": false
+        },
+        {
+          "text": "Atalia",
+          "isCorrect": true
+        },
+        {
+          "text": "Azuba",
+          "isCorrect": false
+        },
+        {
+          "text": "Jeoseba",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

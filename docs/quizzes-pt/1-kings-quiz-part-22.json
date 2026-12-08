@@ -1,0 +1,242 @@
+{
+  "title": "1 Reis Quiz bíblico - Capítulo 22",
+  "description": "Dez perguntas sobre 1 Reis 22: a guerra por Ramote de Gileade, o profeta Micaías e a morte do rei de Israel.",
+  "slug": "1-kings-quiz-part-22",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Que cidade o rei de Israel queria tomar da mão do rei da Síria?",
+      "explanation": "O rei de Israel disse que Ramote de Gileade era deles e convidou Josafá para lutar contra ela.",
+      "bibleReference": "1 Reis 22:3-4",
+      "answers": [
+        {
+          "text": "A cidade de Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Ramote de Gileade",
+          "isCorrect": true
+        },
+        {
+          "text": "A cidade de Jezreel",
+          "isCorrect": false
+        },
+        {
+          "text": "A cidade de Damasco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Josafá pediu ao rei de Israel antes de irem à guerra?",
+      "explanation": "Josafá pediu que o rei consultasse hoje a palavra do SENHOR.",
+      "bibleReference": "1 Reis 22:5",
+      "answers": [
+        {
+          "text": "Que fizesse a paz com a Síria",
+          "isCorrect": false
+        },
+        {
+          "text": "Que oferecesse um holocausto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que chamasse os capitães dos carros",
+          "isCorrect": false
+        },
+        {
+          "text": "Que consultasse a palavra do SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos profetas o rei de Israel reuniu para perguntar se devia ir à guerra?",
+      "explanation": "O rei de Israel juntou os profetas, como quatrocentos homens, e eles responderam: Sobe.",
+      "bibleReference": "1 Reis 22:6",
+      "answers": [
+        {
+          "text": "Cerca de quatrocentos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cerca de quarenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era o pai de Micaías, o profeta que o rei de Israel aborrecia?",
+      "explanation": "O rei de Israel disse que havia um homem, Micaías, filho de Inlá, mas que o aborrecia porque só profetizava mal a seu respeito.",
+      "bibleReference": "1 Reis 22:8",
+      "answers": [
+        {
+          "text": "Quenaaná",
+          "isCorrect": false
+        },
+        {
+          "text": "Nebate",
+          "isCorrect": false
+        },
+        {
+          "text": "Inlá",
+          "isCorrect": true
+        },
+        {
+          "text": "Asa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Zedequias, filho de Quenaaná, fez para si antes de profetizar?",
+      "explanation": "Zedequias fez uns chifres de ferro e disse que com eles o rei chifraria os siros até acabá-los.",
+      "bibleReference": "1 Reis 22:11",
+      "answers": [
+        {
+          "text": "Uns chifres de ferro",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma coroa de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um escudo de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma lança de madeira",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Na palavra que Micaías relatou, Israel aparecia disperso pelos montes como o quê?",
+      "explanation": "Micaías disse que viu todo Israel disperso pelos montes, como ovelhas que não têm pastor.",
+      "bibleReference": "1 Reis 22:17",
+      "answers": [
+        {
+          "text": "Como gafanhotos sem rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Como pássaros sem ninho",
+          "isCorrect": false
+        },
+        {
+          "text": "Como soldados sem capitão",
+          "isCorrect": false
+        },
+        {
+          "text": "Como ovelhas que não têm pastor",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o espírito que se apresentou diante do SENHOR disse que seria?",
+      "explanation": "O espírito disse: Eu sairei, e serei espírito de mentira em boca de todos seus profetas.",
+      "bibleReference": "1 Reis 22:21-22",
+      "answers": [
+        {
+          "text": "Um fogo diante dos carros do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Espírito de mentira na boca dos profetas",
+          "isCorrect": true
+        },
+        {
+          "text": "Um mensageiro de paz para Josafá",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma voz de aviso ao povo de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o rei de Israel foi ferido na batalha?",
+      "explanation": "Um homem disparou seu arco ao acaso e feriu o rei entre as junturas da armadura.",
+      "bibleReference": "1 Reis 22:34",
+      "answers": [
+        {
+          "text": "Uma lança lançada por um capitão da Síria",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma queda de seu carro durante a fuga",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma flecha ao acaso, entre as junturas da armadura",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma pedra lançada por uma funda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu quando lavaram o carro do rei no tanque de Samaria?",
+      "explanation": "Lavaram o carro no tanque de Samaria e os cães lamberam seu sangue, conforme a palavra do SENHOR.",
+      "bibleReference": "1 Reis 22:38",
+      "answers": [
+        {
+          "text": "Os cães lamberam o sangue",
+          "isCorrect": true
+        },
+        {
+          "text": "O tanque ficou seco",
+          "isCorrect": false
+        },
+        {
+          "text": "O carro foi queimado",
+          "isCorrect": false
+        },
+        {
+          "text": "Os corvos levaram o carro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde se romperam os navios que Josafá tinha feito para ir buscar ouro em Ofir?",
+      "explanation": "Josafá fez navios para irem a Ofir por ouro, mas eles se romperam em Eziom-Geber e não foram.",
+      "bibleReference": "1 Reis 22:48",
+      "answers": [
+        {
+          "text": "Em Ofir",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Eziom-Geber",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
