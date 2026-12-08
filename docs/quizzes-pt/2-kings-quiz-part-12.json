@@ -1,0 +1,242 @@
+{
+  "title": "2 Reis Quiz bíblico - Capítulo 12",
+  "description": "Dez perguntas sobre 2 Reis 12: Joás e o reparo do templo, o ouro entregue a Hazael e a conspiração contra o rei.",
+  "slug": "2-kings-quiz-part-12",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantos anos Joás reinou em Jerusalém?",
+      "explanation": "Segundo o versículo 1, Joás começou a reinar no sétimo ano de Jeú e reinou quarenta anos em Jerusalém.",
+      "bibleReference": "2 Reis 12:1",
+      "answers": [
+        {
+          "text": "Vinte anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Trinta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que cidade era Zíbia, a mãe de Joás?",
+      "explanation": "O versículo 1 diz que o nome da mãe de Joás foi Zíbia, de Berseba.",
+      "bibleReference": "2 Reis 12:1",
+      "answers": [
+        {
+          "text": "Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Gate",
+          "isCorrect": false
+        },
+        {
+          "text": "Berseba",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem conduziu Joás enquanto ele fez o que era correto aos olhos do SENHOR?",
+      "explanation": "O versículo 2 diz que Joás fez o que era correto todo o tempo que o sacerdote Joiada o conduziu.",
+      "bibleReference": "2 Reis 12:2",
+      "answers": [
+        {
+          "text": "O sacerdote Joiada",
+          "isCorrect": true
+        },
+        {
+          "text": "O rei Jeú",
+          "isCorrect": false
+        },
+        {
+          "text": "O notário do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "O profeta Eliseu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "No ano vinte e três do rei Joás, qual era o problema com o templo?",
+      "explanation": "O versículo 6 diz que, no ano vinte e três, os sacerdotes ainda não haviam reparado as aberturas do templo.",
+      "bibleReference": "2 Reis 12:6",
+      "answers": [
+        {
+          "text": "Hazael havia tomado o templo",
+          "isCorrect": false
+        },
+        {
+          "text": "O altar havia sido destruído",
+          "isCorrect": false
+        },
+        {
+          "text": "Aberturas do templo ainda sem reparo",
+          "isCorrect": true
+        },
+        {
+          "text": "O dinheiro do censo havia sido roubado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o sacerdote Joiada colocou a arca com um furo na tampa?",
+      "explanation": "O versículo 9 diz que Joiada pôs a arca junto ao altar, à direita de quem entra no templo do SENHOR.",
+      "bibleReference": "2 Reis 12:9",
+      "answers": [
+        {
+          "text": "Junto ao altar, à esquerda de quem entra no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto ao altar, à direita de quem entra no templo",
+          "isCorrect": true
+        },
+        {
+          "text": "Na casa do rei, junto ao tesouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Na cidade de Davi, perto do sepulcro dos reis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem vinha com o grande sacerdote contar o dinheiro que havia na arca?",
+      "explanation": "Segundo o versículo 10, quando havia muito dinheiro na arca, vinha o notário do rei e o grande sacerdote para contá-lo.",
+      "bibleReference": "2 Reis 12:10",
+      "answers": [
+        {
+          "text": "O próprio rei Joás",
+          "isCorrect": false
+        },
+        {
+          "text": "Os carpinteiros do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei da Síria",
+          "isCorrect": false
+        },
+        {
+          "text": "O notário do rei",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De quem era o dinheiro pelo delito e o dinheiro pelos pecados?",
+      "explanation": "O versículo 16 diz que esse dinheiro não era posto na casa do SENHOR, porque era dos sacerdotes.",
+      "bibleReference": "2 Reis 12:16",
+      "answers": [
+        {
+          "text": "Dos sacerdotes",
+          "isCorrect": true
+        },
+        {
+          "text": "Do rei Joás",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos pedreiros",
+          "isCorrect": false
+        },
+        {
+          "text": "De Hazael",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Joás enviou o ouro dos tesouros da casa do SENHOR e da casa do rei, de modo que ele se partiu de Jerusalém?",
+      "explanation": "O versículo 18 diz que Joás enviou esse ouro a Hazael, rei da Síria, e que ele se partiu de Jerusalém.",
+      "bibleReference": "2 Reis 12:18",
+      "answers": [
+        {
+          "text": "A Tiglate-Pileser, rei da Assíria",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jeú, rei de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "A Hazael, rei da Síria",
+          "isCorrect": true
+        },
+        {
+          "text": "A Amasias, seu filho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde os servos mataram Joás?",
+      "explanation": "Segundo os versículos 20 e 21, seus servos conspiraram e o mataram na casa de Milo, quando ele descia a Sila.",
+      "bibleReference": "2 Reis 12:20-21",
+      "answers": [
+        {
+          "text": "Em Berseba",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Gate",
+          "isCorrect": false
+        },
+        {
+          "text": "No templo do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de Milo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem reinou no lugar de Joás depois da sua morte?",
+      "explanation": "O versículo 21 diz que Joás foi sepultado com seus pais na cidade de Davi e que seu filho Amasias reinou em seu lugar.",
+      "bibleReference": "2 Reis 12:21",
+      "answers": [
+        {
+          "text": "Seu filho Jotão",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu filho Amasias",
+          "isCorrect": true
+        },
+        {
+          "text": "Seu filho Ezequias",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu servo Jozacar",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

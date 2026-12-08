@@ -1,0 +1,242 @@
+{
+  "title": "2 Reis Quiz bíblico - Capítulo 22",
+  "description": "Dez perguntas sobre 2 Reis 22: O rei Josias, o livro da lei achado no templo e a palavra da profetisa Hulda.",
+  "slug": "2-kings-quiz-part-22",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantos anos tinha Josias quando começou a reinar?",
+      "explanation": "O versículo 1 diz que Josias tinha oito anos quando começou a reinar.",
+      "bibleReference": "2 Reis 22:1",
+      "answers": [
+        {
+          "text": "Doze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dezesseis anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e cinco anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Oito anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "No caminho de quem Josias andou, sem desviar-se à direita nem à esquerda?",
+      "explanation": "O versículo 2 diz que Josias andou em todo o caminho de Davi, seu pai.",
+      "bibleReference": "2 Reis 22:2",
+      "answers": [
+        {
+          "text": "No de Manassés",
+          "isCorrect": false
+        },
+        {
+          "text": "No de Davi, seu pai",
+          "isCorrect": true
+        },
+        {
+          "text": "No de Salomão",
+          "isCorrect": false
+        },
+        {
+          "text": "No de Ezequias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o rei Josias enviou à casa do SENHOR aos dezoito anos de seu reinado?",
+      "explanation": "O versículo 3 diz que o rei enviou Safã, filho de Azalias, o escriba, à casa do SENHOR.",
+      "bibleReference": "2 Reis 22:3",
+      "answers": [
+        {
+          "text": "Aicã, filho de Safã",
+          "isCorrect": false
+        },
+        {
+          "text": "Hulda, a profetisa",
+          "isCorrect": false
+        },
+        {
+          "text": "Safã, o escriba",
+          "isCorrect": true
+        },
+        {
+          "text": "Asaías, servo do rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que não se contava o dinheiro entregue aos que faziam a obra da casa?",
+      "explanation": "O versículo 7 diz que o dinheiro não era contado porque eles procediam com fidelidade.",
+      "bibleReference": "2 Reis 22:7",
+      "answers": [
+        {
+          "text": "Porque procediam com fidelidade",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque o rei tinha mandado esconder o valor",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o dinheiro era pouco",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os sacerdotes o recolhiam depois",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sumo sacerdote Hilquias disse que achou na casa do SENHOR?",
+      "explanation": "O versículo 8 diz que Hilquias achou o livro da lei na casa do SENHOR.",
+      "bibleReference": "2 Reis 22:8",
+      "answers": [
+        {
+          "text": "O altar de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "A arca do pacto",
+          "isCorrect": false
+        },
+        {
+          "text": "O livro da lei",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma carta do rei da Assíria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o rei fez quando ouviu as palavras do livro da lei?",
+      "explanation": "O versículo 11 diz que o rei rasgou suas roupas.",
+      "bibleReference": "2 Reis 22:11",
+      "answers": [
+        {
+          "text": "Rasgou suas roupas",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandou queimar o livro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ordenou que o povo jejuasse",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi até Betel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Hilquias, Aicã, Acbor, Safã e Asaías foram perguntar ao SENHOR?",
+      "explanation": "O versículo 14 diz que foram a Hulda, a profetisa, mulher de Salum, que morava em Jerusalém na segunda parte da cidade.",
+      "bibleReference": "2 Reis 22:14",
+      "answers": [
+        {
+          "text": "Ao profeta Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao profeta Eliseu",
+          "isCorrect": false
+        },
+        {
+          "text": "À mulher de Safã",
+          "isCorrect": false
+        },
+        {
+          "text": "À profetisa Hulda",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que o furor do SENHOR se acendeu contra aquele lugar, segundo Hulda?",
+      "explanation": "O versículo 17 diz que o povo o deixou e queimou incenso a deuses alheios, provocando-o à ira.",
+      "bibleReference": "2 Reis 22:17",
+      "answers": [
+        {
+          "text": "Porque deixaram de fazer a páscoa",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o deixaram e queimaram incenso a deuses alheios",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque cobraram dinheiro do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque se aliaram ao rei da Assíria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o SENHOR disse a Josias que o havia ouvido?",
+      "explanation": "O versículo 19 diz que seu coração se enterneceu e ele se humilhou diante do SENHOR, rasgou as vestes e chorou.",
+      "bibleReference": "2 Reis 22:19",
+      "answers": [
+        {
+          "text": "Porque ofereceu muitos sacrifícios",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque derrubou os altos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque se humilhou diante do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque enviou ouro ao templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR prometeu a Josias sobre seu sepulcro?",
+      "explanation": "O versículo 20 diz que Josias seria recolhido a seu sepulcro em paz e seus olhos não veriam todo o mal sobre aquele lugar.",
+      "bibleReference": "2 Reis 22:20",
+      "answers": [
+        {
+          "text": "Que seria recolhido a seu sepulcro em paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Que seria sepultado em Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seria sepultado no jardim de Uzá",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seu sepulcro seria derrubado",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "2 Reis Quiz bíblico - Capítulo 15",
+  "description": "Dez perguntas sobre 2 Reis 15: Os reis de Judá e de Israel de Azarias a Jotão: conspirações, tributo à Assíria e o começo da invasão.",
+  "slug": "2-kings-quiz-part-15",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantos anos Azarias reinou em Jerusalém?",
+      "explanation": "O versículo 2 diz que Azarias reinou cinquenta e dois anos em Jerusalém.",
+      "bibleReference": "2 Reis 15:2",
+      "answers": [
+        {
+          "text": "Cinquenta e dois anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Dezesseis anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e nove anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fez ao rei Azarias, de modo que ele habitou em casa separada?",
+      "explanation": "O versículo 5 diz que o SENHOR feriu o rei com lepra e que ele foi leproso até o dia de sua morte.",
+      "bibleReference": "2 Reis 15:5",
+      "answers": [
+        {
+          "text": "Entregou-o à espada de Pul",
+          "isCorrect": false
+        },
+        {
+          "text": "Cegou-o",
+          "isCorrect": false
+        },
+        {
+          "text": "Feriu-o com lepra",
+          "isCorrect": true
+        },
+        {
+          "text": "Deixou-o preso em Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo Zacarias, filho de Jeroboão, reinou sobre Israel?",
+      "explanation": "O versículo 8 diz que Zacarias reinou sobre Israel por seis meses.",
+      "bibleReference": "2 Reis 15:8",
+      "answers": [
+        {
+          "text": "Um mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis meses",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até que geração a palavra do SENHOR a Jeú dizia que seus filhos se sentariam no trono de Israel?",
+      "explanation": "O versículo 12 cita a palavra a Jeú: seus filhos se sentariam no trono até a quarta geração, e assim foi.",
+      "bibleReference": "2 Reis 15:12",
+      "answers": [
+        {
+          "text": "Até a segunda geração",
+          "isCorrect": false
+        },
+        {
+          "text": "Até a décima geração",
+          "isCorrect": false
+        },
+        {
+          "text": "Para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Até a quarta geração",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem feriu Salum, filho de Jabes, em Samaria e reinou em seu lugar?",
+      "explanation": "O versículo 14 diz que Menaém, filho de Gadi, de Tirsa, subiu a Samaria, feriu Salum, matou-o e reinou em seu lugar.",
+      "bibleReference": "2 Reis 15:14",
+      "answers": [
+        {
+          "text": "Peca, filho de Remalias",
+          "isCorrect": false
+        },
+        {
+          "text": "Pecaías, filho de Menaém",
+          "isCorrect": false
+        },
+        {
+          "text": "Oseias, filho de Elá",
+          "isCorrect": false
+        },
+        {
+          "text": "Menaém, filho de Gadi",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quanta prata Menaém deu a Pul, rei da Assíria, para que o ajudasse a se firmar no reino?",
+      "explanation": "O versículo 19 diz que Menaém deu a Pul mil talentos de prata.",
+      "bibleReference": "2 Reis 15:19",
+      "answers": [
+        {
+          "text": "Cem talentos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil talentos de prata",
+          "isCorrect": true
+        },
+        {
+          "text": "Trezentos talentos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta siclos de prata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem veio nos dias de Peca e tomou Ijom, Abel-Bete-Maaca, Janoa, Quedes, Hazor, Gileade e Galileia?",
+      "explanation": "O versículo 29 diz que veio Tiglate-Pileser, rei dos assírios, que tomou essas terras e transportou o povo para a Assíria.",
+      "bibleReference": "2 Reis 15:29",
+      "answers": [
+        {
+          "text": "Tiglate-Pileser, rei dos assírios",
+          "isCorrect": true
+        },
+        {
+          "text": "Ben-Hadade, rei da Síria",
+          "isCorrect": false
+        },
+        {
+          "text": "Resim, rei da Síria",
+          "isCorrect": false
+        },
+        {
+          "text": "Faraó Neco, rei do Egito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem fez conspiração contra Peca, filho de Remalias, e reinou em seu lugar?",
+      "explanation": "O versículo 30 diz que Oseias, filho de Elá, conspirou contra Peca, feriu-o, matou-o e reinou em seu lugar.",
+      "bibleReference": "2 Reis 15:30",
+      "answers": [
+        {
+          "text": "Salum, filho de Jabes",
+          "isCorrect": false
+        },
+        {
+          "text": "Menaém, filho de Gadi",
+          "isCorrect": false
+        },
+        {
+          "text": "Oseias, filho de Elá",
+          "isCorrect": true
+        },
+        {
+          "text": "Jotão, filho de Uzias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jotão edificou na casa do SENHOR?",
+      "explanation": "O versículo 35 diz que Jotão edificou a porta mais alta da casa do SENHOR.",
+      "bibleReference": "2 Reis 15:35",
+      "answers": [
+        {
+          "text": "O altar de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "A porta mais alta",
+          "isCorrect": true
+        },
+        {
+          "text": "O tanque de cima",
+          "isCorrect": false
+        },
+        {
+          "text": "O muro da cidade de Davi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o SENHOR começou a enviar contra Judá, naquele tempo, junto com Peca?",
+      "explanation": "O versículo 37 diz que o SENHOR começou a enviar contra Judá Resim, rei da Síria, e Peca, filho de Remalias.",
+      "bibleReference": "2 Reis 15:37",
+      "answers": [
+        {
+          "text": "Pul, rei da Assíria",
+          "isCorrect": false
+        },
+        {
+          "text": "Ben-Hadade, filho de Hazael",
+          "isCorrect": false
+        },
+        {
+          "text": "Sô, rei do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Resim, rei da Síria",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
