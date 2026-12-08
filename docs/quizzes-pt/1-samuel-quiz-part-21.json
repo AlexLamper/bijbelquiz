@@ -1,0 +1,242 @@
+{
+  "title": "1 Samuel Quiz bíblico - Capítulo 21",
+  "description": "Dez perguntas sobre 1 Samuel 21: Davi em Nobe com o sacerdote Aimeleque e a sua fuga para Aquis, rei de Gate.",
+  "slug": "1-samuel-quiz-part-21",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A que sacerdote Davi foi em Nobe?",
+      "explanation": "Davi veio a Nobe, ao sacerdote Aimeleque.",
+      "bibleReference": "1 Samuel 21:1",
+      "answers": [
+        {
+          "text": "Aimeleque",
+          "isCorrect": true
+        },
+        {
+          "text": "Abiatar",
+          "isCorrect": false
+        },
+        {
+          "text": "Aitube",
+          "isCorrect": false
+        },
+        {
+          "text": "Gade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Davi disse a Aimeleque para explicar por que estava sem ninguém?",
+      "explanation": "Davi disse que o rei lhe havia encomendado um negócio e que ninguém devia saber coisa alguma sobre ele.",
+      "bibleReference": "1 Samuel 21:1-2",
+      "answers": [
+        {
+          "text": "Que estava fugindo de Saul e dos seus homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ia a Belém para o sacrifício da família",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o rei lhe encomendara um negócio secreto",
+          "isCorrect": true
+        },
+        {
+          "text": "Que seus homens estavam doentes e cansados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos pães Davi pediu a Aimeleque?",
+      "explanation": "Davi pediu a Aimeleque cinco pães, ou o que se achasse.",
+      "bibleReference": "1 Samuel 21:3",
+      "answers": [
+        {
+          "text": "Dois",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que condição o sacerdote pôs para dar o pão sagrado a Davi?",
+      "explanation": "O sacerdote disse que daria o pão sagrado se os criados se tivessem abstido de mulheres.",
+      "bibleReference": "1 Samuel 21:4",
+      "answers": [
+        {
+          "text": "Que Davi pagasse o pão com prata, na hora",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Davi jurasse pelo SENHOR, diante dos criados",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os criados oferecessem um sacrifício primeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os criados se tivessem abstido de mulheres",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem era o servo de Saul que estava detido diante do SENHOR naquele dia?",
+      "explanation": "Estava ali um dos servos de Saul, de nome Doegue, edomita, principal dos pastores de Saul.",
+      "bibleReference": "1 Samuel 21:7",
+      "answers": [
+        {
+          "text": "Doegue, o edomita",
+          "isCorrect": true
+        },
+        {
+          "text": "Abner, filho de Ner",
+          "isCorrect": false
+        },
+        {
+          "text": "Joabe, filho de Zeruia",
+          "isCorrect": false
+        },
+        {
+          "text": "Abisai, irmão de Joabe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde estava a espada de Golias, que Aimeleque tinha?",
+      "explanation": "A espada de Golias estava embrulhada em um véu, detrás do éfode.",
+      "bibleReference": "1 Samuel 21:9",
+      "answers": [
+        {
+          "text": "Escondida debaixo do altar do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardada na tenda de Saul em Gibeá",
+          "isCorrect": false
+        },
+        {
+          "text": "Embrulhada em um véu, detrás do éfode",
+          "isCorrect": true
+        },
+        {
+          "text": "Pendurada na parede da casa de Aimeleque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que rei Davi chegou quando fugiu da presença de Saul?",
+      "explanation": "Davi fugiu da presença de Saul e veio a Aquis, rei de Gate.",
+      "bibleReference": "1 Samuel 21:10",
+      "answers": [
+        {
+          "text": "Ao rei de Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "A Aquis, rei de Gate",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao rei de Edom",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao rei de Amom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como os servos de Aquis chamaram Davi?",
+      "explanation": "Os servos de Aquis perguntaram: Não é este Davi, o rei da terra?",
+      "bibleReference": "1 Samuel 21:11",
+      "answers": [
+        {
+          "text": "O servo de Saul",
+          "isCorrect": false
+        },
+        {
+          "text": "O filho de Jessé",
+          "isCorrect": false
+        },
+        {
+          "text": "O ungido do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei da terra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Davi fez diante dos servos de Aquis para parecer louco?",
+      "explanation": "Davi riscava as entradas das portas e deixava escorrer sua saliva por sua barba.",
+      "bibleReference": "1 Samuel 21:13",
+      "answers": [
+        {
+          "text": "Riscava as portas e deixava a saliva escorrer pela barba",
+          "isCorrect": true
+        },
+        {
+          "text": "Rasgava as roupas e gritava na praça",
+          "isCorrect": false
+        },
+        {
+          "text": "Dançava nu pelas ruas",
+          "isCorrect": false
+        },
+        {
+          "text": "Recusava comer e dormia diante do palácio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Aquis disse a seus servos ao ver Davi?",
+      "explanation": "Aquis disse que viam um homem demente e perguntou se lhe faltavam loucos para que trouxessem aquele.",
+      "bibleReference": "1 Samuel 21:14-15",
+      "answers": [
+        {
+          "text": "Mandou prender Davi e os seus homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Perguntou por que lhe traziam um demente",
+          "isCorrect": true
+        },
+        {
+          "text": "Entregou Davi aos servos de Saul",
+          "isCorrect": false
+        },
+        {
+          "text": "Ordenou que Davi fosse morto na hora",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
