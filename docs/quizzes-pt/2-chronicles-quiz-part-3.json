@@ -1,0 +1,242 @@
+{
+  "title": "2 Crônicas Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre 2 Crônicas 3: o início da construção do templo em Jerusalém, suas medidas, os querubins e as duas colunas.",
+  "slug": "2-chronicles-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Em que monte Salomão começou a edificar a casa em Jerusalém?",
+      "explanation": "Salomão começou a edificar a casa em Jerusalém, no monte Moriá, que havia sido mostrado a Davi, seu pai.",
+      "bibleReference": "2 Crônicas 3:1",
+      "answers": [
+        {
+          "text": "Sião",
+          "isCorrect": false
+        },
+        {
+          "text": "Horebe",
+          "isCorrect": false
+        },
+        {
+          "text": "Moriá",
+          "isCorrect": true
+        },
+        {
+          "text": "Líbano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que ano do seu reinado Salomão começou a edificar a casa?",
+      "explanation": "Salomão começou a edificar no mês segundo, a dois do mês, no quarto ano de seu reinado.",
+      "bibleReference": "2 Crônicas 3:2",
+      "answers": [
+        {
+          "text": "No primeiro ano",
+          "isCorrect": false
+        },
+        {
+          "text": "No quarto ano",
+          "isCorrect": true
+        },
+        {
+          "text": "No sétimo ano",
+          "isCorrect": false
+        },
+        {
+          "text": "No décimo ano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos côvados de comprimento tinha a primeira medida da casa de Deus?",
+      "explanation": "A primeira medida da casa de Deus foi do comprimento de sessenta côvados e a largura de vinte côvados.",
+      "bibleReference": "2 Crônicas 3:3",
+      "answers": [
+        {
+          "text": "Sessenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Trinta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era a altura do pórtico que estava na dianteira da casa?",
+      "explanation": "O pórtico tinha vinte côvados à frente da largura da casa, e sua altura era de cento e vinte.",
+      "bibleReference": "2 Crônicas 3:4",
+      "answers": [
+        {
+          "text": "Vinte côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Sessenta côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Oitenta côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e vinte côvados",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quanto ouro pesava o que cobriu a casa do lugar santíssimo?",
+      "explanation": "Ele cobriu o lugar santíssimo de bom ouro que pesava seiscentos talentos.",
+      "bibleReference": "2 Crônicas 3:8",
+      "answers": [
+        {
+          "text": "Cinquenta talentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seiscentos talentos",
+          "isCorrect": true
+        },
+        {
+          "text": "Trezentos talentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil talentos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o peso dos pregos de ouro?",
+      "explanation": "O peso dos pregos foi de cinquenta siclos de ouro.",
+      "bibleReference": "2 Crônicas 3:9",
+      "answers": [
+        {
+          "text": "Vinte siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez talentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta siclos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Salomão fez dentro do lugar santíssimo?",
+      "explanation": "Dentro do lugar santíssimo Salomão fez dois querubins esculpidos, os quais cobriram de ouro.",
+      "bibleReference": "2 Crônicas 3:10",
+      "answers": [
+        {
+          "text": "Dois querubins esculpidos",
+          "isCorrect": true
+        },
+        {
+          "text": "Duas colunas de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Um altar de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez fontes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos côvados tinha cada asa dos querubins?",
+      "explanation": "O texto diz que uma asa de cada querubim era de cinco côvados.",
+      "bibleReference": "2 Crônicas 3:11",
+      "answers": [
+        {
+          "text": "Dez côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Três côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco côvados",
+          "isCorrect": true
+        },
+        {
+          "text": "Oito côvados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que materiais foi feito o véu?",
+      "explanation": "Salomão fez o véu de azul, púrpura, carmesim e linho, e fez ressaltar nele querubins.",
+      "bibleReference": "2 Crônicas 3:14",
+      "answers": [
+        {
+          "text": "Pele de cabra e linho",
+          "isCorrect": false
+        },
+        {
+          "text": "Lã branca e ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Couro de carneiro e bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Azul, púrpura, carmesim e linho",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que nomes Salomão deu às duas colunas que assentou diante do templo?",
+      "explanation": "Salomão assentou as colunas diante do templo e chamou Jaquim à da mão direita e Boaz à da esquerda.",
+      "bibleReference": "2 Crônicas 3:17",
+      "answers": [
+        {
+          "text": "Jaquim e Boaz",
+          "isCorrect": true
+        },
+        {
+          "text": "Moriá e Sião",
+          "isCorrect": false
+        },
+        {
+          "text": "Parvaim e Boaz",
+          "isCorrect": false
+        },
+        {
+          "text": "Jaquim e Ornã",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
