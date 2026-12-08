@@ -1,0 +1,242 @@
+{
+  "title": "1 Samuel Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre 1 Samuel 5: a arca de Deus em Asdode, Gate e Ecrom, e o que aconteceu com Dagom e com as cidades dos filisteus.",
+  "slug": "1-samuel-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que lugar os filisteus levaram a arca de Deus até Asdode?",
+      "explanation": "Depois de tomarem a arca de Deus, os filisteus a trouxeram de Ebenézer a Asdode.",
+      "bibleReference": "1 Samuel 5:1",
+      "answers": [
+        {
+          "text": "Ebenézer",
+          "isCorrect": true
+        },
+        {
+          "text": "Siló",
+          "isCorrect": false
+        },
+        {
+          "text": "Gilgal",
+          "isCorrect": false
+        },
+        {
+          "text": "Betel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde os filisteus colocaram a arca de Deus em Asdode?",
+      "explanation": "Eles a meteram na casa de Dagom e a puseram junto a Dagom.",
+      "bibleReference": "1 Samuel 5:2",
+      "answers": [
+        {
+          "text": "Numa tenda junto ao mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de Abinadabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de Dagom",
+          "isCorrect": true
+        },
+        {
+          "text": "No palácio dos príncipes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os de Asdode encontraram na manhã seguinte?",
+      "explanation": "Eles viram Dagom prostrado em terra diante da arca do SENHOR e o voltaram ao seu lugar.",
+      "bibleReference": "1 Samuel 5:3",
+      "answers": [
+        {
+          "text": "A arca de Deus fora do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dagom caído diante da arca do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Dagom coberto de chagas por todo o corpo",
+          "isCorrect": false
+        },
+        {
+          "text": "As portas do templo arrombadas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que restou de Dagom na segunda manhã, depois de cortadas a cabeça e as palmas das mãos?",
+      "explanation": "Dagom havia caído de novo, e só lhe restou o tronco.",
+      "bibleReference": "1 Samuel 5:4",
+      "answers": [
+        {
+          "text": "Somente a cabeça",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os pés",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente as mãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente o tronco",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os sacerdotes de Dagom e todos os que entram no templo dele não fazem, até hoje?",
+      "explanation": "Por causa disso, eles não pisam o umbral de Dagom em Asdode, até hoje.",
+      "bibleReference": "1 Samuel 5:5",
+      "answers": [
+        {
+          "text": "Não comem carne de porco",
+          "isCorrect": false
+        },
+        {
+          "text": "Não oferecem holocaustos",
+          "isCorrect": false
+        },
+        {
+          "text": "Não pisam o umbral de Dagom",
+          "isCorrect": true
+        },
+        {
+          "text": "Não olham para a arca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a mão do SENHOR fez aos de Asdode?",
+      "explanation": "A mão do SENHOR se agravou sobre eles, assolou-os e os feriu com chagas em Asdode e em todos os seus termos.",
+      "bibleReference": "1 Samuel 5:6",
+      "answers": [
+        {
+          "text": "Feriu-os com chagas",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandou-lhes uma seca",
+          "isCorrect": false
+        },
+        {
+          "text": "Cegou os seus soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Encheu a terra de gafanhotos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os de Asdode disseram que a arca não devia ficar com eles?",
+      "explanation": "Eles disseram que a mão do Deus de Israel era dura sobre eles e sobre o seu deus Dagom.",
+      "bibleReference": "1 Samuel 5:7",
+      "answers": [
+        {
+          "text": "Porque a arca ocupava o lugar do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os sacerdotes de Dagom a rejeitaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os príncipes a queriam em Gaza",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque a mão do Deus de Israel era dura sobre eles",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para qual cidade os príncipes dos filisteus mandaram passar a arca do Deus de Israel depois de Asdode?",
+      "explanation": "Os príncipes responderam que a arca fosse passada a Gate, e ali a passaram.",
+      "bibleReference": "1 Samuel 5:8",
+      "answers": [
+        {
+          "text": "Gaza",
+          "isCorrect": false
+        },
+        {
+          "text": "Gate",
+          "isCorrect": true
+        },
+        {
+          "text": "Asquelom",
+          "isCorrect": false
+        },
+        {
+          "text": "Bete-Semes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os ecronitas gritaram quando a arca de Deus chegou a Ecrom?",
+      "explanation": "Eles disseram que haviam passado a arca a eles para matar a eles e a seu povo.",
+      "bibleReference": "1 Samuel 5:10",
+      "answers": [
+        {
+          "text": "Que a arca fora passada a eles para matá-los",
+          "isCorrect": true
+        },
+        {
+          "text": "Que a arca devia voltar a Ebenézer",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a arca era o seu novo deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os de Gate haviam roubado a arca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que subia ao céu em Ecrom?",
+      "explanation": "Os que não morriam eram feridos de chagas, e o clamor da cidade subia ao céu.",
+      "bibleReference": "1 Samuel 5:12",
+      "answers": [
+        {
+          "text": "A fumaça dos sacrifícios",
+          "isCorrect": false
+        },
+        {
+          "text": "O canto dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "O clamor da cidade",
+          "isCorrect": true
+        },
+        {
+          "text": "A poeira dos carros",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
