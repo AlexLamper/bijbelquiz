@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 10",
+  "description": "Dez perguntas sobre Levítico 10: a morte de Nadabe e Abiú e as instruções de Moisés a Arão.",
+  "slug": "leviticus-quiz-part-10",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Nadabe e Abiú ofereceram diante do SENHOR?",
+      "explanation": "Eles ofereceram diante do SENHOR fogo estranho, que ele nunca lhes mandou.",
+      "bibleReference": "Levítico 10:1",
+      "answers": [
+        {
+          "text": "Um bezerro sem defeito, em holocausto",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma oferta de cereais com azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Fogo estranho, que ele nunca mandou",
+          "isCorrect": true
+        },
+        {
+          "text": "Duas rolinhas, em expiação",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu a Nadabe e Abiú?",
+      "explanation": "Saiu fogo de diante do SENHOR, que os queimou, e eles morreram.",
+      "bibleReference": "Levítico 10:2",
+      "answers": [
+        {
+          "text": "Saiu fogo de diante do SENHOR e eles morreram",
+          "isCorrect": true
+        },
+        {
+          "text": "Foram expulsos do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Perderam a voz diante do altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram presos por Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Arão reagiu às palavras de Moisés?",
+      "explanation": "Depois que Moisés falou, Arão calou.",
+      "bibleReference": "Levítico 10:3",
+      "answers": [
+        {
+          "text": "Clamou em voz alta ao SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Rasgou as roupas",
+          "isCorrect": false
+        },
+        {
+          "text": "Discutiu com Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Calou-se",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem Moisés chamou para tirar Nadabe e Abiú de diante do santuário?",
+      "explanation": "Moisés chamou Misael e Elzafã, filhos de Uziel, tio de Arão.",
+      "bibleReference": "Levítico 10:4",
+      "answers": [
+        {
+          "text": "Eleazar e Itamar, filhos de Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Misael e Elzafã, filhos de Uziel",
+          "isCorrect": true
+        },
+        {
+          "text": "Uziel e Eleazar, tios de Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Misael e Itamar, filhos de Arão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés proibiu Arão e seus filhos de fazer?",
+      "explanation": "Moisés disse que não descobrissem as cabeças nem rasgassem as roupas, para que não morressem.",
+      "bibleReference": "Levítico 10:6",
+      "answers": [
+        {
+          "text": "Lavar-se com água no tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltar ao acampamento sem Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Descobrir a cabeça e rasgar as roupas",
+          "isCorrect": true
+        },
+        {
+          "text": "Falar com o povo e com os anciãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Arão e seus filhos não deviam sair da porta do tabernáculo?",
+      "explanation": "Porque o azeite da unção do SENHOR estava sobre eles.",
+      "bibleReference": "Levítico 10:7",
+      "answers": [
+        {
+          "text": "Porque o azeite da unção do SENHOR estava sobre eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque o fogo ainda ardia no acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o povo ainda estava no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Moisés precisava de ajuda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR proibiu a Arão e a seus filhos quando fossem entrar no tabernáculo do testemunho?",
+      "explanation": "O SENHOR mandou que não bebessem vinho nem bebida forte ao entrar, para que não morressem.",
+      "bibleReference": "Levítico 10:9",
+      "answers": [
+        {
+          "text": "Comer pão levedado no altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Beber vinho ou bebida forte",
+          "isCorrect": true
+        },
+        {
+          "text": "Lavar as roupas de linho",
+          "isCorrect": false
+        },
+        {
+          "text": "Falar com os anciãos do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Moisés mandou comer a oferta de cereais que restou das ofertas acendidas?",
+      "explanation": "Moisés mandou comê-la sem levedura, junto ao altar, porque é coisa muito santa.",
+      "bibleReference": "Levítico 10:12",
+      "answers": [
+        {
+          "text": "Com levedura, fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Queimada toda sobre o altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Levada às tendas do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Sem levedura, junto ao altar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que Moisés se irou contra Eleazar e Itamar?",
+      "explanation": "Moisés se irou porque o bode da expiação foi queimado e eles não o comeram no lugar santo.",
+      "bibleReference": "Levítico 10:16-17",
+      "answers": [
+        {
+          "text": "Porque derramaram o sangue fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque deixaram o fogo do altar apagar",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não comeram a expiação no lugar santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque esqueceram de degolar o bode",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Moisés reagiu à resposta de Arão?",
+      "explanation": "Quando Moisés ouviu a resposta de Arão, deu-se por satisfeito.",
+      "bibleReference": "Levítico 10:19-20",
+      "answers": [
+        {
+          "text": "Deu-se por satisfeito",
+          "isCorrect": true
+        },
+        {
+          "text": "Irou-se ainda mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Saiu calado",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou chamar o povo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 25",
+  "description": "Dez perguntas sobre Êxodo 25: a oferta para o santuário, a arca, a mesa e o candelabro de ouro.",
+  "slug": "exodus-quiz-part-25",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De quem Moisés devia tomar a oferta para o Senhor?",
+      "explanation": "A oferta seria tomada de todo homem que a desse de sua vontade, de coração.",
+      "bibleReference": "Êxodo 25:2",
+      "answers": [
+        {
+          "text": "Somente dos sacerdotes e de seus filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "De cada família, em quantia sempre igual",
+          "isCorrect": false
+        },
+        {
+          "text": "De todo homem que a desse de sua vontade, de coração",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente dos estrangeiros que viviam entre eles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Senhor mandou que fizessem para que ele habitasse entre eles?",
+      "explanation": "O Senhor diz: farão para mim um santuário, e eu habitarei entre eles.",
+      "bibleReference": "Êxodo 25:8",
+      "answers": [
+        {
+          "text": "Um santuário",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma muralha",
+          "isCorrect": false
+        },
+        {
+          "text": "Um palácio",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o comprimento da arca de madeira de acácia?",
+      "explanation": "O comprimento da arca seria de dois côvados e meio.",
+      "bibleReference": "Êxodo 25:10",
+      "answers": [
+        {
+          "text": "Um côvado",
+          "isCorrect": false
+        },
+        {
+          "text": "Três côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois côvados e meio",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com que material se devia cobrir a arca por dentro e por fora?",
+      "explanation": "A arca seria coberta de ouro puro por dentro e por fora.",
+      "bibleReference": "Êxodo 25:11",
+      "answers": [
+        {
+          "text": "Prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Ouro puro",
+          "isCorrect": true
+        },
+        {
+          "text": "Bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Linho fino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés devia pôr na arca?",
+      "explanation": "O Senhor diz: porás na arca o testemunho que eu te darei.",
+      "bibleReference": "Êxodo 25:16",
+      "answers": [
+        {
+          "text": "O pão da proposição de cada dia",
+          "isCorrect": false
+        },
+        {
+          "text": "O azeite da unção e o incenso",
+          "isCorrect": false
+        },
+        {
+          "text": "As sete lâmpadas do candelabro",
+          "isCorrect": false
+        },
+        {
+          "text": "O testemunho que o Senhor daria",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se devia fazer de ouro, lavrado a martelo, nas duas extremidades do propiciatório?",
+      "explanation": "Dois querubins de ouro, lavrados a martelo, seriam feitos nas extremidades do propiciatório.",
+      "bibleReference": "Êxodo 25:18",
+      "answers": [
+        {
+          "text": "Dois bezerros",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois querubins",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois leões",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas romãs",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De onde o Senhor disse que falaria com Moisés?",
+      "explanation": "O Senhor falaria de sobre o propiciatório, dentre os dois querubins que estão sobre a arca do testemunho.",
+      "bibleReference": "Êxodo 25:22",
+      "answers": [
+        {
+          "text": "De sobre o propiciatório, dentre os dois querubins",
+          "isCorrect": true
+        },
+        {
+          "text": "Do meio da nuvem sobre o monte Sinai",
+          "isCorrect": false
+        },
+        {
+          "text": "Do alto da mesa do pão da proposição",
+          "isCorrect": false
+        },
+        {
+          "text": "Da porta do átrio do tabernáculo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se devia pôr sobre a mesa continuamente diante do Senhor?",
+      "explanation": "Sobre a mesa se poria o pão da proposição diante do Senhor continuamente.",
+      "bibleReference": "Êxodo 25:30",
+      "answers": [
+        {
+          "text": "Os querubins de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "O azeite da luminária",
+          "isCorrect": false
+        },
+        {
+          "text": "O pão da proposição",
+          "isCorrect": true
+        },
+        {
+          "text": "O incenso aromático",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos braços saíam dos lados do candelabro de ouro puro?",
+      "explanation": "Do candelabro sairiam seis braços de seus lados: três de um lado e três do outro.",
+      "bibleReference": "Êxodo 25:32",
+      "answers": [
+        {
+          "text": "Dois",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis",
+          "isCorrect": true
+        },
+        {
+          "text": "Quatro",
+          "isCorrect": false
+        },
+        {
+          "text": "Oito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo que modelo Moisés devia fazer os objetos?",
+      "explanation": "O Senhor mandou fazer tudo conforme o modelo que foi mostrado no monte.",
+      "bibleReference": "Êxodo 25:40",
+      "answers": [
+        {
+          "text": "Segundo o costume dos egípcios",
+          "isCorrect": false
+        },
+        {
+          "text": "Segundo o desenho escolhido pelo povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Segundo o modelo que lhe foi mostrado no monte",
+          "isCorrect": true
+        },
+        {
+          "text": "Segundo a vontade dos anciãos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

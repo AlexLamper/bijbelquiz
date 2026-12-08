@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 22",
+  "description": "Dez perguntas sobre Êxodo 22: leis sobre furtos, danos, empréstimos e o cuidado com o estrangeiro, a viúva e o órfão.",
+  "slug": "exodus-quiz-part-22",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quanto se pagava por um boi furtado que o ladrão degolasse ou vendesse?",
+      "explanation": "Por aquele boi o ladrão pagaria cinco bois.",
+      "bibleReference": "Êxodo 22:1",
+      "answers": [
+        {
+          "text": "Cinco bois",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois bois",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro bois",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete bois",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 2, o que acontecia a quem ferisse o ladrão achado arrombando uma casa, se o ladrão morresse?",
+      "explanation": "Aquele que o feriu não seria culpado da sua morte.",
+      "bibleReference": "Êxodo 22:2",
+      "answers": [
+        {
+          "text": "Devia sustentar a família do ladrão",
+          "isCorrect": false
+        },
+        {
+          "text": "Não era culpado da morte dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Devia pagar o dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "Era vendido como servo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Se o furto fosse achado vivo na mão do ladrão, boi, asno ou ovelha, quanto ele pagava?",
+      "explanation": "Se fosse achado com o furto na mão, o ladrão pagaria o dobro.",
+      "bibleReference": "Êxodo 22:4",
+      "answers": [
+        {
+          "text": "O triplo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco vezes mais",
+          "isCorrect": false
+        },
+        {
+          "text": "O dobro",
+          "isCorrect": true
+        },
+        {
+          "text": "Só devolvia o animal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Se um animal entregue a alguém para guardar fosse arrebatado por uma fera, o que fazia o guardador?",
+      "explanation": "Se o animal fosse arrebatado por fera, o guardador traria testemunho e não pagaria o arrebatado.",
+      "bibleReference": "Êxodo 22:10-13",
+      "answers": [
+        {
+          "text": "Pagava o dobro ao dono",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagava um cordeiro ao dono",
+          "isCorrect": false
+        },
+        {
+          "text": "Era vendido como servo",
+          "isCorrect": false
+        },
+        {
+          "text": "Trazia testemunho e não pagava",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que devia fazer quem enganasse uma virgem não desposada e dormisse com ela?",
+      "explanation": "Devia pagar o dote por ela e tomá-la por mulher.",
+      "bibleReference": "Êxodo 22:16",
+      "answers": [
+        {
+          "text": "Dar-lhe um servo de presente",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagar o dote e tomá-la por mulher",
+          "isCorrect": true
+        },
+        {
+          "text": "Deixar o país para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacrificar uma ovelha no altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o povo não devia enganar nem angustiar o estrangeiro?",
+      "explanation": "O texto diz que o povo também foi estrangeiro na terra do Egito.",
+      "bibleReference": "Êxodo 22:21",
+      "answers": [
+        {
+          "text": "Porque os estrangeiros pagavam tributo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque eram parentes de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque eles mesmos foram estrangeiros na terra do Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque os estrangeiros eram sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que faria se alguém afligisse a viúva ou o órfão e ele clamasse a ele?",
+      "explanation": "O SENHOR disse que certamente ouviria o clamor deles.",
+      "bibleReference": "Êxodo 22:22-23",
+      "answers": [
+        {
+          "text": "Ignoraria o clamor",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviaria fome",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandaria um juiz",
+          "isCorrect": false
+        },
+        {
+          "text": "Ouviria o clamor deles",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que não se devia impor ao pobre a quem se emprestasse dinheiro?",
+      "explanation": "O texto manda não se portar como agiota com o pobre, nem lhe impor juros.",
+      "bibleReference": "Êxodo 22:25",
+      "answers": [
+        {
+          "text": "Juros",
+          "isCorrect": true
+        },
+        {
+          "text": "Um prazo de sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Um fiador",
+          "isCorrect": false
+        },
+        {
+          "text": "Um boi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando se devia devolver a roupa tomada em penhor?",
+      "explanation": "A roupa tomada em penhor devia ser devolvida ao pôr do sol.",
+      "bibleReference": "Êxodo 22:26",
+      "answers": [
+        {
+          "text": "Ao meio-dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Depois de sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "No começo da noite seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao pôr do sol",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se devia fazer com a carne arrebatada pelas feras no campo?",
+      "explanation": "O povo não devia comer carne arrebatada das feras no campo, mas lançá-la aos cães.",
+      "bibleReference": "Êxodo 22:31",
+      "answers": [
+        {
+          "text": "Comê-la no mesmo dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançá-la aos cães",
+          "isCorrect": true
+        },
+        {
+          "text": "Queimá-la no altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Enterrá-la",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

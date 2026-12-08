@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Levítico 3: o sacrifício pacífico de gado, de ovelhas e de cabras, e a gordura que pertence ao SENHOR.",
+  "slug": "leviticus-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Como devia ser o animal do sacrifício pacífico de gado?",
+      "explanation": "Se a oferta fosse sacrifício pacífico de gado, seja macho ou fêmea, sem defeito o ofereceria diante do SENHOR.",
+      "bibleReference": "Levítico 3:1",
+      "answers": [
+        {
+          "text": "Macho ou fêmea, sem defeito",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente macho, sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente fêmea, sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Macho ou fêmea, mesmo com defeito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde se degolava a oferta de gado do sacrifício pacífico?",
+      "explanation": "O ofertante punha a mão sobre a cabeça da oferta e a degolava à porta do tabernáculo do testemunho.",
+      "bibleReference": "Levítico 3:2",
+      "answers": [
+        {
+          "text": "Fora do acampamento, no lugar limpo",
+          "isCorrect": false
+        },
+        {
+          "text": "À porta do tabernáculo do testemunho",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao pé do altar do incenso, no santuário",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto ao candelabro, dentro do tabernáculo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se oferecia como oferta acesa ao SENHOR, tirado do animal?",
+      "explanation": "Oferecia a gordura que cobre os intestinos e sobre as entranhas, os dois rins e o redenho que está sobre o fígado.",
+      "bibleReference": "Levítico 3:3-4",
+      "answers": [
+        {
+          "text": "A pele, a cabeça e as quatro pernas do animal",
+          "isCorrect": false
+        },
+        {
+          "text": "O coração, a língua e os ossos do animal",
+          "isCorrect": false
+        },
+        {
+          "text": "A gordura dos intestinos, os rins e o redenho do fígado",
+          "isCorrect": true
+        },
+        {
+          "text": "As asas, o papo e as penas do animal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde os filhos de Arão faziam arder essa gordura?",
+      "explanation": "Os filhos de Arão a faziam arder no altar, sobre o holocausto que estava sobre a lenha encima do fogo.",
+      "bibleReference": "Levítico 3:5",
+      "answers": [
+        {
+          "text": "Sobre o véu do santuário",
+          "isCorrect": false
+        },
+        {
+          "text": "Fora do acampamento, no lugar das cinzas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre a arca do testemunho, no santuário",
+          "isCorrect": false
+        },
+        {
+          "text": "No altar, sobre o holocausto, encima da lenha",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Arão faziam com o sangue do cordeiro?",
+      "explanation": "Os filhos de Arão espargiam o sangue do cordeiro sobre o altar em derredor.",
+      "bibleReference": "Levítico 3:7-8",
+      "answers": [
+        {
+          "text": "Levavam-no ao véu do santuário",
+          "isCorrect": false
+        },
+        {
+          "text": "Espargiam-no sobre o altar em derredor",
+          "isCorrect": true
+        },
+        {
+          "text": "Derramavam-no fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Passavam-no nas varas do altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Além da gordura, que parte do cordeiro se oferecia, tirada na raiz do espinhaço?",
+      "explanation": "Do cordeiro oferecia sua gordura e a cauda inteira, a qual tiraria na raiz do espinhaço.",
+      "bibleReference": "Levítico 3:7-9",
+      "answers": [
+        {
+          "text": "A cabeça inteira",
+          "isCorrect": false
+        },
+        {
+          "text": "As duas pernas",
+          "isCorrect": false
+        },
+        {
+          "text": "A pele",
+          "isCorrect": false
+        },
+        {
+          "text": "A cauda inteira",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o versículo 11 chama o que o sacerdote fazia arder sobre o altar?",
+      "explanation": "O sacerdote faria arder isto sobre o altar: comida de oferta acesa ao SENHOR.",
+      "bibleReference": "Levítico 3:11",
+      "answers": [
+        {
+          "text": "Comida de oferta acesa ao SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Pão da proposição da mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferta de lamento ao SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacrifício das primícias do campo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que animal, além de gado e ovelhas, podia ser oferecido, diante do SENHOR?",
+      "explanation": "O texto diz: e se for cabra sua oferta, oferecê-la-á diante do SENHOR.",
+      "bibleReference": "Levítico 3:12",
+      "answers": [
+        {
+          "text": "Camelo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cervo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cabra",
+          "isCorrect": true
+        },
+        {
+          "text": "Porco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem é toda a gordura?",
+      "explanation": "O versículo diz que a gordura toda é do SENHOR.",
+      "bibleReference": "Levítico 3:16",
+      "answers": [
+        {
+          "text": "Do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "De Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Do ofertante",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os israelitas não podiam comer, em todas as suas moradas?",
+      "explanation": "Era estatuto perpétuo, em todas as moradas: nenhuma gordura nem nenhum sangue comereis.",
+      "bibleReference": "Levítico 3:17",
+      "answers": [
+        {
+          "text": "Nenhuma carne de ovelha ou de cabra",
+          "isCorrect": false
+        },
+        {
+          "text": "Nenhum pão sem levedura e sem sal",
+          "isCorrect": false
+        },
+        {
+          "text": "Nenhum cordeiro de menos de um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Nenhuma gordura nem nenhum sangue",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

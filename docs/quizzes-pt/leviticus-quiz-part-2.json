@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Levítico 2: a oferta de alimentos de farinha, azeite e incenso, sem levedura e com sal.",
+  "slug": "leviticus-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que devia ser a oferta de alimentos ao SENHOR, segundo o versículo 1?",
+      "explanation": "A oferta seria boa farinha, sobre a qual lançaria azeite e poria incenso.",
+      "bibleReference": "Levítico 2:1",
+      "answers": [
+        {
+          "text": "Um cordeiro sem mácula e sal",
+          "isCorrect": false
+        },
+        {
+          "text": "Pão levedado com mel",
+          "isCorrect": false
+        },
+        {
+          "text": "Uvas frescas e figos secos",
+          "isCorrect": false
+        },
+        {
+          "text": "Boa farinha, com azeite e incenso",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quanto da farinha com azeite e incenso o sacerdote tomava para fazer arder sobre o altar?",
+      "explanation": "O sacerdote tomava seu punho cheio de farinha e de azeite, com todo o incenso, e o fazia arder sobre o altar.",
+      "bibleReference": "Levítico 2:2",
+      "answers": [
+        {
+          "text": "Um efa inteiro de farinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu punho cheio",
+          "isCorrect": true
+        },
+        {
+          "text": "A metade de toda a farinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Toda ela, sem deixar sobra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem era a sobra da oferta de alimentos?",
+      "explanation": "A sobra da oferta seria de Arão e de seus filhos, coisa santíssima das ofertas queimadas ao SENHOR.",
+      "bibleReference": "Levítico 2:3",
+      "answers": [
+        {
+          "text": "De Arão e de seus filhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Do ofertante que a trouxe",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos anciãos da congregação",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos pobres que estivessem perto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como deviam ser as tortas da oferta cozida no forno?",
+      "explanation": "A oferta cozida no forno seria de tortas de boa farinha sem levedura, amassadas com azeite.",
+      "bibleReference": "Levítico 2:4",
+      "answers": [
+        {
+          "text": "Com levedura e amassadas com leite",
+          "isCorrect": false
+        },
+        {
+          "text": "De farinha de cevada, sem azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "De boa farinha sem levedura, amassadas com azeite",
+          "isCorrect": true
+        },
+        {
+          "text": "Com mel e sem incenso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se fazia com a oferta de farinha preparada em panela?",
+      "explanation": "A oferta preparada em panela seria partida em peças, com azeite espalhado sobre ela.",
+      "bibleReference": "Levítico 2:5-6",
+      "answers": [
+        {
+          "text": "Partia-se em peças e punha-se azeite",
+          "isCorrect": true
+        },
+        {
+          "text": "Cobria-se de mel e de levedura",
+          "isCorrect": false
+        },
+        {
+          "text": "Misturava-se com levedura e mel",
+          "isCorrect": false
+        },
+        {
+          "text": "Salpicava-se com o sangue do altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o ofertante fazia com a oferta feita destas coisas, ao trazê-la ao SENHOR?",
+      "explanation": "O ofertante trazia a oferta ao SENHOR e a apresentava ao sacerdote, o qual a chegava ao altar.",
+      "bibleReference": "Levítico 2:8",
+      "answers": [
+        {
+          "text": "Entregava-a a Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Apresentava-a ao sacerdote",
+          "isCorrect": true
+        },
+        {
+          "text": "Lançava-a diretamente no fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixava-a na porta do átrio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais duas coisas não podiam ser queimadas como oferta ao SENHOR?",
+      "explanation": "Nenhuma oferta seria com levedura, e de nenhuma coisa levedada nem de nenhum mel se queimaria oferta ao SENHOR.",
+      "bibleReference": "Levítico 2:11",
+      "answers": [
+        {
+          "text": "Azeite e incenso",
+          "isCorrect": false
+        },
+        {
+          "text": "Farinha e sal",
+          "isCorrect": false
+        },
+        {
+          "text": "Tortas e massas sem levedura",
+          "isCorrect": false
+        },
+        {
+          "text": "Coisa levedada e mel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que jamais podia faltar na oferta de alimentos?",
+      "explanation": "O texto diz que não faltaria jamais da oferta de alimentos o sal da aliança de teu Deus.",
+      "bibleReference": "Levítico 2:13",
+      "answers": [
+        {
+          "text": "A água da pia do átrio",
+          "isCorrect": false
+        },
+        {
+          "text": "O vinho das libações",
+          "isCorrect": false
+        },
+        {
+          "text": "O sal da aliança de teu Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "O leite das primícias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Na oferta das primícias, o que se tostava ao fogo?",
+      "explanation": "Quem oferecesse as primícias tostaria ao fogo as espigas verdes e ofereceria o grão esmigalhado.",
+      "bibleReference": "Levítico 2:14",
+      "answers": [
+        {
+          "text": "Pães já assados",
+          "isCorrect": false
+        },
+        {
+          "text": "As espigas verdes",
+          "isCorrect": true
+        },
+        {
+          "text": "Cachos de uvas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedaços de carne",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote fazia arder em memória da oferta das primícias?",
+      "explanation": "O sacerdote fazia arder, em memória, parte do grão esmigalhado e do azeite com todo o incenso.",
+      "bibleReference": "Levítico 2:16",
+      "answers": [
+        {
+          "text": "Parte do grão e do azeite, com todo o incenso",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente o incenso, sem grão nem azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo o grão, sem azeite nem incenso",
+          "isCorrect": false
+        },
+        {
+          "text": "Pães levedados com mel e sal",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

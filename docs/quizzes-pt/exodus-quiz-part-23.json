@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 23",
+  "description": "Dez perguntas sobre Êxodo 23: a justiça, o descanso do sétimo dia, as festas e as promessas de Deus para a terra.",
+  "slug": "exodus-quiz-part-23",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que se deve fazer ao encontrar o boi ou o asno extraviado do seu inimigo?",
+      "explanation": "O versículo manda trazer de volta o boi ou o asno extraviado do inimigo.",
+      "bibleReference": "Êxodo 23:4",
+      "answers": [
+        {
+          "text": "Trazê-lo de volta",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficar com ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendê-lo no mercado",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixá-lo onde está",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o texto, o que o suborno faz?",
+      "explanation": "O suborno cega aos que veem e perverte as palavras justas.",
+      "bibleReference": "Êxodo 23:8",
+      "answers": [
+        {
+          "text": "Dá sabedoria aos juízes e aos anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Traz paz e amizade entre os vizinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cega os que veem e perverte as palavras justas",
+          "isCorrect": true
+        },
+        {
+          "text": "Livra o inocente de todo mal e perigo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que razão o texto dá para não angustiar o estrangeiro?",
+      "explanation": "O texto diz que eles sabem como se acha a alma do estrangeiro, pois foram estrangeiros na terra do Egito.",
+      "bibleReference": "Êxodo 23:9",
+      "answers": [
+        {
+          "text": "O estrangeiro também adora ao Senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Os israelitas foram estrangeiros na terra do Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "O estrangeiro paga tributo ao povo de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "O estrangeiro é parente próximo de Abraão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se devia fazer com a terra no sétimo ano?",
+      "explanation": "No sétimo ano a terra ficaria vazia e liberada, para que comessem os pobres do povo.",
+      "bibleReference": "Êxodo 23:10-11",
+      "answers": [
+        {
+          "text": "Semeá-la com o dobro de sementes",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendê-la a algum estrangeiro rico",
+          "isCorrect": false
+        },
+        {
+          "text": "Cercá-la com um muro de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixá-la vazia e livre, para os pobres comerem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem deve tomar refrigério no sétimo dia, além do boi e do asno?",
+      "explanation": "No sétimo dia descansam o boi e o asno, e também o filho da serva e o estrangeiro tomam refrigério.",
+      "bibleReference": "Êxodo 23:12",
+      "answers": [
+        {
+          "text": "O filho da serva e o estrangeiro",
+          "isCorrect": true
+        },
+        {
+          "text": "Os sacerdotes e os anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os juízes e os mercadores",
+          "isCorrect": false
+        },
+        {
+          "text": "Os soldados e os guardas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas vezes por ano o Senhor mandou celebrar festa para ele?",
+      "explanation": "O Senhor diz: três vezes no ano me celebrareis festa.",
+      "bibleReference": "Êxodo 23:14",
+      "answers": [
+        {
+          "text": "Duas vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Três vezes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se devia comer durante os sete dias da festa dos pães ázimos?",
+      "explanation": "Durante sete dias comeriam pães sem levedura, no mês de Abibe.",
+      "bibleReference": "Êxodo 23:15",
+      "answers": [
+        {
+          "text": "Carne de cabrito",
+          "isCorrect": false
+        },
+        {
+          "text": "Pães sem levedura",
+          "isCorrect": true
+        },
+        {
+          "text": "Frutos secos",
+          "isCorrect": false
+        },
+        {
+          "text": "Pães de trigo novo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que não se devia cozer com o leite de sua mãe?",
+      "explanation": "O versículo diz: não cozerás o cabrito com o leite de sua mãe.",
+      "bibleReference": "Êxodo 23:19",
+      "answers": [
+        {
+          "text": "O cordeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "O bezerro",
+          "isCorrect": false
+        },
+        {
+          "text": "O cabrito",
+          "isCorrect": true
+        },
+        {
+          "text": "O pombinho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Senhor diz que envia diante de Israel para guardá-lo no caminho?",
+      "explanation": "O Senhor diz que envia o anjo diante deles para guardá-los no caminho e introduzi-los no lugar preparado.",
+      "bibleReference": "Êxodo 23:20",
+      "answers": [
+        {
+          "text": "Uma nuvem",
+          "isCorrect": false
+        },
+        {
+          "text": "Um profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Um exército",
+          "isCorrect": false
+        },
+        {
+          "text": "O anjo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o Senhor diz que enviará para lançar fora os heveus, os cananeus e os heteus?",
+      "explanation": "O Senhor diz que enviará a vespa diante deles para lançar fora esses povos.",
+      "bibleReference": "Êxodo 23:28",
+      "answers": [
+        {
+          "text": "A vespa",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma tempestade",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma praga de gafanhotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um exército de leões",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

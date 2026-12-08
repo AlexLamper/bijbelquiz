@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 24",
+  "description": "Dez perguntas sobre Êxodo 24: a aliança no Sinai, o sangue sobre o povo e Moisés na nuvem do monte por quarenta dias.",
+  "slug": "exodus-quiz-part-24",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantos anciãos de Israel foram chamados a subir ao Senhor com Arão, Nadabe e Abiú?",
+      "explanation": "O Senhor mandou subir Moisés, Arão, Nadabe, Abiú e setenta dos anciãos de Israel.",
+      "bibleReference": "Êxodo 24:1",
+      "answers": [
+        {
+          "text": "Quarenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Duzentos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era o único que podia chegar-se ao Senhor?",
+      "explanation": "Somente Moisés se chegaria ao Senhor; os outros não se aproximariam.",
+      "bibleReference": "Êxodo 24:2",
+      "answers": [
+        {
+          "text": "Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Nadabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Abiú",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o povo respondeu em uma voz quando Moisés contou todas as palavras do Senhor?",
+      "explanation": "Todo o povo respondeu em uma voz: Executaremos todas as palavras que o SENHOR disse.",
+      "bibleReference": "Êxodo 24:3",
+      "answers": [
+        {
+          "text": "Executaremos todas as palavras que o Senhor disse",
+          "isCorrect": true
+        },
+        {
+          "text": "Não queremos ouvir nenhuma palavra mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fale Moisés em nosso lugar por nós",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperaremos até o Senhor voltar a falar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas colunas Moisés levantou junto ao altar, ao pé do monte?",
+      "explanation": "Moisés edificou um altar e doze colunas, segundo as doze tribos de Israel.",
+      "bibleReference": "Êxodo 24:4",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": true
+        },
+        {
+          "text": "Três",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés leu aos ouvidos do povo?",
+      "explanation": "Moisés tomou o livro da aliança e leu aos ouvidos do povo.",
+      "bibleReference": "Êxodo 24:7",
+      "answers": [
+        {
+          "text": "As tábuas de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma carta de Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "O livro da aliança",
+          "isCorrect": true
+        },
+        {
+          "text": "O livro dos sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés disse ao salpicar o sangue sobre o povo?",
+      "explanation": "Moisés salpicou o sangue sobre o povo e disse que era o sangue da aliança que o SENHOR fez com eles.",
+      "bibleReference": "Êxodo 24:8",
+      "answers": [
+        {
+          "text": "Eis o sangue da aliança que o Senhor fez convosco",
+          "isCorrect": true
+        },
+        {
+          "text": "Eis o sangue do perdão de todos os pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "Eis o sangue que limpa o altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Eis o sangue do cordeiro da páscoa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que havia debaixo dos pés do Deus de Israel, segundo o que viram?",
+      "explanation": "Havia debaixo de seus pés como um pavimento de safira, semelhante ao céu quando está claro.",
+      "bibleReference": "Êxodo 24:10",
+      "answers": [
+        {
+          "text": "Como uma rocha escura e áspera",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um mar de vidro e cristal",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um chão de ouro puro",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um pavimento de safira",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem estava com os anciãos, segundo Moisés, enquanto ele subia ao monte?",
+      "explanation": "Moisés disse aos anciãos que Arão e Hur estavam com eles, e que quem tivesse negócios se chegasse a eles.",
+      "bibleReference": "Êxodo 24:14",
+      "answers": [
+        {
+          "text": "Josué e Calebe",
+          "isCorrect": false
+        },
+        {
+          "text": "Arão e Hur",
+          "isCorrect": true
+        },
+        {
+          "text": "Nadabe e Abiú",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés e Josué",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como era a aparência da glória do Senhor no cume do monte, aos olhos dos filhos de Israel?",
+      "explanation": "A aparência da glória do SENHOR era como um fogo abrasador no cume do monte.",
+      "bibleReference": "Êxodo 24:17",
+      "answers": [
+        {
+          "text": "Como um fogo abrasador",
+          "isCorrect": true
+        },
+        {
+          "text": "Como uma nuvem branca",
+          "isCorrect": false
+        },
+        {
+          "text": "Como uma estrela brilhante",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um vento forte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto tempo Moisés esteve no monte?",
+      "explanation": "Moisés entrou na nuvem, subiu ao monte e esteve ali quarenta dias e quarenta noites.",
+      "bibleReference": "Êxodo 24:18",
+      "answers": [
+        {
+          "text": "Sete dias e sete noites",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis dias e seis noites",
+          "isCorrect": false
+        },
+        {
+          "text": "Três dias e três noites",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias e quarenta noites",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

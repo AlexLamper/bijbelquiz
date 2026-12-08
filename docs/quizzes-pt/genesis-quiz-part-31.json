@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 31",
+  "description": "Dez perguntas sobre Gênesis 31: a partida de Jacó de Labão, os ídolos de Raquel e a aliança em Gileade.",
+  "slug": "genesis-quiz-part-31",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que os filhos de Labão diziam sobre Jacó?",
+      "explanation": "Os filhos de Labão diziam que Jacó tomou tudo o que era de seu pai e adquiriu toda aquela grandeza.",
+      "bibleReference": "Gênesis 31:1",
+      "answers": [
+        {
+          "text": "Que tomou tudo o que era do pai deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Que lhes devia o salário de muitos anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era um falso profeta em Harã",
+          "isCorrect": false
+        },
+        {
+          "text": "Que havia roubado os ídolos de Labão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR mandou Jacó fazer?",
+      "explanation": "O SENHOR disse a Jacó: Volta-te à terra de teus pais, e à tua parentela; que eu serei contigo.",
+      "bibleReference": "Gênesis 31:3",
+      "answers": [
+        {
+          "text": "Ficar em Harã por mais sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir a Seir ao encontro de Esaú",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedir um novo salário a Labão",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltar à terra de seus pais e à sua parentela",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantas vezes Jacó disse que seu sogro lhe mudou o salário?",
+      "explanation": "Jacó disse que seu pai o enganou e lhe mudou o salário dez vezes.",
+      "bibleReference": "Gênesis 31:7",
+      "answers": [
+        {
+          "text": "Três vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez vezes",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte vezes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Raquel furtou de seu pai enquanto ele tosquiava as ovelhas?",
+      "explanation": "O versículo 19 diz que Labão foi tosquiar suas ovelhas e Raquel furtou os ídolos de seu pai.",
+      "bibleReference": "Gênesis 31:19",
+      "answers": [
+        {
+          "text": "Os camelos",
+          "isCorrect": false
+        },
+        {
+          "text": "A tenda",
+          "isCorrect": false
+        },
+        {
+          "text": "Os ídolos",
+          "isCorrect": true
+        },
+        {
+          "text": "As roupas de festa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos dias de caminho Labão andou atrás de Jacó até alcançá-lo no monte de Gileade?",
+      "explanation": "Labão foi atrás de Jacó caminho de sete dias e o alcançou no monte de Gileade.",
+      "bibleReference": "Gênesis 31:23",
+      "answers": [
+        {
+          "text": "Um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatorze dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deus disse a Labão em sonhos àquela noite?",
+      "explanation": "Deus disse a Labão: Guarda-te que não fales a Jacó descomedidamente.",
+      "bibleReference": "Gênesis 31:24",
+      "answers": [
+        {
+          "text": "Que devolvesse as filhas a Jacó logo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que matasse Jacó no monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que desse metade de seu gado a Jacó",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não falasse a Jacó descomedidamente",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde Raquel escondeu os ídolos?",
+      "explanation": "Raquel pôs os ídolos em uma albarda de camelo e sentou-se sobre eles.",
+      "bibleReference": "Gênesis 31:34",
+      "answers": [
+        {
+          "text": "Debaixo de um carvalho, no monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Na tenda de Lia, entre as roupas",
+          "isCorrect": false
+        },
+        {
+          "text": "Numa albarda de camelo, sentando-se sobre eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Dentro de um poço, no vale",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quantos anos Jacó disse que serviu Labão pelas duas filhas dele?",
+      "explanation": "Jacó disse que serviu catorze anos por suas duas filhas e seis anos por seu gado.",
+      "bibleReference": "Gênesis 31:41",
+      "answers": [
+        {
+          "text": "Catorze anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Seis anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que nome Jacó deu ao amontoado de pedras?",
+      "explanation": "O versículo 47 diz que Labão o chamou Jegar-Saaduta, e Jacó o chamou Galeede.",
+      "bibleReference": "Gênesis 31:46-47",
+      "answers": [
+        {
+          "text": "Jegar-Saaduta",
+          "isCorrect": false
+        },
+        {
+          "text": "Betel",
+          "isCorrect": false
+        },
+        {
+          "text": "Maanaim",
+          "isCorrect": false
+        },
+        {
+          "text": "Galeede",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Labão fez de manhã, antes de voltar a seu lugar?",
+      "explanation": "Labão levantou-se de manhã, beijou seus filhos e suas filhas, e os abençoou.",
+      "bibleReference": "Gênesis 31:55",
+      "answers": [
+        {
+          "text": "Destruiu o amontoado de pedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofereceu sacrifícios no monte de Gileade",
+          "isCorrect": false
+        },
+        {
+          "text": "Beijou seus filhos e filhas e os abençoou",
+          "isCorrect": true
+        },
+        {
+          "text": "Levou as filhas de volta consigo para Harã",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

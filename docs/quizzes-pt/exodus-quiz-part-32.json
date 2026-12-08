@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 32",
+  "description": "Dez perguntas sobre Êxodo 32: o bezerro de ouro, a oração de Moisés, as tábuas quebradas e o pecado do povo.",
+  "slug": "exodus-quiz-part-32",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o povo pediu a Arão quando Moisés tardava em descer do monte?",
+      "explanation": "O povo disse a Arão: Levanta-te, faze-nos deuses que vão adiante de nós.",
+      "bibleReference": "Êxodo 32:1",
+      "answers": [
+        {
+          "text": "Que subisse ao monte para buscar Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fizesse deuses que fossem adiante deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Que os levasse de volta ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que oferecesse um holocausto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Arão mandou o povo trazer a ele?",
+      "explanation": "Arão pediu que separassem os pendentes de ouro das orelhas das mulheres, dos filhos e das filhas.",
+      "bibleReference": "Êxodo 32:2",
+      "answers": [
+        {
+          "text": "Os melhores animais dos rebanhos",
+          "isCorrect": false
+        },
+        {
+          "text": "As pedras de ônix dos ombros",
+          "isCorrect": false
+        },
+        {
+          "text": "Toda a prata guardada no acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pendentes de ouro das orelhas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que figura Arão fez com o ouro?",
+      "explanation": "Arão tomou o ouro, formou-o com buril e fez um bezerro de fundição.",
+      "bibleReference": "Êxodo 32:4",
+      "answers": [
+        {
+          "text": "Um bezerro de fundição",
+          "isCorrect": true
+        },
+        {
+          "text": "Um carneiro de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma serpente de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma águia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Arão anunciou depois de edificar um altar diante do bezerro?",
+      "explanation": "Arão edificou um altar diante do bezerro e disse: Amanhã será festa ao SENHOR.",
+      "bibleReference": "Êxodo 32:5",
+      "answers": [
+        {
+          "text": "Que Moisés já estava voltando do monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no dia seguinte haveria um jejum",
+          "isCorrect": false
+        },
+        {
+          "text": "Que no dia seguinte seria festa ao Senhor",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o povo deveria partir naquela noite",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Senhor disse a Moisés que faria com ele, depois de consumir o povo?",
+      "explanation": "O Senhor disse a Moisés que se acendesse seu furor neles e os consumisse, e que a ele poria sobre grande gente.",
+      "bibleReference": "Êxodo 32:10",
+      "answers": [
+        {
+          "text": "Faria dele rei do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandaria que voltasse ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Poria Moisés sobre grande gente",
+          "isCorrect": true
+        },
+        {
+          "text": "Daria a ele o lugar de Arão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem Moisés pediu ao Senhor que se lembrasse?",
+      "explanation": "Moisés pediu: Lembra-te de Abraão, de Isaque e de Israel, teus servos.",
+      "bibleReference": "Êxodo 32:13",
+      "answers": [
+        {
+          "text": "De Abraão, Isaque e Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "De Noé, Sem e Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "De Adão, Noé e Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "De José, Arão e Josué",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Josué disse a Moisés que ouvia no campo?",
+      "explanation": "Ao ouvir o clamor do povo, Josué disse a Moisés: Barulho de batalha há no campo.",
+      "bibleReference": "Êxodo 32:17",
+      "answers": [
+        {
+          "text": "Cantorias de louvor",
+          "isCorrect": false
+        },
+        {
+          "text": "Choro de mulheres",
+          "isCorrect": false
+        },
+        {
+          "text": "O toque de uma trombeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Barulho de batalha",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés fez com o pó do bezerro que moeu?",
+      "explanation": "Moisés queimou o bezerro, moeu-o até reduzi-lo a pó, espalhou sobre as águas e deu-o a beber aos filhos de Israel.",
+      "bibleReference": "Êxodo 32:20",
+      "answers": [
+        {
+          "text": "Enterrou-o ao pé do monte, longe do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Espalhou sobre as águas e deu a beber aos filhos de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Pôs sobre o altar como oferta ao Senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardou no tabernáculo para o povo ver",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que tribo se juntou a Moisés quando ele perguntou à porta do acampamento quem era do Senhor?",
+      "explanation": "Moisés perguntou: Quem é do SENHOR? E juntaram-se com ele todos os filhos de Levi.",
+      "bibleReference": "Êxodo 32:26",
+      "answers": [
+        {
+          "text": "Os filhos de Levi",
+          "isCorrect": true
+        },
+        {
+          "text": "Os filhos de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Os filhos de Dã",
+          "isCorrect": false
+        },
+        {
+          "text": "Os filhos de Benjamim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés pediu ao Senhor se ele não perdoasse o pecado do povo?",
+      "explanation": "Moisés pediu que o Senhor perdoasse o pecado do povo e, se não, que o apagasse do livro que escreveu.",
+      "bibleReference": "Êxodo 32:32",
+      "answers": [
+        {
+          "text": "Que o fizesse chefe sobre grande gente",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o livrasse do furor do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhe desse novas tábuas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o apagasse do livro que ele escreveu",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

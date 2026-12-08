@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Levítico 5: pecados por omissão, por impureza e por juramento, e as ofertas de expiação e de culpa.",
+  "slug": "leviticus-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que acontecia à testemunha que ouvia a voz do que jurou e, tendo visto ou sabido, não o denunciava?",
+      "explanation": "Se a testemunha não denunciasse, ela levaria seu pecado.",
+      "bibleReference": "Levítico 5:1",
+      "answers": [
+        {
+          "text": "Era perdoada de imediato",
+          "isCorrect": false
+        },
+        {
+          "text": "Levava seu pecado",
+          "isCorrect": true
+        },
+        {
+          "text": "Pagava o quinto ao sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Era expulsa do acampamento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que, ao ser tocado, tornava a pessoa impura, ainda que ela não o soubesse?",
+      "explanation": "A pessoa que tocasse corpo morto de animal impuro, ainda que não o soubesse, seria impura.",
+      "bibleReference": "Levítico 5:2",
+      "answers": [
+        {
+          "text": "O altar do holocausto",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordeiro sem mácula",
+          "isCorrect": false
+        },
+        {
+          "text": "O véu do santuário",
+          "isCorrect": false
+        },
+        {
+          "text": "O corpo morto de um animal impuro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que devia fazer quem pecasse em alguma dessas coisas?",
+      "explanation": "Quando pecasse em alguma destas coisas, confessaria aquilo em que pecou.",
+      "bibleReference": "Levítico 5:5",
+      "answers": [
+        {
+          "text": "Confessar aquilo em que pecou",
+          "isCorrect": true
+        },
+        {
+          "text": "Fugir para fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficar em silêncio diante de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Jurar de novo diante do SENHOR",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que oferta de expiação trazia ao SENHOR quem pecou?",
+      "explanation": "Para sua expiação trazia uma fêmea dos rebanhos, uma cordeira ou uma cabra, como oferta de expiação.",
+      "bibleReference": "Levítico 5:6",
+      "answers": [
+        {
+          "text": "Um bezerro macho do gado vacum",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode macho dos rebanhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma fêmea dos rebanhos, cordeira ou cabra",
+          "isCorrect": true
+        },
+        {
+          "text": "Um boi inteiro e sem mácula",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Se não lhe alcançasse para um cordeiro, o que trazia?",
+      "explanation": "Se não lhe alcançasse para um cordeiro, trazia duas rolinhas ou dois pombinhos, um para expiação e outro para holocausto.",
+      "bibleReference": "Levítico 5:7",
+      "answers": [
+        {
+          "text": "Dois bezerros do gado vacum",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas cabras dos rebanhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas rolinhas ou dois pombinhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois bodes machos sem defeito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Se nem para duas aves lhe alcançasse, o que trazia o que pecou?",
+      "explanation": "Trazia a décima parte de um efa de boa farinha por expiação, sem azeite nem incenso.",
+      "bibleReference": "Levítico 5:11",
+      "answers": [
+        {
+          "text": "A décima parte de um efa de boa farinha",
+          "isCorrect": true
+        },
+        {
+          "text": "Meio siclo de prata do santuário",
+          "isCorrect": false
+        },
+        {
+          "text": "Um punhado de sal da aliança",
+          "isCorrect": false
+        },
+        {
+          "text": "Um efa inteiro de cevada moída",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem era o excedente da oferta de farinha de expiação?",
+      "explanation": "O excedente seria do sacerdote, como a oferta de alimentos.",
+      "bibleReference": "Levítico 5:13",
+      "answers": [
+        {
+          "text": "Do ofertante",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Do sacerdote",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que animal sem mácula trazia quem pecasse por acidente nas coisas santificadas ao SENHOR?",
+      "explanation": "Quem pecasse por acidente nas coisas santificadas trazia um carneiro sem mácula dos rebanhos.",
+      "bibleReference": "Levítico 5:15",
+      "answers": [
+        {
+          "text": "Um bezerro sem mácula do gado",
+          "isCorrect": false
+        },
+        {
+          "text": "Um carneiro sem mácula dos rebanhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma cabra fêmea sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode macho sem defeito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acrescentava ao pagar aquilo das coisas santas em que havia pecado?",
+      "explanation": "Pagava o que devia das coisas santas e acrescentava a ele o quinto, e o dava ao sacerdote.",
+      "bibleReference": "Levítico 5:16",
+      "answers": [
+        {
+          "text": "O quinto",
+          "isCorrect": true
+        },
+        {
+          "text": "A metade",
+          "isCorrect": false
+        },
+        {
+          "text": "O dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "O décimo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 17, o que era quem fazia o que o SENHOR proibiu, ainda sem fazê-lo de propósito?",
+      "explanation": "Mesmo sem fazê-lo de propósito, a pessoa era culpável e levaria seu pecado.",
+      "bibleReference": "Levítico 5:17",
+      "answers": [
+        {
+          "text": "Inocente, por não ter intenção",
+          "isCorrect": false
+        },
+        {
+          "text": "Livre, se pagasse o quinto",
+          "isCorrect": false
+        },
+        {
+          "text": "Livre, se ninguém o soubesse",
+          "isCorrect": false
+        },
+        {
+          "text": "Culpável, e levaria seu pecado",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

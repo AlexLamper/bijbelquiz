@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 11",
+  "description": "Dez perguntas sobre Êxodo 11: a última praga anunciada contra o Egito e a morte dos primogênitos.",
+  "slug": "exodus-quiz-part-11",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o SENHOR disse a Moisés que traria ainda sobre Faraó e sobre o Egito?",
+      "explanation": "O SENHOR disse que traria ainda mais uma praga sobre Faraó e sobre o Egito, depois da qual Faraó deixaria o povo ir.",
+      "bibleReference": "Êxodo 11:1",
+      "answers": [
+        {
+          "text": "Um exército estrangeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Mais uma praga",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete anos de seca",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma guerra contra Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR mandou o povo pedir a seus vizinhos?",
+      "explanation": "O povo devia pedir a seus vizinhos objetos de prata e de ouro.",
+      "bibleReference": "Êxodo 11:2",
+      "answers": [
+        {
+          "text": "Ovelhas e bois novos",
+          "isCorrect": false
+        },
+        {
+          "text": "Trigo e azeite puro",
+          "isCorrect": false
+        },
+        {
+          "text": "Cavalos e carros de guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Objetos de prata e de ouro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Moisés era visto na terra do Egito, aos olhos dos servos de Faraó e do povo?",
+      "explanation": "O texto diz que Moisés era muito grande homem na terra do Egito, aos olhos dos servos de Faraó e do povo.",
+      "bibleReference": "Êxodo 11:3",
+      "answers": [
+        {
+          "text": "Como um homem muito grande",
+          "isCorrect": true
+        },
+        {
+          "text": "Como um estrangeiro sem valor",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um inimigo perigoso",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um juiz severo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que horas o SENHOR disse que sairia por meio do Egito?",
+      "explanation": "Moisés anunciou que o SENHOR sairia por meio do Egito à meia-noite.",
+      "bibleReference": "Êxodo 11:4",
+      "answers": [
+        {
+          "text": "Ao amanhecer",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao meio-dia",
+          "isCorrect": false
+        },
+        {
+          "text": "À meia-noite",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao entardecer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O juízo atingiria do primogênito de Faraó até o primogênito de quem?",
+      "explanation": "Morreria todo primogênito, desde o de Faraó que se assenta no trono até o da serva que está atrás do moinho.",
+      "bibleReference": "Êxodo 11:5",
+      "answers": [
+        {
+          "text": "Do pastor no campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Da serva que está atrás do moinho",
+          "isCorrect": true
+        },
+        {
+          "text": "Do sacerdote do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Do soldado do exército",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR disse que seria o clamor em toda a terra do Egito?",
+      "explanation": "O SENHOR disse que haveria grande clamor por toda a terra do Egito, qual nunca foi, nem jamais será.",
+      "bibleReference": "Êxodo 11:6",
+      "answers": [
+        {
+          "text": "Um clamor pequeno, logo esquecido",
+          "isCorrect": false
+        },
+        {
+          "text": "Um clamor só na casa de Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Um clamor igual ao das pragas anteriores",
+          "isCorrect": false
+        },
+        {
+          "text": "Um clamor como nunca houve nem haverá",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que nem um cão faria entre os filhos de Israel, para que soubessem que o SENHOR faz diferença entre egípcios e israelitas?",
+      "explanation": "Entre os filhos de Israel, nem um cão moveria sua língua, para que soubessem que o SENHOR faz diferença entre os egípcios e os israelitas.",
+      "bibleReference": "Êxodo 11:7",
+      "answers": [
+        {
+          "text": "Mover a língua",
+          "isCorrect": true
+        },
+        {
+          "text": "Entrar nas casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sair do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Comer carne",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Moisés saiu da presença de Faraó?",
+      "explanation": "O texto diz que Moisés saiu da presença de Faraó muito irado.",
+      "bibleReference": "Êxodo 11:8",
+      "answers": [
+        {
+          "text": "Muito alegre",
+          "isCorrect": false
+        },
+        {
+          "text": "Chorando de tristeza",
+          "isCorrect": false
+        },
+        {
+          "text": "Muito irado",
+          "isCorrect": true
+        },
+        {
+          "text": "Em silêncio e com medo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o SENHOR disse que Faraó não os ouviria?",
+      "explanation": "O SENHOR disse que Faraó não os ouviria para que suas maravilhas se multiplicassem na terra do Egito.",
+      "bibleReference": "Êxodo 11:9",
+      "answers": [
+        {
+          "text": "Porque Faraó estava gravemente doente",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os anciãos não apoiavam Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Arão havia falhado na missão",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que suas maravilhas se multiplicassem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem havia endurecido o coração de Faraó, apesar dos prodígios feitos por Moisés e Arão?",
+      "explanation": "Moisés e Arão fizeram todos aqueles prodígios diante de Faraó, mas o SENHOR havia endurecido o coração de Faraó.",
+      "bibleReference": "Êxodo 11:10",
+      "answers": [
+        {
+          "text": "Os servos de Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "O SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Os sacerdotes do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Arão",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

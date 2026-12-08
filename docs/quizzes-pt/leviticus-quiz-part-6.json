@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre Levítico 6: a restituição do que se tomou, e as leis do holocausto, da oferta de farinha e da expiação.",
+  "slug": "leviticus-quiz-part-6",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que devia fazer quem negasse a seu próximo o depositado, ou roubasse ou extorquisse?",
+      "explanation": "Havendo pecado, restituiria aquilo que roubou, o depósito, a extorsão ou o perdido que achou.",
+      "bibleReference": "Levítico 6:2-4",
+      "answers": [
+        {
+          "text": "Calar-se sobre o ocorrido",
+          "isCorrect": false
+        },
+        {
+          "text": "Dar a metade ao sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançar tudo ao fogo do altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Restituir o que roubou",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quanto acrescentava ao restituir por inteiro o que havia jurado falsamente?",
+      "explanation": "Restituía por inteiro e acrescentava a quinta parte, que pagaria àquele a quem pertencia.",
+      "bibleReference": "Levítico 6:5",
+      "answers": [
+        {
+          "text": "A metade do valor",
+          "isCorrect": false
+        },
+        {
+          "text": "A quinta parte",
+          "isCorrect": true
+        },
+        {
+          "text": "O dobro do valor",
+          "isCorrect": false
+        },
+        {
+          "text": "A décima parte do valor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que oferta trazia ao SENHOR para a expiação?",
+      "explanation": "Por sua expiação trazia ao SENHOR um carneiro sem mácula dos rebanhos, ao sacerdote.",
+      "bibleReference": "Levítico 6:6",
+      "answers": [
+        {
+          "text": "Um carneiro sem mácula dos rebanhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Um bezerro sem mácula do gado",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode macho sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas rolinhas ou dois pombinhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo o holocausto se queimava sobre o altar?",
+      "explanation": "O holocausto se queimava sobre o altar toda a noite até a manhã.",
+      "bibleReference": "Levítico 6:9",
+      "answers": [
+        {
+          "text": "Somente ao meio-dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Durante sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Toda a noite até a manhã",
+          "isCorrect": true
+        },
+        {
+          "text": "Só durante o sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote vestia ao tirar as cinzas do altar?",
+      "explanation": "O sacerdote punha sua vestimenta de linho e vestia calções de linho sobre sua carne.",
+      "bibleReference": "Levítico 6:10",
+      "answers": [
+        {
+          "text": "Sua vestimenta de linho e calções de linho",
+          "isCorrect": true
+        },
+        {
+          "text": "Roupa de pelo de cabras e couro",
+          "isCorrect": false
+        },
+        {
+          "text": "Vestes de couro vermelho de carneiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Roupa de azul, púrpura e carmesim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote punha no altar cada manhã, para o fogo não se apagar?",
+      "explanation": "O fogo sobre o altar não deveria se apagar, mas o sacerdote porá nele lenha cada manhã.",
+      "bibleReference": "Levítico 6:12",
+      "answers": [
+        {
+          "text": "Incenso",
+          "isCorrect": false
+        },
+        {
+          "text": "Lenha",
+          "isCorrect": true
+        },
+        {
+          "text": "Azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Sal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Arão e seus filhos comiam o excedente da oferta de farinha, sem levedura?",
+      "explanation": "Sem levedura se comeria no lugar santo, no átrio do tabernáculo do testemunho.",
+      "bibleReference": "Levítico 6:16",
+      "answers": [
+        {
+          "text": "Fora do acampamento, em lugar limpo",
+          "isCorrect": false
+        },
+        {
+          "text": "Em suas moradas, com suas famílias",
+          "isCorrect": false
+        },
+        {
+          "text": "Diante do véu, dentro do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "No lugar santo, no átrio do tabernáculo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como era dividida a décima parte de um efa de boa farinha da oferta perpétua de Arão e seus filhos?",
+      "explanation": "Era a décima parte de um efa de boa farinha, a metade à manhã e a metade à tarde.",
+      "bibleReference": "Levítico 6:20",
+      "answers": [
+        {
+          "text": "Tudo ao meio-dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Um terço à manhã e dois terços à tarde",
+          "isCorrect": false
+        },
+        {
+          "text": "A metade à manhã e a metade à tarde",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma parte em cada sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecia com a vasilha de barro em que fosse cozida a carne da expiação?",
+      "explanation": "A vasilha de barro em que fosse cozida seria quebrada; se fosse de metal, esfregada e lavada com água.",
+      "bibleReference": "Levítico 6:28",
+      "answers": [
+        {
+          "text": "Era lavada com água",
+          "isCorrect": false
+        },
+        {
+          "text": "Era quebrada",
+          "isCorrect": true
+        },
+        {
+          "text": "Era enterrada",
+          "isCorrect": false
+        },
+        {
+          "text": "Era guardada no tabernáculo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se fazia com a expiação cujo sangue se metesse no tabernáculo para reconciliar no santuário?",
+      "explanation": "De nenhuma expiação cujo sangue se metesse no tabernáculo se comeria: ao fogo seria queimada.",
+      "bibleReference": "Levítico 6:30",
+      "answers": [
+        {
+          "text": "Era queimada ao fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Era comida por Arão e seus filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Era dada aos pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Era guardada para o dia seguinte",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

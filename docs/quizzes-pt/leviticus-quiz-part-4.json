@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Levítico 4: as ofertas de expiação por pecados cometidos por acidente, do sacerdote ao povo comum.",
+  "slug": "leviticus-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Em que caso valia a oferta de expiação descrita no versículo 2?",
+      "explanation": "O SENHOR falou de quando alguma pessoa pecasse por acidente em algum dos mandamentos sobre coisas que não se devem fazer.",
+      "bibleReference": "Levítico 4:2",
+      "answers": [
+        {
+          "text": "Quando alguém pecasse de propósito contra o próximo",
+          "isCorrect": false
+        },
+        {
+          "text": "Quando alguém tocasse num corpo morto sem saber",
+          "isCorrect": false
+        },
+        {
+          "text": "Quando alguém pecasse por acidente contra algum mandamento",
+          "isCorrect": true
+        },
+        {
+          "text": "Quando alguém faltasse ao sábado do SENHOR",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que oferta devia trazer o sacerdote ungido que pecasse?",
+      "explanation": "O sacerdote ungido oferecia ao SENHOR um bezerro sem mácula para expiação.",
+      "bibleReference": "Levítico 4:3",
+      "answers": [
+        {
+          "text": "Um bezerro sem mácula",
+          "isCorrect": true
+        },
+        {
+          "text": "Um bode macho",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma cabra sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordeiro fêmea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas vezes o sacerdote espargia do sangue diante do SENHOR, até o véu do santuário?",
+      "explanation": "O sacerdote molhava o dedo no sangue e espargia daquele sangue sete vezes diante do SENHOR, até o véu do santuário.",
+      "bibleReference": "Levítico 4:6",
+      "answers": [
+        {
+          "text": "Uma vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Três vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete vezes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde lançava todo o sangue do bezerro?",
+      "explanation": "Lançava todo o sangue do bezerro ao pé do altar do holocausto, à porta do tabernáculo do testemunho.",
+      "bibleReference": "Levítico 4:7",
+      "answers": [
+        {
+          "text": "No lugar das cinzas fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao pé do altar do holocausto",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre o véu do santuário",
+          "isCorrect": false
+        },
+        {
+          "text": "Na porta do átrio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde levava o resto do bezerro para ser queimado?",
+      "explanation": "Todo o bezerro era levado fora do acampamento, a um lugar limpo onde se lançam as cinzas, e queimado ao fogo sobre a lenha.",
+      "bibleReference": "Levítico 4:11-12",
+      "answers": [
+        {
+          "text": "Para dentro do tabernáculo, atrás do véu",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o altar do incenso, diante do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a porta do tabernáculo, junto à pia",
+          "isCorrect": false
+        },
+        {
+          "text": "Para fora do acampamento, a um lugar limpo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem punha as mãos sobre a cabeça do bezerro, quando toda a congregação de Israel errasse?",
+      "explanation": "Os anciãos da congregação punham suas mãos sobre a cabeça do bezerro diante do SENHOR.",
+      "bibleReference": "Levítico 4:13-15",
+      "answers": [
+        {
+          "text": "Os filhos de Arão, sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anciãos da congregação",
+          "isCorrect": true
+        },
+        {
+          "text": "O príncipe do povo de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés, diante de todo o povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que oferta trazia o príncipe que pecasse por acidente?",
+      "explanation": "O príncipe apresentaria por sua oferta um bode macho sem defeito.",
+      "bibleReference": "Levítico 4:22-23",
+      "answers": [
+        {
+          "text": "Um bode macho sem defeito",
+          "isCorrect": true
+        },
+        {
+          "text": "Um bezerro sem mácula",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma cabra fêmea sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Um carneiro dos rebanhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que oferta trazia uma pessoa comum do povo que pecasse por acidente?",
+      "explanation": "A pessoa comum trazia por sua oferta uma fêmea das cabras, uma cabra sem defeito.",
+      "bibleReference": "Levítico 4:27-28",
+      "answers": [
+        {
+          "text": "Um bode macho sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bezerro do gado sem mácula",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma cabra fêmea sem defeito",
+          "isCorrect": true
+        },
+        {
+          "text": "Duas rolinhas ou dois pombinhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Se a pessoa comum trouxesse cordeiro como oferta pelo pecado, como devia ser?",
+      "explanation": "Se trouxesse cordeiro para sua oferta pelo pecado, fêmea sem defeito traria.",
+      "bibleReference": "Levítico 4:32",
+      "answers": [
+        {
+          "text": "Macho sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Fêmea sem defeito",
+          "isCorrect": true
+        },
+        {
+          "text": "Macho ou fêmea, sem importar o defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordeiro já adulto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecia à pessoa depois que o sacerdote fazia expiação de seu pecado com o cordeiro?",
+      "explanation": "O sacerdote lhe faria expiação do pecado que cometera, e ela seria perdoada.",
+      "bibleReference": "Levítico 4:35",
+      "answers": [
+        {
+          "text": "Era perdoada",
+          "isCorrect": true
+        },
+        {
+          "text": "Era expulsa do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Tornava-se sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Devia trazer outra oferta cada manhã",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

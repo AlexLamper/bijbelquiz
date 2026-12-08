@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 14",
+  "description": "Dez perguntas sobre Levítico 14: a purificação do leproso, as ofertas do oitavo dia e a lepra nas casas.",
+  "slug": "leviticus-quiz-part-14",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde o sacerdote ia ver se a praga da lepra do leproso estava sã?",
+      "explanation": "O sacerdote saía para fora do acampamento e olhava a praga.",
+      "bibleReference": "Levítico 14:3",
+      "answers": [
+        {
+          "text": "À porta do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa do leproso",
+          "isCorrect": false
+        },
+        {
+          "text": "Fora do acampamento",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto ao altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se fazia com a ave viva depois de espargir sete vezes sobre o que se purificava?",
+      "explanation": "O sacerdote soltava a ave viva sobre a face do campo.",
+      "bibleReference": "Levítico 14:7",
+      "answers": [
+        {
+          "text": "Era solta sobre a face do campo",
+          "isCorrect": true
+        },
+        {
+          "text": "Era oferecida no altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Era morta junto ao altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Era entregue ao sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "No sétimo dia, o que devia raspar quem se purificava?",
+      "explanation": "No sétimo dia ele raspava todo o pelo: a cabeça, a barba e as sobrancelhas.",
+      "bibleReference": "Levítico 14:9",
+      "answers": [
+        {
+          "text": "Só o cabelo da cabeça e a barba",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente a barba e as sobrancelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Apenas as sobrancelhas e a cabeça",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo o pelo: cabeça, barba e sobrancelhas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que quem se purificava tomava no oitavo dia, além da farinha e do azeite?",
+      "explanation": "No oitavo dia tomava dois cordeiros sem defeito e uma cordeira de ano sem mácula.",
+      "bibleReference": "Levítico 14:10",
+      "answers": [
+        {
+          "text": "Três cordeiros e uma cordeira de ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois cordeiros sem defeito e uma cordeira de ano",
+          "isCorrect": true
+        },
+        {
+          "text": "Um boi e dois carneiros sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois bodes sem defeito e uma rolinha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o sacerdote punha o sangue do sacrifício pela culpa em quem se purificava?",
+      "explanation": "Punha o sangue na ponta da orelha direita, no polegar da mão direita e no polegar do pé direito.",
+      "bibleReference": "Levítico 14:14",
+      "answers": [
+        {
+          "text": "Na testa, no peito e nos dois joelhos do homem",
+          "isCorrect": false
+        },
+        {
+          "text": "Na cabeça, nos ombros e na palma da mão esquerda",
+          "isCorrect": false
+        },
+        {
+          "text": "Na ponta da orelha direita e nos polegares da mão e do pé direitos",
+          "isCorrect": true
+        },
+        {
+          "text": "No peito, na língua e no polegar da mão esquerda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote fazia com o azeite que restava em sua mão?",
+      "explanation": "Punha o que restava do azeite sobre a cabeça do que se purificava.",
+      "bibleReference": "Levítico 14:18",
+      "answers": [
+        {
+          "text": "Punha sobre a cabeça do que se purificava",
+          "isCorrect": true
+        },
+        {
+          "text": "Derramava sobre o altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixava à porta do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Derramava sobre o cordeiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o pobre trazia para a expiação pelo pecado e para o holocausto?",
+      "explanation": "O pobre trazia duas rolinhas ou dois pombinhos: um para expiação pelo pecado e outro para holocausto.",
+      "bibleReference": "Levítico 14:21-22",
+      "answers": [
+        {
+          "text": "Dois bodes sem defeito e farinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas rolinhas ou dois pombinhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois bezerros sem mácula, de ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas cordeiras de ano sem mácula",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o sacerdote mandava despejar a casa antes de entrar para olhar a praga?",
+      "explanation": "Para que não fosse contaminado tudo o que estava na casa.",
+      "bibleReference": "Levítico 14:36",
+      "answers": [
+        {
+          "text": "Para limpar o chão e as paredes da casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que os vizinhos não soubessem da praga",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que o sacerdote não visse os móveis",
+          "isCorrect": false
+        },
+        {
+          "text": "Para não contaminar tudo o que estava na casa",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se fazia se a praga voltasse à casa depois de rebocada e se estendesse?",
+      "explanation": "A casa era derrubada, com suas pedras e madeiros, e levada para fora da cidade, a lugar impuro.",
+      "bibleReference": "Levítico 14:43-45",
+      "answers": [
+        {
+          "text": "Rebocar a casa outra vez com barro novo",
+          "isCorrect": false
+        },
+        {
+          "text": "Fechá-la outra vez por um ano inteiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Derrubar a casa e levar tudo para fora da cidade",
+          "isCorrect": true
+        },
+        {
+          "text": "Queimar toda a casa por dentro e fora",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote tomava para limpar a casa depois que a praga sarou?",
+      "explanation": "Para limpar a casa tomava duas aves, pau de cedro, carmesim e hissopo.",
+      "bibleReference": "Levítico 14:48-49",
+      "answers": [
+        {
+          "text": "Duas aves, pau de cedro, carmesim e hissopo",
+          "isCorrect": true
+        },
+        {
+          "text": "Um cordeiro, um logue de azeite e farinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas rolinhas, um bezerro e um carneiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Água do rio, sal e um cordeiro de ano",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

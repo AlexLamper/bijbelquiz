@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 31",
+  "description": "Dez perguntas sobre Êxodo 31: Bezalel e Aoliabe, os artesãos do tabernáculo, o sábado como sinal e as duas tábuas do testemunho.",
+  "slug": "exodus-quiz-part-31",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que tribo era Bezalel, filho de Uri?",
+      "explanation": "O Senhor chamou pelo nome a Bezalel, filho de Uri, filho de Hur, da tribo de Judá.",
+      "bibleReference": "Êxodo 31:2",
+      "answers": [
+        {
+          "text": "Judá",
+          "isCorrect": true
+        },
+        {
+          "text": "Dã",
+          "isCorrect": false
+        },
+        {
+          "text": "Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "Benjamim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que o Senhor encheu Bezalel?",
+      "explanation": "O Senhor o encheu de espírito de Deus, em sabedoria, inteligência, conhecimento e todo artifício.",
+      "bibleReference": "Êxodo 31:3",
+      "answers": [
+        {
+          "text": "De força para as batalhas e coragem diante dos inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "De muitas riquezas e de ouro em abundância",
+          "isCorrect": false
+        },
+        {
+          "text": "De espírito de Deus, sabedoria, inteligência e conhecimento",
+          "isCorrect": true
+        },
+        {
+          "text": "Do dom de profecia e de visões de Deus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes materiais Bezalel devia saber trabalhar?",
+      "explanation": "Bezalel trabalharia em ouro, em prata e em bronze.",
+      "bibleReference": "Êxodo 31:4",
+      "answers": [
+        {
+          "text": "Ferro",
+          "isCorrect": false
+        },
+        {
+          "text": "Bronze",
+          "isCorrect": true
+        },
+        {
+          "text": "Vidro",
+          "isCorrect": false
+        },
+        {
+          "text": "Marfim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era o pai de Aoliabe, da tribo de Dã?",
+      "explanation": "O Senhor pôs com Bezalel a Aoliabe, filho de Aisamaque, da tribo de Dã.",
+      "bibleReference": "Êxodo 31:6",
+      "answers": [
+        {
+          "text": "Itamar",
+          "isCorrect": false
+        },
+        {
+          "text": "Nadabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Eleazar",
+          "isCorrect": false
+        },
+        {
+          "text": "Aisamaque",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para quem seriam feitas as santas vestiduras, entre as obras que o Senhor mandou fazer?",
+      "explanation": "Entre as obras estavam as santas vestiduras para Arão, o sacerdote, e as vestiduras de seus filhos.",
+      "bibleReference": "Êxodo 31:10",
+      "answers": [
+        {
+          "text": "Para Arão, o sacerdote",
+          "isCorrect": true
+        },
+        {
+          "text": "Para Bezalel, filho de Uri",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Moisés, que subiu ao monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Aoliabe, filho de Aisamaque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sábado é entre o Senhor e os israelitas?",
+      "explanation": "O sábado é sinal entre o Senhor e os israelitas por suas gerações.",
+      "bibleReference": "Êxodo 31:13",
+      "answers": [
+        {
+          "text": "Um castigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma colheita",
+          "isCorrect": false
+        },
+        {
+          "text": "Um sinal",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que acontece a quem profana o sábado?",
+      "explanation": "O que profanar o sábado certamente morrerá.",
+      "bibleReference": "Êxodo 31:14",
+      "answers": [
+        {
+          "text": "Pagará meio siclo",
+          "isCorrect": false
+        },
+        {
+          "text": "Certamente morrerá",
+          "isCorrect": true
+        },
+        {
+          "text": "Oferecerá um cordeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficará sete dias fora do acampamento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que dia da semana é o sábado de repouso consagrado ao Senhor?",
+      "explanation": "Seis dias se faz obra, mas o sétimo dia é sábado de repouso consagrado ao Senhor.",
+      "bibleReference": "Êxodo 31:15",
+      "answers": [
+        {
+          "text": "No primeiro dia",
+          "isCorrect": false
+        },
+        {
+          "text": "No terceiro dia",
+          "isCorrect": false
+        },
+        {
+          "text": "No sétimo dia",
+          "isCorrect": true
+        },
+        {
+          "text": "No décimo dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Senhor fez no sétimo dia?",
+      "explanation": "Em seis dias o Senhor fez os céus e a terra, e no sétimo dia cessou e repousou.",
+      "bibleReference": "Êxodo 31:17",
+      "answers": [
+        {
+          "text": "Criou o homem",
+          "isCorrect": false
+        },
+        {
+          "text": "Separou as águas",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez descer o maná",
+          "isCorrect": false
+        },
+        {
+          "text": "Cessou e repousou",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com que estavam escritas as duas tábuas do testemunho que Moisés recebeu?",
+      "explanation": "Moisés recebeu duas tábuas de pedra escritas com o dedo de Deus.",
+      "bibleReference": "Êxodo 31:18",
+      "answers": [
+        {
+          "text": "Com o dedo de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Com a mão de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um buril de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Com tinta",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

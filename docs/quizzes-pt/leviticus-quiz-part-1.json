@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Levítico 1: o holocausto de gado, de ovelhas e de aves, e o modo de prepará-lo no altar.",
+  "slug": "leviticus-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Desde onde o SENHOR falou com Moisés?",
+      "explanation": "O SENHOR chamou Moisés e falou com ele desde o tabernáculo do testemunho.",
+      "bibleReference": "Levítico 1:1",
+      "answers": [
+        {
+          "text": "Desde o alto de um monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde o tabernáculo do testemunho",
+          "isCorrect": true
+        },
+        {
+          "text": "Desde dentro da arca",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde a porta do átrio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quais animais os filhos de Israel deviam fazer sua oferta ao SENHOR, segundo o versículo 2?",
+      "explanation": "O SENHOR disse que fariam sua oferta de gado vacum ou ovelha.",
+      "bibleReference": "Levítico 1:2",
+      "answers": [
+        {
+          "text": "Camelos ou jumentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cavalos ou porcos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cervos ou leões",
+          "isCorrect": false
+        },
+        {
+          "text": "Gado vacum ou ovelha",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como devia ser o animal do holocausto de gado?",
+      "explanation": "Se a oferta fosse holocausto de gado, devia oferecer um macho sem mácula.",
+      "bibleReference": "Levítico 1:3",
+      "answers": [
+        {
+          "text": "Macho sem mácula",
+          "isCorrect": true
+        },
+        {
+          "text": "Fêmea sem mácula",
+          "isCorrect": false
+        },
+        {
+          "text": "Macho ou fêmea, mesmo com defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bezerro ainda com a mãe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o ofertante devia pôr sobre a cabeça do holocausto?",
+      "explanation": "O ofertante porá sua mão sobre a cabeça do holocausto, e ele o aceitará para expiar-lhe.",
+      "bibleReference": "Levítico 1:4",
+      "answers": [
+        {
+          "text": "Água",
+          "isCorrect": false
+        },
+        {
+          "text": "Azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua mão",
+          "isCorrect": true
+        },
+        {
+          "text": "Incenso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem oferecia o sangue e o espargia ao redor sobre o altar?",
+      "explanation": "Os sacerdotes, filhos de Arão, ofereceriam o sangue e o espargiriam ao redor sobre o altar.",
+      "bibleReference": "Levítico 1:5",
+      "answers": [
+        {
+          "text": "Os anciãos da congregação",
+          "isCorrect": false
+        },
+        {
+          "text": "O próprio ofertante",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes, filhos de Arão",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se fazia com o holocausto depois de degolado?",
+      "explanation": "Depois de degolar o animal, tirava-lhe a pele e o dividia em suas peças.",
+      "bibleReference": "Levítico 1:6",
+      "answers": [
+        {
+          "text": "Tirava-se-lhe a pele e dividia-se em suas peças",
+          "isCorrect": true
+        },
+        {
+          "text": "Era enterrado fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Era deixado inteiro sobre o altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Era entregue aos levitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o texto descreve o holocausto queimado tudo sobre o altar?",
+      "explanation": "O sacerdote fará arder tudo sobre o altar: holocausto é, oferta acesa de cheiro suave ao SENHOR.",
+      "bibleReference": "Levítico 1:9",
+      "answers": [
+        {
+          "text": "Oferta de lamento ao SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferta de paz do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferta de primícias do campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferta acesa de cheiro suave ao SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde se devia degolar o holocausto de ovelhas ou de cabras?",
+      "explanation": "O ofertante o degolaria ao lado norte do altar diante do SENHOR.",
+      "bibleReference": "Levítico 1:10-11",
+      "answers": [
+        {
+          "text": "Ao lado sul do altar, perto da pia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao lado norte do altar, diante do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao lado ocidental do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "À entrada do átrio, junto à cortina",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Se o holocausto fosse de aves, quais aves se apresentavam?",
+      "explanation": "Se o holocausto fosse de aves, apresentaria sua oferta de rolinhas ou de pombinhos.",
+      "bibleReference": "Levítico 1:14",
+      "answers": [
+        {
+          "text": "Rolinhas ou pombinhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Patos ou gansos",
+          "isCorrect": false
+        },
+        {
+          "text": "Galinhas ou codornizes",
+          "isCorrect": false
+        },
+        {
+          "text": "Corvos ou pardais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote fazia com a ave antes de a fazer arder sobre o altar?",
+      "explanation": "O sacerdote a fenderia por suas asas, mas não a dividiria em dois, e a faria arder sobre o altar.",
+      "bibleReference": "Levítico 1:17",
+      "answers": [
+        {
+          "text": "Dividia-a em dois pedaços iguais",
+          "isCorrect": false
+        },
+        {
+          "text": "Cozinhava-a em água",
+          "isCorrect": false
+        },
+        {
+          "text": "Arrancava as asas e as lançava fora",
+          "isCorrect": false
+        },
+        {
+          "text": "Fendia-a por suas asas, mas não a dividia em dois",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

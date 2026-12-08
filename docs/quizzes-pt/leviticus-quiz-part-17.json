@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 17",
+  "description": "Dez perguntas sobre Levítico 17: a obrigação de levar os sacrifícios à porta do tabernáculo e a proibição de comer sangue.",
+  "slug": "leviticus-quiz-part-17",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o homem que degolasse boi, cordeiro ou cabra devia fazer?",
+      "explanation": "Devia trazê-lo à porta do tabernáculo do testemunho para oferecê-lo ao SENHOR.",
+      "bibleReference": "Levítico 17:3-4",
+      "answers": [
+        {
+          "text": "Levá-lo aos anciãos para que o abençoassem",
+          "isCorrect": false
+        },
+        {
+          "text": "Enterrá-lo fora do acampamento com cuidado",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregá-lo a qualquer pessoa do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Trazê-lo à porta do tabernáculo para oferecê-lo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que acontecia ao homem que degolasse o animal e não o trouxesse à porta do tabernáculo?",
+      "explanation": "O sangue seria imputado a ele e ele seria eliminado do meio de seu povo.",
+      "bibleReference": "Levítico 17:4",
+      "answers": [
+        {
+          "text": "Pagaria o dobro ao sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria eliminado de seu povo",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficaria impuro até à tarde",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria enviado ao deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sacerdote fazia com o sangue dos sacrifícios pacíficos?",
+      "explanation": "O sacerdote espargia o sangue sobre o altar do SENHOR, à porta do tabernáculo.",
+      "bibleReference": "Levítico 17:6",
+      "answers": [
+        {
+          "text": "Espargia sobre o altar do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Derramava no chão",
+          "isCorrect": false
+        },
+        {
+          "text": "Levava para fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardava numa vasilha de barro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem os israelitas não deviam mais sacrificar seus sacrifícios?",
+      "explanation": "O texto diz que nunca mais sacrificariam seus sacrifícios aos demônios.",
+      "bibleReference": "Levítico 17:7",
+      "answers": [
+        {
+          "text": "Aos anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos demônios",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos anciãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Além dos israelitas, a quem valia a ordem de trazer holocausto à porta do tabernáculo?",
+      "explanation": "Valia também para os estrangeiros que peregrinavam entre eles.",
+      "bibleReference": "Levítico 17:8-9",
+      "answers": [
+        {
+          "text": "Apenas aos sacerdotes e seus filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Apenas aos levitas do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos povos de Canaã que viviam perto",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos estrangeiros que viviam entre eles",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR diz que fará contra a pessoa que comer sangue?",
+      "explanation": "Ele porá seu rosto contra a pessoa que comer sangue e a cortará do meio de seu povo.",
+      "bibleReference": "Levítico 17:10",
+      "answers": [
+        {
+          "text": "Mandará fogo do céu para consumi-la",
+          "isCorrect": false
+        },
+        {
+          "text": "Porá seu rosto contra ela e a cortará de seu povo",
+          "isCorrect": true
+        },
+        {
+          "text": "Fará secar a terra onde ela morar",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandará que pague com um cordeiro ao sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o SENHOR, onde está a vida da carne?",
+      "explanation": "A vida da carne está no sangue.",
+      "bibleReference": "Levítico 17:11",
+      "answers": [
+        {
+          "text": "No coração",
+          "isCorrect": false
+        },
+        {
+          "text": "Na gordura",
+          "isCorrect": false
+        },
+        {
+          "text": "No sangue",
+          "isCorrect": true
+        },
+        {
+          "text": "Nos ossos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que o SENHOR deu o sangue ao povo?",
+      "explanation": "Ele o deu para expiar as pessoas sobre o altar.",
+      "bibleReference": "Levítico 17:11",
+      "answers": [
+        {
+          "text": "Para expiar as pessoas sobre o altar",
+          "isCorrect": true
+        },
+        {
+          "text": "Para ungir os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Para purificar as casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Para alimentar o povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se devia fazer com o sangue de um animal ou ave de caça que se recolhesse para comer?",
+      "explanation": "Devia-se derramar o sangue e cobri-lo com terra.",
+      "bibleReference": "Levítico 17:13",
+      "answers": [
+        {
+          "text": "Levá-lo ao sacerdote para ser ofertado",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardá-lo num vaso para outro dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Queimá-lo sobre o altar do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Derramá-lo e cobri-lo com terra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que devia fazer quem comesse algo morto ou despedaçado por fera?",
+      "explanation": "Devia lavar as roupas e a si mesmo com água, e ficava impuro até à tarde.",
+      "bibleReference": "Levítico 17:15",
+      "answers": [
+        {
+          "text": "Oferecer um bezerro ao sacerdote em expiação",
+          "isCorrect": false
+        },
+        {
+          "text": "Lavar roupas e corpo e ficar impuro até à tarde",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficar sete dias fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Quebrar a sua vasilha de barro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

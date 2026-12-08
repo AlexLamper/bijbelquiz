@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Levítico 7: as leis dos sacrifícios pela culpa e pacíficos, as partes dos sacerdotes e a proibição de comer gordura e sangue.",
+  "slug": "leviticus-quiz-part-7",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde deviam degolar o sacrifício pela culpa?",
+      "explanation": "O sacrifício pela culpa era degolado no mesmo lugar onde degolavam o holocausto.",
+      "bibleReference": "Levítico 7:2",
+      "answers": [
+        {
+          "text": "Fora do acampamento, longe do altar",
+          "isCorrect": false
+        },
+        {
+          "text": "No mesmo lugar onde degolavam o holocausto",
+          "isCorrect": true
+        },
+        {
+          "text": "Atrás do véu, diante da arca",
+          "isCorrect": false
+        },
+        {
+          "text": "À porta da casa de quem o oferecia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem pertencia o couro do holocausto?",
+      "explanation": "O couro do holocausto era do sacerdote que o oferecia.",
+      "bibleReference": "Levítico 7:8",
+      "answers": [
+        {
+          "text": "Ao dono do animal oferecido",
+          "isCorrect": false
+        },
+        {
+          "text": "A Moisés, o líder do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "A todo o povo de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao sacerdote que o oferecia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que tortas se ofereciam no sacrifício de ação de graças?",
+      "explanation": "Para o sacrifício de ação de graças ofereciam tortas sem levedura amassadas com azeite, entre outras coisas.",
+      "bibleReference": "Levítico 7:12",
+      "answers": [
+        {
+          "text": "Frutas frescas colhidas da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Tortas de mel e de figos secos",
+          "isCorrect": false
+        },
+        {
+          "text": "Tortas sem levedura amassadas com azeite",
+          "isCorrect": true
+        },
+        {
+          "text": "Tortas de cevada cozidas sem azeite",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando se devia comer a carne do sacrifício pacífico de ação de graças?",
+      "explanation": "Essa carne era comida no dia em que fosse oferecida, sem deixar nada para outro dia.",
+      "bibleReference": "Levítico 7:15",
+      "answers": [
+        {
+          "text": "No próprio dia da oferta",
+          "isCorrect": true
+        },
+        {
+          "text": "No dia seguinte ao da oferta",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o terceiro dia da oferta",
+          "isCorrect": false
+        },
+        {
+          "text": "Dentro dos sete dias seguintes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se devia fazer com a carne do sacrifício que sobrasse para o terceiro dia?",
+      "explanation": "O que restasse para o terceiro dia era queimado no fogo.",
+      "bibleReference": "Levítico 7:17",
+      "answers": [
+        {
+          "text": "Enterrá-la fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Queimá-la no fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Dá-la ao sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Comê-la apressadamente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A gordura de quais animais o povo não podia comer?",
+      "explanation": "O SENHOR disse que não comessem nenhuma gordura de boi, de cordeiro nem de cabra.",
+      "bibleReference": "Levítico 7:23",
+      "answers": [
+        {
+          "text": "De pombas e de rolinhas",
+          "isCorrect": false
+        },
+        {
+          "text": "De camelos e de porcos",
+          "isCorrect": false
+        },
+        {
+          "text": "De aves e de peixes",
+          "isCorrect": false
+        },
+        {
+          "text": "De boi, de cordeiro e de cabra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Além da gordura, o que o povo não podia comer em nenhuma de suas habitações?",
+      "explanation": "O SENHOR proibiu comer qualquer sangue, tanto de aves como de animais.",
+      "bibleReference": "Levítico 7:26",
+      "answers": [
+        {
+          "text": "Nenhum sangue, de aves ou de animais",
+          "isCorrect": true
+        },
+        {
+          "text": "Toda carne de aves e animais",
+          "isCorrect": false
+        },
+        {
+          "text": "A farinha da oferta de cereais",
+          "isCorrect": false
+        },
+        {
+          "text": "O azeite usado nas ofertas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem recebia o peito dos sacrifícios pacíficos?",
+      "explanation": "O peito era de Arão e de seus filhos.",
+      "bibleReference": "Levítico 7:31",
+      "answers": [
+        {
+          "text": "Moisés, o líder do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem trazia a oferta",
+          "isCorrect": false
+        },
+        {
+          "text": "Arão e seus filhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Todo o povo de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se devia dar ao sacerdote, como oferta elevada, dos sacrifícios pacíficos?",
+      "explanation": "O povo devia dar ao sacerdote a coxa direita dos sacrifícios pacíficos.",
+      "bibleReference": "Levítico 7:32",
+      "answers": [
+        {
+          "text": "A cabeça do animal",
+          "isCorrect": false
+        },
+        {
+          "text": "A coxa direita do animal",
+          "isCorrect": true
+        },
+        {
+          "text": "O fígado do animal",
+          "isCorrect": false
+        },
+        {
+          "text": "A cauda do animal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o SENHOR deu a Moisés a lei sobre essas ofertas?",
+      "explanation": "O SENHOR deu essa ordem a Moisés no monte Sinai.",
+      "bibleReference": "Levítico 7:38",
+      "answers": [
+        {
+          "text": "Na terra de Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "No Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "À beira do Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte Sinai",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

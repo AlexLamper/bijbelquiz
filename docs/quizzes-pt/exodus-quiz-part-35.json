@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 35",
+  "description": "Dez perguntas sobre Êxodo 35: o sábado, as ofertas voluntárias para o tabernáculo e os artesãos Bezalel e Aoliabe.",
+  "slug": "exodus-quiz-part-35",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Moisés fez antes de dizer ao povo o que o SENHOR havia mandado?",
+      "explanation": "O versículo diz que Moisés fez juntar toda a congregação dos filhos de Israel e lhes falou do que o SENHOR mandou.",
+      "bibleReference": "Êxodo 35:1",
+      "answers": [
+        {
+          "text": "Fez juntar toda a congregação dos filhos de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Subiu sozinho a um monte para orar",
+          "isCorrect": false
+        },
+        {
+          "text": "Chamou apenas os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou o povo sair do acampamento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual dia seria santo, sábado de repouso ao SENHOR?",
+      "explanation": "Seis dias se faria obra, mas o dia sétimo seria santo, sábado de repouso ao SENHOR.",
+      "bibleReference": "Êxodo 35:2",
+      "answers": [
+        {
+          "text": "O primeiro dia",
+          "isCorrect": false
+        },
+        {
+          "text": "O dia sétimo",
+          "isCorrect": true
+        },
+        {
+          "text": "O terceiro dia",
+          "isCorrect": false
+        },
+        {
+          "text": "O décimo dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o povo não devia acender em suas moradas no dia do sábado?",
+      "explanation": "Moisés disse: não acendereis fogo em todas as vossas moradas no dia do sábado.",
+      "bibleReference": "Êxodo 35:3",
+      "answers": [
+        {
+          "text": "Velas",
+          "isCorrect": false
+        },
+        {
+          "text": "Incenso",
+          "isCorrect": false
+        },
+        {
+          "text": "Fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Tochas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem devia trazer a oferta para o SENHOR?",
+      "explanation": "Moisés disse que todo generoso de coração traria a oferta ao SENHOR.",
+      "bibleReference": "Êxodo 35:5",
+      "answers": [
+        {
+          "text": "Somente os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os primogênitos",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo generoso de coração",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual madeira estava entre as coisas pedidas como oferta?",
+      "explanation": "Entre as ofertas pedidas estavam couros finos e madeira de acácia.",
+      "bibleReference": "Êxodo 35:7",
+      "answers": [
+        {
+          "text": "Madeira de cedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Madeira de acácia",
+          "isCorrect": true
+        },
+        {
+          "text": "Madeira de oliveira",
+          "isCorrect": false
+        },
+        {
+          "text": "Madeira de cipreste",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que homens e mulheres de coração voluntário trouxeram em ouro?",
+      "explanation": "Vieram homens e mulheres trazendo correntes e pendentes, anéis e braceletes, e toda joia de ouro.",
+      "bibleReference": "Êxodo 35:22",
+      "answers": [
+        {
+          "text": "Coroas, espadas e escudos",
+          "isCorrect": false
+        },
+        {
+          "text": "Taças, pratos e bandejas",
+          "isCorrect": false
+        },
+        {
+          "text": "Moedas, barras e lingotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Correntes, pendentes, anéis e braceletes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem fiava com as próprias mãos e trazia o que havia fiado?",
+      "explanation": "As mulheres sábias de coração fiavam e traziam azul, púrpura, carmesim e linho fino.",
+      "bibleReference": "Êxodo 35:25",
+      "answers": [
+        {
+          "text": "As mulheres sábias de coração",
+          "isCorrect": true
+        },
+        {
+          "text": "Os príncipes de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anciãos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Os filhos de Arão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os príncipes trouxeram?",
+      "explanation": "Os príncipes trouxeram pedras de ônix e as pedras dos engastes para o éfode e o peitoral.",
+      "bibleReference": "Êxodo 35:27",
+      "answers": [
+        {
+          "text": "Bois e carneiros para os sacrifícios do dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Cevada e trigo para os pães da mesa do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedras de ônix e pedras dos engastes para o éfode e o peitoral",
+          "isCorrect": true
+        },
+        {
+          "text": "Cavalos e carros para a longa viagem do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o SENHOR nomeou e encheu de espírito de Deus, em sabedoria, em inteligência e em conhecimento?",
+      "explanation": "Moisés disse que o SENHOR nomeou Bezalel, filho de Uri, da tribo de Judá, e o encheu de espírito de Deus.",
+      "bibleReference": "Êxodo 35:30-31",
+      "answers": [
+        {
+          "text": "Bezalel, filho de Uri",
+          "isCorrect": true
+        },
+        {
+          "text": "Arão, o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Josué, filho de Num",
+          "isCorrect": false
+        },
+        {
+          "text": "Itamar, filho de Arão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De qual tribo era Aoliabe, filho de Aisamaque?",
+      "explanation": "O texto diz que Aoliabe, filho de Aisamaque, era da tribo de Dã.",
+      "bibleReference": "Êxodo 35:34",
+      "answers": [
+        {
+          "text": "Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "Benjamim",
+          "isCorrect": false
+        },
+        {
+          "text": "Dã",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

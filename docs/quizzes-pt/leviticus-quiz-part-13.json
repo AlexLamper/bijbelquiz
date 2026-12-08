@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre Levítico 13: os sinais da lepra na pele, na cabeça, nas roupas e as regras do sacerdote para declarar alguém limpo ou impuro.",
+  "slug": "leviticus-quiz-part-13",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quem devia ser trazido o homem com inchaço, pústula ou mancha branca na pele?",
+      "explanation": "Ele devia ser trazido a Arão, o sacerdote, ou a um dos sacerdotes seus filhos.",
+      "bibleReference": "Levítico 13:2",
+      "answers": [
+        {
+          "text": "A Moisés, que falava com o SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos anciãos do povo de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "A um juiz escolhido pelo povo",
+          "isCorrect": false
+        },
+        {
+          "text": "A Arão, o sacerdote, ou a um de seus filhos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Se a mancha branca não parecesse mais funda que a pele e o pelo não se tornasse branco, o que o sacerdote fazia?",
+      "explanation": "O sacerdote encerrava o doente por sete dias.",
+      "bibleReference": "Levítico 13:4",
+      "answers": [
+        {
+          "text": "Declarava-o logo impuro",
+          "isCorrect": false
+        },
+        {
+          "text": "Encerrava-o por sete dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandava queimar suas roupas",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandava-o para fora do acampamento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Se no sétimo dia a chaga tivesse escurecido e não tivesse se estendido, o que o sacerdote declarava?",
+      "explanation": "O sacerdote o dava por limpo: era pústula; ele lavava as roupas e era limpo.",
+      "bibleReference": "Levítico 13:6",
+      "answers": [
+        {
+          "text": "Que ele era limpo, pois era pústula",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele era impuro, pois era lepra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que devia oferecer um cordeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que devia raspar a cabeça",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Se a lepra cobrisse toda a pele, da cabeça aos pés, e o homem se tornasse todo branco, o que o sacerdote declarava?",
+      "explanation": "O sacerdote dava por limpo aquele que se tornou todo branco.",
+      "bibleReference": "Levítico 13:12-13",
+      "answers": [
+        {
+          "text": "Que ele era impuro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era impuro até à tarde",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele era limpo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que devia ser encerrado por mais sete dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que sinal na chaga da cabeça ou do queixo fazia o sacerdote declarar a pessoa impura por causa da tinha?",
+      "explanation": "Se a chaga parecesse mais funda que a pele e o pelo fosse ruivo e fino, era tinha e a pessoa era impura.",
+      "bibleReference": "Levítico 13:30",
+      "answers": [
+        {
+          "text": "Pelo negro e grosso dentro da chaga",
+          "isCorrect": false
+        },
+        {
+          "text": "Manchas verdes ou vermelhas na pele",
+          "isCorrect": false
+        },
+        {
+          "text": "Cabelos caídos de toda a cabeça",
+          "isCorrect": false
+        },
+        {
+          "text": "Chaga funda, com o pelo ruivo e fino",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz do homem a quem caem os cabelos da cabeça?",
+      "explanation": "O homem a quem caem os cabelos da cabeça é calvo, mas limpo.",
+      "bibleReference": "Levítico 13:40",
+      "answers": [
+        {
+          "text": "É impuro até à tarde",
+          "isCorrect": false
+        },
+        {
+          "text": "É calvo, mas limpo",
+          "isCorrect": true
+        },
+        {
+          "text": "Deve ser encerrado por sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Precisa lavar as roupas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o leproso em quem houvesse chaga devia proclamar?",
+      "explanation": "Com o lábio superior coberto, ele proclamava: Imundo! Imundo!",
+      "bibleReference": "Levítico 13:45",
+      "answers": [
+        {
+          "text": "Santo! Santo!",
+          "isCorrect": false
+        },
+        {
+          "text": "Socorro! Socorro!",
+          "isCorrect": false
+        },
+        {
+          "text": "Imundo! Imundo!",
+          "isCorrect": true
+        },
+        {
+          "text": "Limpo! Limpo!",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde devia morar o leproso enquanto a chaga estivesse nele?",
+      "explanation": "Ele habitaria sozinho, e sua morada seria fora do acampamento.",
+      "bibleReference": "Levítico 13:46",
+      "answers": [
+        {
+          "text": "Sozinho, fora do acampamento",
+          "isCorrect": true
+        },
+        {
+          "text": "Na casa do sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "À porta do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "No meio do acampamento, junto de sua família",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que cor da praga em roupa ou em pele indicava lepra, que devia ser mostrada ao sacerdote?",
+      "explanation": "Se a praga fosse verde ou vermelha, era praga de lepra e devia ser mostrada ao sacerdote.",
+      "bibleReference": "Levítico 13:47-49",
+      "answers": [
+        {
+          "text": "Preta ou cinza",
+          "isCorrect": false
+        },
+        {
+          "text": "Azul ou amarela",
+          "isCorrect": false
+        },
+        {
+          "text": "Roxa ou dourada",
+          "isCorrect": false
+        },
+        {
+          "text": "Verde ou vermelha",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se fazia com a roupa em que a praga tivesse se estendido ao sétimo dia?",
+      "explanation": "A roupa com lepra roedora era queimada ao fogo.",
+      "bibleReference": "Levítico 13:51-52",
+      "answers": [
+        {
+          "text": "Era enterrada fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Era queimada ao fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Era lançada ao rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Era entregue ao sacerdote para uso próprio",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

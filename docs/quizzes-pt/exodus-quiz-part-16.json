@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 16",
+  "description": "Dez perguntas sobre Êxodo 16: as murmurações no deserto, o maná, as codornizes e o sábado.",
+  "slug": "exodus-quiz-part-16",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que os filhos de Israel diziam sentir falta no Egito, ao murmurarem contra Moisés e Arão?",
+      "explanation": "Eles diziam que no Egito se sentavam junto às panelas de carne e comiam pão em fartura.",
+      "bibleReference": "Êxodo 16:3",
+      "answers": [
+        {
+          "text": "Das vinhas e dos pomares do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Das casas de pedra e dos jardins",
+          "isCorrect": false
+        },
+        {
+          "text": "Das panelas de carne e do pão em fartura",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos banquetes e das festas de Faraó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que faria chover do céu?",
+      "explanation": "O SENHOR disse que faria chover pão do céu, e que o povo colheria para cada dia.",
+      "bibleReference": "Êxodo 16:4",
+      "answers": [
+        {
+          "text": "Água",
+          "isCorrect": false
+        },
+        {
+          "text": "Peixes",
+          "isCorrect": false
+        },
+        {
+          "text": "Sementes",
+          "isCorrect": false
+        },
+        {
+          "text": "Pão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceria no sexto dia com o que o povo coletasse?",
+      "explanation": "No sexto dia prepararão o que coletassem, que seria o dobro do que costumavam colher cada dia.",
+      "bibleReference": "Êxodo 16:5",
+      "answers": [
+        {
+          "text": "Seria a metade",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria o dobro do que colhiam cada dia",
+          "isCorrect": true
+        },
+        {
+          "text": "Não poderia ser coletado",
+          "isCorrect": false
+        },
+        {
+          "text": "Apodreceria no mesmo dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde apareceu a glória do SENHOR quando Arão falava à congregação?",
+      "explanation": "Quando Arão falava, olharam para o deserto e viram a glória do SENHOR, que apareceu na nuvem.",
+      "bibleReference": "Êxodo 16:10",
+      "answers": [
+        {
+          "text": "Na nuvem",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre uma rocha",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre a tenda de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte Sinai",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que cobriu o acampamento quando veio a tarde?",
+      "explanation": "Vinda a tarde, subiram codornizes que cobriram o acampamento.",
+      "bibleReference": "Êxodo 16:13",
+      "answers": [
+        {
+          "text": "Gafanhotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Neblina",
+          "isCorrect": false
+        },
+        {
+          "text": "Codornizes",
+          "isCorrect": true
+        },
+        {
+          "text": "Rãs",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto Moisés disse que cada um devia colher por pessoa?",
+      "explanation": "O SENHOR mandou colher um gômer por cabeça, conforme o número das pessoas.",
+      "bibleReference": "Êxodo 16:16",
+      "answers": [
+        {
+          "text": "Um gômer",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois gômeres",
+          "isCorrect": false
+        },
+        {
+          "text": "Um efa",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez gômeres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com o maná que alguns deixaram para o dia seguinte?",
+      "explanation": "Os que deixaram maná para outro dia viram que criou bichos e apodreceu, e Moisés se irou contra eles.",
+      "bibleReference": "Êxodo 16:19-20",
+      "answers": [
+        {
+          "text": "Virou pó seco",
+          "isCorrect": false
+        },
+        {
+          "text": "Transformou-se em água",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou muito mais doce",
+          "isCorrect": false
+        },
+        {
+          "text": "Criou bichos e apodreceu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que o SENHOR dava no sexto dia pão para dois dias?",
+      "explanation": "O SENHOR disse que dava pão para dois dias no sexto dia porque lhes tinha dado o sábado.",
+      "bibleReference": "Êxodo 16:29",
+      "answers": [
+        {
+          "text": "Porque o povo havia pedido mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque lhes tinha dado o sábado",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ia faltar comida na semana seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o maná caía em dobro no sétimo dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o sabor do maná?",
+      "explanation": "O maná era como semente de coentro, branco, e seu sabor era como o de bolos com mel.",
+      "bibleReference": "Êxodo 16:31",
+      "answers": [
+        {
+          "text": "Como o de bolos com mel",
+          "isCorrect": true
+        },
+        {
+          "text": "Como o de azeite novo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o de carne assada",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o de vinho doce",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo os filhos de Israel comeram maná?",
+      "explanation": "Os filhos de Israel comeram maná por quarenta anos, até que entraram em terra habitada.",
+      "bibleReference": "Êxodo 16:35",
+      "answers": [
+        {
+          "text": "Sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

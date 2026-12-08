@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 20",
+  "description": "Dez perguntas sobre Êxodo 20: os Dez Mandamentos e o medo do povo diante do monte.",
+  "slug": "exodus-quiz-part-20",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De onde Deus disse que tirou o povo?",
+      "explanation": "Deus se apresenta como o SENHOR que tirou o povo da terra do Egito, de casa de servos.",
+      "bibleReference": "Êxodo 20:2",
+      "answers": [
+        {
+          "text": "Da terra de Midiã",
+          "isCorrect": false
+        },
+        {
+          "text": "Da terra dos filisteus",
+          "isCorrect": false
+        },
+        {
+          "text": "Da terra do Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "Do deserto de Sinai",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deus mandou o povo não fazer, segundo o versículo 4?",
+      "explanation": "Deus mandou não fazer imagem nem semelhança de coisa que esteja no céu, na terra ou nas águas debaixo da terra.",
+      "bibleReference": "Êxodo 20:4",
+      "answers": [
+        {
+          "text": "Um muro de pedra ao redor do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Imagem de coisa do céu, da terra ou das águas",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma tenda grande para os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cântico novo para o SENHOR",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que não se devia fazer com o nome do SENHOR?",
+      "explanation": "O SENHOR mandou não tomar seu nome em vão.",
+      "bibleReference": "Êxodo 20:7",
+      "answers": [
+        {
+          "text": "Pronunciá-lo à noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Dá-lo a um filho",
+          "isCorrect": false
+        },
+        {
+          "text": "Escrevê-lo em pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Tomá-lo em vão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fez no sétimo dia, depois de fazer em seis dias os céus e a terra?",
+      "explanation": "O SENHOR fez em seis dias os céus, a terra e o mar, e repousou no sétimo dia.",
+      "bibleReference": "Êxodo 20:11",
+      "answers": [
+        {
+          "text": "Repousou",
+          "isCorrect": true
+        },
+        {
+          "text": "Continuou a trabalhar",
+          "isCorrect": false
+        },
+        {
+          "text": "Escreveu as palavras em pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviou um anjo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que promessa acompanha o mandamento de honrar pai e mãe?",
+      "explanation": "O mandamento diz: Honra a teu pai e a tua mãe, para que teus dias se alarguem na terra que o SENHOR teu Deus te dá.",
+      "bibleReference": "Êxodo 20:12",
+      "answers": [
+        {
+          "text": "Que terá muitos filhos e filhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que será rico em prata e ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Dias longos na terra que o SENHOR dá",
+          "isCorrect": true
+        },
+        {
+          "text": "Que vencerá todos os seus inimigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR proíbe dizer contra o próximo?",
+      "explanation": "O mandamento diz: Não falarás contra teu próximo falso testemunho.",
+      "bibleReference": "Êxodo 20:16",
+      "answers": [
+        {
+          "text": "Palavras de bênção",
+          "isCorrect": false
+        },
+        {
+          "text": "Falso testemunho",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma sentença de juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cântico",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o povo pediu a Moisés, com medo?",
+      "explanation": "O povo disse a Moisés: Fala tu conosco, mas não fale Deus conosco, para que não morramos.",
+      "bibleReference": "Êxodo 20:19",
+      "answers": [
+        {
+          "text": "Que ele mesmo falasse com eles, e não Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Que levasse o povo de volta ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Deus falasse mais alto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Arão falasse em seu lugar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Moisés disse que Deus veio?",
+      "explanation": "Moisés disse que Deus veio para provar o povo e para que o temor dele estivesse presente, a fim de que não pecassem.",
+      "bibleReference": "Êxodo 20:20",
+      "answers": [
+        {
+          "text": "Para destruir os exércitos do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Para dar-lhes logo a terra prometida",
+          "isCorrect": false
+        },
+        {
+          "text": "Para castigar o povo pelos pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "Para provar o povo e evitar que pecasse",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De que o SENHOR mandou fazer o altar para ele?",
+      "explanation": "O SENHOR disse: Da terra farás altar para mim, e sobre ele sacrificarás.",
+      "bibleReference": "Êxodo 20:24",
+      "answers": [
+        {
+          "text": "De terra",
+          "isCorrect": true
+        },
+        {
+          "text": "De ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "De bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "De cedro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Se o altar fosse de pedras, o que não se devia levantar sobre elas?",
+      "explanation": "O SENHOR disse que, se fizessem altar de pedras, não as fizessem lavradas, porque levantar o buril sobre elas as profanaria.",
+      "bibleReference": "Êxodo 20:25",
+      "answers": [
+        {
+          "text": "Cal branca",
+          "isCorrect": false
+        },
+        {
+          "text": "Tinta vermelha",
+          "isCorrect": false
+        },
+        {
+          "text": "O buril",
+          "isCorrect": true
+        },
+        {
+          "text": "Ouro em pó",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

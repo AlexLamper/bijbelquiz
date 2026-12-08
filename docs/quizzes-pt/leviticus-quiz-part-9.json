@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre Levítico 9: o oitavo dia, as primeiras ofertas de Arão e o fogo que saiu de diante do SENHOR.",
+  "slug": "leviticus-quiz-part-9",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem Moisés chamou no oitavo dia?",
+      "explanation": "No oitavo dia Moisés chamou Arão, seus filhos e os anciãos de Israel.",
+      "bibleReference": "Levítico 9:1",
+      "answers": [
+        {
+          "text": "Os levitas e os chefes das tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente Arão e a irmã dele, Miriã",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos os chefes das tribos e os juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "Arão, seus filhos e os anciãos de Israel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés mandou Arão tomar para a expiação e para o holocausto?",
+      "explanation": "Moisés mandou Arão tomar um bezerro para expiação e um carneiro para holocausto, sem defeito.",
+      "bibleReference": "Levítico 9:2",
+      "answers": [
+        {
+          "text": "Um boi para a expiação e um bode macho para o holocausto",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bezerro para a expiação e um carneiro para o holocausto",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois cordeiros para a expiação e uma rolinha para o holocausto",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bode macho para a expiação e um boi para o holocausto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Israel deviam tomar para a expiação?",
+      "explanation": "Aos filhos de Israel Moisés mandou tomar um bode macho para expiação.",
+      "bibleReference": "Levítico 9:3",
+      "answers": [
+        {
+          "text": "Um bode macho",
+          "isCorrect": true
+        },
+        {
+          "text": "Um boi",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma rolinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Um carneiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Moisés mandou preparar todas essas ofertas?",
+      "explanation": "Porque o SENHOR se apareceria a eles naquele dia.",
+      "bibleReference": "Levítico 9:4",
+      "answers": [
+        {
+          "text": "Porque o povo havia murmurado no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que Arão fosse ungido de novo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o SENHOR se apareceria a eles naquele dia",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque o povo ia partir do acampamento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Arão fez com o sangue do bezerro da expiação?",
+      "explanation": "Arão molhou o dedo no sangue, pôs sobre as pontas do altar e derramou o resto ao pé do altar.",
+      "bibleReference": "Levítico 9:9",
+      "answers": [
+        {
+          "text": "Espargiu-o sobre o povo e sobre os anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardou-o numa vasilha até o dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Levou-o para fora do acampamento e queimou",
+          "isCorrect": false
+        },
+        {
+          "text": "Pôs nas pontas do altar e derramou o resto ao pé dele",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde Arão queimou a carne e o couro do bezerro da expiação?",
+      "explanation": "Arão queimou a carne e o couro ao fogo, fora do acampamento.",
+      "bibleReference": "Levítico 9:11",
+      "answers": [
+        {
+          "text": "Sobre o altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Fora do acampamento",
+          "isCorrect": true
+        },
+        {
+          "text": "À porta do tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Diante dos anciãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais animais Arão degolou em sacrifício pacífico do povo?",
+      "explanation": "Arão degolou o boi e o carneiro em sacrifício pacífico, que era do povo.",
+      "bibleReference": "Levítico 9:18",
+      "answers": [
+        {
+          "text": "O bezerro e o bode macho",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois cordeiros de ano",
+          "isCorrect": false
+        },
+        {
+          "text": "O boi e o carneiro",
+          "isCorrect": true
+        },
+        {
+          "text": "Duas rolinhas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Arão moveu como oferta movida diante do SENHOR?",
+      "explanation": "Arão moveu os peitos, com a coxa direita, como oferta movida diante do SENHOR.",
+      "bibleReference": "Levítico 9:21",
+      "answers": [
+        {
+          "text": "Os peitos, com a coxa direita",
+          "isCorrect": true
+        },
+        {
+          "text": "A cabeça e os intestinos",
+          "isCorrect": false
+        },
+        {
+          "text": "O couro e a gordura",
+          "isCorrect": false
+        },
+        {
+          "text": "O boi inteiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Arão fez com as mãos, em direção ao povo, antes de descer do altar?",
+      "explanation": "Arão levantou as mãos até o povo e o abençoou, depois desceu.",
+      "bibleReference": "Levítico 9:22",
+      "answers": [
+        {
+          "text": "Lavou os pés do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ungiu os anciãos com azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Espargiu sangue sobre o povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Levantou as mãos até o povo e o abençoou",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o povo fez ao ver o fogo consumir o holocausto e a gordura sobre o altar?",
+      "explanation": "Vendo o fogo que saiu de diante do SENHOR, todo o povo louvou e caiu com o rosto em terra.",
+      "bibleReference": "Levítico 9:24",
+      "answers": [
+        {
+          "text": "Fugiu para fora do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Louvou e caiu com o rosto em terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltou calado às suas tendas",
+          "isCorrect": false
+        },
+        {
+          "text": "Trouxe mais ofertas ao altar",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

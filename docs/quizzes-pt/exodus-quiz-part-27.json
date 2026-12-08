@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 27",
+  "description": "Dez perguntas sobre Êxodo 27: o altar de bronze, o átrio do tabernáculo e o azeite para a luminária.",
+  "slug": "exodus-quiz-part-27",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual era a altura do altar de madeira de acácia?",
+      "explanation": "O altar teria cinco côvados de comprimento, cinco de largura e três côvados de altura.",
+      "bibleReference": "Êxodo 27:1",
+      "answers": [
+        {
+          "text": "Três côvados",
+          "isCorrect": true
+        },
+        {
+          "text": "Um côvado",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez côvados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que metal deviam ser todos os vasos do altar, como os caldeirões, as pás e as bacias?",
+      "explanation": "Todos os vasos do altar seriam de bronze.",
+      "bibleReference": "Êxodo 27:3",
+      "answers": [
+        {
+          "text": "Ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Bronze",
+          "isCorrect": true
+        },
+        {
+          "text": "Ferro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se devia fazer de bronze, de obra de malha, com quatro anéis nos cantos?",
+      "explanation": "Ao altar seria feita uma grelha de bronze de obra de malha, com quatro anéis de bronze nos cantos.",
+      "bibleReference": "Êxodo 27:4",
+      "answers": [
+        {
+          "text": "Uma pia",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma grelha",
+          "isCorrect": true
+        },
+        {
+          "text": "Um véu",
+          "isCorrect": false
+        },
+        {
+          "text": "Um candelabro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como devia ser o interior do altar feito de tábuas?",
+      "explanation": "O altar seria feito de tábuas, oco, como foi mostrado no monte.",
+      "bibleReference": "Êxodo 27:8",
+      "answers": [
+        {
+          "text": "Cheio de terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Forrado de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Dividido em três partes",
+          "isCorrect": false
+        },
+        {
+          "text": "Oco",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual era o comprimento das cortinas de linho torcido do átrio ao lado do sul?",
+      "explanation": "Ao lado do sul o átrio teria cortinas de linho torcido de cem côvados de comprimento.",
+      "bibleReference": "Êxodo 27:9",
+      "answers": [
+        {
+          "text": "Cem côvados",
+          "isCorrect": true
+        },
+        {
+          "text": "Quarenta côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Sessenta côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Duzentos côvados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que metal eram os capitéis das colunas do átrio?",
+      "explanation": "As colunas e bases eram de bronze, mas os capitéis das colunas e suas molduras eram de prata.",
+      "bibleReference": "Êxodo 27:10",
+      "answers": [
+        {
+          "text": "Bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ferro",
+          "isCorrect": false
+        },
+        {
+          "text": "Prata",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantas colunas havia no lado ocidental do átrio?",
+      "explanation": "No lado ocidental as cortinas teriam cinquenta côvados, com dez colunas e dez bases.",
+      "bibleReference": "Êxodo 27:12",
+      "answers": [
+        {
+          "text": "Vinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": true
+        },
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o comprimento da cortina da porta do átrio?",
+      "explanation": "À porta do átrio haveria uma cortina de vinte côvados, de azul, púrpura, carmesim e linho torcido.",
+      "bibleReference": "Êxodo 27:16",
+      "answers": [
+        {
+          "text": "Dez côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte côvados",
+          "isCorrect": true
+        },
+        {
+          "text": "Cinquenta côvados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era a altura das cortinas do átrio?",
+      "explanation": "O átrio teria cem côvados de comprimento, cinquenta de largura e cinco côvados de altura.",
+      "bibleReference": "Êxodo 27:18",
+      "answers": [
+        {
+          "text": "Dois côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinze côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco côvados",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Israel deviam trazer para a luminária?",
+      "explanation": "Os israelitas trariam azeite puro de olivas, prensado, para fazer arder continuamente as lâmpadas.",
+      "bibleReference": "Êxodo 27:20",
+      "answers": [
+        {
+          "text": "Azeite puro de olivas, prensado",
+          "isCorrect": true
+        },
+        {
+          "text": "Incenso puro e aromático",
+          "isCorrect": false
+        },
+        {
+          "text": "Farinha fina de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cordeiros de um ano",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

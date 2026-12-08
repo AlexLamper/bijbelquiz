@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 21",
+  "description": "Dez perguntas sobre Êxodo 21: as ordenanças sobre servos, violência e danos causados por animais.",
+  "slug": "exodus-quiz-part-21",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por quantos anos servia o servo hebreu comprado?",
+      "explanation": "O servo hebreu servia seis anos e, ao sétimo, saía livre de graça.",
+      "bibleReference": "Êxodo 21:2",
+      "answers": [
+        {
+          "text": "Três anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que acontecia se o amo tivesse dado mulher ao servo e ela lhe tivesse dado filhos?",
+      "explanation": "A mulher e os filhos seriam do amo, e o servo sairia sozinho.",
+      "bibleReference": "Êxodo 21:4",
+      "answers": [
+        {
+          "text": "Todos saíam livres juntos com ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Os filhos saíam com ele e a mulher ficava",
+          "isCorrect": false
+        },
+        {
+          "text": "Ela e os filhos ficavam com o amo, e ele saía só",
+          "isCorrect": true
+        },
+        {
+          "text": "Ele servia mais seis anos ao amo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o amo fazia ao servo que dizia amar seu senhor, sua mulher e seus filhos e não querer sair livre?",
+      "explanation": "O amo lhe furava a orelha com ferramenta pontiaguda, e ele seria seu servo para sempre.",
+      "bibleReference": "Êxodo 21:5-6",
+      "answers": [
+        {
+          "text": "Furava-lhe a orelha, e ele servia para sempre",
+          "isCorrect": true
+        },
+        {
+          "text": "Cortava-lhe o cabelo diante dos juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "Marcava-lhe a testa diante dos juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "Dava-lhe uma casa e terras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que faria pelo homem que matou sem armar ciladas?",
+      "explanation": "Para quem não armou ciladas, mas Deus o pôs em suas mãos, o SENHOR disse que assinalaria um lugar para onde fugir.",
+      "bibleReference": "Êxodo 21:13",
+      "answers": [
+        {
+          "text": "Perdoaria a sua dívida por completo",
+          "isCorrect": false
+        },
+        {
+          "text": "Assinalaria um lugar para ele fugir",
+          "isCorrect": true
+        },
+        {
+          "text": "Entregaria o homem aos juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandaria o homem para outro povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se devia pagar, segundo o versículo 23, se houvesse morte?",
+      "explanation": "Se houvesse morte, devia-se pagar vida por vida.",
+      "bibleReference": "Êxodo 21:23",
+      "answers": [
+        {
+          "text": "Dez siclos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Um boi por pessoa",
+          "isCorrect": false
+        },
+        {
+          "text": "Um servo por vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Vida por vida",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o senhor devia fazer se destruísse o olho de seu servo ou de sua serva?",
+      "explanation": "O senhor devia dar-lhe liberdade por causa do olho.",
+      "bibleReference": "Êxodo 21:26",
+      "answers": [
+        {
+          "text": "Dar-lhe liberdade por causa do olho",
+          "isCorrect": true
+        },
+        {
+          "text": "Pagar o dobro ao próprio servo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dar-lhe uma roupa nova de presente",
+          "isCorrect": false
+        },
+        {
+          "text": "Levá-lo imediatamente aos juízes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecia ao boi que chifrasse homem ou mulher e causasse sua morte?",
+      "explanation": "O boi seria apedrejado e sua carne não se comeria; o dono do boi seria absolvido.",
+      "bibleReference": "Êxodo 21:28",
+      "answers": [
+        {
+          "text": "Era solto no deserto para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Era dado de presente aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Era apedrejado, e não se comia sua carne",
+          "isCorrect": true
+        },
+        {
+          "text": "Era sacrificado no altar do SENHOR",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 29, o que acontecia ao dono de um boi que já era chifrador, se ele tinha sido avisado, não o guardou e o boi matou alguém?",
+      "explanation": "O boi seria apedrejado e também o seu dono morreria.",
+      "bibleReference": "Êxodo 21:29",
+      "answers": [
+        {
+          "text": "Era absolvido",
+          "isCorrect": false
+        },
+        {
+          "text": "Também morria",
+          "isCorrect": true
+        },
+        {
+          "text": "Era expulso do acampamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Era vendido como servo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto o dono do boi pagava se o boi chifrasse um servo ou uma serva?",
+      "explanation": "O senhor pagava trinta siclos de prata, e o boi era apedrejado.",
+      "bibleReference": "Êxodo 21:32",
+      "answers": [
+        {
+          "text": "Dez siclos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta siclos de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta siclos de prata",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem siclos de prata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem pagava se um boi ou um asno caísse num fosso ou cisterna sem cobertura?",
+      "explanation": "O dono da cisterna pagava o dinheiro, ressarcindo ao dono do animal, e o animal morto seria seu.",
+      "bibleReference": "Êxodo 21:33-34",
+      "answers": [
+        {
+          "text": "O dono da cisterna",
+          "isCorrect": true
+        },
+        {
+          "text": "O dono do animal",
+          "isCorrect": false
+        },
+        {
+          "text": "Os juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "O vizinho mais próximo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Êxodo Quiz bíblico - Capítulo 12",
+  "description": "Dez perguntas sobre Êxodo 12: a Páscoa, o cordeiro, o sangue nos postes e a saída de Israel do Egito.",
+  "slug": "exodus-quiz-part-12",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "No dia dez do mês, o que cada família devia tomar para si?",
+      "explanation": "Cada um devia tomar um cordeiro por família, no dia dez daquele mês.",
+      "bibleReference": "Êxodo 12:3",
+      "answers": [
+        {
+          "text": "Um touro por família",
+          "isCorrect": false
+        },
+        {
+          "text": "Um par de pombinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordeiro por família",
+          "isCorrect": true
+        },
+        {
+          "text": "Um boi por tribo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como devia ser o cordeiro?",
+      "explanation": "O cordeiro devia ser sem defeito, macho de um ano, tomado das ovelhas ou das cabras.",
+      "bibleReference": "Êxodo 12:5",
+      "answers": [
+        {
+          "text": "Sem defeito e macho de um ano",
+          "isCorrect": true
+        },
+        {
+          "text": "Fêmea e de três anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Manchado e recém-nascido",
+          "isCorrect": false
+        },
+        {
+          "text": "Branco e já bem velho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde deviam pôr o sangue do cordeiro?",
+      "explanation": "Deviam pôr o sangue nos dois postes e na verga das casas em que comeriam o cordeiro.",
+      "bibleReference": "Êxodo 12:7",
+      "answers": [
+        {
+          "text": "No chão diante da porta da casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas paredes de dentro das casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre o telhado de cada casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos dois postes e na verga das casas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que deviam comer a carne assada ao fogo?",
+      "explanation": "Naquela noite comeriam a carne assada ao fogo com pães sem levedura e ervas amargas.",
+      "bibleReference": "Êxodo 12:8",
+      "answers": [
+        {
+          "text": "Com vinho novo e figos secos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com pães sem levedura e ervas amargas",
+          "isCorrect": true
+        },
+        {
+          "text": "Com mel e leite em abundância",
+          "isCorrect": false
+        },
+        {
+          "text": "Com azeitonas e queijo fresco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como deviam comer o cordeiro, segundo o SENHOR?",
+      "explanation": "Deviam comê-lo com os lombos cingidos, os calçados nos pés e o bordão na mão, apressadamente.",
+      "bibleReference": "Êxodo 12:11",
+      "answers": [
+        {
+          "text": "Sentados à vontade, sem pressa nenhuma",
+          "isCorrect": false
+        },
+        {
+          "text": "Descalços, em silêncio e com calma",
+          "isCorrect": false
+        },
+        {
+          "text": "Apressadamente, com calçados nos pés e bordão na mão",
+          "isCorrect": true
+        },
+        {
+          "text": "Deitados à mesa, com roupas de festa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quantos dias deviam comer pães sem levedura?",
+      "explanation": "O texto manda comer pães sem levedura por sete dias.",
+      "bibleReference": "Êxodo 12:15",
+      "answers": [
+        {
+          "text": "Sete dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Catorze dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que Moisés mandou untar a verga e os dois postes com o sangue?",
+      "explanation": "Moisés mandou tomar um molho de hissopo, molhá-lo no sangue da bacia e untar a verga e os dois postes.",
+      "bibleReference": "Êxodo 12:22",
+      "answers": [
+        {
+          "text": "Com um ramo de palmeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um pano de linho",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma vara de pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um molho de hissopo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que havia grande clamor no Egito naquela noite?",
+      "explanation": "Havia grande clamor no Egito porque não havia casa onde não houvesse morto.",
+      "bibleReference": "Êxodo 12:30",
+      "answers": [
+        {
+          "text": "Porque o rio se tornou sangue",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não havia casa onde não houvesse morto",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque o fogo queimou as casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o exército de Israel atacou",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para qual lugar os filhos de Israel partiram, saindo de Ramessés?",
+      "explanation": "Os filhos de Israel partiram de Ramessés a Sucote, como seiscentos mil homens a pé, sem contar os meninos.",
+      "bibleReference": "Êxodo 12:37",
+      "answers": [
+        {
+          "text": "Sucote",
+          "isCorrect": true
+        },
+        {
+          "text": "Sinai",
+          "isCorrect": false
+        },
+        {
+          "text": "Mara",
+          "isCorrect": false
+        },
+        {
+          "text": "Elim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto tempo os filhos de Israel habitaram no Egito?",
+      "explanation": "O tempo que os filhos de Israel habitaram no Egito foi quatrocentos e trinta anos.",
+      "bibleReference": "Êxodo 12:40",
+      "answers": [
+        {
+          "text": "Duzentos e dez anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatrocentos anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatrocentos e trinta anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Setecentos e trinta anos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

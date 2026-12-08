@@ -1,0 +1,242 @@
+{
+  "title": "Gênesis Quiz bíblico - Capítulo 26",
+  "description": "Dez perguntas sobre Gênesis 26: Isaque em Gerar, os poços, a bênção do SENHOR e a aliança com Abimeleque.",
+  "slug": "genesis-quiz-part-26",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por causa da fome, a quem Isaque foi, em Gerar?",
+      "explanation": "O versículo 1 diz que Isaque foi a Abimeleque, rei dos filisteus, em Gerar.",
+      "bibleReference": "Gênesis 26:1",
+      "answers": [
+        {
+          "text": "A Faraó, rei do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "A Labão, o arameu de Padã-Arã",
+          "isCorrect": false
+        },
+        {
+          "text": "A Abimeleque, rei dos filisteus",
+          "isCorrect": true
+        },
+        {
+          "text": "A Ismael, seu meio-irmão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que ordem o SENHOR deu a Isaque ao lhe aparecer?",
+      "explanation": "O SENHOR disse a Isaque: Não desças ao Egito.",
+      "bibleReference": "Gênesis 26:2",
+      "answers": [
+        {
+          "text": "Que não descesse ao Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "Que semeasse naquela terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que abrisse novos poços",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tomasse mulher entre os filisteus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Isaque disse que Rebeca era sua irmã?",
+      "explanation": "Isaque teve medo de que os homens do lugar o matassem por causa de Rebeca, que era de belo aspecto.",
+      "bibleReference": "Gênesis 26:7",
+      "answers": [
+        {
+          "text": "Queria ganhar presentes do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Rebeca lhe pediu que dissesse isso",
+          "isCorrect": false
+        },
+        {
+          "text": "Abimeleque lhe mandou dizer isso",
+          "isCorrect": false
+        },
+        {
+          "text": "Teve medo de que o matassem por causa dela",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Abimeleque percebeu que Rebeca era mulher de Isaque?",
+      "explanation": "Abimeleque olhou por uma janela e viu Isaque acariciando Rebeca, sua mulher.",
+      "bibleReference": "Gênesis 26:8-9",
+      "answers": [
+        {
+          "text": "Rebeca mesma lhe contou tudo",
+          "isCorrect": false
+        },
+        {
+          "text": "Viu por uma janela Isaque acariciando-a",
+          "isCorrect": true
+        },
+        {
+          "text": "Os servos de Isaque lhe avisaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pastores de Gerar lhe disseram",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto Isaque colheu no ano em que semeou naquela terra?",
+      "explanation": "O versículo 12 diz que Isaque semeou naquela terra e achou naquele ano cem por um.",
+      "bibleReference": "Gênesis 26:12",
+      "answers": [
+        {
+          "text": "Trinta por um",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem por um",
+          "isCorrect": true
+        },
+        {
+          "text": "Sessenta por um",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez por um",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Isaque chamou o poço de Eseque?",
+      "explanation": "Os pastores de Gerar brigaram com os pastores de Isaque pela água; por isso o poço se chamou Eseque.",
+      "bibleReference": "Gênesis 26:19-20",
+      "answers": [
+        {
+          "text": "Porque a água do poço era salgada demais",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o poço secou logo depois",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ali nasceu um filho de Isaque",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os pastores de Gerar brigaram com os dele",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que nome Isaque deu ao poço pelo qual ninguém brigou?",
+      "explanation": "Sobre esse poço não brigaram, e Isaque o chamou Reobote.",
+      "bibleReference": "Gênesis 26:22",
+      "answers": [
+        {
+          "text": "Reobote",
+          "isCorrect": true
+        },
+        {
+          "text": "Eseque",
+          "isCorrect": false
+        },
+        {
+          "text": "Sitna",
+          "isCorrect": false
+        },
+        {
+          "text": "Maanaim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o SENHOR disse que era, quando apareceu a Isaque à noite?",
+      "explanation": "O SENHOR disse: Eu sou o Deus de Abraão teu pai.",
+      "bibleReference": "Gênesis 26:23-24",
+      "answers": [
+        {
+          "text": "O Deus de Abimeleque, rei de Gerar",
+          "isCorrect": false
+        },
+        {
+          "text": "O Deus dos pastores de Gerar",
+          "isCorrect": false
+        },
+        {
+          "text": "O Deus de Abraão, pai de Isaque",
+          "isCorrect": true
+        },
+        {
+          "text": "O Deus de Esaú, filho de Isaque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Abimeleque, Auzate e Ficol quiseram fazer aliança com Isaque?",
+      "explanation": "Eles disseram que viram que o SENHOR era com Isaque.",
+      "bibleReference": "Gênesis 26:26-28",
+      "answers": [
+        {
+          "text": "Porque temiam o exército de Isaque",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque deviam a Isaque um poço",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Isaque era filho de Abimeleque",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque viram que o SENHOR era com ele",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que as mulheres heteias com quem Esaú se casou foram para Isaque e Rebeca?",
+      "explanation": "O texto diz que Judite e Basemate foram amargura de espírito para Isaque e Rebeca.",
+      "bibleReference": "Gênesis 26:34-35",
+      "answers": [
+        {
+          "text": "Amargura de espírito",
+          "isCorrect": true
+        },
+        {
+          "text": "Motivo de alegria",
+          "isCorrect": false
+        },
+        {
+          "text": "Consolo na velhice",
+          "isCorrect": false
+        },
+        {
+          "text": "Causa de briga com Abimeleque",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

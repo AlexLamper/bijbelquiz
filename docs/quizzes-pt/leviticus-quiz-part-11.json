@@ -1,0 +1,242 @@
+{
+  "title": "Levítico Quiz bíblico - Capítulo 11",
+  "description": "Dez perguntas sobre Levítico 11: os animais limpos e impuros e o chamado do SENHOR para que o povo seja santo.",
+  "slug": "leviticus-quiz-part-11",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quais animais da terra o povo podia comer?",
+      "explanation": "Podiam comer os animais de casco, de unhas fendidas, que ruminam.",
+      "bibleReference": "Levítico 11:3",
+      "answers": [
+        {
+          "text": "Os de casco que não ruminam",
+          "isCorrect": false
+        },
+        {
+          "text": "Os de casco e unhas fendidas que ruminam",
+          "isCorrect": true
+        },
+        {
+          "text": "Os que andam sobre garras",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que rastejam pelo chão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes animais tem unhas fendidas mas não rumina, e devia ser tido por impuro?",
+      "explanation": "O porco tem unhas fendidas, mas não rumina, por isso era impuro.",
+      "bibleReference": "Levítico 11:7",
+      "answers": [
+        {
+          "text": "O camelo",
+          "isCorrect": false
+        },
+        {
+          "text": "O coelho",
+          "isCorrect": false
+        },
+        {
+          "text": "A lebre",
+          "isCorrect": false
+        },
+        {
+          "text": "O porco",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o povo podia comer das coisas que vivem nas águas?",
+      "explanation": "Podiam comer tudo o que tem barbatanas e escamas, no mar e nos rios.",
+      "bibleReference": "Levítico 11:9",
+      "answers": [
+        {
+          "text": "Tudo o que vive na água, sem exceção",
+          "isCorrect": false
+        },
+        {
+          "text": "Só os peixes de maior tamanho",
+          "isCorrect": false
+        },
+        {
+          "text": "Tudo o que tem barbatanas e escamas",
+          "isCorrect": true
+        },
+        {
+          "text": "Só o que vive em rios, nunca no mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes está na lista das aves que o povo devia ter em abominação?",
+      "explanation": "O pelicano está na lista das aves que o povo devia ter em abominação.",
+      "bibleReference": "Levítico 11:13,18",
+      "answers": [
+        {
+          "text": "O pelicano",
+          "isCorrect": true
+        },
+        {
+          "text": "O camelo",
+          "isCorrect": false
+        },
+        {
+          "text": "A lebre",
+          "isCorrect": false
+        },
+        {
+          "text": "O lagarto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes podia ser comido, entre os insetos de asas que andam sobre quatro patas?",
+      "explanation": "Podiam comer o gafanhoto migrador, a esperança, o grilo e o gafanhoto comum.",
+      "bibleReference": "Levítico 11:21-22",
+      "answers": [
+        {
+          "text": "A doninha",
+          "isCorrect": false
+        },
+        {
+          "text": "O grilo",
+          "isCorrect": true
+        },
+        {
+          "text": "O rato",
+          "isCorrect": false
+        },
+        {
+          "text": "O camaleão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até quando era impuro quem tocava o corpo morto desses animais?",
+      "explanation": "Quem tocasse o corpo morto deles era impuro até à tarde.",
+      "bibleReference": "Levítico 11:24",
+      "answers": [
+        {
+          "text": "Até o dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Por sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o oitavo dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Até à tarde",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se devia fazer com a vasilha de barro em que caísse um desses répteis mortos?",
+      "explanation": "Devia-se quebrar a vasilha de barro, e tudo o que estivesse nela era impuro.",
+      "bibleReference": "Levítico 11:33",
+      "answers": [
+        {
+          "text": "Quebrá-la",
+          "isCorrect": true
+        },
+        {
+          "text": "Lavá-la com água e usá-la",
+          "isCorrect": false
+        },
+        {
+          "text": "Enterrá-la fora da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixá-la ao sol",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que continuava limpo, mesmo com esses corpos mortos?",
+      "explanation": "A fonte e a cisterna onde se recolhem águas serão limpas.",
+      "bibleReference": "Levítico 11:36",
+      "answers": [
+        {
+          "text": "O forno e os aquecedores da casa",
+          "isCorrect": false
+        },
+        {
+          "text": "O que tivesse tocado nos corpos mortos",
+          "isCorrect": false
+        },
+        {
+          "text": "A fonte e a cisterna de águas",
+          "isCorrect": true
+        },
+        {
+          "text": "A vasilha de barro em que um deles caísse",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o povo devia se santificar e ser santo?",
+      "explanation": "O SENHOR disse que o povo devia ser santo porque ele é santo.",
+      "bibleReference": "Levítico 11:44",
+      "answers": [
+        {
+          "text": "Porque iam entrar em Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o SENHOR é santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Para ter muitos filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Moisés mandou",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que o SENHOR fez o povo subir da terra do Egito?",
+      "explanation": "O SENHOR os fez subir da terra do Egito para ser o Deus deles.",
+      "bibleReference": "Levítico 11:45",
+      "answers": [
+        {
+          "text": "Para lhes dar casas em Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "Para lhes entregar a lei no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Para multiplicar seus rebanhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ser o Deus deles",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
