@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 11",
+  "description": "Dez perguntas sobre Josué 11: a aliança dos reis do norte, a vitória junto às águas de Merom, a queda de Hazor e os anaquins destruídos.",
+  "slug": "joshua-quiz-part-11",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem era o rei de Hazor que enviou mensagem aos outros reis?",
+      "explanation": "Jabim, rei de Hazor, ao ouvir isto, enviou mensagem a Jobabe, rei de Madom, e a outros reis.",
+      "bibleReference": "Josué 11:1",
+      "answers": [
+        {
+          "text": "Jobabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Adoni-Zedeque",
+          "isCorrect": false
+        },
+        {
+          "text": "Jabim",
+          "isCorrect": true
+        },
+        {
+          "text": "Seom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o texto compara a quantidade do povo que saiu com os reis?",
+      "explanation": "Saíram com todos os seus exércitos, povo muito em grande maneira, como a areia que está à beira do mar.",
+      "bibleReference": "Josué 11:4",
+      "answers": [
+        {
+          "text": "Com as estrelas do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Com as folhas do bosque",
+          "isCorrect": false
+        },
+        {
+          "text": "Com os gafanhotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a areia que está à beira do mar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Junto a que águas os reis reuniram seus acampamentos para lutar contra Israel?",
+      "explanation": "Todos esses reis se juntaram e reuniram os acampamentos junto às águas de Merom, para lutar contra Israel.",
+      "bibleReference": "Josué 11:5",
+      "answers": [
+        {
+          "text": "As águas de En-Gedi",
+          "isCorrect": false
+        },
+        {
+          "text": "As águas de Merom",
+          "isCorrect": true
+        },
+        {
+          "text": "As águas de Siló",
+          "isCorrect": false
+        },
+        {
+          "text": "As águas do Arnom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR mandou Josué fazer com os cavalos dos inimigos?",
+      "explanation": "O SENHOR disse a Josué: a seus cavalos aleijarás, e seus carros queimarás ao fogo.",
+      "bibleReference": "Josué 11:6",
+      "answers": [
+        {
+          "text": "Aleijá-los",
+          "isCorrect": true
+        },
+        {
+          "text": "Tomá-los para o exército de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Soltá-los no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregá-los aos sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que cidade, tomada por Josué, havia sido antes a cabeça de todos aqueles reinos?",
+      "explanation": "Josué tomou Hazor e feriu à espada seu rei; Hazor havia sido antes cabeça de todos estes reinos.",
+      "bibleReference": "Josué 11:10",
+      "answers": [
+        {
+          "text": "Madom",
+          "isCorrect": false
+        },
+        {
+          "text": "Hazor",
+          "isCorrect": true
+        },
+        {
+          "text": "Sinrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Acsafe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Josué cumpriu o que o SENHOR havia mandado a Moisés?",
+      "explanation": "Josué fez como o SENHOR mandou a Moisés, sem tirar palavra de tudo o que o SENHOR havia mandado.",
+      "bibleReference": "Josué 11:15",
+      "answers": [
+        {
+          "text": "Cumpriu somente a metade e deixou o resto aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Cumpriu somente o que lhe pareceu bom",
+          "isCorrect": false
+        },
+        {
+          "text": "Cumpriu depois de pedir outro sinal",
+          "isCorrect": false
+        },
+        {
+          "text": "Sem tirar palavra de tudo o que o SENHOR havia mandado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que povo, morador de Gibeão, foi o único a fazer paz com os filhos de Israel?",
+      "explanation": "Não houve cidade que fizesse paz com os filhos de Israel, a não ser os heveus que moravam em Gibeão.",
+      "bibleReference": "Josué 11:19",
+      "answers": [
+        {
+          "text": "Os heveus",
+          "isCorrect": true
+        },
+        {
+          "text": "Os jebuseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os perizeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os amorreus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que aquelas cidades resistiram com guerra a Israel, segundo o texto?",
+      "explanation": "Isto veio do SENHOR, que endurecia o coração deles para que resistissem com guerra a Israel.",
+      "bibleReference": "Josué 11:20",
+      "answers": [
+        {
+          "text": "Porque Israel os atacou sem aviso",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não conheciam Josué",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o SENHOR endurecia o coração deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque queriam proteger as terras dos filisteus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que cidades restaram alguns dos anaquins?",
+      "explanation": "Nenhum dos anaquins restou na terra dos filhos de Israel; somente restaram em Gaza, em Gate e em Asdode.",
+      "bibleReference": "Josué 11:22",
+      "answers": [
+        {
+          "text": "Em Hebrom, em Debir e em Anabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Gaza, em Gate e em Asdode",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Hazor, em Madom e em Acsafe",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Sidom, em Mispá e em Merom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com a terra depois que Josué a entregou aos israelitas por herança?",
+      "explanation": "Josué entregou a terra aos israelitas por herança, conforme suas tribos, e a terra repousou de guerra.",
+      "bibleReference": "Josué 11:23",
+      "answers": [
+        {
+          "text": "Repousou de guerra",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi tomada de novo pelos cananeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou sem dono",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi dividida de novo por sorte",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

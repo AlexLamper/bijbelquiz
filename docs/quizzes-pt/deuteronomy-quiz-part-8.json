@@ -1,0 +1,242 @@
+{
+  "title": "Deuteronômio Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Deuteronômio 8: os quarenta anos no deserto, o maná, a boa terra e o aviso para não esquecer o SENHOR na fartura.",
+  "slug": "deuteronomy-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantos anos o SENHOR conduziu o povo pelo deserto para afligi-lo e prová-lo?",
+      "explanation": "Moisés manda lembrar de todo o caminho por onde o SENHOR os trouxe estes quarenta anos no deserto.",
+      "bibleReference": "Deuteronômio 8:2",
+      "answers": [
+        {
+          "text": "Sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR quis fazer o povo saber ao afligi-lo, fazê-lo ter fome e sustentá-lo com maná?",
+      "explanation": "O SENHOR quis que soubessem que o homem não viverá de só pão, mas de tudo o que sai da boca do SENHOR.",
+      "bibleReference": "Deuteronômio 8:3",
+      "answers": [
+        {
+          "text": "Que o homem não viverá de só pão",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o maná duraria para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o deserto era a terra prometida",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os pais já conheciam esse alimento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés diz sobre a roupa e o pé do povo durante os quarenta anos?",
+      "explanation": "Moisés diz que a roupa nunca envelheceu sobre eles e o pé não inchou por quarenta anos.",
+      "bibleReference": "Deuteronômio 8:4",
+      "answers": [
+        {
+          "text": "A roupa foi trocada por roupas novas a cada ano",
+          "isCorrect": false
+        },
+        {
+          "text": "A roupa ficou rasgada pelos espinhos do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "A roupa nunca envelheceu e o pé não inchou",
+          "isCorrect": true
+        },
+        {
+          "text": "A roupa foi feita de pele de animais selvagens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que Moisés compara a maneira como o SENHOR castiga o povo?",
+      "explanation": "Moisés diz que, como o homem castiga seu filho, assim o SENHOR teu Deus castiga.",
+      "bibleReference": "Deuteronômio 8:5",
+      "answers": [
+        {
+          "text": "Com um rei que castiga um escravo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um homem que castiga seu filho",
+          "isCorrect": true
+        },
+        {
+          "text": "Com um pastor que castiga o rebanho",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um juiz que castiga um estrangeiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que metais Moisés diz que a boa terra tem?",
+      "explanation": "A boa terra tem pedras que são ferro e montes dos quais se corta bronze.",
+      "bibleReference": "Deuteronômio 8:9",
+      "answers": [
+        {
+          "text": "Ouro nas pedras e prata nos montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Chumbo nas pedras e ouro nos montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobre nos rios e prata nas cisternas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ferro nas pedras e bronze nos montes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Israel fará depois de comer e se fartar na boa terra?",
+      "explanation": "Moisés diz que comerão, se fartarão e bendirão ao SENHOR pela boa terra que ele lhes deu.",
+      "bibleReference": "Deuteronômio 8:10",
+      "answers": [
+        {
+          "text": "Bendirá ao SENHOR pela boa terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Venderá a terra aos povos vizinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltará para o Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Construirá um templo de bronze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que perigo Moisés vê quando Israel comer, se fartar, edificar boas casas e tudo se multiplicar?",
+      "explanation": "Moisés teme que o coração se eleve e Israel se esqueça do SENHOR, que o tirou do Egito.",
+      "bibleReference": "Deuteronômio 8:12-14",
+      "answers": [
+        {
+          "text": "Que adoeçam por comer demais",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os vizinhos tomem suas casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o coração se eleve e esqueçam o SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Que as vacas se percam",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De onde o SENHOR tirou água para o povo no deserto?",
+      "explanation": "Moisés lembra que o SENHOR tirou água da rocha de pederneiras.",
+      "bibleReference": "Deuteronômio 8:15",
+      "answers": [
+        {
+          "text": "Do rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Da rocha de pederneiras",
+          "isCorrect": true
+        },
+        {
+          "text": "De uma cisterna cavada",
+          "isCorrect": false
+        },
+        {
+          "text": "Do ribeiro de Arnom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Israel não deve dizer em seu coração, segundo Deuteronômio 8:17?",
+      "explanation": "Moisés diz que não digam: Meu poder e a força de minha mão me trouxeram esta riqueza.",
+      "bibleReference": "Deuteronômio 8:17",
+      "answers": [
+        {
+          "text": "Que os deuses alheios deram a riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Moisés trouxe a riqueza ao povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a riqueza veio dos reis do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o poder da sua mão trouxe a riqueza",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés atesta que acontecerá se Israel se esquecer do SENHOR e andar atrás de deuses alheios?",
+      "explanation": "Moisés atesta que, se se esquecerem do SENHOR e servirem a outros deuses, certamente perecerão.",
+      "bibleReference": "Deuteronômio 8:19",
+      "answers": [
+        {
+          "text": "Serão perdoados sem castigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Certamente perecerão",
+          "isCorrect": true
+        },
+        {
+          "text": "Receberão o dobro de terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Serão abençoados mesmo assim",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 15",
+  "description": "Dez perguntas sobre Josué 15: os termos e as cidades da herança de Judá, Calebe, Otniel e Acsa e os jebuseus que continuaram em Jerusalém.",
+  "slug": "joshua-quiz-part-15",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Junto ao termo de que região começava a sorte da tribo de Judá?",
+      "explanation": "A sorte da tribo dos filhos de Judá foi junto ao termo de Edom, do deserto de Zim ao sul.",
+      "bibleReference": "Josué 15:1",
+      "answers": [
+        {
+          "text": "Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Amom",
+          "isCorrect": false
+        },
+        {
+          "text": "Edom",
+          "isCorrect": true
+        },
+        {
+          "text": "Gileade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até que ribeiro chegava o termo do sul antes de sair ao ocidente?",
+      "explanation": "O termo passava a Azmom e saía ao ribeiro do Egito; esse era o termo do sul.",
+      "bibleReference": "Josué 15:4",
+      "answers": [
+        {
+          "text": "Até o ribeiro de Arnom",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o ribeiro do Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "Até o ribeiro de Caná",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o ribeiro Jaboque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por qual vale subia o termo ao lado dos jebuseus, ao sul, que é Jerusalém?",
+      "explanation": "O termo subia pelo vale do filho de Hinom, ao lado dos jebuseus ao sul; esta é Jerusalém.",
+      "bibleReference": "Josué 15:8",
+      "answers": [
+        {
+          "text": "Pelo vale do filho de Hinom",
+          "isCorrect": true
+        },
+        {
+          "text": "Pelo vale de Jezreel",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo vale de Sebarim",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo vale de Elá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o termo do ocidente da herança de Judá?",
+      "explanation": "O termo do ocidente é o mar grande.",
+      "bibleReference": "Josué 15:12",
+      "answers": [
+        {
+          "text": "O mar Salgado",
+          "isCorrect": false
+        },
+        {
+          "text": "O rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "O monte Hermom",
+          "isCorrect": false
+        },
+        {
+          "text": "O mar grande",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que cidade, que é Hebrom, foi dada a Calebe, filho de Jefoné, entre os filhos de Judá?",
+      "explanation": "Calebe recebeu parte entre os filhos de Judá: Quiriate-Arba, do pai de Anaque, que é Hebrom.",
+      "bibleReference": "Josué 15:13",
+      "answers": [
+        {
+          "text": "Quiriate-Arba",
+          "isCorrect": true
+        },
+        {
+          "text": "Quiriate-Jearim",
+          "isCorrect": false
+        },
+        {
+          "text": "Quiriate-Saná",
+          "isCorrect": false
+        },
+        {
+          "text": "Queriote-Hezrom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes era um dos filhos de Anaque que Calebe expulsou dali?",
+      "explanation": "Calebe expulsou dali três filhos de Anaque: Sesai, Aimã e Talmai.",
+      "bibleReference": "Josué 15:14",
+      "answers": [
+        {
+          "text": "Boã",
+          "isCorrect": false
+        },
+        {
+          "text": "Otniel",
+          "isCorrect": false
+        },
+        {
+          "text": "Quenaz",
+          "isCorrect": false
+        },
+        {
+          "text": "Talmai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem tomou Quiriate-Sefer e recebeu por mulher Acsa, filha de Calebe?",
+      "explanation": "Calebe prometeu a filha a quem ferisse e tomasse Quiriate-Sefer; Otniel, filho de Quenaz, irmão de Calebe, a tomou e recebeu Acsa por mulher.",
+      "bibleReference": "Josué 15:16-17",
+      "answers": [
+        {
+          "text": "Josué, filho de Num",
+          "isCorrect": false
+        },
+        {
+          "text": "Aimã, filho de Anaque",
+          "isCorrect": false
+        },
+        {
+          "text": "Otniel, filho de Quenaz",
+          "isCorrect": true
+        },
+        {
+          "text": "Jefoné, pai de Calebe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Acsa pediu a Calebe, depois de pedir bênção, já que ele lhe dera terra de secura?",
+      "explanation": "Acsa disse: pois me deste terra de secura, dá-me também fontes de águas; e ele lhe deu as fontes de acima e as de abaixo.",
+      "bibleReference": "Josué 15:19",
+      "answers": [
+        {
+          "text": "Rebanhos de ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Fontes de águas",
+          "isCorrect": true
+        },
+        {
+          "text": "Vinhas e figueiras",
+          "isCorrect": false
+        },
+        {
+          "text": "Prata e ouro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas cidades com suas aldeias o texto conta ao final da primeira lista, que vai de Cabzeel a Rimom?",
+      "explanation": "Ao final dessa lista, o texto diz: em todas vinte e nove cidades com suas aldeias.",
+      "bibleReference": "Josué 15:32",
+      "answers": [
+        {
+          "text": "Quarenta e nove cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Catorze cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Dezesseis cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e nove cidades",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que povo, morador de Jerusalém, os filhos de Judá não puderam desarraigar?",
+      "explanation": "Os filhos de Judá não puderam desarraigar os jebuseus que habitavam em Jerusalém; eles restaram ali com os filhos de Judá até hoje.",
+      "bibleReference": "Josué 15:63",
+      "answers": [
+        {
+          "text": "Os filisteus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os heveus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os jebuseus",
+          "isCorrect": true
+        },
+        {
+          "text": "Os gessuritas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

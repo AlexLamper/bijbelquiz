@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Josué 7: o pecado de Acã, a derrota diante de Ai, a oração de Josué e o castigo no vale de Acor.",
+  "slug": "joshua-quiz-part-7",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que tribo era Acã, que tomou do anátema?",
+      "explanation": "Acã, filho de Carmi, era da tribo de Judá e tomou do anátema; por isso a ira do SENHOR se acendeu contra Israel.",
+      "bibleReference": "Josué 7:1",
+      "answers": [
+        {
+          "text": "Rúben",
+          "isCorrect": false
+        },
+        {
+          "text": "Benjamim",
+          "isCorrect": false
+        },
+        {
+          "text": "Judá",
+          "isCorrect": true
+        },
+        {
+          "text": "Levi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens, segundo os que voltaram a Josué, bastava subirem para tomar Ai?",
+      "explanation": "Ao voltar, disseram que não subisse todo o povo, mas uns dois mil ou três mil homens, pois os de Ai eram poucos.",
+      "bibleReference": "Josué 7:3",
+      "answers": [
+        {
+          "text": "Dois mil ou três mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Quinhentos ou mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez mil ou vinte mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo o povo, sem exceção",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "No que se tornou o coração do povo depois que os de Ai os feriram e os seguiram?",
+      "explanation": "O coração do povo se dissolveu e veio a ser como água.",
+      "bibleReference": "Josué 7:5",
+      "answers": [
+        {
+          "text": "Veio a ser como ferro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou cheio de ira",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou firme como pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Veio a ser como água",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Josué e os anciãos de Israel lançaram sobre suas cabeças diante da arca?",
+      "explanation": "Josué rasgou suas roupas, prostrou-se diante da arca e ele e os anciãos lançaram pó sobre suas cabeças.",
+      "bibleReference": "Josué 7:6",
+      "answers": [
+        {
+          "text": "Cinzas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pó",
+          "isCorrect": true
+        },
+        {
+          "text": "Água",
+          "isCorrect": false
+        },
+        {
+          "text": "Sal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Nas mãos de quem Josué disse temer ser entregue, depois de o povo passar o Jordão?",
+      "explanation": "Josué perguntou ao SENHOR por que fez o povo passar o Jordão para entregá-lo nas mãos dos amorreus.",
+      "bibleReference": "Josué 7:7",
+      "answers": [
+        {
+          "text": "Dos filisteus",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos amorreus",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos egípcios",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos midianitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que Israel faria diante de seus inimigos por ter se tornado anátema?",
+      "explanation": "O SENHOR disse que os filhos de Israel não poderiam estar diante de seus inimigos, mas virariam as costas, porque vieram a ser anátema.",
+      "bibleReference": "Josué 7:12",
+      "answers": [
+        {
+          "text": "Cercaria seus inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficaria firme e venceria",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediria paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Viraria as costas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Depois da tribo de Judá, qual família foi tomada no sorteio?",
+      "explanation": "Ao fazer achegar a tribo de Judá, foi tomada a família dos de Zerá.",
+      "bibleReference": "Josué 7:17",
+      "answers": [
+        {
+          "text": "A família dos de Zerá",
+          "isCorrect": true
+        },
+        {
+          "text": "A família dos de Fares",
+          "isCorrect": false
+        },
+        {
+          "text": "A família dos de Selá",
+          "isCorrect": false
+        },
+        {
+          "text": "A família dos de Hezrom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto pesava a barra de ouro que Acã viu entre os despojos e cobiçou?",
+      "explanation": "Acã disse ter visto entre os despojos uma barra de ouro de peso de cinquenta siclos, que cobiçou e tomou.",
+      "bibleReference": "Josué 7:21",
+      "answers": [
+        {
+          "text": "Duzentos siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta siclos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta siclos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem siclos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Acã escondeu o que havia tomado?",
+      "explanation": "Acã confessou que estava escondido debaixo da terra, no meio de sua tenda, com o dinheiro debaixo.",
+      "bibleReference": "Josué 7:21",
+      "answers": [
+        {
+          "text": "Numa cova junto ao Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de seu pai, em Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Dentro de um odre, no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Debaixo da terra, no meio de sua tenda",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que nome recebeu o lugar onde se levantou um grande amontoado de pedras sobre Acã?",
+      "explanation": "Por isso o lugar foi chamado o Vale de Acor, até hoje.",
+      "bibleReference": "Josué 7:26",
+      "answers": [
+        {
+          "text": "Vale de Acor",
+          "isCorrect": true
+        },
+        {
+          "text": "Vale de Sebarim",
+          "isCorrect": false
+        },
+        {
+          "text": "Vale de Betel",
+          "isCorrect": false
+        },
+        {
+          "text": "Vale de Jericó",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

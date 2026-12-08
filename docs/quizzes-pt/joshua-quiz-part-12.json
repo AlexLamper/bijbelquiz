@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 12",
+  "description": "Dez perguntas sobre Josué 12: a lista dos reis vencidos por Moisés e por Josué, de Seom e Ogue até o rei de Tirsa, num total de trinta e um.",
+  "slug": "joshua-quiz-part-12",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde habitava Seom, rei dos amorreus?",
+      "explanation": "Seom, rei dos amorreus, habitava em Hesbom.",
+      "bibleReference": "Josué 12:2",
+      "answers": [
+        {
+          "text": "Em Astarote",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Edrei",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Hesbom",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Até que ribeiro ia o domínio de Seom, que era o termo dos filhos de Amom?",
+      "explanation": "Seom senhoreava até o ribeiro Jaboque, o termo dos filhos de Amom.",
+      "bibleReference": "Josué 12:2",
+      "answers": [
+        {
+          "text": "Até o ribeiro de Caná",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o ribeiro Cedrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o ribeiro Jaboque",
+          "isCorrect": true
+        },
+        {
+          "text": "Até o ribeiro Quisom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que povo antigo havia restado Ogue, rei de Basã?",
+      "explanation": "Ogue, rei de Basã, havia restado dos refains e habitava em Astarote e em Edrei.",
+      "bibleReference": "Josué 12:4",
+      "answers": [
+        {
+          "text": "Dos refains",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos anaquins",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos gessuritas",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos maacatitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Moisés deu em possessão a terra dos reis que ele e os filhos de Israel feriram?",
+      "explanation": "Moisés deu aquela terra em possessão aos rubenitas, gaditas e à meia tribo de Manassés.",
+      "bibleReference": "Josué 12:6",
+      "answers": [
+        {
+          "text": "A Judá, a Efraim, a Benjamim e a Simeão",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos rubenitas, gaditas e à meia tribo de Manassés",
+          "isCorrect": true
+        },
+        {
+          "text": "A Aser, a Naftali, a Issacar e a Zebulom",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos levitas, aos danitas e a meia tribo de Efraim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até que monte, que sobe a Seir, ia a terra que Josué feriu do lado ocidental do Jordão?",
+      "explanation": "A terra ia desde Baal-Gade, na planície do Líbano, até o monte Halaque, que sobe a Seir.",
+      "bibleReference": "Josué 12:7",
+      "answers": [
+        {
+          "text": "Até o monte Halaque",
+          "isCorrect": true
+        },
+        {
+          "text": "Até o monte Hermom",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o monte Ebal",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o monte Carmelo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes povos aparece entre os que habitavam a terra tomada por Josué do lado ocidental do Jordão?",
+      "explanation": "Entre os povos citados estão os heteus, os amorreus, os cananeus, os ferezeus, os heveus e os jebuseus.",
+      "bibleReference": "Josué 12:8",
+      "answers": [
+        {
+          "text": "Os filisteus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os egípcios",
+          "isCorrect": false
+        },
+        {
+          "text": "Os jebuseus",
+          "isCorrect": true
+        },
+        {
+          "text": "Os midianitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo a lista, ao lado de qual cidade ficava Ai?",
+      "explanation": "O texto fala do rei de Ai, que está ao lado de Betel.",
+      "bibleReference": "Josué 12:9",
+      "answers": [
+        {
+          "text": "Gibeão",
+          "isCorrect": false
+        },
+        {
+          "text": "Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Betel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual destas cidades tinha um rei na lista?",
+      "explanation": "A lista inclui o rei de Taanaque e o rei de Megido.",
+      "bibleReference": "Josué 12:21",
+      "answers": [
+        {
+          "text": "Sidom",
+          "isCorrect": false
+        },
+        {
+          "text": "Megido",
+          "isCorrect": true
+        },
+        {
+          "text": "Gaza",
+          "isCorrect": false
+        },
+        {
+          "text": "Asdode",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual rei é o último nomeado na lista?",
+      "explanation": "A lista termina com o rei de Tirsa, e diz: trinta e um reis ao todo.",
+      "bibleReference": "Josué 12:24",
+      "answers": [
+        {
+          "text": "O rei de Dor",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei de Quedes",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei de Tirsa",
+          "isCorrect": true
+        },
+        {
+          "text": "O rei de Taanaque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos reis, ao todo, o texto conta no final da lista?",
+      "explanation": "O texto termina dizendo: trinta e um reis ao todo.",
+      "bibleReference": "Josué 12:24",
+      "answers": [
+        {
+          "text": "Trinta e um",
+          "isCorrect": true
+        },
+        {
+          "text": "Vinte e um",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre Josué 13: a terra que restava, a divisão entre as tribos e a herança dada por Moisés a Rúben, Gade e à meia tribo de Manassés.",
+  "slug": "joshua-quiz-part-13",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o SENHOR disse a Josué que ainda restava, já que ele era velho?",
+      "explanation": "O SENHOR disse a Josué: Tu és já velho, de idade avançada, e resta ainda muita terra por possuir.",
+      "bibleReference": "Josué 13:1",
+      "answers": [
+        {
+          "text": "Muita terra por possuir",
+          "isCorrect": true
+        },
+        {
+          "text": "Muitas leis por escrever",
+          "isCorrect": false
+        },
+        {
+          "text": "Muitas cidades por reedificar",
+          "isCorrect": false
+        },
+        {
+          "text": "Muitos sacrifícios por oferecer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas províncias dos filisteus o texto cita?",
+      "explanation": "O texto fala de cinco províncias dos filisteus: os gazitas, asdoditas, asquelonitas, giteus e ecronitas.",
+      "bibleReference": "Josué 13:3",
+      "answers": [
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Entre quantas tribos o SENHOR mandou Josué repartir a terra em herança?",
+      "explanation": "O SENHOR mandou: Reparte esta terra em herança às nove tribos e à meia tribo de Manassés.",
+      "bibleReference": "Josué 13:7",
+      "answers": [
+        {
+          "text": "Doze tribos, incluindo a de Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete tribos e a meia tribo de Efraim",
+          "isCorrect": false
+        },
+        {
+          "text": "Nove tribos e a meia tribo de Manassés",
+          "isCorrect": true
+        },
+        {
+          "text": "Duas tribos e meia, só a oeste do Jordão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que povos os filhos de Israel não expulsaram, e que habitaram entre eles?",
+      "explanation": "Os filhos de Israel não expulsaram os gessuritas e os maacatitas; Gessur e Maacate habitaram entre os israelitas até hoje.",
+      "bibleReference": "Josué 13:13",
+      "answers": [
+        {
+          "text": "Os refains do reino de Ogue e os midianitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os gessuritas e os maacatitas",
+          "isCorrect": true
+        },
+        {
+          "text": "Os refains e os amorreus do reino de Seom",
+          "isCorrect": false
+        },
+        {
+          "text": "Os amorreus do reino de Seom e os midianitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual foi a herança da tribo de Levi, segundo este versículo?",
+      "explanation": "À tribo de Levi não deu herança: os sacrifícios do SENHOR Deus de Israel são sua herança.",
+      "bibleReference": "Josué 13:14",
+      "answers": [
+        {
+          "text": "As cidades de Basã e de Gileade",
+          "isCorrect": false
+        },
+        {
+          "text": "As terras junto ao rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacrifícios do SENHOR, Deus de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Os rebanhos e os campos de Gileade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas cidades estava entre as dos filhos de Rúben?",
+      "explanation": "O termo de Rúben incluía Hesbom, com todas as suas vilas que estão na planície.",
+      "bibleReference": "Josué 13:17",
+      "answers": [
+        {
+          "text": "Jazer",
+          "isCorrect": false
+        },
+        {
+          "text": "Hesbom",
+          "isCorrect": true
+        },
+        {
+          "text": "Maanaim",
+          "isCorrect": false
+        },
+        {
+          "text": "Astarote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foi o adivinho, filho de Beor, que os filhos de Israel mataram à espada?",
+      "explanation": "Os filhos de Israel mataram à espada Balaão, o adivinho, filho de Beor.",
+      "bibleReference": "Josué 13:22",
+      "answers": [
+        {
+          "text": "Balaão",
+          "isCorrect": true
+        },
+        {
+          "text": "Seom",
+          "isCorrect": false
+        },
+        {
+          "text": "Ogue",
+          "isCorrect": false
+        },
+        {
+          "text": "Requém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que parte da terra dos filhos de Amom pertenceu ao termo dos filhos de Gade?",
+      "explanation": "O termo de Gade incluía a metade da terra dos filhos de Amom, até Aroer.",
+      "bibleReference": "Josué 13:25",
+      "answers": [
+        {
+          "text": "Toda a terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Um terço",
+          "isCorrect": false
+        },
+        {
+          "text": "Nada dela",
+          "isCorrect": false
+        },
+        {
+          "text": "A metade",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantas povoações tinham as aldeias de Jair em Basã?",
+      "explanation": "O termo da meia tribo de Manassés incluía todas as aldeias de Jair em Basã, sessenta povoações.",
+      "bibleReference": "Josué 13:30",
+      "answers": [
+        {
+          "text": "Trinta povoações",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze povoações",
+          "isCorrect": false
+        },
+        {
+          "text": "Sessenta povoações",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem povoações",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Moisés repartiu em herança essas terras da outra parte do Jordão?",
+      "explanation": "Isto foi o que Moisés repartiu em herança nas planícies de Moabe, da outra parte do Jordão de Jericó, ao oriente.",
+      "bibleReference": "Josué 13:32",
+      "answers": [
+        {
+          "text": "No alto do monte Hermom",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas planícies de Moabe",
+          "isCorrect": true
+        },
+        {
+          "text": "No acampamento de Gilgal",
+          "isCorrect": false
+        },
+        {
+          "text": "Na cidade de Hesbom",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

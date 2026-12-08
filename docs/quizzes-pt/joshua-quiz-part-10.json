@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 10",
+  "description": "Dez perguntas sobre Josué 10: a coalizão dos cinco reis amorreus contra Gibeão, o sol que se deteve e as cidades tomadas por Josué.",
+  "slug": "joshua-quiz-part-10",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem era o rei de Jerusalém que teve muito temor ao saber que Gibeão havia feito paz com Israel?",
+      "explanation": "Adoni-Zedeque, rei de Jerusalém, ouviu sobre Ai e sobre a paz de Gibeão com Israel e teve muito temor.",
+      "bibleReference": "Josué 10:1",
+      "answers": [
+        {
+          "text": "Hoão, rei de Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Adoni-Zedeque",
+          "isCorrect": true
+        },
+        {
+          "text": "Pirã, rei de Jeremote",
+          "isCorrect": false
+        },
+        {
+          "text": "Jafia, rei de Laquis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Contra que cidade os cinco reis dos amorreus acamparam e lutaram?",
+      "explanation": "Os cinco reis dos amorreus se juntaram, assentaram acampamento sobre Gibeão e lutaram contra ela.",
+      "bibleReference": "Josué 10:5",
+      "answers": [
+        {
+          "text": "Gibeão",
+          "isCorrect": true
+        },
+        {
+          "text": "Gilgal",
+          "isCorrect": false
+        },
+        {
+          "text": "Maquedá",
+          "isCorrect": false
+        },
+        {
+          "text": "Libna",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR lançou do céu sobre os que fugiam, à descida de Bete-Horom?",
+      "explanation": "À descida de Bete-Horom, o SENHOR lançou do céu grandes pedras sobre eles, e morreram.",
+      "bibleReference": "Josué 10:11",
+      "answers": [
+        {
+          "text": "Fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma densa escuridão",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma chuva de cinzas",
+          "isCorrect": false
+        },
+        {
+          "text": "Grandes pedras",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Josué pediu que se detivesse em Gibeão?",
+      "explanation": "Josué disse em presença dos israelitas: Sol, detém-te em Gibeão.",
+      "bibleReference": "Josué 10:12",
+      "answers": [
+        {
+          "text": "A chuva",
+          "isCorrect": false
+        },
+        {
+          "text": "A nuvem",
+          "isCorrect": false
+        },
+        {
+          "text": "O sol",
+          "isCorrect": true
+        },
+        {
+          "text": "O vento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que livro, segundo o texto, está escrito o que aconteceu com o sol e a lua?",
+      "explanation": "O texto pergunta: Não está este escrito no livro de Jasar?",
+      "bibleReference": "Josué 10:13",
+      "answers": [
+        {
+          "text": "No livro da lei de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "No livro das guerras do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "No livro das crônicas dos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "No livro de Jasar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde os cinco reis fugiram e se esconderam?",
+      "explanation": "Os cinco reis fugiram e se esconderam em uma cova em Maquedá.",
+      "bibleReference": "Josué 10:16",
+      "answers": [
+        {
+          "text": "Numa cova em Maquedá",
+          "isCorrect": true
+        },
+        {
+          "text": "Numa cova em Gibeão",
+          "isCorrect": false
+        },
+        {
+          "text": "Dentro das muralhas de Laquis",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte de Hermom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Josué mandou fazer com a boca da cova onde estavam os reis?",
+      "explanation": "Josué mandou rolar grandes pedras à boca da cova e pôr homens junto a ela para guardá-los.",
+      "bibleReference": "Josué 10:18",
+      "answers": [
+        {
+          "text": "Enchê-la de água do ribeiro mais próximo",
+          "isCorrect": false
+        },
+        {
+          "text": "Incendiá-la com lenha seca até o fim do dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Rolar grandes pedras e pôr guardas ali",
+          "isCorrect": true
+        },
+        {
+          "text": "Deixá-la aberta e abandonada até a manhã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Josué mandou os principais da gente de guerra fazerem com os reis?",
+      "explanation": "Josué disse aos principais: Chegai e ponde vossos pés sobre os pescoços destes reis, e eles o fizeram.",
+      "bibleReference": "Josué 10:24",
+      "answers": [
+        {
+          "text": "Libertá-los em troca de tributo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pôr seus pés sobre os pescoços deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Fazê-los jurar diante da arca",
+          "isCorrect": false
+        },
+        {
+          "text": "Cortar-lhes o cabelo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que rei subiu em ajuda de Laquis e foi ferido por Josué com seu povo?",
+      "explanation": "Horão, rei de Gezer, subiu em ajuda de Laquis, mas Josué o feriu, a ele e a seu povo, até não restar nenhum.",
+      "bibleReference": "Josué 10:33",
+      "answers": [
+        {
+          "text": "Horão, rei de Gezer",
+          "isCorrect": true
+        },
+        {
+          "text": "Pirã, rei de Jeremote",
+          "isCorrect": false
+        },
+        {
+          "text": "Jafia, rei de Laquis",
+          "isCorrect": false
+        },
+        {
+          "text": "Debir, rei de Eglom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Josué tomou todos esses reis e suas terras de uma vez?",
+      "explanation": "Josué tomou todos esses reis e suas terras de uma vez porque o SENHOR, o Deus de Israel, lutava por Israel.",
+      "bibleReference": "Josué 10:42",
+      "answers": [
+        {
+          "text": "Porque tinha mais cavalos e carros",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os reis se renderam sem lutar",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os gibeonitas lutaram à frente",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o SENHOR, o Deus de Israel, lutava por Israel",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

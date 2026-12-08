@@ -1,0 +1,242 @@
+{
+  "title": "Josué Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Josué 8: a tomada de Ai por emboscada, o fim do seu rei e o altar e a leitura da lei no monte de Ebal.",
+  "slug": "joshua-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Que ordem o SENHOR deu a Josué ao mandá-lo subir a Ai?",
+      "explanation": "O SENHOR disse a Josué: Não temas, nem desmaies, e mandou-o subir a Ai com toda a gente de guerra.",
+      "bibleReference": "Josué 8:1",
+      "answers": [
+        {
+          "text": "Que esperasse mais um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fosse sozinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pedisse paz ao rei de Ai",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não temesse nem desmaiasse",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR permitiu que Israel tomasse para si em Ai?",
+      "explanation": "O SENHOR disse que seus despojos e seus animais eles tomariam para si.",
+      "bibleReference": "Josué 8:2",
+      "answers": [
+        {
+          "text": "Somente a prata e o ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Os despojos e os animais",
+          "isCorrect": true
+        },
+        {
+          "text": "Nada, nem os animais",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os cavalos e os carros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens fortes Josué escolheu e enviou de noite?",
+      "explanation": "Josué escolheu trinta mil homens fortes e os enviou de noite.",
+      "bibleReference": "Josué 8:3",
+      "answers": [
+        {
+          "text": "Trinta mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Três mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Sessenta mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde os homens enviados por Josué se puseram em emboscada?",
+      "explanation": "Eles se foram à emboscada e se puseram entre Betel e Ai, ao ocidente de Ai.",
+      "bibleReference": "Josué 8:9",
+      "answers": [
+        {
+          "text": "No alto do monte de Ebal",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto ao Jordão, perto de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre Betel e Ai, a oeste de Ai",
+          "isCorrect": true
+        },
+        {
+          "text": "Atrás da cidade de Gibeão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR mandou Josué levantar em direção a Ai?",
+      "explanation": "O SENHOR disse a Josué que levantasse a lança que tinha na mão até Ai, e ele a levantou até a cidade.",
+      "bibleReference": "Josué 8:18",
+      "answers": [
+        {
+          "text": "A lança que tinha na mão",
+          "isCorrect": true
+        },
+        {
+          "text": "A espada de sua cintura",
+          "isCorrect": false
+        },
+        {
+          "text": "A arca do pacto",
+          "isCorrect": false
+        },
+        {
+          "text": "Um estandarte de guerra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os homens de Ai viram quando olharam para trás?",
+      "explanation": "Os da cidade olharam atrás e viram a fumaça da cidade que subia ao céu, e não puderam fugir nem para uma parte nem para a outra.",
+      "bibleReference": "Josué 8:20",
+      "answers": [
+        {
+          "text": "Os sacerdotes tocando as trombetas",
+          "isCorrect": false
+        },
+        {
+          "text": "O exército de Israel cercando o monte",
+          "isCorrect": false
+        },
+        {
+          "text": "A arca vindo contra eles",
+          "isCorrect": false
+        },
+        {
+          "text": "A fumaça da cidade subindo ao céu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos, entre homens e mulheres, caíram naquele dia, todos os de Ai?",
+      "explanation": "O número dos que caíram aquele dia, homens e mulheres, foi doze mil, todos os de Ai.",
+      "bibleReference": "Josué 8:25",
+      "answers": [
+        {
+          "text": "Três mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Vinte mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Josué mandou fazer com o corpo do rei de Ai quando o sol se pôs?",
+      "explanation": "Quando o sol se pôs, Josué mandou que tirassem o corpo do madeiro e o lançassem à porta da cidade.",
+      "bibleReference": "Josué 8:29",
+      "answers": [
+        {
+          "text": "Levá-lo a Jericó para ser sepultado",
+          "isCorrect": false
+        },
+        {
+          "text": "Tirá-lo do madeiro e lançá-lo à porta da cidade",
+          "isCorrect": true
+        },
+        {
+          "text": "Deixá-lo no madeiro até o dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregá-lo aos anciãos de Betel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que monte Josué edificou um altar ao SENHOR, Deus de Israel?",
+      "explanation": "Josué edificou um altar ao SENHOR, Deus de Israel, no monte de Ebal.",
+      "bibleReference": "Josué 8:30",
+      "answers": [
+        {
+          "text": "No monte Hermom",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte Seir",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte Carmelo",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte de Ebal",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Josué escreveu em pedras ali?",
+      "explanation": "Josué escreveu ali em pedras a repetição da lei de Moisés, que ele havia escrito diante dos filhos de Israel.",
+      "bibleReference": "Josué 8:32",
+      "answers": [
+        {
+          "text": "A repetição da lei de Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Os nomes das doze tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "A história da queda de Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Os nomes dos mortos de Ai",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

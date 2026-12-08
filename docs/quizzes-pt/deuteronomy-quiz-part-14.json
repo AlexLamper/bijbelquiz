@@ -1,0 +1,242 @@
+{
+  "title": "Deuteronômio Quiz bíblico - Capítulo 14",
+  "description": "Dez perguntas sobre Deuteronômio 14: o povo santo, os animais, peixes e aves que se podem ou não comer, o dízimo e o cuidado com o levita.",
+  "slug": "deuteronomy-quiz-part-14",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Israel não deve fazer por causa de um morto, segundo Deuteronômio 14:1?",
+      "explanation": "Moisés diz que não se cortarão, nem porão calva sobre os olhos por morto.",
+      "bibleReference": "Deuteronômio 14:1",
+      "answers": [
+        {
+          "text": "Chorar em silêncio diante dos filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cortar-se ou pôr calva sobre os olhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Vestir-se de branco durante o luto",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuar durante sete dias seguidos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes animais Israel pode comer, segundo Deuteronômio 14:5?",
+      "explanation": "Entre os animais que se podem comer estão o cervo, o corço, o búfalo, o bode selvagem e o antílope; camelo, lebre e coelho são impuros.",
+      "bibleReference": "Deuteronômio 14:5-7",
+      "answers": [
+        {
+          "text": "O camelo",
+          "isCorrect": false
+        },
+        {
+          "text": "O coelho",
+          "isCorrect": false
+        },
+        {
+          "text": "A lebre",
+          "isCorrect": false
+        },
+        {
+          "text": "O cervo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que o porco é impuro, segundo Deuteronômio 14:8?",
+      "explanation": "Moisés diz que o porco tem unha fendida, mas não rumina, e por isso é impuro.",
+      "bibleReference": "Deuteronômio 14:8",
+      "answers": [
+        {
+          "text": "Tem unha fendida, mas não rumina",
+          "isCorrect": true
+        },
+        {
+          "text": "Rumina, mas não tem unha fendida",
+          "isCorrect": false
+        },
+        {
+          "text": "Não tem barbatana nem escama",
+          "isCorrect": false
+        },
+        {
+          "text": "Vive na água",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais peixes Israel pode comer, segundo Deuteronômio 14:9?",
+      "explanation": "Moisés diz que se pode comer de tudo o que está na água que tem barbatana e escama.",
+      "bibleReference": "Deuteronômio 14:9-10",
+      "answers": [
+        {
+          "text": "Os que não têm barbatana nem escama",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os peixes mais pesados",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que têm barbatana e escama",
+          "isCorrect": true
+        },
+        {
+          "text": "Nenhum, pois todos são impuros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deuteronômio 14:19 diz sobre todo inseto de asas?",
+      "explanation": "Moisés diz que todo inseto de asas será impuro e não se comerá.",
+      "bibleReference": "Deuteronômio 14:19",
+      "answers": [
+        {
+          "text": "Poderá ser comido nos dias de festa",
+          "isCorrect": false
+        },
+        {
+          "text": "Poderá ser comido se for cozido",
+          "isCorrect": false
+        },
+        {
+          "text": "Só se comerão os maiores",
+          "isCorrect": false
+        },
+        {
+          "text": "Será impuro e não se comerá",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Israel não deve cozer no leite de sua mãe?",
+      "explanation": "Moisés diz: Não cozerás o cabrito no leite de sua mãe.",
+      "bibleReference": "Deuteronômio 14:21",
+      "answers": [
+        {
+          "text": "O cabrito",
+          "isCorrect": true
+        },
+        {
+          "text": "O cordeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "O bezerro",
+          "isCorrect": false
+        },
+        {
+          "text": "O cervo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Israel deve dizimar cada ano, segundo Deuteronômio 14:22?",
+      "explanation": "Moisés manda dizimar todo o produto da semente que o campo render cada ano.",
+      "bibleReference": "Deuteronômio 14:22",
+      "answers": [
+        {
+          "text": "Somente os animais impuros do rebanho",
+          "isCorrect": false
+        },
+        {
+          "text": "Apenas o ouro e a prata do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo o produto da semente do campo",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente a lã das ovelhas tosquiadas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Israel deve comer o dízimo diante do SENHOR, no lugar que ele escolher?",
+      "explanation": "Moisés diz que é para que aprendam a temer ao SENHOR todos os dias.",
+      "bibleReference": "Deuteronômio 14:23",
+      "answers": [
+        {
+          "text": "Para encher os depósitos do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que aprenda a temer ao SENHOR todos os dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Para que o levita fique rico",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ganhar dinheiro com a venda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Israel pode comprar com o dinheiro, no lugar que o SENHOR escolher, segundo Deuteronômio 14:26?",
+      "explanation": "Moisés diz que se dará o dinheiro por vacas, ovelhas, vinho, bebida forte ou o que a alma pedir.",
+      "bibleReference": "Deuteronômio 14:26",
+      "answers": [
+        {
+          "text": "Vacas, ovelhas ou vinho",
+          "isCorrect": true
+        },
+        {
+          "text": "Terras no lugar escolhido",
+          "isCorrect": false
+        },
+        {
+          "text": "Servos para a lavoura",
+          "isCorrect": false
+        },
+        {
+          "text": "Armas e escudos de bronze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem virá comer e ser saciado com o dízimo guardado a cada três anos?",
+      "explanation": "Moisés diz que virão o levita, o estrangeiro, o órfão e a viúva, e comerão e serão saciados.",
+      "bibleReference": "Deuteronômio 14:28-29",
+      "answers": [
+        {
+          "text": "O rei e todos os seus príncipes",
+          "isCorrect": false
+        },
+        {
+          "text": "Os soldados que voltam da guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Os príncipes de todas as tribos",
+          "isCorrect": false
+        },
+        {
+          "text": "Levita, estrangeiro, órfão e viúva",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

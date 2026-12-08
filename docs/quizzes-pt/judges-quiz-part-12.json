@@ -1,0 +1,242 @@
+{
+  "title": "Juízes Quiz bíblico - Capítulo 12",
+  "description": "Dez perguntas sobre Juízes 12: a guerra de Jefté contra Efraim, a palavra Chibolete e os juízes Ibsã, Elom e Abdom.",
+  "slug": "judges-quiz-part-12",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que os homens de Efraim ameaçaram fazer a Jefté?",
+      "explanation": "Os de Efraim disseram a Jefté: Nós queimaremos a fogo tua casa contigo.",
+      "bibleReference": "Juízes 12:1",
+      "answers": [
+        {
+          "text": "Tomar-lhe as cidades de Gileade",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregá-lo ao rei dos amonitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Queimar a sua casa a fogo, com ele nela",
+          "isCorrect": true
+        },
+        {
+          "text": "Cortar-lhe o acesso ao Jordão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jefté disse que fez ao ver que os de Efraim não o defendiam?",
+      "explanation": "Jefté disse que, vendo que não o defendiam, pôs sua alma em sua palma e passou contra os filhos de Amom.",
+      "bibleReference": "Juízes 12:3",
+      "answers": [
+        {
+          "text": "Pôs sua alma em sua palma e passou contra Amom",
+          "isCorrect": true
+        },
+        {
+          "text": "Pediu ajuda ao rei de Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperou em Mispá por mais um mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou chamar os homens de Manassés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Efraim havia dito dos gileaditas, motivo pelo qual eles os feriram?",
+      "explanation": "Os de Gileade feriram Efraim porque tinham dito: Vós sois fugitivos de Efraim, vós sois gileaditas entre Efraim e Manassés.",
+      "bibleReference": "Juízes 12:4",
+      "answers": [
+        {
+          "text": "Que eram escravos de Amom",
+          "isCorrect": false
+        },
+        {
+          "text": "Que eram traidores de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que eram covardes que não sabiam lutar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que eram fugitivos de Efraim",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os gileaditas perguntavam aos fugitivos de Efraim nos vaus do Jordão?",
+      "explanation": "Os gileaditas perguntavam ao fugitivo: És tu efraimita?",
+      "bibleReference": "Juízes 12:5",
+      "answers": [
+        {
+          "text": "Quem é o teu rei?",
+          "isCorrect": false
+        },
+        {
+          "text": "És tu efraimita?",
+          "isCorrect": true
+        },
+        {
+          "text": "Vens em paz?",
+          "isCorrect": false
+        },
+        {
+          "text": "Tens uma senha de Gileade?",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que palavra os gileaditas mandavam o fugitivo dizer, e ele não conseguia pronunciar corretamente?",
+      "explanation": "Os gileaditas mandavam dizer Chibolete, mas ele dizia Sibolete, porque não podia pronunciar daquela sorte.",
+      "bibleReference": "Juízes 12:6",
+      "answers": [
+        {
+          "text": "Sibolete",
+          "isCorrect": false
+        },
+        {
+          "text": "Chibolete",
+          "isCorrect": true
+        },
+        {
+          "text": "Efraim",
+          "isCorrect": false
+        },
+        {
+          "text": "Gileade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens de Efraim morreram nessa ocasião?",
+      "explanation": "O texto diz que morreram então dos de Efraim quarenta e dois mil.",
+      "bibleReference": "Juízes 12:6",
+      "answers": [
+        {
+          "text": "Vinte e dois mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e vinte mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta e dois mil",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por quantos anos Jefté julgou Israel?",
+      "explanation": "O texto diz que Jefté julgou Israel por seis anos, e depois morreu e foi sepultado em uma das cidades de Gileade.",
+      "bibleReference": "Juízes 12:7",
+      "answers": [
+        {
+          "text": "Seis anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Quinze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que cidade era Ibsã, que julgou Israel depois de Jefté?",
+      "explanation": "Depois de Jefté julgou a Israel Ibsã de Belém, e foi sepultado em Belém.",
+      "bibleReference": "Juízes 12:8-10",
+      "answers": [
+        {
+          "text": "De Samir",
+          "isCorrect": false
+        },
+        {
+          "text": "De Piratom",
+          "isCorrect": false
+        },
+        {
+          "text": "De Belém",
+          "isCorrect": true
+        },
+        {
+          "text": "De Camom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde foi sepultado Elom, o zebulonita?",
+      "explanation": "Elom morreu e foi sepultado em Aijalom, na terra de Zebulom.",
+      "bibleReference": "Juízes 12:12",
+      "answers": [
+        {
+          "text": "Em Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Piratom",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Samir",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Aijalom",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Sobre quantos asnos cavalgavam os quarenta filhos e trinta netos de Abdom?",
+      "explanation": "Abdom teve quarenta filhos e trinta netos, que cavalgavam sobre setenta asnos.",
+      "bibleReference": "Juízes 12:14",
+      "answers": [
+        {
+          "text": "Setenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Trinta",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Juízes Quiz bíblico - Capítulo 10",
+  "description": "Dez perguntas sobre Juízes 10: os juízes Tolá e Jair, a idolatria de Israel, o clamor ao SENHOR e a busca de um líder contra Amom.",
+  "slug": "judges-quiz-part-10",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem se levantou para livrar Israel depois de Abimeleque?",
+      "explanation": "Depois de Abimeleque levantou-se Tolá, filho de Puá, filho de Dodô, homem de Issacar, para livrar Israel.",
+      "bibleReference": "Juízes 10:1",
+      "answers": [
+        {
+          "text": "Gideão filho de Joás",
+          "isCorrect": false
+        },
+        {
+          "text": "Tolá filho de Puá",
+          "isCorrect": true
+        },
+        {
+          "text": "Gaal filho de Ebede",
+          "isCorrect": false
+        },
+        {
+          "text": "Jotão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quantos anos Tolá julgou Israel?",
+      "explanation": "O texto diz que Tolá julgou Israel vinte e três anos, e morreu, e foi sepultado em Samir.",
+      "bibleReference": "Juízes 10:2",
+      "answers": [
+        {
+          "text": "Vinte e dois anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dezoito anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e três anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos filhos teve Jair, o gileadita, que cavalgavam sobre asnos?",
+      "explanation": "Jair teve trinta filhos que cavalgavam sobre trinta asnos e tinham trinta vilas.",
+      "bibleReference": "Juízes 10:4",
+      "answers": [
+        {
+          "text": "Trinta",
+          "isCorrect": true
+        },
+        {
+          "text": "Setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde foi sepultado Jair?",
+      "explanation": "O texto diz que Jair morreu e foi sepultado em Camom.",
+      "bibleReference": "Juízes 10:5",
+      "answers": [
+        {
+          "text": "Em Samir",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Mispá",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Camom",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Belém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem os filhos de Israel serviram ao voltarem a fazer o mal aos olhos do SENHOR?",
+      "explanation": "Os filhos de Israel serviram aos baalins e a Astarote, e aos deuses de vários povos vizinhos.",
+      "bibleReference": "Juízes 10:6",
+      "answers": [
+        {
+          "text": "Aos baalins e a Astarote, além de outros deuses",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente a Dagom, deus dos filisteus",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos deuses do Egito e da Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente a Camos, deus de Moabe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Nas mãos de quem o SENHOR, irado, vendeu Israel?",
+      "explanation": "O SENHOR se irou contra Israel e o vendeu por mão dos filisteus e por mão dos filhos de Amom.",
+      "bibleReference": "Juízes 10:7",
+      "answers": [
+        {
+          "text": "Dos midianitas e dos edomitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos babilônios e dos assírios",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos filisteus e dos filhos de Amom",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos hititas e dos jebuseus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quantos anos os filhos de Amom moeram e quebrantaram os israelitas da outra parte do Jordão?",
+      "explanation": "O texto diz que moeram e quebrantaram os filhos de Israel naquele tempo dezoito anos.",
+      "bibleReference": "Juízes 10:8",
+      "answers": [
+        {
+          "text": "Sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dezoito anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que faria, porque o deixaram e serviram a deuses alheios?",
+      "explanation": "O SENHOR disse: Vós me deixastes e servistes a deuses alheios; portanto, eu não vos livrarei mais.",
+      "bibleReference": "Juízes 10:13",
+      "answers": [
+        {
+          "text": "Que os livraria uma última vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não os livraria mais",
+          "isCorrect": true
+        },
+        {
+          "text": "Que os levaria de volta ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes mandaria um rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Israel fizeram depois de dizer: Pecamos?",
+      "explanation": "Eles tiraram de entre si os deuses alheios e serviram ao SENHOR.",
+      "bibleReference": "Juízes 10:16",
+      "answers": [
+        {
+          "text": "Fizeram um éfode para guardar em sua cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofereceram mil bois em holocausto no monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiraram de si os deuses alheios e serviram ao SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Fugiram para os montes e cavernas de Gileade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os príncipes e o povo de Gileade disseram que seria dado a quem começasse a batalha contra os filhos de Amom?",
+      "explanation": "Eles disseram que quem começasse a batalha seria cabeça sobre todos os que habitam em Gileade.",
+      "bibleReference": "Juízes 10:18",
+      "answers": [
+        {
+          "text": "Receberia todo o despojo de Amom",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria sacerdote em Mispá",
+          "isCorrect": false
+        },
+        {
+          "text": "Casaria com a filha de um dos príncipes",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria cabeça sobre todos os de Gileade",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
