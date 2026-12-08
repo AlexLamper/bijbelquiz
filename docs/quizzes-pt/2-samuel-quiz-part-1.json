@@ -1,0 +1,242 @@
+{
+  "title": "2 Samuel Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre 2 Samuel 1: a notícia da morte de Saul e a lamentação de Davi por Saul e Jônatas.",
+  "slug": "2-samuel-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantos dias Davi ficou em Ziclague depois de voltar da derrota dos amalequitas?",
+      "explanation": "Depois que Davi voltou da derrota dos amalequitas, ficou dois dias em Ziclague.",
+      "bibleReference": "2 Samuel 1:1",
+      "answers": [
+        {
+          "text": "Um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois dias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como estava o homem que veio do acampamento de Saul até Davi?",
+      "explanation": "O homem chegou com as roupas rasgadas e terra sobre a cabeça, e prostrou-se em terra diante de Davi.",
+      "bibleReference": "2 Samuel 1:2",
+      "answers": [
+        {
+          "text": "Com a coroa na cabeça e a espada na mão",
+          "isCorrect": false
+        },
+        {
+          "text": "Com as roupas rasgadas e terra sobre a cabeça",
+          "isCorrect": true
+        },
+        {
+          "text": "Montado num camelo, com presentes para Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Vestido de linho, com um éfode",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o rapaz disse que achou Saul no monte de Gilboa?",
+      "explanation": "O rapaz disse que achou Saul recostado sobre sua lança, com carros e cavaleiros vindo atrás dele.",
+      "bibleReference": "2 Samuel 1:6",
+      "answers": [
+        {
+          "text": "Deitado dentro de uma tenda",
+          "isCorrect": false
+        },
+        {
+          "text": "Sentado debaixo de uma árvore",
+          "isCorrect": false
+        },
+        {
+          "text": "Recostado sobre sua lança",
+          "isCorrect": true
+        },
+        {
+          "text": "Escondido numa caverna",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que povo era o rapaz que trouxe a notícia a Davi?",
+      "explanation": "O rapaz respondeu a Saul, quando este perguntou quem era: Sou amalequita.",
+      "bibleReference": "2 Samuel 1:8",
+      "answers": [
+        {
+          "text": "Amalequita",
+          "isCorrect": true
+        },
+        {
+          "text": "Filisteu",
+          "isCorrect": false
+        },
+        {
+          "text": "Benjamita",
+          "isCorrect": false
+        },
+        {
+          "text": "Gibeonita",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o rapaz trouxe a Davi, tirado de Saul?",
+      "explanation": "O rapaz tomou a coroa que Saul tinha na cabeça e o bracelete que trazia no braço, e os trouxe a Davi.",
+      "bibleReference": "2 Samuel 1:10",
+      "answers": [
+        {
+          "text": "A espada e o escudo de Saul",
+          "isCorrect": false
+        },
+        {
+          "text": "O manto real e o cetro de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "O éfode e o anel do sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "A coroa e o bracelete de Saul",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Davi e os homens que estavam com ele fizeram ao ouvir a notícia?",
+      "explanation": "Davi rasgou suas roupas, e os homens fizeram o mesmo; eles choraram, lamentaram e jejuaram até a tarde.",
+      "bibleReference": "2 Samuel 1:11-12",
+      "answers": [
+        {
+          "text": "Cantaram louvores ao SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Rasgaram as roupas, choraram e jejuaram até a tarde",
+          "isCorrect": true
+        },
+        {
+          "text": "Prepararam-se para atacar os filisteus",
+          "isCorrect": false
+        },
+        {
+          "text": "Fizeram uma festa diante da tenda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Davi perguntou ao amalequita sobre ter matado Saul?",
+      "explanation": "Davi perguntou como ele não teve temor de estender a mão para matar o ungido do SENHOR.",
+      "bibleReference": "2 Samuel 1:14",
+      "answers": [
+        {
+          "text": "Como não temeu matar o ungido do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Por que não ajudou Saul a fugir",
+          "isCorrect": false
+        },
+        {
+          "text": "Por que não trouxe a notícia mais cedo",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem lhe deu a ordem de matar Saul",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Davi disse ao amalequita: \"Teu sangue seja sobre tua cabeça\"?",
+      "explanation": "Davi disse que a boca do amalequita testemunhou contra ele, pois ele disse que matou o ungido do SENHOR.",
+      "bibleReference": "2 Samuel 1:16",
+      "answers": [
+        {
+          "text": "Porque ele tinha roubado a tenda de Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele tinha mentido sobre a morte de Jônatas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque a sua própria boca testemunhou que matou o ungido do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ele era inimigo de Davi desde Ziclague",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Davi pediu na lamentação que a notícia não fosse anunciada em Gate nem nas praças de Asquelom?",
+      "explanation": "Davi pediu que não anunciassem em Gate nem em Asquelom, para que as filhas dos filisteus e dos incircuncisos não se alegrassem.",
+      "bibleReference": "2 Samuel 1:20",
+      "answers": [
+        {
+          "text": "Para que os amalequitas não viessem atacar",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que as filhas dos filisteus não se alegrassem",
+          "isCorrect": true
+        },
+        {
+          "text": "Para que as filhas de Israel não chorassem",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que Aquis não soubesse da morte de Saul",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que Davi comparou o amor de Jônatas, ao lamentar por ele?",
+      "explanation": "Davi disse a Jônatas que o amor dele lhe foi mais maravilhoso que o amor das mulheres.",
+      "bibleReference": "2 Samuel 1:26",
+      "answers": [
+        {
+          "text": "Com o orvalho da manhã",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o brilho do ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a luz do sol",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o amor das mulheres",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

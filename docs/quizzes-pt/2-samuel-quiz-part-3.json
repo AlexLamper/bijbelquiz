@@ -1,0 +1,242 @@
+{
+  "title": "2 Samuel Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre 2 Samuel 3: a força crescente de Davi, a aliança com Abner e a morte de Abner.",
+  "slug": "2-samuel-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que acontecia durante a longa guerra entre a casa de Saul e a casa de Davi?",
+      "explanation": "Davi se ia fortificando, e a casa de Saul ia diminuindo.",
+      "bibleReference": "2 Samuel 3:1",
+      "answers": [
+        {
+          "text": "A casa de Saul se fortificava e a de Davi diminuía",
+          "isCorrect": false
+        },
+        {
+          "text": "As duas casas ficavam igualmente fortes",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi se fortificava e a casa de Saul diminuía",
+          "isCorrect": true
+        },
+        {
+          "text": "A casa de Davi diminuía e a de Saul não mudava",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foi o primogênito de Davi nascido em Hebrom?",
+      "explanation": "O primogênito de Davi em Hebrom foi Amom, de Ainoã jezreelita.",
+      "bibleReference": "2 Samuel 3:2",
+      "answers": [
+        {
+          "text": "Amom",
+          "isCorrect": true
+        },
+        {
+          "text": "Absalão",
+          "isCorrect": false
+        },
+        {
+          "text": "Quileabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Itreão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era a mãe de Absalão?",
+      "explanation": "O terceiro filho, Absalão, era filho de Maaca, filha de Talmai rei de Gesur.",
+      "bibleReference": "2 Samuel 3:3",
+      "answers": [
+        {
+          "text": "Abigail",
+          "isCorrect": false
+        },
+        {
+          "text": "Eglá",
+          "isCorrect": false
+        },
+        {
+          "text": "Ainoã",
+          "isCorrect": false
+        },
+        {
+          "text": "Maaca",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De que Is-Bosete acusou Abner, deixando-o muito irado?",
+      "explanation": "Is-Bosete perguntou a Abner por que ele se deitou com Rispa, a concubina de seu pai Saul.",
+      "bibleReference": "2 Samuel 3:7-8",
+      "answers": [
+        {
+          "text": "De ter roubado a coroa de Saul",
+          "isCorrect": false
+        },
+        {
+          "text": "De ter se deitado com Rispa, a concubina de Saul",
+          "isCorrect": true
+        },
+        {
+          "text": "De ter fugido da batalha de Gibeão",
+          "isCorrect": false
+        },
+        {
+          "text": "De ter tomado terras da casa de Saul",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que condição Davi pôs a Abner para fazer aliança com ele?",
+      "explanation": "Davi pediu que Abner não fosse vê-lo sem antes trazer Mical, filha de Saul.",
+      "bibleReference": "2 Samuel 3:13",
+      "answers": [
+        {
+          "text": "Que trouxesse a cabeça de Is-Bosete",
+          "isCorrect": false
+        },
+        {
+          "text": "Que trouxesse Rispa, filha de Aiá",
+          "isCorrect": false
+        },
+        {
+          "text": "Que trouxesse Mical, filha de Saul",
+          "isCorrect": true
+        },
+        {
+          "text": "Que entregasse Joabe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quantos prepúcios de filisteus Davi disse ter desposado Mical?",
+      "explanation": "Davi disse que desposou Mical por cem prepúcios de filisteus.",
+      "bibleReference": "2 Samuel 3:14",
+      "answers": [
+        {
+          "text": "Duzentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem seguiu Mical, chorando, até Baurim, quando ela foi tirada de seu marido?",
+      "explanation": "Is-Bosete a tirou de seu marido Paltiel, filho de Laís, e este foi com ela, seguindo-a e chorando até Baurim.",
+      "bibleReference": "2 Samuel 3:15-16",
+      "answers": [
+        {
+          "text": "Seu marido Paltiel",
+          "isCorrect": true
+        },
+        {
+          "text": "Is-Bosete filho de Saul",
+          "isCorrect": false
+        },
+        {
+          "text": "Abner filho de Ner",
+          "isCorrect": false
+        },
+        {
+          "text": "Joabe filho de Zeruia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Joabe feriu Abner pela quinta costela em Hebrom?",
+      "explanation": "Joabe feriu Abner por causa da morte de Asael, seu irmão.",
+      "bibleReference": "2 Samuel 3:27",
+      "answers": [
+        {
+          "text": "Porque Davi mandou que o matasse",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da morte de seu irmão Asael",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Abner tinha traído Is-Bosete",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Abner o havia insultado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Davi declarou ao saber da morte de Abner?",
+      "explanation": "Davi disse que ele e seu reino estavam limpos, pelo SENHOR, para sempre, do sangue de Abner filho de Ner.",
+      "bibleReference": "2 Samuel 3:28",
+      "answers": [
+        {
+          "text": "Que Joabe seria nomeado general do exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se vingaria de Is-Bosete",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o reino de Saul estava confirmado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele e seu reino estavam limpos do sangue de Abner",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Davi jurou quando o povo veio lhe dar de comer, ainda de dia?",
+      "explanation": "Davi jurou que não provaria pão nem outra coisa qualquer antes que o sol se pusesse.",
+      "bibleReference": "2 Samuel 3:35",
+      "answers": [
+        {
+          "text": "Que não comeria nada antes de o sol se pôr",
+          "isCorrect": true
+        },
+        {
+          "text": "Que jejuaria durante sete dias seguidos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que nunca mais beberia vinho em sua vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Que mataria Joabe e Abisai por vingança",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
