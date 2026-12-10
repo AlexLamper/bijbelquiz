@@ -1,0 +1,242 @@
+{
+  "title": "Ester Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Ester 4: o luto de Mardoqueu e dos judeus e o pedido a Ester para falar ao rei.",
+  "slug": "esther-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Mardoqueu fez quando soube de tudo o que havia acontecido?",
+      "explanation": "Mardoqueu rasgou suas vestes, vestiu-se de saco e de cinza e saiu pela cidade clamando com grande e amargo clamor.",
+      "bibleReference": "Ester 4:1",
+      "answers": [
+        {
+          "text": "Vestiu roupas reais e foi ao palácio",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugiu de Susã durante a noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Rasgou suas vestes e vestiu-se de saco e de cinza",
+          "isCorrect": true
+        },
+        {
+          "text": "Convocou um banquete para os judeus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Mardoqueu chegou apenas até diante da porta do rei?",
+      "explanation": "Ele chegou até diante da porta do rei, porque ninguém vestido de saco podia entrar pela porta do rei.",
+      "bibleReference": "Ester 4:2",
+      "answers": [
+        {
+          "text": "Quem usava saco não podia entrar pela porta",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque os guardas o expulsaram da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o rei estava viajando",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Hamã o proibiu de entrar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que havia entre os judeus em toda província onde chegou a palavra do rei e seu decreto?",
+      "explanation": "Havia entre os judeus grande luto, jejum, choro e lamentação.",
+      "bibleReference": "Ester 4:3",
+      "answers": [
+        {
+          "text": "Grandes festas e cânticos",
+          "isCorrect": false
+        },
+        {
+          "text": "Revolta contra os governadores",
+          "isCorrect": false
+        },
+        {
+          "text": "Fuga em massa para outras terras",
+          "isCorrect": false
+        },
+        {
+          "text": "Grande luto, jejum, choro e lamentação",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Mardoqueu fez quando Ester lhe enviou roupas para vestir?",
+      "explanation": "Ester enviou roupas para vestir a Mardoqueu e tirar o saco, porém ele não as aceitou.",
+      "bibleReference": "Ester 4:4",
+      "answers": [
+        {
+          "text": "Vestiu-as e foi ao rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Não as aceitou",
+          "isCorrect": true
+        },
+        {
+          "text": "Vendeu-as na praça",
+          "isCorrect": false
+        },
+        {
+          "text": "Devolveu-as com uma carta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foi o eunuco do rei que Ester mandou a Mardoqueu para saber o que acontecia?",
+      "explanation": "Ester chamou Hatá, um dos eunucos do rei, que ele tinha posto para a servir, e o mandou a Mardoqueu.",
+      "bibleReference": "Ester 4:5",
+      "answers": [
+        {
+          "text": "Hatá",
+          "isCorrect": true
+        },
+        {
+          "text": "Hegai",
+          "isCorrect": false
+        },
+        {
+          "text": "Bigtã",
+          "isCorrect": false
+        },
+        {
+          "text": "Carcas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Mardoqueu deu a Hatá para mostrar a Ester?",
+      "explanation": "Mardoqueu deu a Hatá a cópia da escritura do decreto que tinha sido publicado em Susã para destruir os judeus.",
+      "bibleReference": "Ester 4:8",
+      "answers": [
+        {
+          "text": "O manto de saco que ele usava",
+          "isCorrect": false
+        },
+        {
+          "text": "O anel de selar do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "A cópia do decreto",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma carta escrita por Hamã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o rei devia estender para que vivesse quem entrasse sem ser chamado ao pátio interno?",
+      "explanation": "Quem entrava sem ser chamado tinha como sentença a morte, a não ser que o rei estendesse o cetro de ouro, para que vivesse.",
+      "bibleReference": "Ester 4:11",
+      "answers": [
+        {
+          "text": "Seu anel de selar",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua coroa real",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu manto de púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "O cetro de ouro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Mardoqueu disse que viria de outra parte, se Ester se calasse?",
+      "explanation": "Mardoqueu disse que, se ela se calasse, haveria alívio e libertação para os judeus de outra parte.",
+      "bibleReference": "Ester 4:14",
+      "answers": [
+        {
+          "text": "Um exército para defender Susã",
+          "isCorrect": false
+        },
+        {
+          "text": "Alívio e libertação para os judeus",
+          "isCorrect": true
+        },
+        {
+          "text": "Um novo decreto do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Ajuda enviada por Hamã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo Ester pediu que os judeus em Susã jejuassem por ela?",
+      "explanation": "Ester pediu que jejuassem e não comessem nem bebessem durante três dias, nem de noite nem de dia.",
+      "bibleReference": "Ester 4:16",
+      "answers": [
+        {
+          "text": "Durante três dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Durante sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Durante um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Durante trinta dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Ester disse a respeito de ir ao rei, ainda que não fosse segundo a lei?",
+      "explanation": "Ester disse que viria ao rei, ainda que não fosse segundo a lei, e disse: e se eu perecer, perecerei.",
+      "bibleReference": "Ester 4:16",
+      "answers": [
+        {
+          "text": "Se o rei me ouvir, viverei",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltarei ao palácio antes do jejum",
+          "isCorrect": false
+        },
+        {
+          "text": "Se eu perecer, perecerei",
+          "isCorrect": true
+        },
+        {
+          "text": "Deixarei que o rei decida por mim",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

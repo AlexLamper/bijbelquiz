@@ -1,0 +1,242 @@
+{
+  "title": "Ester Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Ester 2: a escolha de Ester como rainha no lugar de Vasti e a conspiração descoberta por Mardoqueu.",
+  "slug": "esther-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Ao cuidado de quem ficaram as moças reunidas na fortaleza de Susã?",
+      "explanation": "As moças virgens foram reunidas na fortaleza de Susã ao cuidado de Hegai, eunuco do rei e vigilante das mulheres.",
+      "bibleReference": "Ester 2:3",
+      "answers": [
+        {
+          "text": "Memucã",
+          "isCorrect": false
+        },
+        {
+          "text": "Bigtã",
+          "isCorrect": false
+        },
+        {
+          "text": "Teres",
+          "isCorrect": false
+        },
+        {
+          "text": "Hegai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De qual linhagem era Mardoqueu, o judeu filho de Jair?",
+      "explanation": "Mardoqueu era um homem da linhagem de Benjamim.",
+      "bibleReference": "Ester 2:5",
+      "answers": [
+        {
+          "text": "De Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "De Benjamim",
+          "isCorrect": true
+        },
+        {
+          "text": "De Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "De Efraim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o outro nome de Ester?",
+      "explanation": "Mardoqueu tinha criado a Hadassa, que é Ester.",
+      "bibleReference": "Ester 2:7",
+      "answers": [
+        {
+          "text": "Vasti",
+          "isCorrect": false
+        },
+        {
+          "text": "Abiail",
+          "isCorrect": false
+        },
+        {
+          "text": "Hadassa",
+          "isCorrect": true
+        },
+        {
+          "text": "Hatá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Mardoqueu tinha mandado que Ester não declarasse?",
+      "explanation": "Ester não declarou seu povo nem sua parentela, porque Mardoqueu tinha lhe mandado que não declarasse.",
+      "bibleReference": "Ester 2:10",
+      "answers": [
+        {
+          "text": "Seu povo e sua parentela",
+          "isCorrect": true
+        },
+        {
+          "text": "O nome do rei Assuero",
+          "isCorrect": false
+        },
+        {
+          "text": "O lugar onde morava",
+          "isCorrect": false
+        },
+        {
+          "text": "O nome de Hegai",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo cada moça se preparava antes de vir ao rei, conforme a lei acerca das mulheres?",
+      "explanation": "Cada moça vinha ao rei ao fim de haver estado doze meses em seus enfeites.",
+      "bibleReference": "Ester 2:12",
+      "answers": [
+        {
+          "text": "Um mês",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze meses",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Três meses",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em qual mês Ester foi levada ao rei Assuero?",
+      "explanation": "Ester foi levada ao rei no décimo mês, que é o mês de Tebete, no sétimo ano de seu reinado.",
+      "bibleReference": "Ester 2:16",
+      "answers": [
+        {
+          "text": "No mês de Nisã",
+          "isCorrect": false
+        },
+        {
+          "text": "No mês de Adar",
+          "isCorrect": false
+        },
+        {
+          "text": "No mês de Sivã",
+          "isCorrect": false
+        },
+        {
+          "text": "No mês de Tebete",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o rei fez com Ester, depois de amá-la mais que todas as mulheres?",
+      "explanation": "O rei pôs a coroa real em sua cabeça e a fez rainha em lugar de Vasti.",
+      "bibleReference": "Ester 2:17",
+      "answers": [
+        {
+          "text": "Pôs a coroa real em sua cabeça e a fez rainha",
+          "isCorrect": true
+        },
+        {
+          "text": "Deu-a como esposa a um de seus príncipes",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou-a de volta para Mardoqueu",
+          "isCorrect": false
+        },
+        {
+          "text": "Nomeou-a vigilante das mulheres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para quem o rei fez um grande banquete, o banquete de Ester?",
+      "explanation": "O rei fez um grande banquete a todos os seus príncipes e servos, o banquete de Ester.",
+      "bibleReference": "Ester 2:18",
+      "answers": [
+        {
+          "text": "Somente para as moças virgens",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente para os judeus de Susã",
+          "isCorrect": false
+        },
+        {
+          "text": "Para todos os seus príncipes e servos",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente para Mardoqueu e Hegai",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais dois eunucos, dos guardas da porta, procuravam matar o rei Assuero?",
+      "explanation": "Bigtã e Teres, dois eunucos do rei, dos guardas da porta, ficaram indignados e procuravam matar o rei.",
+      "bibleReference": "Ester 2:21",
+      "answers": [
+        {
+          "text": "Hegai e Saasgaz",
+          "isCorrect": false
+        },
+        {
+          "text": "Meumã e Bizta",
+          "isCorrect": false
+        },
+        {
+          "text": "Harbona e Carcas",
+          "isCorrect": false
+        },
+        {
+          "text": "Bigtã e Teres",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com os dois eunucos depois que o caso foi investigado?",
+      "explanation": "Tendo o caso sido investigado, ambos foram pendurados em uma forca, e isso foi registrado nas crônicas diante do rei.",
+      "bibleReference": "Ester 2:23",
+      "answers": [
+        {
+          "text": "Foram enviados para o exílio",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram pendurados em uma forca",
+          "isCorrect": true
+        },
+        {
+          "text": "Foram perdoados pelo rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram obrigados a pagar uma multa",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

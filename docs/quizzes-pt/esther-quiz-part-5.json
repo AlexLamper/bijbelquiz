@@ -1,0 +1,242 @@
+{
+  "title": "Ester Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Ester 5: Ester diante do rei, os banquetes e a forca que Hamã mandou fazer.",
+  "slug": "esther-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Ester vestiu ao terceiro dia, antes de se pôr no pátio de dentro da casa do rei?",
+      "explanation": "Ao terceiro dia Ester se vestiu de vestes reais e se pôs no pátio de dentro da casa do rei.",
+      "bibleReference": "Ester 5:1",
+      "answers": [
+        {
+          "text": "Vestes reais",
+          "isCorrect": true
+        },
+        {
+          "text": "Um saco",
+          "isCorrect": false
+        },
+        {
+          "text": "As roupas de Mardoqueu",
+          "isCorrect": false
+        },
+        {
+          "text": "Um véu de luto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o rei apontou para Ester quando a viu no pátio?",
+      "explanation": "Ester alcançou favor em seus olhos, e o rei apontou para ela o cetro de ouro que tinha em sua mão.",
+      "bibleReference": "Ester 5:2",
+      "answers": [
+        {
+          "text": "Seu anel de selar",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua coroa real",
+          "isCorrect": false
+        },
+        {
+          "text": "O cetro de ouro",
+          "isCorrect": true
+        },
+        {
+          "text": "Sua espada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até quanto do reino o rei disse que seria dado a Ester?",
+      "explanation": "O rei disse que até a metade do reino seria dado a ela.",
+      "bibleReference": "Ester 5:3",
+      "answers": [
+        {
+          "text": "Até um terço do reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Até a metade do reino",
+          "isCorrect": true
+        },
+        {
+          "text": "Todo o reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Até dez mil talentos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Ester pediu quando o rei lhe perguntou qual era sua petição?",
+      "explanation": "Ester respondeu que o rei viesse naquele dia com Hamã ao banquete que ela lhe tinha preparado.",
+      "bibleReference": "Ester 5:4",
+      "answers": [
+        {
+          "text": "Que o rei viesse sozinho ao banquete",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o rei expulsasse Hamã de Susã",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o rei lhe desse a metade do reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o rei viesse com Hamã ao banquete que ela preparou",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Ester respondeu no banquete do vinho, quando o rei perguntou de novo sua petição?",
+      "explanation": "Ela pediu que o rei viesse com Hamã a outro banquete que lhes prepararia, e que no dia seguinte faria conforme o que o rei tinha dito.",
+      "bibleReference": "Ester 5:6-8",
+      "answers": [
+        {
+          "text": "Que o rei libertasse os prisioneiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o rei mandasse Hamã embora",
+          "isCorrect": false
+        },
+        {
+          "text": "Que viessem a outro banquete no dia seguinte",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o rei lhe desse uma nova casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Hamã se encheu de furor contra Mardoqueu ao sair do banquete?",
+      "explanation": "Quando Hamã viu Mardoqueu à porta do rei, ele não se levantava nem se movia por ele.",
+      "bibleReference": "Ester 5:9",
+      "answers": [
+        {
+          "text": "Porque Mardoqueu não se levantava nem se movia por ele",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Mardoqueu o insultou em voz alta",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o rei o repreendeu na porta",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Ester o expulsou do banquete",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se chamava a mulher de Hamã?",
+      "explanation": "Hamã mandou vir seus amigos e Zeres, sua mulher.",
+      "bibleReference": "Ester 5:10",
+      "answers": [
+        {
+          "text": "Vasti",
+          "isCorrect": false
+        },
+        {
+          "text": "Zeres",
+          "isCorrect": true
+        },
+        {
+          "text": "Hadassa",
+          "isCorrect": false
+        },
+        {
+          "text": "Abiail",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Hamã contou a seus amigos e à sua mulher em casa?",
+      "explanation": "Hamã lhes contou a glória de suas riquezas, a multidão de seus filhos e tudo em que o rei o tinha engrandecido.",
+      "bibleReference": "Ester 5:11",
+      "answers": [
+        {
+          "text": "Que o rei o tinha desprezado diante de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Mardoqueu tinha sido preso e castigado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a rainha queria vê-lo longe do palácio",
+          "isCorrect": false
+        },
+        {
+          "text": "Suas riquezas e seus muitos filhos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Hamã disse sobre o convite da rainha Ester?",
+      "explanation": "Hamã disse que a rainha a ninguém fez vir com o rei ao banquete, a não ser a ele, e que também estava convidado para o dia seguinte.",
+      "bibleReference": "Ester 5:12",
+      "answers": [
+        {
+          "text": "Que todos os príncipes foram convidados",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Mardoqueu também iria ao banquete",
+          "isCorrect": false
+        },
+        {
+          "text": "Só ele foi convidado com o rei",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o convite tinha sido cancelado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual deveria ser a altura da forca que Hamã mandou fazer?",
+      "explanation": "A mulher e os amigos de Hamã sugeriram uma forca de cinquenta côvados de altura, e ele mandou fazê-la.",
+      "bibleReference": "Ester 5:14",
+      "answers": [
+        {
+          "text": "Dez côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta côvados",
+          "isCorrect": true
+        },
+        {
+          "text": "Trinta côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta côvados",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

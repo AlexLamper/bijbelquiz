@@ -1,0 +1,16 @@
+# batch 36 pt writer notes
+- nehemiah-quiz-part-8: written from scratch, 10 questions, re-read against the verify sheet, OK
+- nehemiah-quiz-part-9: written from scratch, 10 questions, re-read against the verify sheet, OK
+- nehemiah-quiz-part-10: written from scratch, 10 questions, re-read against the verify sheet, OK
+- nehemiah-quiz-part-11: written from scratch, 10 questions, re-read against the verify sheet, OK
+- nehemiah-quiz-part-12: written from scratch, 10 questions, re-read against the verify sheet, OK
+- nehemiah-quiz-part-13: written from scratch, 10 questions, re-read against the verify sheet, OK
+- esther-quiz-part-1: written from scratch, 10 questions, re-read against the verify sheet, OK
+- esther-quiz-part-2: written from scratch, 10 questions, re-read against the verify sheet, OK
+- esther-quiz-part-3: written from scratch, 10 questions, re-read against the verify sheet, OK
+- esther-quiz-part-4: written from scratch, 10 questions, re-read against the verify sheet, OK
+- esther-quiz-part-5: written from scratch, 10 questions, re-read against the verify sheet, OK
+- esther-quiz-part-6: written from scratch, 10 questions, re-read against the verify sheet, OK
+- Nehemiah 13: narrator is never named in the chapter, so questions say 'quem fala'.
+- Esther 4:1 prints 'Mordecai' once; questions use 'Mardoqueu' (the spelling used everywhere else).
+- Names in 11/12 lists are asked only as plain list facts (hard difficulty).
