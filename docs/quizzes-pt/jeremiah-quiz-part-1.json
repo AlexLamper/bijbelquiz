@@ -1,0 +1,242 @@
+{
+  "title": "Jeremias Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Jeremias 1: o chamado de Jeremias, as duas visões e a promessa de que o SENHOR estaria com ele.",
+  "slug": "jeremiah-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem era o pai de Jeremias?",
+      "explanation": "O texto diz que ele era filho de Hilquias, um dos sacerdotes que estiveram em Anatote.",
+      "bibleReference": "Jeremias 1:1",
+      "answers": [
+        {
+          "text": "Amoz, o profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Hilquias, sacerdote",
+          "isCorrect": true
+        },
+        {
+          "text": "Josias, o rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Amom, rei de Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "No décimo terceiro ano de que rei veio a Jeremias a palavra do SENHOR?",
+      "explanation": "A palavra veio nos dias de Josias, filho de Amom, rei de Judá, no décimo terceiro ano de seu reinado.",
+      "bibleReference": "Jeremias 1:2",
+      "answers": [
+        {
+          "text": "Ezequias",
+          "isCorrect": false
+        },
+        {
+          "text": "Acaz",
+          "isCorrect": false
+        },
+        {
+          "text": "Manassés",
+          "isCorrect": false
+        },
+        {
+          "text": "Josias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que fez a Jeremias antes de ele sair do útero?",
+      "explanation": "Ele disse que o santificou e o deu por profeta às nações.",
+      "bibleReference": "Jeremias 1:5",
+      "answers": [
+        {
+          "text": "Santificou-o e o deu por profeta às nações",
+          "isCorrect": true
+        },
+        {
+          "text": "Escolheu-o para ser rei de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviou-o para viver em Anatote",
+          "isCorrect": false
+        },
+        {
+          "text": "Deu-lhe o ofício de sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que objeção Jeremias apresentou ao ser chamado?",
+      "explanation": "Ele disse que não sabia falar, pois era um menino.",
+      "bibleReference": "Jeremias 1:6",
+      "answers": [
+        {
+          "text": "Que era velho demais",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era estrangeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não sabia falar",
+          "isCorrect": true
+        },
+        {
+          "text": "Que tinha medo dos reis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fez com a mão, depois de dizer a Jeremias que não temesse?",
+      "explanation": "O SENHOR estendeu a mão e tocou na boca de Jeremias, dizendo que pôs suas palavras na boca dele.",
+      "bibleReference": "Jeremias 1:8-9",
+      "answers": [
+        {
+          "text": "Pôs a mão sobre sua cabeça",
+          "isCorrect": false
+        },
+        {
+          "text": "Segurou sua mão direita",
+          "isCorrect": false
+        },
+        {
+          "text": "Selou seus lábios",
+          "isCorrect": false
+        },
+        {
+          "text": "Tocou em sua boca",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jeremias disse que viu na primeira visão?",
+      "explanation": "Ele disse: \"Vejo uma vara de amendoeira\".",
+      "bibleReference": "Jeremias 1:11",
+      "answers": [
+        {
+          "text": "Uma panela fervente",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma vara de amendoeira",
+          "isCorrect": true
+        },
+        {
+          "text": "Um cesto de frutos",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma vide",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que direção estava voltada a face da panela fervente?",
+      "explanation": "Jeremias viu uma panela fervente, com a face voltada para o norte.",
+      "bibleReference": "Jeremias 1:13",
+      "answers": [
+        {
+          "text": "Para o sul",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o leste",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o norte",
+          "isCorrect": true
+        },
+        {
+          "text": "Para o oeste",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o SENHOR disse que pronunciaria seus juízos contra eles?",
+      "explanation": "Porque o deixaram, queimaram incenso a deuses estranhos e se encurvaram a objetos feitos por suas próprias mãos.",
+      "bibleReference": "Jeremias 1:16",
+      "answers": [
+        {
+          "text": "Porque o deixaram e queimaram incenso a deuses estranhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque deixaram de pagar tributo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque guerrearam contra as nações vizinhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque abandonaram a terra de seus pais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR disse que punha Jeremias contra toda a terra?",
+      "explanation": "Ele o punha como cidade fortificada, coluna de ferro e muro de bronze.",
+      "bibleReference": "Jeremias 1:18",
+      "answers": [
+        {
+          "text": "Como uma torre de pedra e um cetro de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Como coluna de ferro e muro de bronze",
+          "isCorrect": true
+        },
+        {
+          "text": "Como um leão forte e uma águia veloz",
+          "isCorrect": false
+        },
+        {
+          "text": "Como uma rocha firme e uma vide fértil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que, segundo o SENHOR, os que lutassem contra Jeremias não o venceriam?",
+      "explanation": "Porque o SENHOR estava com ele para livrá-lo.",
+      "bibleReference": "Jeremias 1:19",
+      "answers": [
+        {
+          "text": "Porque os reis de Judá o protegeriam",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele seria forte nas armas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o SENHOR estava com ele para livrá-lo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque o povo o ouviria",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
