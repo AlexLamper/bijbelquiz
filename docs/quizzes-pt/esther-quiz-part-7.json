@@ -1,0 +1,242 @@
+{
+  "title": "Ester Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Ester 7: o segundo banquete de Ester, a denúncia de Hamã e o seu fim na forca.",
+  "slug": "esther-quiz-part-7",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Com quem o rei veio para beber com a rainha Ester?",
+      "explanation": "O versículo diz que o rei veio com Hamã para beber com a rainha Ester.",
+      "bibleReference": "Ester 7:1",
+      "answers": [
+        {
+          "text": "Com Mardoqueu",
+          "isCorrect": false
+        },
+        {
+          "text": "Com Harbona",
+          "isCorrect": false
+        },
+        {
+          "text": "Com Hamã",
+          "isCorrect": true
+        },
+        {
+          "text": "Com um dos sátrapas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até onde o rei disse que atenderia o pedido de Ester?",
+      "explanation": "O rei disse que, ainda que fosse a metade do reino, o pedido seria feito.",
+      "bibleReference": "Ester 7:2",
+      "answers": [
+        {
+          "text": "Até a metade do reino",
+          "isCorrect": true
+        },
+        {
+          "text": "Até o reino inteiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Até um terço do reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Até os tesouros do palácio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Ester pediu ao rei?",
+      "explanation": "Ester pediu que lhe fosse dada a sua vida e, por seu pedido, a de seu povo.",
+      "bibleReference": "Ester 7:3",
+      "answers": [
+        {
+          "text": "Que o rei lhe desse a metade do reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fossem poupadas a sua vida e a de seu povo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Hamã fosse mandado para longe da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o rei construísse uma casa para o seu povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Ester, o que ela faria se ela e seu povo tivessem sido vendidos apenas como escravos e escravas?",
+      "explanation": "Ester disse que, nesse caso, ficaria calada, pois tal opressão não compensaria incomodar o rei.",
+      "bibleReference": "Ester 7:4",
+      "answers": [
+        {
+          "text": "Pagaria o resgate deles",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugiria para outra província",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediria misericórdia ao rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficaria calada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Ester descreveu o homem que queria destruir o seu povo?",
+      "explanation": "Ester disse: \"O homem opressor e inimigo é este malvado Hamã\".",
+      "bibleReference": "Ester 7:6",
+      "answers": [
+        {
+          "text": "Como um estrangeiro enviado por outro reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o homem opressor e inimigo, este malvado Hamã",
+          "isCorrect": true
+        },
+        {
+          "text": "Como um servo desleal do palácio",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um sacerdote que tinha enganado o rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde o rei foi em seu furor, ao se levantar do banquete?",
+      "explanation": "O rei, em seu furor, se levantou do banquete do vinho e foi ao jardim do palácio.",
+      "bibleReference": "Ester 7:7",
+      "answers": [
+        {
+          "text": "Ao templo",
+          "isCorrect": false
+        },
+        {
+          "text": "À casa de Hamã",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao salão do trono",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao jardim do palácio",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o rei perguntou quando viu Hamã caído sobre o leito em que Ester estava?",
+      "explanation": "O rei perguntou se Hamã também queria abusar da rainha diante dele, naquela casa.",
+      "bibleReference": "Ester 7:8",
+      "answers": [
+        {
+          "text": "Se ele queria abusar da rainha",
+          "isCorrect": true
+        },
+        {
+          "text": "Se ele pedia perdão a Ester diante do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ele tinha preparado o banquete do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ele queria tomar o anel do rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem disse ao rei que havia uma forca junto à casa de Hamã?",
+      "explanation": "Harbona, um dos eunucos que estavam na presença do rei, falou da forca que Hamã fez para Mardoqueu.",
+      "bibleReference": "Ester 7:9",
+      "answers": [
+        {
+          "text": "O judeu Mardoqueu",
+          "isCorrect": false
+        },
+        {
+          "text": "A própria rainha Ester",
+          "isCorrect": false
+        },
+        {
+          "text": "Harbona, um eunuco",
+          "isCorrect": true
+        },
+        {
+          "text": "O próprio Hamã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era a altura da forca que Hamã fez para Mardoqueu?",
+      "explanation": "Harbona disse que a forca tinha cinquenta côvados de altura.",
+      "bibleReference": "Ester 7:9",
+      "answers": [
+        {
+          "text": "Trinta côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta côvados",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com o furor do rei depois que Hamã foi enforcado?",
+      "explanation": "O texto diz que enforcaram Hamã na forca que ele preparou para Mardoqueu, e então o furor do rei se apaziguou.",
+      "bibleReference": "Ester 7:10",
+      "answers": [
+        {
+          "text": "Ele se apaziguou",
+          "isCorrect": true
+        },
+        {
+          "text": "Ele aumentou contra Ester",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele se voltou contra Harbona",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele continuou até o dia seguinte",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

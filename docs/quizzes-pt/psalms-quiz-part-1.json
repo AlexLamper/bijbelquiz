@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Salmos 1: o homem bem-aventurado, a árvore junto aos ribeiros e o caminho dos maus.",
+  "slug": "psalms-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde o homem bem-aventurado não anda?",
+      "explanation": "O versículo diz que ele não anda no conselho dos maus.",
+      "bibleReference": "Salmos 1:1",
+      "answers": [
+        {
+          "text": "No caminho dos justos",
+          "isCorrect": false
+        },
+        {
+          "text": "No conselho dos maus",
+          "isCorrect": true
+        },
+        {
+          "text": "Na casa do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "No ajuntamento dos fiéis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Junto de quem o homem bem-aventurado não se senta?",
+      "explanation": "O versículo diz que ele não se senta junto dos escarnecedores.",
+      "bibleReference": "Salmos 1:1",
+      "answers": [
+        {
+          "text": "Dos justos da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos pobres do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos juízes da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos escarnecedores",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que o homem bem-aventurado tem o seu prazer?",
+      "explanation": "O texto diz que seu prazer está na Lei do SENHOR.",
+      "bibleReference": "Salmos 1:2",
+      "answers": [
+        {
+          "text": "Na Lei do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Nas riquezas dos maus",
+          "isCorrect": false
+        },
+        {
+          "text": "Na sabedoria dos escarnecedores",
+          "isCorrect": false
+        },
+        {
+          "text": "No conselho dos poderosos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando ele medita na Lei do SENHOR?",
+      "explanation": "O texto diz que ele medita na Lei do SENHOR de dia e de noite.",
+      "bibleReference": "Salmos 1:2",
+      "answers": [
+        {
+          "text": "Só pela manhã",
+          "isCorrect": false
+        },
+        {
+          "text": "Apenas no sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "De dia e de noite",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente à noite",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o salmo compara o homem que tem prazer na Lei do SENHOR?",
+      "explanation": "O salmo diz que ele será como uma árvore plantada junto a ribeiros de águas.",
+      "bibleReference": "Salmos 1:3",
+      "answers": [
+        {
+          "text": "Com uma árvore junto a ribeiros de águas",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma rocha firme no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a palha levada pelo vento",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um leão forte no campo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece com as folhas dessa árvore?",
+      "explanation": "O texto diz que suas folhas não caem.",
+      "bibleReference": "Salmos 1:3",
+      "answers": [
+        {
+          "text": "Caem no inverno",
+          "isCorrect": false
+        },
+        {
+          "text": "Não caem",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficam secas",
+          "isCorrect": false
+        },
+        {
+          "text": "São levadas pelo vento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o salmo compara os maus?",
+      "explanation": "O salmo diz que os maus são como a palha que o vento dispersa.",
+      "bibleReference": "Salmos 1:4",
+      "answers": [
+        {
+          "text": "Com uma árvore plantada junto a ribeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um escudo de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um rio que não seca",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a palha que o vento dispersa",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o salmo diz sobre os maus no julgamento?",
+      "explanation": "O texto diz que os maus não subsistirão no julgamento.",
+      "bibleReference": "Salmos 1:5",
+      "answers": [
+        {
+          "text": "Eles serão os juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "Eles falarão por último",
+          "isCorrect": false
+        },
+        {
+          "text": "Eles não subsistirão",
+          "isCorrect": true
+        },
+        {
+          "text": "Eles ficarão em silêncio diante do rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR conhece, segundo o último versículo?",
+      "explanation": "O texto diz que o SENHOR conhece o caminho dos justos.",
+      "bibleReference": "Salmos 1:6",
+      "answers": [
+        {
+          "text": "O caminho dos justos",
+          "isCorrect": true
+        },
+        {
+          "text": "O caminho dos maus",
+          "isCorrect": false
+        },
+        {
+          "text": "O pensamento dos escarnecedores",
+          "isCorrect": false
+        },
+        {
+          "text": "O número das estrelas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecerá com o caminho dos maus?",
+      "explanation": "O texto diz que o caminho dos maus perecerá.",
+      "bibleReference": "Salmos 1:6",
+      "answers": [
+        {
+          "text": "Será guiado pelo SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Prosperará",
+          "isCorrect": false
+        },
+        {
+          "text": "Será plantado junto a ribeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Perecerá",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Salmos 8: a glória do nome de Deus, os céus e o lugar do homem na criação.",
+  "slug": "psalms-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Deus pôs acima dos céus, segundo o versículo 1?",
+      "explanation": "Davi diz que Deus pôs sua majestade acima dos céus.",
+      "bibleReference": "Salmos 8:1",
+      "answers": [
+        {
+          "text": "O seu trono",
+          "isCorrect": false
+        },
+        {
+          "text": "A sua espada",
+          "isCorrect": false
+        },
+        {
+          "text": "A sua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "A sua majestade",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Da boca de quem, segundo o salmista, Deus fundou força por causa de seus adversários?",
+      "explanation": "O texto diz que da boca das crianças e dos que mamam Deus fundou força.",
+      "bibleReference": "Salmos 8:2",
+      "answers": [
+        {
+          "text": "Das crianças e dos que mamam",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos guerreiros do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos reis da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos anjos que estão nos céus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista chama de obra dos dedos de Deus?",
+      "explanation": "O texto fala dos teus céus, obra de teus dedos.",
+      "bibleReference": "Salmos 8:3",
+      "answers": [
+        {
+          "text": "Os mares",
+          "isCorrect": false
+        },
+        {
+          "text": "Os céus",
+          "isCorrect": true
+        },
+        {
+          "text": "Os campos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os montes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista diz que Deus preparou, além dos céus?",
+      "explanation": "O salmista diz que Deus preparou a lua e as estrelas.",
+      "bibleReference": "Salmos 8:3",
+      "answers": [
+        {
+          "text": "As nuvens e o vento",
+          "isCorrect": false
+        },
+        {
+          "text": "O sol e a chuva",
+          "isCorrect": false
+        },
+        {
+          "text": "A lua e as estrelas",
+          "isCorrect": true
+        },
+        {
+          "text": "Os rios e as fontes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista pergunta sobre o homem?",
+      "explanation": "Ele pergunta: \"O que é o homem, para que tu te lembres dele?\".",
+      "bibleReference": "Salmos 8:4",
+      "answers": [
+        {
+          "text": "Por que o homem é tão forte diante de Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Quando o homem voltará para Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Onde o homem habitará para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "O que é o homem, para que Deus se lembre dele",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que nível o salmista diz que Deus fez o homem?",
+      "explanation": "O texto diz que Deus o fez um pouco menor que os anjos e o coroou de glória e honra.",
+      "bibleReference": "Salmos 8:5",
+      "answers": [
+        {
+          "text": "Igual aos anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pouco menor que os anjos",
+          "isCorrect": true
+        },
+        {
+          "text": "Maior que os anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "Muito menor que os animais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deus pôs debaixo dos pés do homem?",
+      "explanation": "O texto diz que Deus fez o homem ter controle sobre as obras de suas mãos e pôs tudo debaixo de seus pés.",
+      "bibleReference": "Salmos 8:6",
+      "answers": [
+        {
+          "text": "Tudo",
+          "isCorrect": true
+        },
+        {
+          "text": "Apenas os animais do campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente a terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Nada além de glória e honra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que animais o salmista cita no versículo 7?",
+      "explanation": "O texto cita ovelhas e bois, e também os animais do campo.",
+      "bibleReference": "Salmos 8:7",
+      "answers": [
+        {
+          "text": "Camelos e jumentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Leões e ursos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ovelhas e bois",
+          "isCorrect": true
+        },
+        {
+          "text": "Cabras e pombas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que outros seres o salmista cita no versículo 8?",
+      "explanation": "O texto cita as aves dos céus e os peixes do mar.",
+      "bibleReference": "Salmos 8:8",
+      "answers": [
+        {
+          "text": "As aves dos céus e os peixes do mar",
+          "isCorrect": true
+        },
+        {
+          "text": "As serpentes e os escorpiões",
+          "isCorrect": false
+        },
+        {
+          "text": "Os lobos e as raposas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os gafanhotos e as formigas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que exclamação o salmo termina?",
+      "explanation": "O salmo termina com: \"Ó DEUS, nosso Senhor! Quão glorioso é o teu nome sobre toda a terra!\".",
+      "bibleReference": "Salmos 8:9",
+      "answers": [
+        {
+          "text": "Louvai ao SENHOR com instrumentos de cordas",
+          "isCorrect": false
+        },
+        {
+          "text": "O SENHOR é meu pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Bem-aventurado o homem que confia no SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Quão glorioso é o teu nome sobre toda a terra",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
