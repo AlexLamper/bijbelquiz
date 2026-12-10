@@ -1,0 +1,242 @@
+{
+  "title": "Jeremias Quiz bíblico - Capítulo 11",
+  "description": "Dez perguntas sobre Jeremias 11: o pacto desobedecido, a oliveira verde e a conspiração em Anatote.",
+  "slug": "jeremiah-quiz-part-11",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quem veio a palavra do SENHOR no início do capítulo?",
+      "explanation": "O versículo 1 diz que a palavra veio do SENHOR a Jeremias.",
+      "bibleReference": "Jeremias 11:1",
+      "answers": [
+        {
+          "text": "A Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "A Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "A Ezequiel",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jeremias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR declara sobre o homem que não ouvir as palavras deste pacto?",
+      "explanation": "O SENHOR diz: Maldito o homem que não ouvir as palavras deste pacto.",
+      "bibleReference": "Jeremias 11:3",
+      "answers": [
+        {
+          "text": "Ele será expulso da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele é maldito",
+          "isCorrect": true
+        },
+        {
+          "text": "Ele será levado cativo para o norte",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele será cortado do meio do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR chama o Egito, ao lembrar que tirou os pais de lá?",
+      "explanation": "O versículo 4 diz que os tirou da terra do Egito, do forno de ferro.",
+      "bibleReference": "Jeremias 11:4",
+      "answers": [
+        {
+          "text": "Forno de ferro",
+          "isCorrect": true
+        },
+        {
+          "text": "Terra de trevas",
+          "isCorrect": false
+        },
+        {
+          "text": "Vale de sombra",
+          "isCorrect": false
+        },
+        {
+          "text": "Casa de cativeiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como é descrita a terra que o SENHOR jurou dar aos pais?",
+      "explanation": "O versículo 5 diz que é uma terra em que mana leite e mel.",
+      "bibleReference": "Jeremias 11:5",
+      "answers": [
+        {
+          "text": "Uma terra de montes cobertos de cedros",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma terra de ouro e especiarias",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma terra em que mana leite e mel",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma terra de rios largos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para quem Judá e Jerusalém puseram altares para queimar incenso?",
+      "explanation": "O versículo 13 diz que puseram altares da vergonha, altares para queimar incenso a Baal.",
+      "bibleReference": "Jeremias 11:13",
+      "answers": [
+        {
+          "text": "Para Moloque",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Baal",
+          "isCorrect": true
+        },
+        {
+          "text": "Para Astarote",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Dagom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR proíbe de fazer por este povo?",
+      "explanation": "O versículo 14 diz: Tu, pois, não ores por este povo.",
+      "bibleReference": "Jeremias 11:14",
+      "answers": [
+        {
+          "text": "Falar aos homens de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltar ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Proclamar o pacto nas ruas",
+          "isCorrect": false
+        },
+        {
+          "text": "Orar por ele",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que nome o SENHOR dava ao povo, antes de acender fogo sobre ele?",
+      "explanation": "O versículo 16 diz que o SENHOR chamava o seu nome de Oliveira verde, formosa de belos frutos.",
+      "bibleReference": "Jeremias 11:16",
+      "answers": [
+        {
+          "text": "Vinha escolhida",
+          "isCorrect": false
+        },
+        {
+          "text": "Figueira boa",
+          "isCorrect": false
+        },
+        {
+          "text": "Oliveira verde",
+          "isCorrect": true
+        },
+        {
+          "text": "Palmeira alta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como quem fala diz que estava, sem entender que tramavam contra ele?",
+      "explanation": "O versículo 19 diz que ele estava como cordeiro manso que levam para degolar.",
+      "bibleReference": "Jeremias 11:19",
+      "answers": [
+        {
+          "text": "Como cordeiro manso",
+          "isCorrect": true
+        },
+        {
+          "text": "Como um leão cercado",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um pastor vigilante",
+          "isCorrect": false
+        },
+        {
+          "text": "Como uma águia no ninho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem buscava tirar a vida de quem fala, dizendo que não profetizasse em nome do SENHOR?",
+      "explanation": "O versículo 21 diz que eram os homens de Anatote.",
+      "bibleReference": "Jeremias 11:21",
+      "answers": [
+        {
+          "text": "Os sacerdotes de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Os homens de Anatote",
+          "isCorrect": true
+        },
+        {
+          "text": "Os reis de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Os homens de Babilônia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR diz que acontecerá aos rapazes de Anatote?",
+      "explanation": "O versículo 22 diz que os rapazes morrerão à espada.",
+      "bibleReference": "Jeremias 11:22",
+      "answers": [
+        {
+          "text": "Serão levados cativos",
+          "isCorrect": false
+        },
+        {
+          "text": "Serão vendidos como escravos",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugirão para o deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Morrerão à espada",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Jeremias Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre Jeremias 13: o cinto de linho estragado, o rei e a rainha-mãe e a pele que não muda.",
+  "slug": "jeremiah-quiz-part-13",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o SENHOR mandou comprar e pôr sobre os lombos?",
+      "explanation": "O SENHOR mandou comprar um cinto de linho e pô-lo sobre os lombos, sem metê-lo em água.",
+      "bibleReference": "Jeremias 13:1-2",
+      "answers": [
+        {
+          "text": "Um manto de lã",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cinto de linho",
+          "isCorrect": true
+        },
+        {
+          "text": "Um vaso de barro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cajado de madeira",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o SENHOR mandou esconder o cinto?",
+      "explanation": "O versículo 4 manda escondê-lo na fenda de uma rocha junto ao Eufrates.",
+      "bibleReference": "Jeremias 13:4-5",
+      "answers": [
+        {
+          "text": "Às margens do rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "No alto do monte Líbano",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de um oleiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Em uma rocha no Eufrates",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como estava o cinto quando foi tirado do esconderijo?",
+      "explanation": "O versículo 7 diz que o cinto tinha apodrecido e para nada mais prestava.",
+      "bibleReference": "Jeremias 13:7",
+      "answers": [
+        {
+          "text": "Estava novo, como antes",
+          "isCorrect": false
+        },
+        {
+          "text": "Estava manchado, mas ainda útil",
+          "isCorrect": false
+        },
+        {
+          "text": "Estava podre e para nada prestava",
+          "isCorrect": true
+        },
+        {
+          "text": "Estava cheio de buracos e queimado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR diz que fará apodrecer?",
+      "explanation": "O versículo 9 diz que fará apodrecer a arrogância de Judá e a grande arrogância de Jerusalém.",
+      "bibleReference": "Jeremias 13:9",
+      "answers": [
+        {
+          "text": "A arrogância de Judá e de Jerusalém",
+          "isCorrect": true
+        },
+        {
+          "text": "As muralhas altas de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "As colheitas dos campos de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Os rebanhos da casa de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que o SENHOR juntou a si toda a casa de Israel e de Judá, como o cinto junto aos lombos?",
+      "explanation": "O versículo 11 diz que foi para que lhe fossem por povo e por nome, e por louvor e por glória.",
+      "bibleReference": "Jeremias 13:11",
+      "answers": [
+        {
+          "text": "Para serem seu exército contra as nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Para guardarem as fronteiras da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Para construírem sua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Para lhe serem por povo, nome, louvor e glória",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Do que o SENHOR encherá todos os moradores da terra?",
+      "explanation": "O versículo 13 diz que encherá de embriaguez todos os moradores da terra.",
+      "bibleReference": "Jeremias 13:13",
+      "answers": [
+        {
+          "text": "De alegria",
+          "isCorrect": false
+        },
+        {
+          "text": "De embriaguez",
+          "isCorrect": true
+        },
+        {
+          "text": "De paz",
+          "isCorrect": false
+        },
+        {
+          "text": "De fartura",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o SENHOR manda dizer: Humilhai-vos, sentai-vos rebaixados?",
+      "explanation": "O versículo 18 manda dizer isso ao rei e à rainha-mãe.",
+      "bibleReference": "Jeremias 13:18",
+      "answers": [
+        {
+          "text": "Ao rei e à rainha-mãe",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos sacerdotes e aos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos príncipes e aos juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos anciãos e aos escribas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se diz das cidades do Negueve?",
+      "explanation": "O versículo 19 diz que as cidades do Negueve estão fechadas, e ninguém há que as abra.",
+      "bibleReference": "Jeremias 13:19",
+      "answers": [
+        {
+          "text": "Estão cheias de gente em festa",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram dadas ao rei de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Estão fechadas, e ninguém as abre",
+          "isCorrect": true
+        },
+        {
+          "text": "Estão cercadas de rebanhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o leopardo não pode mudar, segundo a pergunta do SENHOR?",
+      "explanation": "O versículo 23 pergunta se o leopardo pode mudar suas manchas.",
+      "bibleReference": "Jeremias 13:23",
+      "answers": [
+        {
+          "text": "Suas garras",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu rugido",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua toca",
+          "isCorrect": false
+        },
+        {
+          "text": "Suas manchas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR diz que espalhará o povo?",
+      "explanation": "O versículo 24 diz que os espalhará como os restos de palha que passam com o vento do deserto.",
+      "bibleReference": "Jeremias 13:24",
+      "answers": [
+        {
+          "text": "Como folhas levadas pelo rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Como palha levada pelo vento",
+          "isCorrect": true
+        },
+        {
+          "text": "Como água derramada no chão",
+          "isCorrect": false
+        },
+        {
+          "text": "Como areia espalhada na praia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

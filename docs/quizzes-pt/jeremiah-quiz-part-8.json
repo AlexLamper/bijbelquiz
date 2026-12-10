@@ -1,0 +1,242 @@
+{
+  "title": "Jeremias Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Jeremias 8: o juízo sobre os falsos sábios, as aves que conhecem seu tempo e o bálsamo em Gileade.",
+  "slug": "jeremiah-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que será feito com os ossos dos reis de Judá, segundo o SENHOR?",
+      "explanation": "O SENHOR diz que os ossos serão tirados das sepulturas e estendidos ao sol, à lua e a todo o exército do céu.",
+      "bibleReference": "Jeremias 8:1-2",
+      "answers": [
+        {
+          "text": "Serão tirados das sepulturas e estendidos ao sol e à lua",
+          "isCorrect": true
+        },
+        {
+          "text": "Serão guardados em túmulos novos no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Serão levados para uma terra distante",
+          "isCorrect": false
+        },
+        {
+          "text": "Serão queimados no vale",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem, segundo o SENHOR, preferirá a morte à vida?",
+      "explanation": "O versículo 3 diz que a morte será preferida à vida por todos os restantes desta má geração, nos lugares para onde o SENHOR os lançou.",
+      "bibleReference": "Jeremias 8:3",
+      "answers": [
+        {
+          "text": "Os sacerdotes do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os reis de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Os restantes desta má geração",
+          "isCorrect": true
+        },
+        {
+          "text": "Os estrangeiros que moram em Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o texto, o que o povo do SENHOR não conhece, ao contrário da cegonha, da rolinha, do grou e da andorinha?",
+      "explanation": "As aves conhecem seus tempos certos, mas o povo do SENHOR não conhece o juízo do SENHOR.",
+      "bibleReference": "Jeremias 8:7",
+      "answers": [
+        {
+          "text": "O caminho do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "O juízo do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "O tempo da colheita",
+          "isCorrect": false
+        },
+        {
+          "text": "O nome dos profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem é a falsa pena que tem se feito em mentira?",
+      "explanation": "O versículo 8 diz que a falsa pena dos escribas tem se feito em mentira.",
+      "bibleReference": "Jeremias 8:8",
+      "answers": [
+        {
+          "text": "Dos pastores",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos escribas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que dizem os que curam a ferida da filha do povo do SENHOR apenas superficialmente?",
+      "explanation": "Eles dizem: Paz, paz; sem que haja paz.",
+      "bibleReference": "Jeremias 8:11",
+      "answers": [
+        {
+          "text": "Arrependei-vos",
+          "isCorrect": false
+        },
+        {
+          "text": "Salvação, salvação",
+          "isCorrect": false
+        },
+        {
+          "text": "Paz, paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Confiai no SENHOR",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR diz que não haverá, quando os apanhar?",
+      "explanation": "O SENHOR diz que não haverá uvas na vide, nem figos na figueira, e até a folha cairá.",
+      "bibleReference": "Jeremias 8:13",
+      "answers": [
+        {
+          "text": "Uvas na vide nem figos na figueira",
+          "isCorrect": true
+        },
+        {
+          "text": "Trigo nos campos nem cevada",
+          "isCorrect": false
+        },
+        {
+          "text": "Azeite nas oliveiras nem mel nas rochas",
+          "isCorrect": false
+        },
+        {
+          "text": "Água nos poços nem pasto nos montes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que lugar se ouve o ronco dos cavalos do inimigo?",
+      "explanation": "O versículo 16 diz que desde Dã se ouve o ronco de seus cavalos.",
+      "bibleReference": "Jeremias 8:16",
+      "answers": [
+        {
+          "text": "De Berseba",
+          "isCorrect": false
+        },
+        {
+          "text": "De Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "De Betel",
+          "isCorrect": false
+        },
+        {
+          "text": "De Dã",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR envia entre o povo, e contra isso não há encantamento?",
+      "explanation": "O SENHOR diz que enviará serpentes e cobras venenosas, que morderão o povo.",
+      "bibleReference": "Jeremias 8:17",
+      "answers": [
+        {
+          "text": "Leões e ursos da floresta",
+          "isCorrect": false
+        },
+        {
+          "text": "Serpentes e cobras venenosas",
+          "isCorrect": true
+        },
+        {
+          "text": "Gafanhotos e lagartas do campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lobos famintos do deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que dizem que já passou, sem que tenham sido salvos?",
+      "explanation": "O versículo 20 diz: Passou a ceifa, acabou-se o verão, e nós não fomos salvos.",
+      "bibleReference": "Jeremias 8:20",
+      "answers": [
+        {
+          "text": "O inverno e a chuva",
+          "isCorrect": false
+        },
+        {
+          "text": "A festa e o sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "A ceifa e o verão",
+          "isCorrect": true
+        },
+        {
+          "text": "A guerra e a fome",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se pergunta que não haveria em Gileade?",
+      "explanation": "O versículo 22 pergunta se não há bálsamo em Gileade, ou se não há ali médico.",
+      "bibleReference": "Jeremias 8:22",
+      "answers": [
+        {
+          "text": "Bálsamo e médico",
+          "isCorrect": true
+        },
+        {
+          "text": "Água e pão",
+          "isCorrect": false
+        },
+        {
+          "text": "Um refúgio e uma fortaleza",
+          "isCorrect": false
+        },
+        {
+          "text": "Um juiz e um sacerdote",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
