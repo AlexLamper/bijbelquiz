@@ -1,0 +1,242 @@
+{
+  "title": "Isaías Quiz bíblico - Capítulo 25",
+  "description": "Dez perguntas sobre Isaías 25: o louvor ao SENHOR, o banquete no monte, o fim da morte e a queda de Moabe.",
+  "slug": "isaiah-quiz-part-25",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o falante diz que fará ao SENHOR, seu Deus?",
+      "explanation": "O falante diz: tu és meu Deus, eu te exaltarei e louvarei o teu nome.",
+      "bibleReference": "Isaías 25:1",
+      "answers": [
+        {
+          "text": "Construir-lhe um altar de pedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Levar-lhe o dízimo de toda a colheita",
+          "isCorrect": false
+        },
+        {
+          "text": "Erguer-lhe um grande templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Exaltá-lo e louvar o seu nome",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que o SENHOR transformou a cidade fortificada?",
+      "explanation": "O versículo diz que da cidade fortificada o SENHOR fez uma ruína.",
+      "bibleReference": "Isaías 25:2",
+      "answers": [
+        {
+          "text": "Em um jardim",
+          "isCorrect": false
+        },
+        {
+          "text": "Em uma ruína",
+          "isCorrect": true
+        },
+        {
+          "text": "Em um mercado",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um acampamento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR foi para o necessitado em sua angústia, segundo o versículo 4?",
+      "explanation": "O texto diz que o SENHOR foi a fortaleza do necessitado, refúgio contra a tempestade e sombra contra o calor.",
+      "bibleReference": "Isaías 25:4",
+      "answers": [
+        {
+          "text": "Uma fortaleza e um refúgio contra a tempestade",
+          "isCorrect": true
+        },
+        {
+          "text": "Um exército de cavalos e carruagens",
+          "isCorrect": false
+        },
+        {
+          "text": "Um tesouro de ouro e prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Um mensageiro que corria à frente dele",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR dos exércitos fará neste monte para todos os povos?",
+      "explanation": "O versículo diz que ele fará para todos os povos um banquete de animais cevados e de vinhos finos.",
+      "bibleReference": "Isaías 25:6",
+      "answers": [
+        {
+          "text": "Um banquete só de pão e mel",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma festa de trombetas e tamborins",
+          "isCorrect": false
+        },
+        {
+          "text": "Um banquete de animais cevados e de vinhos finos",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma colheita de trigo e cevada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR devorará neste monte, segundo o versículo 7?",
+      "explanation": "O texto diz que neste monte ele devorará o véu funerário que está sobre todos os povos.",
+      "bibleReference": "Isaías 25:7",
+      "answers": [
+        {
+          "text": "O véu funerário que está sobre todos os povos",
+          "isCorrect": true
+        },
+        {
+          "text": "O trono dos reis das nações estrangeiras",
+          "isCorrect": false
+        },
+        {
+          "text": "A fumaça dos altares de todas as cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Os campos dos violentos e dos opressores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o versículo 8 diz que o SENHOR devorará para sempre?",
+      "explanation": "O versículo diz que ele devorará a morte para sempre e enxugará as lágrimas de todos os rostos.",
+      "bibleReference": "Isaías 25:8",
+      "answers": [
+        {
+          "text": "A guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "A fome",
+          "isCorrect": false
+        },
+        {
+          "text": "O pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "A morte",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se dirá naquele dia, segundo o versículo 9?",
+      "explanation": "O texto diz que naquele dia se dirá: este é o nosso Deus, em quem temos posto nossa esperança para nos salvar.",
+      "bibleReference": "Isaías 25:9",
+      "answers": [
+        {
+          "text": "Que o SENHOR esqueceu o seu povo e o deixou sozinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a cidade forte nunca cairá diante dos inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que este é o nosso Deus, em quem temos esperança",
+          "isCorrect": true
+        },
+        {
+          "text": "Que os estrangeiros são mais fortes do que o SENHOR",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem será esmagado debaixo do monte, como se esmaga a palha no esterco?",
+      "explanation": "O versículo diz que Moabe será esmagado debaixo do monte, tal como se esmaga a palha no amontoado de esterco.",
+      "bibleReference": "Isaías 25:10",
+      "answers": [
+        {
+          "text": "Edom",
+          "isCorrect": false
+        },
+        {
+          "text": "Moabe",
+          "isCorrect": true
+        },
+        {
+          "text": "O Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "A Assíria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o versículo 11 compara os que estendem as mãos?",
+      "explanation": "O texto diz que estenderão as mãos como um nadador estende para nadar.",
+      "bibleReference": "Isaías 25:11",
+      "answers": [
+        {
+          "text": "A um semeador que espalha a semente ao vento",
+          "isCorrect": false
+        },
+        {
+          "text": "A um pastor que chama o rebanho",
+          "isCorrect": false
+        },
+        {
+          "text": "A um arqueiro que lança a flecha ao longe",
+          "isCorrect": false
+        },
+        {
+          "text": "A um nadador que estende as mãos para nadar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fará com as fortalezas dos muros, segundo o último versículo?",
+      "explanation": "O versículo diz que ele lançará abaixo as fortalezas dos muros e as derrubará até o chão, ao pó.",
+      "bibleReference": "Isaías 25:12",
+      "answers": [
+        {
+          "text": "Lançá-las abaixo e derrubá-las até o pó",
+          "isCorrect": true
+        },
+        {
+          "text": "Reforçá-las com pedras novas e muito fortes",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregá-las ao seu povo para que habite nelas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobri-las de ouro e de prata por dentro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
