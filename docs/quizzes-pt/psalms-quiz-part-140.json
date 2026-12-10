@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 140",
+  "description": "Dez perguntas sobre Salmos 140: o pedido de livramento dos homens violentos e a confiança na causa dos aflitos.",
+  "slug": "psalms-quiz-part-140",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De quem o salmista pede no início para ser livrado?",
+      "explanation": "Ele pede: \"Livra-me do homem mau, SENHOR; guarda-me dos homens violentos\".",
+      "bibleReference": "Salmos 140:1",
+      "answers": [
+        {
+          "text": "Do homem mau",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos reis estrangeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos exércitos de Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos falsos profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que animal as línguas dos violentos são comparadas?",
+      "explanation": "O versículo diz que eles afiam suas línguas como a cobra.",
+      "bibleReference": "Salmos 140:3",
+      "answers": [
+        {
+          "text": "Com o leão",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o lobo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a cobra",
+          "isCorrect": true
+        },
+        {
+          "text": "Com o escorpião",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os homens violentos pensam fazer com os pés do salmista?",
+      "explanation": "O versículo diz que os homens violentos pensam em empurrar os seus pés.",
+      "bibleReference": "Salmos 140:4",
+      "answers": [
+        {
+          "text": "Prendê-los com correntes",
+          "isCorrect": false
+        },
+        {
+          "text": "Empurrá-los",
+          "isCorrect": true
+        },
+        {
+          "text": "Cortá-los",
+          "isCorrect": false
+        },
+        {
+          "text": "Queimá-los",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os arrogantes estenderam de um lado do caminho?",
+      "explanation": "O versículo diz que os arrogantes estenderam uma rede de um lado do caminho.",
+      "bibleReference": "Salmos 140:5",
+      "answers": [
+        {
+          "text": "Uma ponte",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma muralha",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma tenda",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma rede",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista disse ao SENHOR?",
+      "explanation": "Ele disse: \"Tu [és] meu Deus\".",
+      "bibleReference": "Salmos 140:6",
+      "answers": [
+        {
+          "text": "Tu és meu Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Tu és meu pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu és minha rocha",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu és meu rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR cobriu no dia da batalha?",
+      "explanation": "O salmista diz que o SENHOR cobriu sua cabeça no dia da batalha.",
+      "bibleReference": "Salmos 140:7",
+      "answers": [
+        {
+          "text": "Os pés do salmista",
+          "isCorrect": false
+        },
+        {
+          "text": "As mãos do salmista",
+          "isCorrect": false
+        },
+        {
+          "text": "A cabeça do salmista",
+          "isCorrect": true
+        },
+        {
+          "text": "O escudo do salmista",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista pede que caia sobre os que o cercam?",
+      "explanation": "Ele pede que a opressão dos lábios dos que o cercam os cubra e que caiam sobre eles brasas vivas.",
+      "bibleReference": "Salmos 140:9-10",
+      "answers": [
+        {
+          "text": "Pedras pesadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Granizo e raios",
+          "isCorrect": false
+        },
+        {
+          "text": "Flechas afiadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Brasas vivas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem não se firmará na terra?",
+      "explanation": "O versículo diz que o homem de língua maligna não se firmará na terra.",
+      "bibleReference": "Salmos 140:11",
+      "answers": [
+        {
+          "text": "O aflito da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "O homem de língua maligna",
+          "isCorrect": true
+        },
+        {
+          "text": "O homem reto de coração",
+          "isCorrect": false
+        },
+        {
+          "text": "O estrangeiro que passa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista sabe que o SENHOR cumprirá?",
+      "explanation": "Ele diz: \"Eu sei que o SENHOR cumprirá a causa do aflito, o direito dos necessitados\".",
+      "bibleReference": "Salmos 140:12",
+      "answers": [
+        {
+          "text": "A promessa feita aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "A vingança contra as nações",
+          "isCorrect": false
+        },
+        {
+          "text": "A causa do aflito",
+          "isCorrect": true
+        },
+        {
+          "text": "O pacto com os reis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem agradecerá ao nome do SENHOR?",
+      "explanation": "O versículo diz que os justos agradecerão ao nome do SENHOR.",
+      "bibleReference": "Salmos 140:13",
+      "answers": [
+        {
+          "text": "Os justos",
+          "isCorrect": true
+        },
+        {
+          "text": "Os arrogantes",
+          "isCorrect": false
+        },
+        {
+          "text": "Os reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre Provérbios 13: o filho sábio, o cuidado com a boca, o trabalho, o desejo realizado e a companhia dos sábios.",
+  "slug": "proverbs-quiz-part-13",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem não escuta a repreensão, segundo o versículo 1?",
+      "explanation": "O filho sábio ouve a correção do pai, mas o zombador não escuta a repreensão.",
+      "bibleReference": "Provérbios 13:1",
+      "answers": [
+        {
+          "text": "O pobre",
+          "isCorrect": false
+        },
+        {
+          "text": "O zombador",
+          "isCorrect": true
+        },
+        {
+          "text": "O mensageiro",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que preserva a alma, segundo o versículo 3?",
+      "explanation": "Quem toma cuidado com sua boca preserva sua alma.",
+      "bibleReference": "Provérbios 13:3",
+      "answers": [
+        {
+          "text": "Comer com moderação",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormir cedo",
+          "isCorrect": false
+        },
+        {
+          "text": "Andar com cautela",
+          "isCorrect": false
+        },
+        {
+          "text": "Tomar cuidado com a boca",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que acontece à alma do preguiçoso?",
+      "explanation": "A alma do preguiçoso deseja, mas nada consegue.",
+      "bibleReference": "Provérbios 13:4",
+      "answers": [
+        {
+          "text": "Deseja, mas nada consegue",
+          "isCorrect": true
+        },
+        {
+          "text": "Prospera sem esforço",
+          "isCorrect": false
+        },
+        {
+          "text": "Se sacia de pão",
+          "isCorrect": false
+        },
+        {
+          "text": "É honrada pelos sábios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que fazem alguns que nada têm?",
+      "explanation": "Há quem finge ser rico, mesmo nada tendo, e quem finge ser pobre, mesmo tendo muitos bens.",
+      "bibleReference": "Provérbios 13:7",
+      "answers": [
+        {
+          "text": "Dão tudo aos pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedem emprestado ao rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Fingem ser ricos",
+          "isCorrect": true
+        },
+        {
+          "text": "Escondem seu nome",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecerá com a lâmpada dos perversos?",
+      "explanation": "A luz dos justos se alegra, mas a lâmpada dos perversos se apagará.",
+      "bibleReference": "Provérbios 13:9",
+      "answers": [
+        {
+          "text": "Brilhará mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Será acesa de novo",
+          "isCorrect": false
+        },
+        {
+          "text": "Será levada pelo vento",
+          "isCorrect": false
+        },
+        {
+          "text": "Se apagará",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que enfraquece o coração, segundo o versículo 12?",
+      "explanation": "A esperança que demora enfraquece o coração, mas o desejo cumprido é como uma árvore de vida.",
+      "bibleReference": "Provérbios 13:12",
+      "answers": [
+        {
+          "text": "O trabalho sem descanso",
+          "isCorrect": false
+        },
+        {
+          "text": "A esperança que demora",
+          "isCorrect": true
+        },
+        {
+          "text": "A inveja do vizinho",
+          "isCorrect": false
+        },
+        {
+          "text": "A riqueza demais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece a quem anda com os sábios?",
+      "explanation": "Quem anda com os sábios se torna sábio, mas quem acompanha os tolos sofrerá.",
+      "bibleReference": "Provérbios 13:20",
+      "answers": [
+        {
+          "text": "Torna-se sábio",
+          "isCorrect": true
+        },
+        {
+          "text": "Fica pobre",
+          "isCorrect": false
+        },
+        {
+          "text": "Torna-se tolo",
+          "isCorrect": false
+        },
+        {
+          "text": "Sofre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o homem de bem deixará?",
+      "explanation": "O homem de bem deixará herança aos filhos de seus filhos.",
+      "bibleReference": "Provérbios 13:22",
+      "answers": [
+        {
+          "text": "Dívidas aos seus parentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Terras aos estrangeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Herança aos filhos de seus filhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Seu nome apagado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem odeia seu filho, segundo o versículo 24?",
+      "explanation": "Aquele que retém sua vara odeia seu filho, mas aquele que o ama desde cedo o castiga.",
+      "bibleReference": "Provérbios 13:24",
+      "answers": [
+        {
+          "text": "Aquele que o castiga desde cedo",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquele que retém sua vara",
+          "isCorrect": true
+        },
+        {
+          "text": "Aquele que o elogia",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquele que o envia para longe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecerá ao ventre dos perversos?",
+      "explanation": "O justo come até sua alma estar saciada, mas o ventre dos perversos passará por necessidade.",
+      "bibleReference": "Provérbios 13:25",
+      "answers": [
+        {
+          "text": "Passará por necessidade",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficará saciado de pão",
+          "isCorrect": false
+        },
+        {
+          "text": "Será curado de tudo",
+          "isCorrect": false
+        },
+        {
+          "text": "Terá muita fartura",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

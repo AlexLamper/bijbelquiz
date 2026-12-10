@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 136",
+  "description": "Dez perguntas sobre Salmos 136: o refrão \"sua bondade dura para sempre\" diante da criação, do êxodo e da terra herdada.",
+  "slug": "psalms-quiz-part-136",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Que frase se repete em cada versículo do salmo?",
+      "explanation": "Cada versículo termina com: \"porque sua bondade [dura] para sempre\".",
+      "bibleReference": "Salmos 136:1",
+      "answers": [
+        {
+          "text": "Porque sua bondade dura para sempre",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque seu nome é santo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele é rei para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque sua palavra não passa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR fez os céus?",
+      "explanation": "O versículo diz que ele fez os céus com entendimento.",
+      "bibleReference": "Salmos 136:5",
+      "answers": [
+        {
+          "text": "Em seis dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Em silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Com entendimento",
+          "isCorrect": true
+        },
+        {
+          "text": "Com muita pressa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR estendeu sobre as águas?",
+      "explanation": "O versículo diz que ele estendeu a terra sobre as águas.",
+      "bibleReference": "Salmos 136:6",
+      "answers": [
+        {
+          "text": "Os céus",
+          "isCorrect": false
+        },
+        {
+          "text": "A terra",
+          "isCorrect": true
+        },
+        {
+          "text": "O sol",
+          "isCorrect": false
+        },
+        {
+          "text": "A nuvem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem governa a noite, segundo o salmo?",
+      "explanation": "O versículo diz que a lua e as estrelas foram feitas para governar a noite.",
+      "bibleReference": "Salmos 136:9",
+      "answers": [
+        {
+          "text": "O sol e as nuvens",
+          "isCorrect": false
+        },
+        {
+          "text": "Os relâmpagos e os ventos",
+          "isCorrect": false
+        },
+        {
+          "text": "As águas e o mar",
+          "isCorrect": false
+        },
+        {
+          "text": "A lua e as estrelas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR feriu dos egípcios?",
+      "explanation": "O versículo diz que ele feriu os egípcios em seus primogênitos.",
+      "bibleReference": "Salmos 136:10",
+      "answers": [
+        {
+          "text": "Os seus primogênitos",
+          "isCorrect": true
+        },
+        {
+          "text": "Os seus rebanhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os seus cavalos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os seus campos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que o SENHOR tirou Israel do meio dos egípcios?",
+      "explanation": "O versículo diz que ele tirou Israel com mão forte e com braço estendido.",
+      "bibleReference": "Salmos 136:11-12",
+      "answers": [
+        {
+          "text": "Com fogo e trovões do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Com muitos exércitos armados",
+          "isCorrect": false
+        },
+        {
+          "text": "Com mão forte e com braço estendido",
+          "isCorrect": true
+        },
+        {
+          "text": "Com um grande vento do deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fez com o mar Vermelho?",
+      "explanation": "O versículo diz que ele separou o mar Vermelho em duas partes e fez Israel passar por meio dele.",
+      "bibleReference": "Salmos 136:13-14",
+      "answers": [
+        {
+          "text": "Secou-o por completo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobriu-o de gelo",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez dele um rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Separou-o em duas partes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem era o rei de Basã mencionado no salmo?",
+      "explanation": "O versículo 20 diz: \"E Ogue, rei de Basã\".",
+      "bibleReference": "Salmos 136:20",
+      "answers": [
+        {
+          "text": "Seom",
+          "isCorrect": false
+        },
+        {
+          "text": "Ogue",
+          "isCorrect": true
+        },
+        {
+          "text": "Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Arão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista diz que o SENHOR fez em nossa humilhação?",
+      "explanation": "O versículo diz que ele, em nossa humilhação, se lembrou de nós.",
+      "bibleReference": "Salmos 136:23",
+      "answers": [
+        {
+          "text": "Escondeu-se de nós",
+          "isCorrect": false
+        },
+        {
+          "text": "Castigou-nos novamente",
+          "isCorrect": false
+        },
+        {
+          "text": "Lembrou-se de nós",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandou-nos embora",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o SENHOR dá alimento, segundo o salmo?",
+      "explanation": "O versículo diz que ele dá alimento a todo ser vivo feito de carne.",
+      "bibleReference": "Salmos 136:25",
+      "answers": [
+        {
+          "text": "A todo ser vivo",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente ao povo de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente aos sacerdotes do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente aos justos e fiéis",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

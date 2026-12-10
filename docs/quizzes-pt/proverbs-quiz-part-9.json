@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre Provérbios 9: o convite da Sabedoria, conselhos sobre o sábio e o zombador e o convite da mulher louca.",
+  "slug": "proverbs-quiz-part-9",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantas colunas a Sabedoria lavrou para a sua casa?",
+      "explanation": "A sabedoria edificou sua casa e lavrou suas sete colunas.",
+      "bibleReference": "Provérbios 9:1",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": true
+        },
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a Sabedoria misturou?",
+      "explanation": "Ela sacrificou seu sacrifício, misturou seu vinho e preparou sua mesa.",
+      "bibleReference": "Provérbios 9:2",
+      "answers": [
+        {
+          "text": "Seu azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu mel",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu vinho",
+          "isCorrect": true
+        },
+        {
+          "text": "Sua farinha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem a Sabedoria mandou para convidar desde os pontos mais altos da cidade?",
+      "explanation": "Ela mandou suas servas, que convidam desde os pontos mais altos da cidade.",
+      "bibleReference": "Provérbios 9:3",
+      "answers": [
+        {
+          "text": "Seus filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Suas servas",
+          "isCorrect": true
+        },
+        {
+          "text": "Seus soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus irmãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que a Sabedoria convida os que têm falta de entendimento?",
+      "explanation": "Ela diz: vinde, comei do meu pão e bebei do vinho que misturei.",
+      "bibleReference": "Provérbios 9:4-5",
+      "answers": [
+        {
+          "text": "A oferecer sacrifícios no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A trabalhar em sua vinha ao sol",
+          "isCorrect": false
+        },
+        {
+          "text": "A construir uma casa de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "A comer seu pão e beber seu vinho",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que acontece se repreenderes o zombador?",
+      "explanation": "Não se deve repreender o zombador, para que ele não odeie, mas repreende ao sábio, e ele te amará.",
+      "bibleReference": "Provérbios 9:8",
+      "answers": [
+        {
+          "text": "Ele te odiará",
+          "isCorrect": true
+        },
+        {
+          "text": "Ele te amará",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele te agradecerá",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele se tornará sábio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que é o princípio da sabedoria?",
+      "explanation": "O temor ao SENHOR é o princípio da sabedoria.",
+      "bibleReference": "Provérbios 9:10",
+      "answers": [
+        {
+          "text": "A obediência aos pais",
+          "isCorrect": false
+        },
+        {
+          "text": "O conhecimento dos mestres",
+          "isCorrect": false
+        },
+        {
+          "text": "A fartura",
+          "isCorrect": false
+        },
+        {
+          "text": "O temor ao SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Se o filho for sábio, para quem será sábio?",
+      "explanation": "O versículo diz: se fores sábio, serás sábio para ti.",
+      "bibleReference": "Provérbios 9:12",
+      "answers": [
+        {
+          "text": "Para seus filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para toda a cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Para si mesmo",
+          "isCorrect": true
+        },
+        {
+          "text": "Para o rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como a mulher louca é descrita?",
+      "explanation": "A mulher louca é causadora de tumultos; é tola e não sabe coisa alguma.",
+      "bibleReference": "Provérbios 9:13",
+      "answers": [
+        {
+          "text": "Silenciosa, discreta e paciente",
+          "isCorrect": false
+        },
+        {
+          "text": "Causadora de tumultos e tola",
+          "isCorrect": true
+        },
+        {
+          "text": "Rica, generosa e bondosa",
+          "isCorrect": false
+        },
+        {
+          "text": "Pobre, humilde e obediente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde a mulher louca se senta?",
+      "explanation": "Ela se senta à porta de sua casa, sobre uma cadeira, nos lugares altos da cidade.",
+      "bibleReference": "Provérbios 9:14",
+      "answers": [
+        {
+          "text": "Debaixo de uma árvore frondosa",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto ao poço fora da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "No meio do mercado da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "À porta de sua casa, numa cadeira",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a mulher louca diz que é doce?",
+      "explanation": "Ela diz: as águas roubadas são doces, e o pão escondido é agradável.",
+      "bibleReference": "Provérbios 9:17",
+      "answers": [
+        {
+          "text": "Os frutos da vinha",
+          "isCorrect": false
+        },
+        {
+          "text": "O mel do favo",
+          "isCorrect": false
+        },
+        {
+          "text": "As águas roubadas",
+          "isCorrect": true
+        },
+        {
+          "text": "O leite fresco",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

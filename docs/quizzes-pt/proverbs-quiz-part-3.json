@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Provérbios 3: a lei e os mandamentos guardados no coração, a confiança no SENHOR, o valor da sabedoria e o cuidado com o próximo.",
+  "slug": "proverbs-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Segundo Provérbios 3:1-2, o que os mandamentos guardados no coração acrescentarão ao filho?",
+      "explanation": "Os mandamentos guardados no coração acrescentam extensão de dias, anos de vida e paz.",
+      "bibleReference": "Provérbios 3:1-2",
+      "answers": [
+        {
+          "text": "Extensão de dias, anos de vida e paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Riquezas e muitos rebanhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Fama entre as nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Força para vencer os inimigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o filho deve escrever a bondade e a fidelidade?",
+      "explanation": "O versículo manda amarrar a bondade e a fidelidade junto ao pescoço e escrevê-las na tábua do coração.",
+      "bibleReference": "Provérbios 3:3",
+      "answers": [
+        {
+          "text": "Na porta de sua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas pedras do caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "Na tábua de seu coração",
+          "isCorrect": true
+        },
+        {
+          "text": "Na palma de suas mãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em quem o filho deve confiar de todo o coração?",
+      "explanation": "O versículo diz: confia no SENHOR com todo o teu coração e não te apoies em teu próprio entendimento.",
+      "bibleReference": "Provérbios 3:5",
+      "answers": [
+        {
+          "text": "Em seu próprio entendimento",
+          "isCorrect": false
+        },
+        {
+          "text": "No SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Nos conselhos dos amigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Em seus bens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o filho deve honrar o SENHOR, segundo Provérbios 3:9?",
+      "explanation": "O texto diz: honra ao SENHOR com teus bens e com a primeira parte de toda a tua renda.",
+      "bibleReference": "Provérbios 3:9",
+      "answers": [
+        {
+          "text": "Com cânticos entoados todas as manhãs",
+          "isCorrect": false
+        },
+        {
+          "text": "Com jejuns frequentes durante o ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a construção de um altar de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Com seus bens e a primeira parte da renda",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que acontece com os celeiros de quem honra o SENHOR com seus bens?",
+      "explanation": "Os celeiros se encherão de fartura e as prensas de uvas transbordarão de vinho novo.",
+      "bibleReference": "Provérbios 3:10",
+      "answers": [
+        {
+          "text": "Se encherão de fartura",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficarão vazios no verão",
+          "isCorrect": false
+        },
+        {
+          "text": "Serão guardados por soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Serão trocados por prata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 12, a quem o SENHOR repreende?",
+      "explanation": "O SENHOR repreende a quem ele ama, assim como o pai repreende o filho a quem quer bem.",
+      "bibleReference": "Provérbios 3:12",
+      "answers": [
+        {
+          "text": "Somente aos reis e príncipes",
+          "isCorrect": false
+        },
+        {
+          "text": "A quem ele não conhece",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos que moram longe de sua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "A quem ele ama, assim como o pai ao filho",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A sabedoria é mais preciosa do que o quê, segundo o versículo 15?",
+      "explanation": "O versículo diz que a sabedoria é mais preciosa do que rubis.",
+      "bibleReference": "Provérbios 3:15",
+      "answers": [
+        {
+          "text": "Pérolas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cristais",
+          "isCorrect": false
+        },
+        {
+          "text": "Rubis",
+          "isCorrect": true
+        },
+        {
+          "text": "Incenso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o SENHOR fundou a terra e preparou os céus?",
+      "explanation": "O SENHOR fundou a terra com sabedoria e preparou os céus com a inteligência.",
+      "bibleReference": "Provérbios 3:19",
+      "answers": [
+        {
+          "text": "Com fogo, vento e trovões",
+          "isCorrect": false
+        },
+        {
+          "text": "Com sabedoria e inteligência",
+          "isCorrect": true
+        },
+        {
+          "text": "Com poder, força e glória",
+          "isCorrect": false
+        },
+        {
+          "text": "Com ouro, prata e pedras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o filho não deve dizer ao próximo que lhe pede algo, se tiver o que ele precisa?",
+      "explanation": "O texto proíbe dizer ao próximo: vai, e volta depois, que amanhã te darei, quando se tem o que ele pede.",
+      "bibleReference": "Provérbios 3:28",
+      "answers": [
+        {
+          "text": "Que ele já recebeu o suficiente",
+          "isCorrect": false
+        },
+        {
+          "text": "Que procure outro vizinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Que primeiro pague suas dívidas",
+          "isCorrect": false
+        },
+        {
+          "text": "Vai, e volta depois, que amanhã te darei",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A quem o SENHOR dará graça, segundo o versículo 34?",
+      "explanation": "O SENHOR zombará dos zombadores, mas dará graça aos humildes.",
+      "bibleReference": "Provérbios 3:34",
+      "answers": [
+        {
+          "text": "Aos poderosos",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos humildes",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos zombadores",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 11",
+  "description": "Dez perguntas sobre Provérbios 11: a balança justa, a humildade, os conselhos, a generosidade e o destino do justo e do perverso.",
+  "slug": "proverbs-quiz-part-11",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que é abominação ao SENHOR, segundo o versículo 1?",
+      "explanation": "A balança enganosa é abominação ao SENHOR, mas o peso justo é seu prazer.",
+      "bibleReference": "Provérbios 11:1",
+      "answers": [
+        {
+          "text": "O peso justo",
+          "isCorrect": false
+        },
+        {
+          "text": "O comércio de grãos",
+          "isCorrect": false
+        },
+        {
+          "text": "A balança enganosa",
+          "isCorrect": true
+        },
+        {
+          "text": "O pagamento do dízimo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com quem está a sabedoria, segundo o versículo 2?",
+      "explanation": "Quando vem a arrogância, vem a desonra, mas com os humildes está a sabedoria.",
+      "bibleReference": "Provérbios 11:2",
+      "answers": [
+        {
+          "text": "Com os humildes",
+          "isCorrect": true
+        },
+        {
+          "text": "Com os ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com os poderosos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com os arrogantes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que faz quem conta fofocas?",
+      "explanation": "Aquele que conta fofocas revela o segredo, mas o fiel de espírito encobre o assunto.",
+      "bibleReference": "Provérbios 11:13",
+      "answers": [
+        {
+          "text": "Encobre o assunto",
+          "isCorrect": false
+        },
+        {
+          "text": "Protege o vizinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Louva o amigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Revela o segredo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que consiste o livramento, segundo o versículo 14?",
+      "explanation": "Quando não há conselhos sábios o povo cai, mas na abundância de bons conselheiros consiste o livramento.",
+      "bibleReference": "Provérbios 11:14",
+      "answers": [
+        {
+          "text": "Em muitos soldados armados",
+          "isCorrect": false
+        },
+        {
+          "text": "Na abundância de bons conselheiros",
+          "isCorrect": true
+        },
+        {
+          "text": "Em muralhas altas e fortes",
+          "isCorrect": false
+        },
+        {
+          "text": "Em muito dinheiro guardado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece a quem se torna fiador de um estranho?",
+      "explanation": "Quem se torna fiador de um estranho passará por sofrimento, mas quem odeia firmar compromissos ficará seguro.",
+      "bibleReference": "Provérbios 11:15",
+      "answers": [
+        {
+          "text": "Fica seguro e tranquilo",
+          "isCorrect": false
+        },
+        {
+          "text": "Recebe honra do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Passa por sofrimento",
+          "isCorrect": true
+        },
+        {
+          "text": "Enriquece com o tempo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que é comparada a mulher bela mas sem discrição?",
+      "explanation": "A mulher bela mas sem discrição é como uma joia no focinho de uma porca.",
+      "bibleReference": "Provérbios 11:22",
+      "answers": [
+        {
+          "text": "Com uma flor no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma joia no focinho de uma porca",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma pérola entre pedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um perfume em água suja",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece a quem retém mais do que é justo?",
+      "explanation": "Há quem dá generosamente e tem cada vez mais, e há quem retém mais do que é justo e empobrece.",
+      "bibleReference": "Provérbios 11:24",
+      "answers": [
+        {
+          "text": "Prospera",
+          "isCorrect": false
+        },
+        {
+          "text": "Recebe cada vez mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Fica saciado",
+          "isCorrect": false
+        },
+        {
+          "text": "Empobrece",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem prosperará, segundo o versículo 25?",
+      "explanation": "A alma generosa prosperará, e aquele que saciar também será saciado.",
+      "bibleReference": "Provérbios 11:25",
+      "answers": [
+        {
+          "text": "A alma generosa",
+          "isCorrect": true
+        },
+        {
+          "text": "A alma cautelosa",
+          "isCorrect": false
+        },
+        {
+          "text": "A alma ambiciosa",
+          "isCorrect": false
+        },
+        {
+          "text": "A alma orgulhosa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o povo amaldiçoa, segundo o versículo 26?",
+      "explanation": "O povo amaldiçoa o que retém o trigo, mas haverá bênção sobre a cabeça de quem o vende.",
+      "bibleReference": "Provérbios 11:26",
+      "answers": [
+        {
+          "text": "Aquele que vende o trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquele que semeia o campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquele que retém o trigo",
+          "isCorrect": true
+        },
+        {
+          "text": "Aquele que mói a farinha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como os justos florescerão?",
+      "explanation": "Aquele que confia em suas riquezas cairá, mas os justos florescerão como as folhas.",
+      "bibleReference": "Provérbios 11:28",
+      "answers": [
+        {
+          "text": "Como as flores do campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o cedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a palmeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Como as folhas",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 10",
+  "description": "Dez perguntas sobre Provérbios 10: provérbios de Salomão sobre o justo e o perverso, o trabalho, as palavras e o temor ao SENHOR.",
+  "slug": "proverbs-quiz-part-10",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem é tristeza para sua mãe?",
+      "explanation": "O filho sábio alegra o pai, mas o filho tolo é tristeza para sua mãe.",
+      "bibleReference": "Provérbios 10:1",
+      "answers": [
+        {
+          "text": "O filho pobre",
+          "isCorrect": false
+        },
+        {
+          "text": "O filho tolo",
+          "isCorrect": true
+        },
+        {
+          "text": "O filho mais novo",
+          "isCorrect": false
+        },
+        {
+          "text": "O filho único",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece com quem trabalha com mão preguiçosa?",
+      "explanation": "Aquele que trabalha com mão preguiçosa empobrece, mas a mão de quem trabalha com empenho enriquece.",
+      "bibleReference": "Provérbios 10:4",
+      "answers": [
+        {
+          "text": "Enriquece",
+          "isCorrect": false
+        },
+        {
+          "text": "Fica seguro",
+          "isCorrect": false
+        },
+        {
+          "text": "Recebe o favor do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Empobrece",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que faz o filho que causa vergonha?",
+      "explanation": "O que ajunta no verão é filho prudente, mas o que dorme na ceifa causa vergonha.",
+      "bibleReference": "Provérbios 10:5",
+      "answers": [
+        {
+          "text": "Dorme na ceifa",
+          "isCorrect": true
+        },
+        {
+          "text": "Ajunta no verão",
+          "isCorrect": false
+        },
+        {
+          "text": "Fala na porta da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Guarda os mandamentos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecerá com o nome dos perversos?",
+      "explanation": "A lembrança do justo será uma bênção, mas o nome dos perversos apodrecerá.",
+      "bibleReference": "Provérbios 10:7",
+      "answers": [
+        {
+          "text": "Será uma bênção",
+          "isCorrect": false
+        },
+        {
+          "text": "Será lembrado por gerações",
+          "isCorrect": false
+        },
+        {
+          "text": "Apodrecerá",
+          "isCorrect": true
+        },
+        {
+          "text": "Será escrito nas portas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o amor cobre?",
+      "explanation": "O ódio desperta brigas, mas o amor cobre todas as transgressões.",
+      "bibleReference": "Provérbios 10:12",
+      "answers": [
+        {
+          "text": "Todas as dívidas",
+          "isCorrect": false
+        },
+        {
+          "text": "Todas as dores",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos os segredos",
+          "isCorrect": false
+        },
+        {
+          "text": "Todas as transgressões",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que é a prosperidade do rico?",
+      "explanation": "A prosperidade do rico é a sua cidade fortificada.",
+      "bibleReference": "Provérbios 10:15",
+      "answers": [
+        {
+          "text": "Sua torre de vigia",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua cidade fortificada",
+          "isCorrect": true
+        },
+        {
+          "text": "Sua herança para os filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu nome entre os reis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem é prudente, segundo o versículo 19?",
+      "explanation": "Na abundância de palavras não há falta de transgressão, mas quem refreia seus lábios é prudente.",
+      "bibleReference": "Provérbios 10:19",
+      "answers": [
+        {
+          "text": "Aquele que refreia seus lábios",
+          "isCorrect": true
+        },
+        {
+          "text": "Aquele que fala muito",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquele que ajunta bens",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquele que evita as cidades",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que bênção enriquece e não acrescenta dores?",
+      "explanation": "É a bênção do SENHOR que enriquece, e ele não lhe acrescenta dores.",
+      "bibleReference": "Provérbios 10:22",
+      "answers": [
+        {
+          "text": "A herança dos pais",
+          "isCorrect": false
+        },
+        {
+          "text": "A sorte nos negócios",
+          "isCorrect": false
+        },
+        {
+          "text": "A bênção do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "O comércio com estrangeiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o preguiçoso é comparado para aqueles que o mandam?",
+      "explanation": "Como vinagre para os dentes e fumaça para os olhos, assim é o preguiçoso para aqueles que o mandam.",
+      "bibleReference": "Provérbios 10:26",
+      "answers": [
+        {
+          "text": "Com areia nos olhos e espinhos nos pés",
+          "isCorrect": false
+        },
+        {
+          "text": "Com vinagre para os dentes e fumaça para os olhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Com fel na boca e pedra na estrada",
+          "isCorrect": false
+        },
+        {
+          "text": "Com chuva fria e vento forte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecerá com os anos dos perversos?",
+      "explanation": "O temor ao SENHOR faz aumentar os dias, mas os anos dos perversos serão encurtados.",
+      "bibleReference": "Provérbios 10:27",
+      "answers": [
+        {
+          "text": "Serão encurtados",
+          "isCorrect": true
+        },
+        {
+          "text": "Serão aumentados",
+          "isCorrect": false
+        },
+        {
+          "text": "Serão multiplicados",
+          "isCorrect": false
+        },
+        {
+          "text": "Serão esquecidos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Provérbios 4: a instrução de um pai, o valor de adquirir sabedoria, os dois caminhos e o cuidado com o coração.",
+  "slug": "proverbs-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem ensinava o orador quando ele ainda era filho?",
+      "explanation": "O orador diz que era filho de seu pai, que o ensinava e lhe dizia para reter suas palavras.",
+      "bibleReference": "Provérbios 4:3-4",
+      "answers": [
+        {
+          "text": "Um profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu pai",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu avô",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 7, o que é o principal?",
+      "explanation": "O versículo afirma: o principal é a sabedoria; adquire sabedoria.",
+      "bibleReference": "Provérbios 4:7",
+      "answers": [
+        {
+          "text": "A riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "A força",
+          "isCorrect": false
+        },
+        {
+          "text": "A justiça",
+          "isCorrect": false
+        },
+        {
+          "text": "A sabedoria",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a sabedoria entregará a quem a abraçar?",
+      "explanation": "Ela dará à cabeça um ornamento gracioso e entregará uma bela coroa.",
+      "bibleReference": "Provérbios 4:8-9",
+      "answers": [
+        {
+          "text": "Uma bela coroa",
+          "isCorrect": true
+        },
+        {
+          "text": "Um cetro de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um anel de selo",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma capa de honra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que as palavras recebidas pelo filho lhe acrescentarão?",
+      "explanation": "O pai diz: ouve, filho meu, e recebe minhas palavras; elas te acrescentarão anos de vida.",
+      "bibleReference": "Provérbios 4:10",
+      "answers": [
+        {
+          "text": "Muitos amigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Autoridade sobre os outros",
+          "isCorrect": false
+        },
+        {
+          "text": "Anos de vida",
+          "isCorrect": true
+        },
+        {
+          "text": "Fama na cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontecerá a quem correr pelo caminho da sabedoria?",
+      "explanation": "Quem anda nesse caminho não terá os passos estreitados e, se correr, não tropeçará.",
+      "bibleReference": "Provérbios 4:11-12",
+      "answers": [
+        {
+          "text": "Se cansará depressa",
+          "isCorrect": false
+        },
+        {
+          "text": "Se perderá no caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "Cairá no primeiro obstáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Não tropeçará",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os perversos não conseguem fazer se não praticarem o mal?",
+      "explanation": "Eles não dormem se não fizerem o mal e ficam sem sono se não fizerem alguém tropeçar.",
+      "bibleReference": "Provérbios 4:16",
+      "answers": [
+        {
+          "text": "Trabalhar",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormir",
+          "isCorrect": true
+        },
+        {
+          "text": "Cantar",
+          "isCorrect": false
+        },
+        {
+          "text": "Viajar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que é comparado o caminho dos justos?",
+      "explanation": "O caminho dos justos é como a luz brilhante, que vai e ilumina até o dia ficar claro por completo.",
+      "bibleReference": "Provérbios 4:18",
+      "answers": [
+        {
+          "text": "Com a luz brilhante que vai iluminando",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma rocha firme no meio do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um rio que nunca seca em estação alguma",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma árvore plantada junto às águas correntes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os perversos não sabem, segundo o versículo 19?",
+      "explanation": "O caminho dos perversos é como a escuridão; eles não sabem nem em que tropeçam.",
+      "bibleReference": "Provérbios 4:19",
+      "answers": [
+        {
+          "text": "Onde vão dormir",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem os criou",
+          "isCorrect": false
+        },
+        {
+          "text": "Em que tropeçam",
+          "isCorrect": true
+        },
+        {
+          "text": "Para onde foram seus pais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Acima de tudo o que se deve guardar, o que o filho deve guardar?",
+      "explanation": "O versículo diz: acima de tudo o que se deve guardar, guarda o teu coração.",
+      "bibleReference": "Provérbios 4:23",
+      "answers": [
+        {
+          "text": "A sua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "O seu coração",
+          "isCorrect": true
+        },
+        {
+          "text": "Os seus bens",
+          "isCorrect": false
+        },
+        {
+          "text": "A sua herança",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde o filho não deve se desviar, segundo o último versículo do capítulo?",
+      "explanation": "O texto diz: não te desvies nem para a direita, nem para a esquerda; afasta teus pés do mal.",
+      "bibleReference": "Provérbios 4:27",
+      "answers": [
+        {
+          "text": "Nem para a direita, nem para a esquerda",
+          "isCorrect": true
+        },
+        {
+          "text": "Nem para o oriente, nem para o ocidente",
+          "isCorrect": false
+        },
+        {
+          "text": "Nem para a cidade, nem para o campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nem para cima, nem para baixo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

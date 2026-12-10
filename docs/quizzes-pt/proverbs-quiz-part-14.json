@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 14",
+  "description": "Dez perguntas sobre Provérbios 14: a mulher sábia e a tola, a testemunha verdadeira, os caminhos do homem, o temor ao SENHOR e a justiça que exalta a nação.",
+  "slug": "proverbs-quiz-part-14",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que a mulher tola faz com sua casa?",
+      "explanation": "Toda mulher sábia edifica sua casa, porém a tola a derruba com suas mãos.",
+      "bibleReference": "Provérbios 14:1",
+      "answers": [
+        {
+          "text": "Reforma-a com cuidado",
+          "isCorrect": false
+        },
+        {
+          "text": "Vende-a a estrangeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Derruba-a com suas mãos",
+          "isCorrect": true
+        },
+        {
+          "text": "Abandona-a de vez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que há pela força do boi?",
+      "explanation": "Não havendo bois, o celeiro fica limpo, mas pela força do boi há uma colheita abundante.",
+      "bibleReference": "Provérbios 14:4",
+      "answers": [
+        {
+          "text": "Uma colheita abundante",
+          "isCorrect": true
+        },
+        {
+          "text": "Um celeiro vazio",
+          "isCorrect": false
+        },
+        {
+          "text": "Um caminho largo",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma terra sem lavoura",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem não mentirá, segundo o versículo 5?",
+      "explanation": "A testemunha verdadeira não mentirá, mas a testemunha falsa declara mentiras.",
+      "bibleReference": "Provérbios 14:5",
+      "answers": [
+        {
+          "text": "A testemunha falsa",
+          "isCorrect": false
+        },
+        {
+          "text": "O homem zombador",
+          "isCorrect": false
+        },
+        {
+          "text": "O homem ingênuo",
+          "isCorrect": false
+        },
+        {
+          "text": "A testemunha verdadeira",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual é o fim do caminho que parece correto para o homem?",
+      "explanation": "Há um caminho que parece correto para o homem, porém o fim dele são caminhos de morte.",
+      "bibleReference": "Provérbios 14:12",
+      "answers": [
+        {
+          "text": "Paz e fartura",
+          "isCorrect": false
+        },
+        {
+          "text": "Caminhos de morte",
+          "isCorrect": true
+        },
+        {
+          "text": "Honra entre os povos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vida longa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem crê em toda palavra?",
+      "explanation": "O ingênuo crê em toda palavra, mas o prudente pensa cuidadosamente sobre seus passos.",
+      "bibleReference": "Provérbios 14:15",
+      "answers": [
+        {
+          "text": "O prudente",
+          "isCorrect": false
+        },
+        {
+          "text": "O sábio",
+          "isCorrect": false
+        },
+        {
+          "text": "O ingênuo",
+          "isCorrect": true
+        },
+        {
+          "text": "O zombador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece com os amigos dos ricos?",
+      "explanation": "O pobre é odiado até pelo seu próximo, porém os amigos dos ricos são muitos.",
+      "bibleReference": "Provérbios 14:20",
+      "answers": [
+        {
+          "text": "São poucos",
+          "isCorrect": false
+        },
+        {
+          "text": "São muitos",
+          "isCorrect": true
+        },
+        {
+          "text": "São fiéis até a morte",
+          "isCorrect": false
+        },
+        {
+          "text": "São odiados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que serve o temor ao SENHOR, que é manancial de vida?",
+      "explanation": "O temor ao SENHOR é manancial de vida, para se desviar dos laços da morte.",
+      "bibleReference": "Provérbios 14:27",
+      "answers": [
+        {
+          "text": "Para encher os celeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Para vencer os inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para curar as doenças",
+          "isCorrect": false
+        },
+        {
+          "text": "Para se desviar dos laços da morte",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como é descrita a inveja, no versículo 30?",
+      "explanation": "O coração em paz é vida para o corpo, mas a inveja é como podridão nos ossos.",
+      "bibleReference": "Provérbios 14:30",
+      "answers": [
+        {
+          "text": "Como podridão nos ossos",
+          "isCorrect": true
+        },
+        {
+          "text": "Como fogo no peito",
+          "isCorrect": false
+        },
+        {
+          "text": "Como sede no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Como ferrugem no ferro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem insulta seu Criador?",
+      "explanation": "Quem oprime o pobre insulta ao seu Criador, mas quem mostra compaixão ao necessitado o honra.",
+      "bibleReference": "Provérbios 14:31",
+      "answers": [
+        {
+          "text": "Quem ajuda o necessitado",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem demora para se irar",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem oprime o pobre",
+          "isCorrect": true
+        },
+        {
+          "text": "Quem trabalha muito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que exalta a nação, segundo o versículo 34?",
+      "explanation": "A justiça exalta a nação, mas o pecado é a desgraça dos povos.",
+      "bibleReference": "Provérbios 14:34",
+      "answers": [
+        {
+          "text": "O poder",
+          "isCorrect": false
+        },
+        {
+          "text": "O comércio",
+          "isCorrect": false
+        },
+        {
+          "text": "A riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "A justiça",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

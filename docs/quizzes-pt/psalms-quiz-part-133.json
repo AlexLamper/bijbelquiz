@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 133",
+  "description": "Dez perguntas sobre Salmos 133: a união entre irmãos comparada ao óleo precioso e ao orvalho de Hermom.",
+  "slug": "psalms-quiz-part-133",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De quem é este cântico dos degraus?",
+      "explanation": "O título diz: \"Cântico dos degraus, de Davi\".",
+      "bibleReference": "Salmos 133:1",
+      "answers": [
+        {
+          "text": "De Salomão",
+          "isCorrect": false
+        },
+        {
+          "text": "De Davi",
+          "isCorrect": true
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Asafe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista diz que é bom e agradável?",
+      "explanation": "Ele diz: \"Vede como é bom e agradável que irmãos convivam em união!\".",
+      "bibleReference": "Salmos 133:1",
+      "answers": [
+        {
+          "text": "Que os irmãos dividam a herança",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os irmãos subam juntos a Sião",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os irmãos cantem no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que irmãos convivam em união",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que o salmista compara a união entre irmãos?",
+      "explanation": "Ele diz que a união é como o óleo precioso sobre a cabeça.",
+      "bibleReference": "Salmos 133:2",
+      "answers": [
+        {
+          "text": "Com vinho novo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com pão partilhado",
+          "isCorrect": false
+        },
+        {
+          "text": "Com óleo precioso",
+          "isCorrect": true
+        },
+        {
+          "text": "Com água de fonte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Na primeira imagem, sobre qual parte do corpo está aquilo que desce pela barba?",
+      "explanation": "O versículo diz: \"o óleo precioso sobre a cabeça, que desce pela barba\".",
+      "bibleReference": "Salmos 133:2",
+      "answers": [
+        {
+          "text": "A cabeça",
+          "isCorrect": true
+        },
+        {
+          "text": "Os ombros",
+          "isCorrect": false
+        },
+        {
+          "text": "As mãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual pessoa é citada pelo nome na primeira imagem?",
+      "explanation": "O versículo cita a barba de Arão.",
+      "bibleReference": "Salmos 133:2",
+      "answers": [
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Arão",
+          "isCorrect": true
+        },
+        {
+          "text": "De Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "De Levi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Além da barba, por onde mais desce aquilo da primeira imagem?",
+      "explanation": "O versículo diz que desce pelas bordas das roupas de Arão.",
+      "bibleReference": "Salmos 133:2",
+      "answers": [
+        {
+          "text": "Pelos seus pés descalços",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo altar do santuário",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo chão da tenda",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelas bordas de suas roupas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De que monte é o orvalho da segunda imagem?",
+      "explanation": "O salmista diz que a união é como o orvalho de Hermom.",
+      "bibleReference": "Salmos 133:3",
+      "answers": [
+        {
+          "text": "De Hermom",
+          "isCorrect": true
+        },
+        {
+          "text": "De Sinai",
+          "isCorrect": false
+        },
+        {
+          "text": "Do Líbano",
+          "isCorrect": false
+        },
+        {
+          "text": "Do Carmelo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Sobre quais montes desce o orvalho?",
+      "explanation": "O versículo diz que o orvalho desce sobre os montes de Sião.",
+      "bibleReference": "Salmos 133:3",
+      "answers": [
+        {
+          "text": "Sobre as planícies de Canaã",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre o mar Vermelho",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre os montes de Sião",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre os campos de Efrata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 3, quem ordenou ali a bênção?",
+      "explanation": "O versículo diz que ali o SENHOR ordenou a bênção.",
+      "bibleReference": "Salmos 133:3",
+      "answers": [
+        {
+          "text": "O rei Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "O sacerdote Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "O povo de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "O SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que é ordenado ali, além da bênção?",
+      "explanation": "O SENHOR ordenou ali a bênção e a vida para sempre.",
+      "bibleReference": "Salmos 133:3",
+      "answers": [
+        {
+          "text": "A vitória sobre os inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "A vida para sempre",
+          "isCorrect": true
+        },
+        {
+          "text": "A sabedoria dos anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "A paz entre as nações",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
