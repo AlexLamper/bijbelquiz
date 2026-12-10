@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 70",
+  "description": "Dez perguntas sobre Salmos 70: o pedido de pressa a Deus, a vergonha dos que fazem o mal e a alegria dos que buscam o SENHOR.",
+  "slug": "psalms-quiz-part-70",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De quem é este memorial, segundo o título do salmo?",
+      "explanation": "O título diz que é um memorial de Davi, para o regente.",
+      "bibleReference": "Salmos 70:1",
+      "answers": [
+        {
+          "text": "De Asafe",
+          "isCorrect": false
+        },
+        {
+          "text": "De Salomão",
+          "isCorrect": false
+        },
+        {
+          "text": "De Davi",
+          "isCorrect": true
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o título, para quem é este salmo?",
+      "explanation": "O título diz que é um memorial de Davi, para o regente.",
+      "bibleReference": "Salmos 70:1",
+      "answers": [
+        {
+          "text": "Para o regente",
+          "isCorrect": true
+        },
+        {
+          "text": "Para os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o povo de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista deseja para os que procuram matar a sua alma?",
+      "explanation": "Ele pede que se envergonhem e sejam confundidos.",
+      "bibleReference": "Salmos 70:2",
+      "answers": [
+        {
+          "text": "Que sejam perdoados",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sejam coroados",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fiquem ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sejam confundidos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que gostam de fazer aqueles de quem o salmista pede que se voltem para trás?",
+      "explanation": "O versículo fala dos que gostam de fazer o mal ao salmista.",
+      "bibleReference": "Salmos 70:2",
+      "answers": [
+        {
+          "text": "Louvá-lo diante do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Fazer-lhe o mal",
+          "isCorrect": true
+        },
+        {
+          "text": "Ensiná-lo a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Alimentá-lo no deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que dizem aqueles que devem se virar para trás por causa de sua vergonha?",
+      "explanation": "O versículo diz que os que dizem: “Há, há!” devem se virar para trás por causa de sua vergonha.",
+      "bibleReference": "Salmos 70:3",
+      "answers": [
+        {
+          "text": "“Há, há!”",
+          "isCorrect": true
+        },
+        {
+          "text": "“Amém, amém!”",
+          "isCorrect": false
+        },
+        {
+          "text": "“Aleluia!”",
+          "isCorrect": false
+        },
+        {
+          "text": "“Paz seja convosco!”",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem deve se alegrar e ficar contente em Deus, segundo o versículo 4?",
+      "explanation": "O versículo pede que todos aqueles que buscam a Deus se alegrem e fiquem contentes nele.",
+      "bibleReference": "Salmos 70:4",
+      "answers": [
+        {
+          "text": "Somente os reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que o perseguem",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos os que buscam a Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Os sacerdotes do Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que dizem continuamente os que amam a salvação de Deus?",
+      "explanation": "O versículo diz que eles dizem continuamente: Engrandecido seja Deus!",
+      "bibleReference": "Salmos 70:4",
+      "answers": [
+        {
+          "text": "Louvado seja o rei!",
+          "isCorrect": false
+        },
+        {
+          "text": "Engrandecido seja Deus!",
+          "isCorrect": true
+        },
+        {
+          "text": "Selá!",
+          "isCorrect": false
+        },
+        {
+          "text": "Senhor, apressa-te!",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o salmista descreve a si mesmo no último versículo?",
+      "explanation": "Ele diz: “Eu, porém, estou miserável e necessitado”.",
+      "bibleReference": "Salmos 70:5",
+      "answers": [
+        {
+          "text": "Rico e poderoso",
+          "isCorrect": false
+        },
+        {
+          "text": "Velho e cansado",
+          "isCorrect": false
+        },
+        {
+          "text": "Sábio e justo",
+          "isCorrect": false
+        },
+        {
+          "text": "Miserável e necessitado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o salmista chama a Deus no último versículo?",
+      "explanation": "Ele diz a Deus: “tu és meu socorro e meu libertador”.",
+      "bibleReference": "Salmos 70:5",
+      "answers": [
+        {
+          "text": "Meu socorro e meu libertador",
+          "isCorrect": true
+        },
+        {
+          "text": "Meu pastor e meu rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Meu juiz e meu mestre",
+          "isCorrect": false
+        },
+        {
+          "text": "Minha luz e meu escudo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista pede ao SENHOR que não faça, no fim do salmo?",
+      "explanation": "O salmo termina com o pedido: “não demores, SENHOR”.",
+      "bibleReference": "Salmos 70:5",
+      "answers": [
+        {
+          "text": "Que não se irrite",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não o julgue",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não demore",
+          "isCorrect": true
+        },
+        {
+          "text": "Que não fale",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

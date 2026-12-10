@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 78",
+  "description": "Dez perguntas sobre Salmos 78: a história de Israel contada à próxima geração, da saída do Egito até a escolha de Judá e de Davi.",
+  "slug": "psalms-quiz-part-78",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Como o salmista diz que abrirá a boca?",
+      "explanation": "Ele diz que abrirá a boca em parábolas e falará mistérios dos tempos antigos.",
+      "bibleReference": "Salmos 78:2",
+      "answers": [
+        {
+          "text": "Em lamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Em canto de guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Em parábolas",
+          "isCorrect": true
+        },
+        {
+          "text": "Em oração silenciosa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista diz que contarão à próxima geração?",
+      "explanation": "Ele diz que contarão à próxima geração os louvores do SENHOR, o seu poder e suas maravilhas.",
+      "bibleReference": "Salmos 78:4",
+      "answers": [
+        {
+          "text": "Os louvores e o poder do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "As conquistas dos antigos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "As riquezas das nações vizinhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os segredos dos sábios do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Efraim fizeram no dia da batalha, mesmo tendo arcos e flechas?",
+      "explanation": "O versículo diz que, mesmo tendo arcos e flechas, os filhos de Efraim se viraram para trás no dia da batalha.",
+      "bibleReference": "Salmos 78:9",
+      "answers": [
+        {
+          "text": "Venceram os inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Atravessaram o rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficaram firmes",
+          "isCorrect": false
+        },
+        {
+          "text": "Viraram-se para trás",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde Deus fez maravilhas perante os pais, segundo o versículo 12?",
+      "explanation": "O versículo diz que ele fez maravilhas perante seus pais na terra do Egito, no campo de Zoã.",
+      "bibleReference": "Salmos 78:12",
+      "answers": [
+        {
+          "text": "Em Társis, nas ilhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Na terra do Egito, no campo de Zoã",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Judá, no monte Sião",
+          "isCorrect": false
+        },
+        {
+          "text": "Na terra de Canaã, no campo de Efraim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que Deus guiou o povo durante o dia?",
+      "explanation": "O versículo diz que ele os guiou com uma nuvem durante o dia e com uma luz de fogo por toda a noite.",
+      "bibleReference": "Salmos 78:14",
+      "answers": [
+        {
+          "text": "Com uma nuvem",
+          "isCorrect": true
+        },
+        {
+          "text": "Com um anjo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma estrela",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um cajado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que choveu sobre o povo para que comessem?",
+      "explanation": "O versículo diz que Deus fez chover sobre eles o maná, para comerem, e lhes deu trigo dos céus.",
+      "bibleReference": "Salmos 78:24",
+      "answers": [
+        {
+          "text": "Moscas",
+          "isCorrect": false
+        },
+        {
+          "text": "Saraiva",
+          "isCorrect": false
+        },
+        {
+          "text": "O maná",
+          "isCorrect": true
+        },
+        {
+          "text": "Gafanhotos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu enquanto a comida ainda estava na boca deles?",
+      "explanation": "O texto diz que, enquanto a comida ainda estava em suas bocas, a ira de Deus subiu contra eles.",
+      "bibleReference": "Salmos 78:30-31",
+      "answers": [
+        {
+          "text": "Deus lhes deu mais maná",
+          "isCorrect": false
+        },
+        {
+          "text": "A ira de Deus subiu contra eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Eles deram graças",
+          "isCorrect": false
+        },
+        {
+          "text": "Eles dividiram a comida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que Deus transformou os rios e as correntes dos egípcios?",
+      "explanation": "O versículo diz que ele transformou seus rios e suas correntes em sangue, para que não bebessem.",
+      "bibleReference": "Salmos 78:44",
+      "answers": [
+        {
+          "text": "Em fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Em lama",
+          "isCorrect": false
+        },
+        {
+          "text": "Em areia",
+          "isCorrect": false
+        },
+        {
+          "text": "Em sangue",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que tribo Deus escolheu, segundo o versículo 68?",
+      "explanation": "O versículo diz que ele escolheu a tribo de Judá e o monte de Sião, a quem amava.",
+      "bibleReference": "Salmos 78:68",
+      "answers": [
+        {
+          "text": "A tribo de Judá",
+          "isCorrect": true
+        },
+        {
+          "text": "A tribo de Efraim",
+          "isCorrect": false
+        },
+        {
+          "text": "A tribo de Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "A tribo de Dã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Deus escolheu, tomando-o dos apriscos de ovelhas?",
+      "explanation": "O versículo diz que Deus escolheu o seu servo Davi e o tomou dos apriscos de ovelhas.",
+      "bibleReference": "Salmos 78:70",
+      "answers": [
+        {
+          "text": "Moisés, seu servo",
+          "isCorrect": false
+        },
+        {
+          "text": "Asafe, o cantor",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi, seu servo",
+          "isCorrect": true
+        },
+        {
+          "text": "José, filho de Jacó",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
