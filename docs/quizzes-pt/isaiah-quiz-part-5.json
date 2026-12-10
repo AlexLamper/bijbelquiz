@@ -1,0 +1,242 @@
+{
+  "title": "Isaías Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Isaías 5: o cântico da vinha, os ais contra os injustos e a nação distante que virá.",
+  "slug": "isaiah-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde estava a vinha do amado?",
+      "explanation": "O cântico diz que o amado tinha uma vinha em um morro fértil.",
+      "bibleReference": "Isaías 5:1",
+      "answers": [
+        {
+          "text": "Em um vale úmido",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um morro fértil",
+          "isCorrect": true
+        },
+        {
+          "text": "No meio do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "À beira do mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que ele edificou no meio da vinha?",
+      "explanation": "O texto diz que ele edificou no meio da vinha uma torre.",
+      "bibleReference": "Isaías 5:2",
+      "answers": [
+        {
+          "text": "Uma casa de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Um altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Um poço",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma torre",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem é a vinha do SENHOR dos exércitos?",
+      "explanation": "O texto diz que a vinha do SENHOR dos exércitos é a casa de Israel.",
+      "bibleReference": "Isaías 5:7",
+      "answers": [
+        {
+          "text": "A casa de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Os sacerdotes do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A nação do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "O povo da Assíria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o dono da vinha dará ordens para que não chovam sobre ela?",
+      "explanation": "Ele diz que dará ordens às nuvens, para que não chovam chuva sobre a vinha.",
+      "bibleReference": "Isaías 5:6",
+      "answers": [
+        {
+          "text": "Aos ventos",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos rios",
+          "isCorrect": false
+        },
+        {
+          "text": "Às nuvens",
+          "isCorrect": true
+        },
+        {
+          "text": "Às estrelas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR esperava, mas encontrou opressão?",
+      "explanation": "O texto diz que ele esperava juízo, e eis aqui opressão.",
+      "bibleReference": "Isaías 5:7",
+      "answers": [
+        {
+          "text": "Fidelidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Obediência",
+          "isCorrect": false
+        },
+        {
+          "text": "Alegria",
+          "isCorrect": false
+        },
+        {
+          "text": "Juízo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Ai de quem, segundo o versículo 8?",
+      "explanation": "O texto diz: \"Ai dos que juntam casas, [e] acumulam propriedades de terra\".",
+      "bibleReference": "Isaías 5:8",
+      "answers": [
+        {
+          "text": "Dos que desprezam os sábados",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos que juntam casas e terras",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos que oprimem os estrangeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos que queimam incenso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto darão dez jeiras de vinha?",
+      "explanation": "O texto diz que dez jeiras de vinha darão apenas um bato.",
+      "bibleReference": "Isaías 5:10",
+      "answers": [
+        {
+          "text": "Apenas um bato",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez batos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem batos",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil batos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes instrumentos há nos banquetes dos que bebem?",
+      "explanation": "O texto diz que em seus banquetes há harpas, liras, tamborins, gaitas e vinho.",
+      "bibleReference": "Isaías 5:12",
+      "answers": [
+        {
+          "text": "Trombetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Címbalos",
+          "isCorrect": false
+        },
+        {
+          "text": "Liras",
+          "isCorrect": true
+        },
+        {
+          "text": "Sinos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Ai dos que chamam o mal de quê?",
+      "explanation": "O texto diz: \"Ai dos que chamam o mal de bem, e o bem de mal\".",
+      "bibleReference": "Isaías 5:20",
+      "answers": [
+        {
+          "text": "De costume",
+          "isCorrect": false
+        },
+        {
+          "text": "De bem",
+          "isCorrect": true
+        },
+        {
+          "text": "De sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "De descanso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que animal é comparado o rugido da nação que virá?",
+      "explanation": "O texto diz que o rugido deles será como o de um leão feroz.",
+      "bibleReference": "Isaías 5:29",
+      "answers": [
+        {
+          "text": "Um urso",
+          "isCorrect": false
+        },
+        {
+          "text": "Um lobo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um touro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um leão",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
