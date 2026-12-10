@@ -1,0 +1,242 @@
+{
+  "title": "Esdras Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Esdras 3: o altar reconstruído, os fundamentos do templo e o louvor misturado com choro.",
+  "slug": "ezra-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quando chegou o mês sétimo, como o povo se ajuntou em Jerusalém?",
+      "explanation": "Chegado o mês sétimo, o povo se ajuntou como um só homem em Jerusalém.",
+      "bibleReference": "Esdras 3:1",
+      "answers": [
+        {
+          "text": "Aos poucos, tribo por tribo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dividido em dois grupos",
+          "isCorrect": false
+        },
+        {
+          "text": "Em segredo, durante a noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um só homem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesua e seus irmãos sacerdotes, com Zorobabel e seus irmãos, edificaram?",
+      "explanation": "Eles edificaram o altar do Deus de Israel, para oferecerem sobre ele ofertas de queima, como está escrito na Lei de Moisés.",
+      "bibleReference": "Esdras 3:2",
+      "answers": [
+        {
+          "text": "O altar do Deus de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "O muro de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma torre de vigia",
+          "isCorrect": false
+        },
+        {
+          "text": "Um palácio para o governador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que assentaram o altar sobre suas bases com medo?",
+      "explanation": "Assentaram o altar sobre suas bases com medo por causa dos povos das terras.",
+      "bibleReference": "Esdras 3:3",
+      "answers": [
+        {
+          "text": "Por causa do rei Ciro",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa de uma praga",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa dos povos das terras",
+          "isCorrect": true
+        },
+        {
+          "text": "Por causa de um terremoto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual festa os filhos de Israel celebraram, como está escrito?",
+      "explanation": "Eles celebraram a festa dos tabernáculos, como está escrito, e fizeram ofertas de queima diariamente.",
+      "bibleReference": "Esdras 3:4",
+      "answers": [
+        {
+          "text": "A páscoa",
+          "isCorrect": false
+        },
+        {
+          "text": "A festa dos tabernáculos",
+          "isCorrect": true
+        },
+        {
+          "text": "A festa das trombetas",
+          "isCorrect": false
+        },
+        {
+          "text": "A festa dos pães ázimos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que ainda não havia sido feito quando começaram a oferecer holocaustos ao SENHOR no mês sétimo?",
+      "explanation": "Começaram a oferecer holocaustos, mas ainda não estavam postos os fundamentos do templo do SENHOR.",
+      "bibleReference": "Esdras 3:6",
+      "answers": [
+        {
+          "text": "Ainda não estavam postos os fundamentos do templo",
+          "isCorrect": true
+        },
+        {
+          "text": "Ainda não havia sido edificado o altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Os utensílios ainda não tinham sido devolvidos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes ainda não tinham chegado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem deram comida, bebida e azeite para que trouxessem do Líbano madeira de cedro?",
+      "explanation": "Deram comida, bebida e azeite aos sidônios e aos tírios, para trazerem do Líbano madeira de cedro ao mar de Jope.",
+      "bibleReference": "Esdras 3:7",
+      "answers": [
+        {
+          "text": "Aos egípcios e aos assírios",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos babilônios e aos persas",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos amonitas e aos moabitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos sidônios e aos tírios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que idade os levitas deviam ter para cuidar da casa do SENHOR?",
+      "explanation": "Zorobabel, Jesua e os outros ordenaram aos levitas da idade de vinte anos acima que cuidassem da casa do SENHOR.",
+      "bibleReference": "Esdras 3:8",
+      "answers": [
+        {
+          "text": "Dez anos para cima",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte anos para cima",
+          "isCorrect": true
+        },
+        {
+          "text": "Quinze anos para cima",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta anos para cima",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que os levitas, filhos de Asafe, louvaram o SENHOR quando os construtores puseram os fundamentos?",
+      "explanation": "Os levitas, filhos de Asafe, foram ordenados a louvar o SENHOR com címbalos, conforme a ordenança de Davi, rei de Israel.",
+      "bibleReference": "Esdras 3:10",
+      "answers": [
+        {
+          "text": "Com harpas",
+          "isCorrect": false
+        },
+        {
+          "text": "Com flautas",
+          "isCorrect": false
+        },
+        {
+          "text": "Com címbalos",
+          "isCorrect": true
+        },
+        {
+          "text": "Com tambores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que eles cantavam em revezamento, louvando e celebrando ao SENHOR?",
+      "explanation": "Cantavam: porque ele é bom, porque sua bondade sobre Israel dura para sempre.",
+      "bibleReference": "Esdras 3:11",
+      "answers": [
+        {
+          "text": "Que o novo templo seria maior que o primeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o SENHOR derrotaria os povos das terras",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o cativeiro nunca mais voltaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é bom e que sua bondade sobre Israel dura para sempre",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que fizeram muitos dos sacerdotes, levitas e chefes de famílias, já velhos, que haviam visto a primeira casa?",
+      "explanation": "Quando viram a fundação desta casa, muitos deles, já velhos, choravam em alta voz, enquanto muitos outros davam grandes gritos de alegria.",
+      "bibleReference": "Esdras 3:12",
+      "answers": [
+        {
+          "text": "Choraram em alta voz",
+          "isCorrect": true
+        },
+        {
+          "text": "Riram e zombaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Recusaram-se a participar",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram embora de Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

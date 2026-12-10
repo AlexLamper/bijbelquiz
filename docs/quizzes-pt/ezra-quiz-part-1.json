@@ -1,0 +1,242 @@
+{
+  "title": "Esdras Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Esdras 1: o decreto de Ciro, os que subiram a Jerusalém e os utensílios do templo devolvidos.",
+  "slug": "ezra-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem o SENHOR despertou, no primeiro ano, para mandar proclamar uma mensagem por todo o seu reino?",
+      "explanation": "No primeiro ano de Ciro, rei da Pérsia, o SENHOR despertou o espírito de Ciro, que mandou proclamar por todo o seu reino, também por escrito.",
+      "bibleReference": "Esdras 1:1",
+      "answers": [
+        {
+          "text": "Nabucodonosor, rei de Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ciro, rei da Pérsia",
+          "isCorrect": true
+        },
+        {
+          "text": "Dario, rei da Pérsia",
+          "isCorrect": false
+        },
+        {
+          "text": "Artaxerxes, rei da Pérsia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por meio de quem veio a palavra do SENHOR que se cumpriu no primeiro ano de Ciro?",
+      "explanation": "Isso aconteceu para que se cumprisse a palavra do SENHOR pela boca de Jeremias.",
+      "bibleReference": "Esdras 1:1",
+      "answers": [
+        {
+          "text": "Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "Jeremias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Ciro disse que o SENHOR, Deus dos céus, lhe mandou fazer em Jerusalém?",
+      "explanation": "Ciro disse que o SENHOR lhe deu todos os reinos da terra e lhe mandou que lhe edificasse uma casa em Jerusalém, que está em Judá.",
+      "bibleReference": "Esdras 1:2",
+      "answers": [
+        {
+          "text": "Edificar-lhe uma casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Reconstruir os muros da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Governar Judá em nome do rei da Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Reunir o povo para a páscoa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que Ciro mandou que os homens de cada lugar ajudassem os que subiriam a Jerusalém?",
+      "explanation": "Ciro mandou que os homens do lugar os ajudassem com prata, ouro, bens e animais, além das doações voluntárias para a casa de Deus.",
+      "bibleReference": "Esdras 1:4",
+      "answers": [
+        {
+          "text": "Com soldados e carros de guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Com navios e madeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Com prata, ouro, bens e animais",
+          "isCorrect": true
+        },
+        {
+          "text": "Com tributos pagos ao rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quais famílias eram os chefes que se levantaram para subir e edificar a casa do SENHOR em Jerusalém?",
+      "explanation": "Levantaram-se os chefes das famílias de Judá e de Benjamim, os sacerdotes e os levitas, e todos aqueles cujo espírito Deus despertou.",
+      "bibleReference": "Esdras 1:5",
+      "answers": [
+        {
+          "text": "De Efraim e de Manassés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Rúben e de Gade",
+          "isCorrect": false
+        },
+        {
+          "text": "De Aser e de Naftali",
+          "isCorrect": false
+        },
+        {
+          "text": "De Judá e de Benjamim",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde Nabucodonosor havia posto os utensílios que trouxe da casa do SENHOR?",
+      "explanation": "Nabucodonosor tinha trazido os utensílios de Jerusalém e os posto na casa de seus deuses.",
+      "bibleReference": "Esdras 1:7",
+      "answers": [
+        {
+          "text": "No seu palácio real",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de seus deuses",
+          "isCorrect": true
+        },
+        {
+          "text": "Nas ruínas de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o tesoureiro Mitridate entregou, contados, os utensílios da casa do SENHOR?",
+      "explanation": "Ciro, rei da Pérsia, tirou os utensílios por meio do tesoureiro Mitridate, que os deu contados a Sesbazar, príncipe de Judá.",
+      "bibleReference": "Esdras 1:8",
+      "answers": [
+        {
+          "text": "A Sesbazar, príncipe de Judá",
+          "isCorrect": true
+        },
+        {
+          "text": "A Zorobabel, príncipe de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jesua, o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos sacerdotes e levitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas bacias de ouro estavam no número dos utensílios?",
+      "explanation": "O número dos utensílios incluía trinta bacias de ouro, mil bacias de prata e vinte e nove facas.",
+      "bibleReference": "Esdras 1:9",
+      "answers": [
+        {
+          "text": "Mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e nove",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta",
+          "isCorrect": true
+        },
+        {
+          "text": "Quatrocentas e dez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos utensílios de ouro e de prata havia ao todo?",
+      "explanation": "Todos os utensílios de ouro e de prata foram cinco mil e quatrocentos.",
+      "bibleReference": "Esdras 1:11",
+      "answers": [
+        {
+          "text": "Mil e quatrocentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco mil e cem",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro mil e quinhentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco mil e quatrocentos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De onde subiram a Jerusalém os do cativeiro que vieram com Sesbazar?",
+      "explanation": "Sesbazar trouxe todos os utensílios com os do cativeiro que subiram da Babilônia a Jerusalém.",
+      "bibleReference": "Esdras 1:11",
+      "answers": [
+        {
+          "text": "Do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Da Babilônia",
+          "isCorrect": true
+        },
+        {
+          "text": "Da Assíria",
+          "isCorrect": false
+        },
+        {
+          "text": "De Samaria",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Esdras Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Esdras 5: a obra retomada com os profetas, a pergunta de Tatenai e a carta enviada a Dario.",
+  "slug": "ezra-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quais profetas profetizaram aos judeus que estavam em Judá e em Jerusalém?",
+      "explanation": "O profeta Ageu e Zacarias, filho de Ido, profetizaram aos judeus em nome do Deus de Israel.",
+      "bibleReference": "Esdras 5:1",
+      "answers": [
+        {
+          "text": "Isaías e Jeremias, os dois profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Samuel e Natã, os dois profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ageu e Zacarias, filho de Ido",
+          "isCorrect": true
+        },
+        {
+          "text": "Ezequiel e Daniel, os dois profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Tatenai e Setar-Bozenai perguntaram aos que reconstruíam a casa?",
+      "explanation": "Eles perguntaram: quem vos deu ordem para reconstruir esta casa e restaurar estes muros?",
+      "bibleReference": "Esdras 5:3",
+      "answers": [
+        {
+          "text": "Quem lhes deu ordem para reconstruir a casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Por que haviam parado a obra",
+          "isCorrect": false
+        },
+        {
+          "text": "Quantos operários trabalhavam",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem era o rei de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que estava sobre os anciãos dos judeus, de modo que não foram impedidos até a causa chegar a Dario?",
+      "explanation": "Os olhos de seu Deus estavam sobre os anciãos dos judeus, e não os impediram até que a causa viesse a Dario.",
+      "bibleReference": "Esdras 5:5",
+      "answers": [
+        {
+          "text": "A mão do rei Dario",
+          "isCorrect": false
+        },
+        {
+          "text": "A espada dos capitães",
+          "isCorrect": false
+        },
+        {
+          "text": "A autorização de Tatenai",
+          "isCorrect": false
+        },
+        {
+          "text": "Os olhos de seu Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A quem Tatenai e seus companheiros enviaram a carta?",
+      "explanation": "Tatenai, Setar-Bozenai e seus companheiros enviaram a carta ao rei Dario.",
+      "bibleReference": "Esdras 5:6-7",
+      "answers": [
+        {
+          "text": "Ao rei Artaxerxes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao rei Dario",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao rei Ciro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao rei Assuero",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Tatenai descreveu na carta a casa do grande Deus?",
+      "explanation": "Na carta, a casa foi descrita como edificada com grandes pedras, com madeira posta nas paredes.",
+      "bibleReference": "Esdras 5:8",
+      "answers": [
+        {
+          "text": "De tijolos e barro, sem nenhuma madeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Coberta de ouro por dentro e por fora",
+          "isCorrect": false
+        },
+        {
+          "text": "Edificada com grandes pedras e madeira nas paredes",
+          "isCorrect": true
+        },
+        {
+          "text": "Sem paredes ainda, só com fundamentos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo os anciãos, quem tinha iniciado e terminado de construir a casa muitos anos antes?",
+      "explanation": "Os anciãos disseram que reconstruíam a casa que um grande rei de Israel havia iniciado e terminado de construir muitos anos antes.",
+      "bibleReference": "Esdras 5:11",
+      "answers": [
+        {
+          "text": "Um grande rei de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Ciro, rei da Pérsia",
+          "isCorrect": false
+        },
+        {
+          "text": "Nabucodonosor, rei de Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Os profetas Ageu e Zacarias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Deus entregou os pais dos anciãos nas mãos de Nabucodonosor?",
+      "explanation": "Os pais provocaram à ira o Deus dos céus, e ele os entregou nas mãos de Nabucodonosor, que destruiu a casa e transportou o povo para a Babilônia.",
+      "bibleReference": "Esdras 5:12",
+      "answers": [
+        {
+          "text": "Porque não pagaram tributo ao rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque abandonaram a cidade de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o rei assim determinou",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque seus pais provocaram à ira o Deus dos céus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A quem Ciro entregou os utensílios de ouro e de prata, pondo-o por governador?",
+      "explanation": "Os utensílios foram entregues a um chamado Sesbazar, a quem Ciro pusera por governador.",
+      "bibleReference": "Esdras 5:14",
+      "answers": [
+        {
+          "text": "A Tatenai",
+          "isCorrect": false
+        },
+        {
+          "text": "A Sesbazar",
+          "isCorrect": true
+        },
+        {
+          "text": "A Zorobabel",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jesua",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que estado estava a obra da casa de Deus quando a carta foi escrita?",
+      "explanation": "Desde que Sesbazar pôs os fundamentos, a casa vinha sendo reconstruída, e ainda não foi terminada.",
+      "bibleReference": "Esdras 5:16",
+      "answers": [
+        {
+          "text": "Vinha sendo reconstruída, mas ainda não estava terminada",
+          "isCorrect": true
+        },
+        {
+          "text": "Já estava totalmente terminada e dedicada",
+          "isCorrect": false
+        },
+        {
+          "text": "Ainda nem tinha começado a ser reconstruída",
+          "isCorrect": false
+        },
+        {
+          "text": "Havia sido destruída de novo pelos adversários",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Tatenai pediu ao rei que mandasse buscar na casa dos tesouros do rei, na Babilônia?",
+      "explanation": "Pediu que se buscasse se era verdade que o rei Ciro fez decreto para reconstruir a casa de Deus em Jerusalém.",
+      "bibleReference": "Esdras 5:17",
+      "answers": [
+        {
+          "text": "A lista dos impostos atrasados da região",
+          "isCorrect": false
+        },
+        {
+          "text": "Os utensílios de ouro e de prata do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "O livro das crônicas dos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Se Ciro havia feito decreto para reconstruir a casa de Deus",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
