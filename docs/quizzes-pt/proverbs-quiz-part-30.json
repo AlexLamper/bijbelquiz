@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 30",
+  "description": "Dez perguntas sobre Provérbios 30: as palavras de Agur, a oração por pão suficiente, as coisas que não se fartam e os animais sábios.",
+  "slug": "proverbs-quiz-part-30",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem é o pai de Agur, segundo o primeiro versículo?",
+      "explanation": "O texto diz: \"Palavras de Agur, filho de Jaque\".",
+      "bibleReference": "Provérbios 30:1",
+      "answers": [
+        {
+          "text": "Jaque",
+          "isCorrect": true
+        },
+        {
+          "text": "Itiel",
+          "isCorrect": false
+        },
+        {
+          "text": "Ucal",
+          "isCorrect": false
+        },
+        {
+          "text": "Lemuel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para quem a palavra de Deus é escudo?",
+      "explanation": "O versículo diz que toda palavra de Deus é pura e é escudo para os que nele confiam.",
+      "bibleReference": "Provérbios 30:5",
+      "answers": [
+        {
+          "text": "Para os que oferecem sacrifícios",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os reis e príncipes",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os que nele confiam",
+          "isCorrect": true
+        },
+        {
+          "text": "Para os que sabem ler a lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece a quem acrescenta algo às palavras de Deus?",
+      "explanation": "O texto diz que Deus o repreende e ele é mostrado como mentiroso.",
+      "bibleReference": "Provérbios 30:6",
+      "answers": [
+        {
+          "text": "É expulso da terra de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Perde toda a sua riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "Fica sem filhos e herdeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "É repreendido e fica como mentiroso",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em vez de pobreza ou riqueza, o que Agur pede para ter?",
+      "explanation": "O versículo diz: \"não me dês nem pobreza nem riqueza, mantém-me com o pão que me for necessário\".",
+      "bibleReference": "Provérbios 30:8",
+      "answers": [
+        {
+          "text": "Muitos rebanhos e terras",
+          "isCorrect": false
+        },
+        {
+          "text": "O pão que lhe for necessário",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma casa muito grande",
+          "isCorrect": false
+        },
+        {
+          "text": "Honra diante dos reis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que dizem as duas filhas da sanguessuga?",
+      "explanation": "O texto diz que a sanguessuga tem duas filhas: \"Dá\" e \"Dá\".",
+      "bibleReference": "Provérbios 30:15",
+      "answers": [
+        {
+          "text": "\"Basta\" e \"Basta\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Dá\" e \"Dá\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Vem\" e \"Vem\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Sai\" e \"Sai\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem arrancará os olhos que zombam do pai?",
+      "explanation": "O versículo diz que os corvos do riacho arrancarão os olhos que zombam do pai ou desprezam obedecer à mãe.",
+      "bibleReference": "Provérbios 30:17",
+      "answers": [
+        {
+          "text": "Os corvos do riacho",
+          "isCorrect": true
+        },
+        {
+          "text": "As águias do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Os leões da floresta",
+          "isCorrect": false
+        },
+        {
+          "text": "As serpentes da rocha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destes é um dos caminhos que maravilham Agur?",
+      "explanation": "O texto cita o caminho da águia no céu, o da serpente na rocha, o do navio no meio do mar e o do homem com uma moça.",
+      "bibleReference": "Provérbios 30:18-19",
+      "answers": [
+        {
+          "text": "O caminho do leão na floresta",
+          "isCorrect": false
+        },
+        {
+          "text": "O caminho do rio no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "O caminho da águia no céu",
+          "isCorrect": true
+        },
+        {
+          "text": "O caminho do vento no mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que as formigas fazem no verão?",
+      "explanation": "O versículo diz que as formigas não são criaturas fortes, mas no verão preparam sua comida.",
+      "bibleReference": "Provérbios 30:25",
+      "answers": [
+        {
+          "text": "Dormem durante todo o verão",
+          "isCorrect": false
+        },
+        {
+          "text": "Brigam entre si",
+          "isCorrect": false
+        },
+        {
+          "text": "Vagueiam sem rumo",
+          "isCorrect": false
+        },
+        {
+          "text": "Preparam sua comida",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que fazem os gafanhotos, apesar de não terem rei?",
+      "explanation": "O texto diz que os gafanhotos não têm rei, mas todos saem em bandos.",
+      "bibleReference": "Provérbios 30:27",
+      "answers": [
+        {
+          "text": "Escolhem um chefe entre eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos saem em bandos",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltam ao ninho no inverno",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormem durante o verão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que produz o forçar da ira, como o forçar do leite produz manteiga?",
+      "explanation": "O versículo diz que o forçar do leite produz manteiga, o forçar do nariz produz sangue e o forçar da ira produz briga.",
+      "bibleReference": "Provérbios 30:33",
+      "answers": [
+        {
+          "text": "Briga",
+          "isCorrect": true
+        },
+        {
+          "text": "Paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Sangue",
+          "isCorrect": false
+        },
+        {
+          "text": "Sabedoria",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
