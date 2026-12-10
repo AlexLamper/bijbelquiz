@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 16",
+  "description": "Dez perguntas sobre Salmos 16: a confiança em Deus como porção e herança, a alegria nos santos e a esperança do caminho da vida.",
+  "slug": "psalms-quiz-part-16",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que o salmista pede que Deus o guarde?",
+      "explanation": "No v. 1, ele pede que Deus o guarde porque confia nele.",
+      "bibleReference": "Salmos 16:1",
+      "answers": [
+        {
+          "text": "Porque está cercado de inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque confia em Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque pecou contra Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque perdeu a sua herança",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em quem está todo o prazer do salmista, segundo o v. 3?",
+      "explanation": "O v. 3 fala dos santos que estão na terra e dos ilustres, nos quais está todo o seu prazer.",
+      "bibleReference": "Salmos 16:3",
+      "answers": [
+        {
+          "text": "Nos reis das nações que o cercam",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos sacerdotes que servem no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos seus próprios filhos e netos",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos santos que estão na terra e nos ilustres",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se multiplicará para os que se apressam para servir a outros deuses?",
+      "explanation": "O v. 4 diz que as dores se multiplicarão para eles.",
+      "bibleReference": "Salmos 16:4",
+      "answers": [
+        {
+          "text": "As dores",
+          "isCorrect": true
+        },
+        {
+          "text": "As riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os rebanhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista não tomará em seus lábios, segundo o v. 4?",
+      "explanation": "O v. 4 diz que ele não tomará em seus lábios os nomes desses outros deuses.",
+      "bibleReference": "Salmos 16:4",
+      "answers": [
+        {
+          "text": "O nome dos seus inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "O nome dos santos da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Os nomes desses outros deuses",
+          "isCorrect": true
+        },
+        {
+          "text": "Os nomes dos reis das nações",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR é para o salmista, segundo o v. 5?",
+      "explanation": "O v. 5 diz que o SENHOR é a porção da sua herança e o seu cálice.",
+      "bibleReference": "Salmos 16:5",
+      "answers": [
+        {
+          "text": "O seu exército e a sua muralha",
+          "isCorrect": false
+        },
+        {
+          "text": "O seu mestre e o seu escudo",
+          "isCorrect": false
+        },
+        {
+          "text": "O seu rei e o seu libertador",
+          "isCorrect": false
+        },
+        {
+          "text": "A porção da sua herança e o seu cálice",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista recebe, segundo o v. 6?",
+      "explanation": "O v. 6 diz que ele recebe uma bela propriedade.",
+      "bibleReference": "Salmos 16:6",
+      "answers": [
+        {
+          "text": "Um grande exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma bela propriedade",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma coroa de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um trono eterno",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que ensina o salmista até de noite, segundo o v. 7?",
+      "explanation": "O v. 7 diz que até de noite os seus sentimentos o ensinam.",
+      "bibleReference": "Salmos 16:7",
+      "answers": [
+        {
+          "text": "Os seus sentimentos",
+          "isCorrect": true
+        },
+        {
+          "text": "Os seus amigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o SENHOR está em relação ao salmista, segundo o v. 8?",
+      "explanation": "O v. 8 diz que o SENHOR está à sua direita.",
+      "bibleReference": "Salmos 16:8",
+      "answers": [
+        {
+          "text": "À sua esquerda",
+          "isCorrect": false
+        },
+        {
+          "text": "Atrás dele",
+          "isCorrect": false
+        },
+        {
+          "text": "À sua direita",
+          "isCorrect": true
+        },
+        {
+          "text": "Acima do Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o salmista diz que Deus não deixará a sua alma?",
+      "explanation": "O v. 10 diz que Deus não deixará a sua alma no Xeol.",
+      "bibleReference": "Salmos 16:10",
+      "answers": [
+        {
+          "text": "Na prisão",
+          "isCorrect": false
+        },
+        {
+          "text": "No Xeol",
+          "isCorrect": true
+        },
+        {
+          "text": "No deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Na terra dos inimigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que há na presença de Deus, segundo o v. 11?",
+      "explanation": "O v. 11 diz que há fartura de alegrias na presença de Deus.",
+      "bibleReference": "Salmos 16:11",
+      "answers": [
+        {
+          "text": "Sacrifícios de louvor",
+          "isCorrect": false
+        },
+        {
+          "text": "Temor e tremor",
+          "isCorrect": false
+        },
+        {
+          "text": "Riquezas da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Fartura de alegrias",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 15",
+  "description": "Dez perguntas sobre Salmos 15: quem pode morar na tenda do SENHOR: a pessoa sincera, justa, fiel à palavra e sem suborno.",
+  "slug": "psalms-quiz-part-15",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o salmista pergunta ao SENHOR no v. 1?",
+      "explanation": "O v. 1 pergunta quem morará na tenda do SENHOR e habitará no monte da sua santidade.",
+      "bibleReference": "Salmos 15:1",
+      "answers": [
+        {
+          "text": "Quem merece a sua ira",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem herdará a terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem reinará sobre o povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem morará em sua tenda",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como anda a pessoa descrita no v. 2?",
+      "explanation": "O v. 2 diz que ela anda sinceramente e pratica a justiça.",
+      "bibleReference": "Salmos 15:2",
+      "answers": [
+        {
+          "text": "Depressa",
+          "isCorrect": false
+        },
+        {
+          "text": "Sinceramente",
+          "isCorrect": true
+        },
+        {
+          "text": "Em segredo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com orgulho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que essa pessoa fala com o coração, segundo o v. 2?",
+      "explanation": "O v. 2 diz que ela fala a verdade com o seu coração.",
+      "bibleReference": "Salmos 15:2",
+      "answers": [
+        {
+          "text": "Palavras de elogio",
+          "isCorrect": false
+        },
+        {
+          "text": "Conselhos",
+          "isCorrect": false
+        },
+        {
+          "text": "A verdade",
+          "isCorrect": true
+        },
+        {
+          "text": "Orações",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que essa pessoa não faz com a língua, segundo o v. 3?",
+      "explanation": "O v. 3 diz que ela não murmura com sua língua.",
+      "bibleReference": "Salmos 15:3",
+      "answers": [
+        {
+          "text": "Não murmura",
+          "isCorrect": true
+        },
+        {
+          "text": "Não canta salmos",
+          "isCorrect": false
+        },
+        {
+          "text": "Não faz orações",
+          "isCorrect": false
+        },
+        {
+          "text": "Não ensina a lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que essa pessoa não aceita contra o seu próximo?",
+      "explanation": "O v. 3 diz que ela não aceita insulto contra o seu próximo.",
+      "bibleReference": "Salmos 15:3",
+      "answers": [
+        {
+          "text": "Dívida",
+          "isCorrect": false
+        },
+        {
+          "text": "Insulto",
+          "isCorrect": true
+        },
+        {
+          "text": "Conselho",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem essa pessoa honra, segundo o v. 4?",
+      "explanation": "O v. 4 diz que ela honra os que temem ao SENHOR.",
+      "bibleReference": "Salmos 15:4",
+      "answers": [
+        {
+          "text": "Aos ricos e poderosos da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos reis e aos juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos sacerdotes do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos que temem ao SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que essa pessoa mantém mesmo sob prejuízo, segundo o v. 4?",
+      "explanation": "O v. 4 diz que ela mantém o seu juramento até sob prejuízo e não muda.",
+      "bibleReference": "Salmos 15:4",
+      "answers": [
+        {
+          "text": "O seu sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "O seu jejum",
+          "isCorrect": false
+        },
+        {
+          "text": "O seu juramento",
+          "isCorrect": true
+        },
+        {
+          "text": "A sua dívida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o v. 5 diz sobre emprestar dinheiro?",
+      "explanation": "O v. 5 diz que essa pessoa não empresta o seu dinheiro com juros.",
+      "bibleReference": "Salmos 15:5",
+      "answers": [
+        {
+          "text": "Não o empresta com juros",
+          "isCorrect": true
+        },
+        {
+          "text": "Empresta com juros só a estrangeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Empresta sem limite aos amigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Empresta só aos justos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Contra quem essa pessoa não aceita suborno?",
+      "explanation": "O v. 5 diz que ela não aceita suborno contra o inocente.",
+      "bibleReference": "Salmos 15:5",
+      "answers": [
+        {
+          "text": "Contra o rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra o estrangeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra o inocente",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se diz, no v. 5, de quem faz essas coisas?",
+      "explanation": "O v. 5 diz que quem faz isso nunca se abalará.",
+      "bibleReference": "Salmos 15:5",
+      "answers": [
+        {
+          "text": "Será rico para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Nunca se abalará",
+          "isCorrect": true
+        },
+        {
+          "text": "Terá muitos filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Reinará sobre as nações",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
