@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 127",
+  "description": "Dez perguntas sobre Salmos 127: a dependência do SENHOR no trabalho e na vigilância e os filhos como presente e recompensa.",
+  "slug": "psalms-quiz-part-127",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De quem, segundo o versículo 1, é este cântico dos degraus?",
+      "explanation": "O versículo 1 diz: 'Cântico dos degraus, de Salomão'.",
+      "bibleReference": "Salmos 127:1",
+      "answers": [
+        {
+          "text": "De Salomão",
+          "isCorrect": true
+        },
+        {
+          "text": "De Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Asafe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem trabalha em vão se o SENHOR não estiver edificando a casa?",
+      "explanation": "O versículo 1 diz: 'em vão trabalham nela seus construtores'.",
+      "bibleReference": "Salmos 127:1",
+      "answers": [
+        {
+          "text": "Seus filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus lavradores",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus construtores",
+          "isCorrect": true
+        },
+        {
+          "text": "Seus mercadores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem vigia em vão se o SENHOR não estiver guardando a cidade?",
+      "explanation": "O versículo 1 diz: 'em vão o guarda vigia'.",
+      "bibleReference": "Salmos 127:1",
+      "answers": [
+        {
+          "text": "O rei",
+          "isCorrect": false
+        },
+        {
+          "text": "O sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "O construtor",
+          "isCorrect": false
+        },
+        {
+          "text": "O guarda",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR dá a quem ele ama, segundo o versículo 2?",
+      "explanation": "O versículo 2 diz: 'assim ele dá sono a quem ele ama'.",
+      "bibleReference": "Salmos 127:2",
+      "answers": [
+        {
+          "text": "Ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Sono",
+          "isCorrect": true
+        },
+        {
+          "text": "Terras",
+          "isCorrect": false
+        },
+        {
+          "text": "Vitória",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que comem os que se levantam de madrugada e descansam tarde?",
+      "explanation": "O versículo 2 fala de comer 'o pão de dores'.",
+      "bibleReference": "Salmos 127:2",
+      "answers": [
+        {
+          "text": "O pão da fartura",
+          "isCorrect": false
+        },
+        {
+          "text": "O pão de dores",
+          "isCorrect": true
+        },
+        {
+          "text": "O mel do campo",
+          "isCorrect": false
+        },
+        {
+          "text": "O fruto da videira",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que são os filhos, segundo o versículo 3?",
+      "explanation": "O versículo 3 diz: 'os filhos são um presente do SENHOR'.",
+      "bibleReference": "Salmos 127:3",
+      "answers": [
+        {
+          "text": "Um castigo do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Um peso para a casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma dívida dos pais",
+          "isCorrect": false
+        },
+        {
+          "text": "Um presente do SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que é o fruto do ventre, segundo o versículo 3?",
+      "explanation": "O versículo 3 diz: 'o fruto do ventre é uma recompensa'.",
+      "bibleReference": "Salmos 127:3",
+      "answers": [
+        {
+          "text": "Um castigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um peso",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma recompensa",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma dívida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o versículo 4 compara os filhos da juventude?",
+      "explanation": "O versículo 4 diz: 'Como flechas na mão do guerreiro, assim são os filhos da juventude'.",
+      "bibleReference": "Salmos 127:4",
+      "answers": [
+        {
+          "text": "Com flechas na mão do guerreiro",
+          "isCorrect": true
+        },
+        {
+          "text": "Com sementes na mão do lavrador",
+          "isCorrect": false
+        },
+        {
+          "text": "Com pedras na mão do construtor",
+          "isCorrect": false
+        },
+        {
+          "text": "Com ramos na mão do pastor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem é chamado bem-aventurado no versículo 5?",
+      "explanation": "O versículo 5 diz: 'Bem-aventurado é o homem que enche deles seu porta-flechas'.",
+      "bibleReference": "Salmos 127:5",
+      "answers": [
+        {
+          "text": "O homem que levanta de madrugada",
+          "isCorrect": false
+        },
+        {
+          "text": "O homem que guarda a cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "O homem que constrói muitas casas",
+          "isCorrect": false
+        },
+        {
+          "text": "O homem que enche deles seu porta-flechas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quando eles não serão envergonhados, segundo o versículo 5?",
+      "explanation": "O versículo 5 diz que não serão envergonhados 'quando falarem com os inimigos à porta'.",
+      "bibleReference": "Salmos 127:5",
+      "answers": [
+        {
+          "text": "Quando entrarem na casa do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Quando voltarem da colheita",
+          "isCorrect": false
+        },
+        {
+          "text": "Quando falarem com os inimigos à porta",
+          "isCorrect": true
+        },
+        {
+          "text": "Quando descansarem tarde",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
