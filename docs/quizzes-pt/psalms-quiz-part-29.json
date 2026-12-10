@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 29",
+  "description": "Dez perguntas sobre Salmos 29: a voz poderosa do SENHOR, que quebra cedros, faz tremer o deserto e traz paz ao seu povo.",
+  "slug": "psalms-quiz-part-29",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quem o salmista se dirige no primeiro versículo?",
+      "explanation": "O salmista diz: Reconhecei ao SENHOR, vós filhos dos poderosos.",
+      "bibleReference": "Salmos 29:1",
+      "answers": [
+        {
+          "text": "Aos filhos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos filhos dos poderosos",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos reis da terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Deus da glória faz sobre as águas?",
+      "explanation": "O versículo diz que a voz do SENHOR percorre sobre as águas e que o Deus da glória troveja.",
+      "bibleReference": "Salmos 29:3",
+      "answers": [
+        {
+          "text": "Faz chover fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Faz o mar recuar",
+          "isCorrect": false
+        },
+        {
+          "text": "Cala-se",
+          "isCorrect": false
+        },
+        {
+          "text": "Troveja",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a voz do SENHOR quebra?",
+      "explanation": "A voz do SENHOR quebra os cedros, os cedros do Líbano.",
+      "bibleReference": "Salmos 29:5",
+      "answers": [
+        {
+          "text": "As muralhas",
+          "isCorrect": false
+        },
+        {
+          "text": "As rochas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os cedros",
+          "isCorrect": true
+        },
+        {
+          "text": "Os carvalhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR faz os cedros saltarem?",
+      "explanation": "O versículo diz que ele os faz saltar como bezerros.",
+      "bibleReference": "Salmos 29:6",
+      "answers": [
+        {
+          "text": "Como bezerros",
+          "isCorrect": true
+        },
+        {
+          "text": "Como cabritos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como pássaros",
+          "isCorrect": false
+        },
+        {
+          "text": "Como ovelhas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a voz do SENHOR faz com as chamas de fogo?",
+      "explanation": "A voz do SENHOR faz chamas de fogo se separarem.",
+      "bibleReference": "Salmos 29:7",
+      "answers": [
+        {
+          "text": "Faz com que se apaguem",
+          "isCorrect": false
+        },
+        {
+          "text": "Faz com que cresçam",
+          "isCorrect": false
+        },
+        {
+          "text": "Faz com que se juntem",
+          "isCorrect": false
+        },
+        {
+          "text": "Faz com que se separem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual deserto o SENHOR faz tremer?",
+      "explanation": "A voz do SENHOR faz tremer o deserto de Cades.",
+      "bibleReference": "Salmos 29:8",
+      "answers": [
+        {
+          "text": "O deserto de Sinai",
+          "isCorrect": false
+        },
+        {
+          "text": "O deserto de Cades",
+          "isCorrect": true
+        },
+        {
+          "text": "O deserto de Parã",
+          "isCorrect": false
+        },
+        {
+          "text": "O deserto de Sur",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a voz do SENHOR faz com as cervas?",
+      "explanation": "A voz do SENHOR faz as cervas terem filhotes.",
+      "bibleReference": "Salmos 29:9",
+      "answers": [
+        {
+          "text": "Faz com que tenham filhotes",
+          "isCorrect": true
+        },
+        {
+          "text": "Faz com que fujam para a floresta",
+          "isCorrect": false
+        },
+        {
+          "text": "Faz com que bebam das águas",
+          "isCorrect": false
+        },
+        {
+          "text": "Faz com que durmam",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Sobre o que todos falam no templo do SENHOR?",
+      "explanation": "O versículo diz que no templo dele todos falam de sua glória.",
+      "bibleReference": "Salmos 29:9",
+      "answers": [
+        {
+          "text": "De sua ira",
+          "isCorrect": false
+        },
+        {
+          "text": "De seus inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "De sua glória",
+          "isCorrect": true
+        },
+        {
+          "text": "De seus juízos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR se sentará para sempre?",
+      "explanation": "O versículo diz que o SENHOR se sentou sobre as muitas águas e se sentará como rei para sempre.",
+      "bibleReference": "Salmos 29:10",
+      "answers": [
+        {
+          "text": "Como juiz",
+          "isCorrect": false
+        },
+        {
+          "text": "Como pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Como guerreiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Como rei",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que o SENHOR abençoará o seu povo?",
+      "explanation": "O SENHOR dará força a seu povo e o abençoará com paz.",
+      "bibleReference": "Salmos 29:11",
+      "answers": [
+        {
+          "text": "Com riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Com paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Com vitórias",
+          "isCorrect": false
+        },
+        {
+          "text": "Com muitos filhos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

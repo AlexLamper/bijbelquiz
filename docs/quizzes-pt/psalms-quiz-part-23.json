@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 23",
+  "description": "Dez perguntas sobre Salmos 23: o SENHOR como pastor, o vale da sombra da morte, a mesa preparada e a casa do SENHOR.",
+  "slug": "psalms-quiz-part-23",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem é o pastor do salmista?",
+      "explanation": "O salmo começa dizendo que o SENHOR é o pastor do salmista e que nada lhe faltará.",
+      "bibleReference": "Salmos 23:1",
+      "answers": [
+        {
+          "text": "O rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Um sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Um profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "O SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde o SENHOR faz o salmista deitar?",
+      "explanation": "O versículo diz que ele o faz deitar em pastos verdes.",
+      "bibleReference": "Salmos 23:2",
+      "answers": [
+        {
+          "text": "Em tendas seguras",
+          "isCorrect": false
+        },
+        {
+          "text": "Em pastos verdes",
+          "isCorrect": true
+        },
+        {
+          "text": "Em montes altos",
+          "isCorrect": false
+        },
+        {
+          "text": "Em campos de trigo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde o SENHOR leva o salmista?",
+      "explanation": "O versículo diz que o SENHOR o leva a águas quietas.",
+      "bibleReference": "Salmos 23:2",
+      "answers": [
+        {
+          "text": "Para águas quietas",
+          "isCorrect": true
+        },
+        {
+          "text": "Para o deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o alto da montanha",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a cidade santa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quais caminhos o SENHOR guia o salmista?",
+      "explanation": "O SENHOR o guia pelos caminhos da justiça por seu nome.",
+      "bibleReference": "Salmos 23:3",
+      "answers": [
+        {
+          "text": "Pelos caminhos da riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelos caminhos da guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelos caminhos da justiça",
+          "isCorrect": true
+        },
+        {
+          "text": "Pelos caminhos da glória",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por qual vale o salmista pode andar sem temer mal algum?",
+      "explanation": "Ainda que ande pelo vale da sombra da morte, ele não temerá mal algum, porque o SENHOR está com ele.",
+      "bibleReference": "Salmos 23:4",
+      "answers": [
+        {
+          "text": "Pelo vale do choro",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo vale da sombra da morte",
+          "isCorrect": true
+        },
+        {
+          "text": "Pelo vale da decisão",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo vale dos gigantes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que consola o salmista?",
+      "explanation": "O salmista diz: tua vara e teu cajado me consolam.",
+      "bibleReference": "Salmos 23:4",
+      "answers": [
+        {
+          "text": "A espada e o escudo do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "A tenda e as ovelhas do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "A luz e o fogo do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "A vara e o cajado do SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde o SENHOR prepara uma mesa para o salmista?",
+      "explanation": "O versículo diz que o SENHOR prepara uma mesa diante dele, à vista de seus adversários.",
+      "bibleReference": "Salmos 23:5",
+      "answers": [
+        {
+          "text": "Na casa de seus pais",
+          "isCorrect": false
+        },
+        {
+          "text": "No alto de um monte",
+          "isCorrect": false
+        },
+        {
+          "text": "À vista de seus adversários",
+          "isCorrect": true
+        },
+        {
+          "text": "No meio do deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o SENHOR unge a cabeça do salmista?",
+      "explanation": "O salmista diz que o SENHOR unge a sua cabeça com azeite.",
+      "bibleReference": "Salmos 23:5",
+      "answers": [
+        {
+          "text": "Com azeite",
+          "isCorrect": true
+        },
+        {
+          "text": "Com água",
+          "isCorrect": false
+        },
+        {
+          "text": "Com mirra",
+          "isCorrect": false
+        },
+        {
+          "text": "Com vinho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que seguirá o salmista todos os dias de sua vida?",
+      "explanation": "Certamente o bem e a bondade o seguirão todos os dias de sua vida.",
+      "bibleReference": "Salmos 23:6",
+      "answers": [
+        {
+          "text": "Seus inimigos e seus medos",
+          "isCorrect": false
+        },
+        {
+          "text": "O bem e a bondade",
+          "isCorrect": true
+        },
+        {
+          "text": "A fome e a sede",
+          "isCorrect": false
+        },
+        {
+          "text": "Os rebanhos e a riqueza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o salmista habitará por muitos e muitos dias?",
+      "explanation": "O último versículo diz que ele habitará na casa do SENHOR por muitos e muitos dias.",
+      "bibleReference": "Salmos 23:6",
+      "answers": [
+        {
+          "text": "Numa tenda no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um palácio de reis",
+          "isCorrect": false
+        },
+        {
+          "text": "No alto de uma montanha",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa do SENHOR",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
