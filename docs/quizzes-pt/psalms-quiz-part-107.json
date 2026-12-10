@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 107",
+  "description": "Dez perguntas sobre Salmos 107: os resgatados pelo SENHOR no deserto, na prisão, na doença e no mar.",
+  "slug": "psalms-quiz-part-107",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De onde o salmo diz que o SENHOR ajuntou os resgatados?",
+      "explanation": "O versículo 3 diz que ele os ajuntou de todas as terras, do oriente e do ocidente, do norte e do sul.",
+      "bibleReference": "Salmos 107:3",
+      "answers": [
+        {
+          "text": "Somente das terras do oriente",
+          "isCorrect": false
+        },
+        {
+          "text": "Do oriente, ocidente, norte e sul",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente das terras do norte e do sul",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente das ilhas do mar e dos rios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como estavam os que andaram sem rumo no deserto?",
+      "explanation": "O salmo diz que estavam famintos e sedentos, e suas almas desfaleciam.",
+      "bibleReference": "Salmos 107:4-5",
+      "answers": [
+        {
+          "text": "Cheios de riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Protegidos por exércitos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doentes de febre",
+          "isCorrect": false
+        },
+        {
+          "text": "Famintos e sedentos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os resgatados fizeram em suas angústias, e ele os livrou?",
+      "explanation": "Eles clamaram ao SENHOR em suas angústias, e ele os livrou de suas aflições.",
+      "bibleReference": "Salmos 107:6",
+      "answers": [
+        {
+          "text": "Clamaram ao SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Pegaram em armas",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperaram em silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofereceram ouro aos governantes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os que estavam sentados em trevas estavam presos?",
+      "explanation": "Porque se rebelaram contra os mandamentos de Deus e rejeitaram o conselho do Altíssimo.",
+      "bibleReference": "Salmos 107:10-11",
+      "answers": [
+        {
+          "text": "Porque foram vendidos por seus próprios irmãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não conseguiram pagar uma grande dívida",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque se rebelaram contra os mandamentos de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque perderam uma guerra contra vizinhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR quebrou, segundo o versículo 16?",
+      "explanation": "Ele quebrou as portas de bronze e despedaçou os ferrolhos de ferro.",
+      "bibleReference": "Salmos 107:16",
+      "answers": [
+        {
+          "text": "Os muros da cidade e as suas torres altas",
+          "isCorrect": false
+        },
+        {
+          "text": "As colunas do templo e os seus altares",
+          "isCorrect": false
+        },
+        {
+          "text": "O trono do rei e o seu cetro de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "As portas de bronze e os ferrolhos de ferro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De que modo o SENHOR sarou os que estavam afligidos?",
+      "explanation": "O salmo diz que ele enviou sua palavra e os sarou.",
+      "bibleReference": "Salmos 107:20",
+      "answers": [
+        {
+          "text": "Enviou sua palavra",
+          "isCorrect": true
+        },
+        {
+          "text": "Enviou um anjo",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou-os lavar-se num rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Deu-lhes ervas do campo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece quando o SENHOR fala, segundo o salmo sobre os que descem ao mar?",
+      "explanation": "Quando ele fala, faz levantar tormentas de vento, que levanta as ondas.",
+      "bibleReference": "Salmos 107:25",
+      "answers": [
+        {
+          "text": "Surge uma coluna de fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Vem um terremoto",
+          "isCorrect": false
+        },
+        {
+          "text": "Levantam-se tormentas de vento",
+          "isCorrect": true
+        },
+        {
+          "text": "Aparece uma nuvem de trevas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde o SENHOR levou os que clamaram no mar, depois da calmaria?",
+      "explanation": "Ele os levou ao porto que queriam chegar.",
+      "bibleReference": "Salmos 107:30",
+      "answers": [
+        {
+          "text": "A uma ilha deserta",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao porto que queriam chegar",
+          "isCorrect": true
+        },
+        {
+          "text": "De volta ao lugar de partida",
+          "isCorrect": false
+        },
+        {
+          "text": "A uma terra estrangeira",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que o SENHOR torna o deserto?",
+      "explanation": "O salmo diz que ele torna o deserto em lagoa e a terra seca em nascentes de águas.",
+      "bibleReference": "Salmos 107:35",
+      "answers": [
+        {
+          "text": "Em lagoa",
+          "isCorrect": true
+        },
+        {
+          "text": "Em floresta",
+          "isCorrect": false
+        },
+        {
+          "text": "Em montanha",
+          "isCorrect": false
+        },
+        {
+          "text": "Em cidade fortificada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem, segundo o último versículo, deve prestar atenção a estas coisas?",
+      "explanation": "Quem é sábio deve prestar atenção a estas coisas e refletir nas bondades do SENHOR.",
+      "bibleReference": "Salmos 107:43",
+      "answers": [
+        {
+          "text": "Quem é rico",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem é governante",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem é viajante",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem é sábio",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

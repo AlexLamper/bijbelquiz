@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 105",
+  "description": "Dez perguntas sobre Salmos 105: a história do pacto com Abraão, José no Egito, as pragas e a saída do povo.",
+  "slug": "psalms-quiz-part-105",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o salmista manda fazer entre os povos?",
+      "explanation": "O versículo 1 diz: anunciai suas obras entre os povos.",
+      "bibleReference": "Salmos 105:1",
+      "answers": [
+        {
+          "text": "Construir altares ao SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Anunciar as obras do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Esconder o nome do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Escolher um novo rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o salmo, o pacto firmado com Abraão foi também um juramento a quem?",
+      "explanation": "O pacto foi firmado com Abraão, e o juramento foi feito a Isaque.",
+      "bibleReference": "Salmos 105:9",
+      "answers": [
+        {
+          "text": "Ló",
+          "isCorrect": false
+        },
+        {
+          "text": "Esaú",
+          "isCorrect": false
+        },
+        {
+          "text": "Ismael",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaque",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que terra o SENHOR disse que daria como porção de herança?",
+      "explanation": "O SENHOR disse: A ti darei a terra de Canaã, a porção de vossa herança.",
+      "bibleReference": "Salmos 105:11",
+      "answers": [
+        {
+          "text": "A terra de Canaã",
+          "isCorrect": true
+        },
+        {
+          "text": "A terra de Gileade",
+          "isCorrect": false
+        },
+        {
+          "text": "A terra de Basã",
+          "isCorrect": false
+        },
+        {
+          "text": "A terra de Sinar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o SENHOR enviou adiante do povo, e que foi vendido como escravo?",
+      "explanation": "O salmo diz que ele enviou um homem adiante deles: José, que foi vendido como escravo.",
+      "bibleReference": "Salmos 105:17",
+      "answers": [
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "José",
+          "isCorrect": true
+        },
+        {
+          "text": "Benjamim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Depois que o rei mandou soltar José, o que se diz que foi feito com ele?",
+      "explanation": "Foi posto como senhor de sua casa e por chefe de todos os seus bens.",
+      "bibleReference": "Salmos 105:20-21",
+      "answers": [
+        {
+          "text": "Foi mandado de volta à sua terra, com muitos presentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi feito sacerdote de todo o povo de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Recebeu uma cidade inteira para governar",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi posto como senhor de sua casa e chefe de todos os seus bens",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que terra o salmo diz que Jacó peregrinou?",
+      "explanation": "O versículo 23 diz que Israel entrou no Egito e que Jacó peregrinou na terra de Cam.",
+      "bibleReference": "Salmos 105:23",
+      "answers": [
+        {
+          "text": "Na terra de Moabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Na terra de Cam",
+          "isCorrect": true
+        },
+        {
+          "text": "Na terra de Sinar",
+          "isCorrect": false
+        },
+        {
+          "text": "Na terra de Gileade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o SENHOR enviou, depois de escolhê-los?",
+      "explanation": "O SENHOR enviou seu servo Moisés e a Arão, a quem tinha escolhido.",
+      "bibleReference": "Salmos 105:26",
+      "answers": [
+        {
+          "text": "Moisés e Arão",
+          "isCorrect": true
+        },
+        {
+          "text": "José e Jacó",
+          "isCorrect": false
+        },
+        {
+          "text": "Abraão e Isaque",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi e Samuel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com as águas da terra de Cam, segundo o salmo?",
+      "explanation": "O SENHOR transformou as águas deles em sangue e matou seus peixes.",
+      "bibleReference": "Salmos 105:29",
+      "answers": [
+        {
+          "text": "Secaram, e os peixes foram embora",
+          "isCorrect": false
+        },
+        {
+          "text": "Congelaram durante a noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram transformadas em sangue, e os peixes morreram",
+          "isCorrect": true
+        },
+        {
+          "text": "Transbordaram e inundaram os campos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que o SENHOR tornou as chuvas da terra deles?",
+      "explanation": "O SENHOR tornou suas chuvas em saraiva e pôs fogo ardente em sua terra.",
+      "bibleReference": "Salmos 105:32",
+      "answers": [
+        {
+          "text": "Em saraiva",
+          "isCorrect": true
+        },
+        {
+          "text": "Em neve",
+          "isCorrect": false
+        },
+        {
+          "text": "Em orvalho",
+          "isCorrect": false
+        },
+        {
+          "text": "Em lama",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando o povo pediu, o que o SENHOR fez vir?",
+      "explanation": "Eles pediram, e ele fez vir codornizes e os fartou com pão do céu.",
+      "bibleReference": "Salmos 105:40",
+      "answers": [
+        {
+          "text": "Serpentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Peixes do mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Cordeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Codornizes",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
