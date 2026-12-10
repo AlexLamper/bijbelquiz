@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 44",
+  "description": "Dez perguntas sobre Salmos 44: as obras de Deus contadas pelos pais, a confiança que não está no arco e a queixa do povo rejeitado que pede socorro.",
+  "slug": "psalms-quiz-part-44",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem contou a obra que Deus fez nos dias antigos?",
+      "explanation": "O salmista diz que os seus pais lhes contaram a obra que Deus fez nos seus dias, nos dias antigos.",
+      "bibleReference": "Salmos 44:1",
+      "answers": [
+        {
+          "text": "Os profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Os seus pais",
+          "isCorrect": true
+        },
+        {
+          "text": "Os reis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deus fez com as nações para plantar o seu povo?",
+      "explanation": "O salmista diz que, para plantá-los, Deus expulsou as nações com a sua própria mão.",
+      "bibleReference": "Salmos 44:2",
+      "answers": [
+        {
+          "text": "Expulsou-as com a sua própria mão",
+          "isCorrect": true
+        },
+        {
+          "text": "Fez uma aliança de paz com elas",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviou-lhes profetas e mensageiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperou que elas se arrependessem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que meios os antigos conquistaram a terra, segundo o versículo 3?",
+      "explanation": "O salmista diz que não foram as espadas deles nem o braço deles, mas a mão direita de Deus, o seu braço e a luz do seu rosto.",
+      "bibleReference": "Salmos 44:3",
+      "answers": [
+        {
+          "text": "Pelas espadas do seu exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela força do braço deles",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela astúcia dos seus chefes de guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela mão direita e pelo braço de Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A quem o salmista pede que Deus ordene salvações?",
+      "explanation": "O salmista diz a Deus: tu és meu Rei; ordena salvações a Jacó.",
+      "bibleReference": "Salmos 44:4",
+      "answers": [
+        {
+          "text": "A Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jacó",
+          "isCorrect": true
+        },
+        {
+          "text": "A Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "A Abraão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que o salmista diz não confiar?",
+      "explanation": "O salmista diz que a sua confiança não está no seu arco e que a sua espada não o salvará.",
+      "bibleReference": "Salmos 44:6",
+      "answers": [
+        {
+          "text": "No seu arco",
+          "isCorrect": true
+        },
+        {
+          "text": "No seu escudo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos seus cavalos",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos seus muros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por qual preço Deus vende o seu povo, segundo o versículo 12?",
+      "explanation": "O salmista diz a Deus que ele vende o seu povo ao preço de nada e não aumenta o seu valor.",
+      "bibleReference": "Salmos 44:12",
+      "answers": [
+        {
+          "text": "Por muita prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Por cem moedas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao preço de nada",
+          "isCorrect": true
+        },
+        {
+          "text": "Por um preço justo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Deus põe o seu povo entre as nações, segundo o versículo 14?",
+      "explanation": "O salmista diz que Deus os põe como provérbio de escárnio entre as nações, como balançar de cabeça entre os povos.",
+      "bibleReference": "Salmos 44:14",
+      "answers": [
+        {
+          "text": "Como exemplo de fidelidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Como provérbio de escárnio",
+          "isCorrect": true
+        },
+        {
+          "text": "Como senhores dos povos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o povo mais temido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o povo afirma sobre si mesmo, apesar de tudo o que veio sobre ele?",
+      "explanation": "O povo diz que tudo isso veio sobre eles, mas não se esqueceram de Deus nem traíram o seu pacto.",
+      "bibleReference": "Salmos 44:17",
+      "answers": [
+        {
+          "text": "Esqueceu-se de Deus e traiu o pacto",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltou o coração e se desviou do caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "Estendeu as mãos a outro deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Não se esqueceu de Deus nem traiu o pacto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde Deus afligiu o povo, segundo o versículo 19?",
+      "explanation": "O salmista diz que Deus os afligiu num lugar de chacais.",
+      "bibleReference": "Salmos 44:19",
+      "answers": [
+        {
+          "text": "Num lugar de chacais",
+          "isCorrect": true
+        },
+        {
+          "text": "Num lugar de leões",
+          "isCorrect": false
+        },
+        {
+          "text": "Num vale de pedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Num deserto de areia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o povo pede a Deus no último versículo?",
+      "explanation": "O povo pede que Deus se levante para socorrê-los e os resgate por sua bondade.",
+      "bibleReference": "Salmos 44:26",
+      "answers": [
+        {
+          "text": "Que destrua as cidades dos inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes dê um novo rei e um novo templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se levante e os resgate por sua bondade",
+          "isCorrect": true
+        },
+        {
+          "text": "Que lhes conceda muitos filhos e rebanhos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

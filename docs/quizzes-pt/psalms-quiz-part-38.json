@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 38",
+  "description": "Dez perguntas sobre Salmos 38: o pedido de um sofredor que reconhece seu pecado, as feridas, a solidão e o clamor por socorro.",
+  "slug": "psalms-quiz-part-38",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Segundo o título, o salmo de Davi é para quê?",
+      "explanation": "O título diz: Salmo de Davi, para lembrança.",
+      "bibleReference": "Salmos 38:1",
+      "answers": [
+        {
+          "text": "Para a festa",
+          "isCorrect": false
+        },
+        {
+          "text": "Para lembrança",
+          "isCorrect": true
+        },
+        {
+          "text": "Para o dia de sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a dedicação da casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista pede ao SENHOR no primeiro versículo?",
+      "explanation": "O salmista pede que o SENHOR não o repreenda em sua ira e não o castigue em seu furor.",
+      "bibleReference": "Salmos 38:1",
+      "answers": [
+        {
+          "text": "Que lhe dê riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o leve ao templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que destrua seus amigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não o repreenda em sua ira",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que atingiu o salmista, segundo o versículo 2?",
+      "explanation": "O salmista diz que as flechas do SENHOR o atingiram e que a sua mão pesou sobre ele.",
+      "bibleReference": "Salmos 38:2",
+      "answers": [
+        {
+          "text": "As flechas do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "As pedras dos inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "As espadas dos soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "As ondas do mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o salmista compara suas maldades?",
+      "explanation": "O salmista diz que suas maldades ultrapassam sua cabeça e são como carga pesada demais para ele.",
+      "bibleReference": "Salmos 38:4",
+      "answers": [
+        {
+          "text": "Com uma luz forte",
+          "isCorrect": false
+        },
+        {
+          "text": "Com folhas secas",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma carga pesada demais",
+          "isCorrect": true
+        },
+        {
+          "text": "Com um rio que seca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que fedem e estão apodrecidas, segundo o salmista?",
+      "explanation": "O salmista diz que suas feridas fedem e estão apodrecidas por ele ter sido tão tolo.",
+      "bibleReference": "Salmos 38:5",
+      "answers": [
+        {
+          "text": "Suas roupas",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus alimentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Suas lágrimas",
+          "isCorrect": false
+        },
+        {
+          "text": "Suas feridas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista diz que não está oculto ao SENHOR?",
+      "explanation": "O salmista diz ao SENHOR que todo o seu sofrimento está diante dele e que o seu gemido não lhe é oculto.",
+      "bibleReference": "Salmos 38:9",
+      "answers": [
+        {
+          "text": "O seu esconderijo",
+          "isCorrect": false
+        },
+        {
+          "text": "O seu gemido",
+          "isCorrect": true
+        },
+        {
+          "text": "A sua riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "Os seus planos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que fazem os amigos e companheiros do salmista?",
+      "explanation": "Seus amigos e companheiros observam de longe a sua calamidade, e os vizinhos ficam afastados.",
+      "bibleReference": "Salmos 38:11",
+      "answers": [
+        {
+          "text": "Observam de longe a sua calamidade",
+          "isCorrect": true
+        },
+        {
+          "text": "Visitam-no todos os dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Choram ao lado dele",
+          "isCorrect": false
+        },
+        {
+          "text": "Defendem-no diante dos inimigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o salmista diz estar diante dos que o insultam?",
+      "explanation": "O salmista diz que está como o surdo, que não ouve, e como o mudo, que não abre a boca.",
+      "bibleReference": "Salmos 38:13",
+      "answers": [
+        {
+          "text": "Como um guerreiro pronto para a batalha",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um pastor atento ao rebanho",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o surdo e como o mudo",
+          "isCorrect": true
+        },
+        {
+          "text": "Como uma árvore plantada junto à água",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que causa o salmista diz estar aflito?",
+      "explanation": "O salmista conta sua maldade e diz estar aflito por causa do seu pecado.",
+      "bibleReference": "Salmos 38:18",
+      "answers": [
+        {
+          "text": "Por causa da fome",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa do seu pecado",
+          "isCorrect": true
+        },
+        {
+          "text": "Por causa da guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da perda dos filhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o salmista chama o SENHOR no último versículo?",
+      "explanation": "No último versículo, o salmista pede que o SENHOR se apresse em seu socorro e o chama de salvação minha.",
+      "bibleReference": "Salmos 38:22",
+      "answers": [
+        {
+          "text": "Rocha minha",
+          "isCorrect": false
+        },
+        {
+          "text": "Pastor meu",
+          "isCorrect": false
+        },
+        {
+          "text": "Escudo meu",
+          "isCorrect": false
+        },
+        {
+          "text": "Salvação minha",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
