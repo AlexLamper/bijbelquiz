@@ -1,0 +1,242 @@
+{
+  "title": "Neemias Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Neemias 1: a notícia sobre Jerusalém, o choro de Neemias e sua oração de confissão.",
+  "slug": "nehemiah-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde Neemias estava quando Hanani lhe trouxe notícias?",
+      "explanation": "Neemias diz que estava na fortaleza de Susã, no mês de Quisleu, no ano vigésimo.",
+      "bibleReference": "Neemias 1:1",
+      "answers": [
+        {
+          "text": "Em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Na fortaleza de Susã",
+          "isCorrect": true
+        },
+        {
+          "text": "Na Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem veio com alguns homens de Judá falar com Neemias?",
+      "explanation": "Veio Hanani, um dos irmãos de Neemias, com alguns homens de Judá.",
+      "bibleReference": "Neemias 1:2",
+      "answers": [
+        {
+          "text": "Hacalias, seu pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Tobias",
+          "isCorrect": false
+        },
+        {
+          "text": "Zorobabel",
+          "isCorrect": false
+        },
+        {
+          "text": "Hanani, um de seus irmãos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual era a situação de Jerusalém, segundo a notícia?",
+      "explanation": "Disseram que o muro de Jerusalém estava fendido e suas portas queimadas a fogo.",
+      "bibleReference": "Neemias 1:3",
+      "answers": [
+        {
+          "text": "O muro estava fendido e as portas queimadas a fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "O muro estava intacto, mas o povo tinha fugido",
+          "isCorrect": false
+        },
+        {
+          "text": "A cidade estava cheia de gente próspera",
+          "isCorrect": false
+        },
+        {
+          "text": "O templo estava pronto, mas sem sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Neemias fez ao ouvir essas palavras?",
+      "explanation": "Neemias se sentou e chorou, ficou de luto por alguns dias, jejuou e orou diante do Deus dos céus.",
+      "bibleReference": "Neemias 1:4",
+      "answers": [
+        {
+          "text": "Partiu na mesma hora para Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediu tropas ao rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Sentou-se e chorou, fez luto, jejuou e orou",
+          "isCorrect": true
+        },
+        {
+          "text": "Convocou os homens de Judá para reconstruir o muro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem, segundo Neemias, o SENHOR guarda o pacto e a bondade?",
+      "explanation": "Neemias diz que o SENHOR guarda o pacto e a bondade aos que o amam e guardam seus mandamentos.",
+      "bibleReference": "Neemias 1:5",
+      "answers": [
+        {
+          "text": "A todos os que nascem em Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente aos sacerdotes e levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos que o amam e guardam seus mandamentos",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos que oferecem muitos sacrifícios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Ao confessar os pecados dos filhos de Israel, quem mais Neemias inclui entre os que pecaram?",
+      "explanation": "Neemias confessa: \"também eu e a casa de meu pai pecamos\".",
+      "bibleReference": "Neemias 1:6",
+      "answers": [
+        {
+          "text": "Ele mesmo e a casa de seu pai",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente os antigos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os governadores de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os que viviam em Susã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse a Moisés que faria se o povo transgredisse?",
+      "explanation": "Deus disse a Moisés: se transgredirem, ele os dispersará entre os povos.",
+      "bibleReference": "Neemias 1:8",
+      "answers": [
+        {
+          "text": "Enviar fome sobre toda a terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregar o templo aos inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Chamar outro povo para o seu lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "Dispersá-los entre os povos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Deus prometeu se o povo se convertesse a ele e guardasse seus mandamentos?",
+      "explanation": "Deus prometeu ajuntar os rejeitados, mesmo nos confins dos céus, e trazê-los ao lugar que escolheu para fazer habitar seu nome.",
+      "bibleReference": "Neemias 1:9",
+      "answers": [
+        {
+          "text": "Enviar um rei para governá-los",
+          "isCorrect": false
+        },
+        {
+          "text": "Ajuntá-los de onde estivessem e trazê-los ao lugar que escolheu para seu nome",
+          "isCorrect": true
+        },
+        {
+          "text": "Dar-lhes as riquezas das nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixá-los onde estivessem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que Deus resgatou o seu povo, segundo a oração?",
+      "explanation": "Neemias diz que Deus resgatou seus servos com grande poder e com mão forte.",
+      "bibleReference": "Neemias 1:10",
+      "answers": [
+        {
+          "text": "Com grande poder e mão forte",
+          "isCorrect": true
+        },
+        {
+          "text": "Com um exército numeroso",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a ajuda dos reis da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Com sinais no céu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era a função de Neemias na corte do rei?",
+      "explanation": "No final do capítulo Neemias diz que era copeiro do rei.",
+      "bibleReference": "Neemias 1:11",
+      "answers": [
+        {
+          "text": "Escriba do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Capitão do exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacerdote do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Copeiro do rei",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
