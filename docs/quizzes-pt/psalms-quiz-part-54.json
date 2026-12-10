@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 54",
+  "description": "Dez perguntas sobre Salmos 54: o pedido de socorro de Davi quando os zifeus o denunciaram a Saul e a confiança de que Deus o livra.",
+  "slug": "psalms-quiz-part-54",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem disse a Saul que Davi estava escondido entre eles?",
+      "explanation": "O cabeçalho diz que os zifeus vieram e disseram isso a Saul.",
+      "bibleReference": "Salmos 54:1",
+      "answers": [
+        {
+          "text": "Os filisteus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os zifeus",
+          "isCorrect": true
+        },
+        {
+          "text": "Os edomitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os amalequitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que meio o salmista pede que Deus o salve?",
+      "explanation": "O versículo 1 diz: Deus, salva-me por teu nome.",
+      "bibleReference": "Salmos 54:1",
+      "answers": [
+        {
+          "text": "Por sua espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Por seus anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por sua aliança",
+          "isCorrect": false
+        },
+        {
+          "text": "Por seu nome",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o salmista pede que Deus incline?",
+      "explanation": "O versículo 2 pede que Deus incline seus ouvidos aos dizeres de sua boca.",
+      "bibleReference": "Salmos 54:2",
+      "answers": [
+        {
+          "text": "Seu trono",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu braço",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus ouvidos",
+          "isCorrect": true
+        },
+        {
+          "text": "Seu rosto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem se levanta contra o salmista, segundo o versículo 3?",
+      "explanation": "O versículo 3 diz que estranhos se levantam contra ele.",
+      "bibleReference": "Salmos 54:3",
+      "answers": [
+        {
+          "text": "Estranhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Seus irmãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus amigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com quem o Senhor está, segundo o versículo 4?",
+      "explanation": "O versículo 4 diz que o Senhor está com aqueles que sustentam a sua alma.",
+      "bibleReference": "Salmos 54:4",
+      "answers": [
+        {
+          "text": "Com os reis das nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Com os zifeus e seus chefes",
+          "isCorrect": false
+        },
+        {
+          "text": "Com os sacerdotes do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com aqueles que sustentam a sua alma",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Deus fará aos que espiam o salmista?",
+      "explanation": "O versículo 5 diz que Deus retribuirá com o mal aos que o espiam.",
+      "bibleReference": "Salmos 54:5",
+      "answers": [
+        {
+          "text": "Perdoará a todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Retribuirá com o mal",
+          "isCorrect": true
+        },
+        {
+          "text": "Os abençoará",
+          "isCorrect": false
+        },
+        {
+          "text": "Os afastará em paz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o salmista oferecerá sacrifícios a Deus?",
+      "explanation": "O versículo 6 diz: De boa vontade eu te oferecerei sacrifícios.",
+      "bibleReference": "Salmos 54:6",
+      "answers": [
+        {
+          "text": "De boa vontade",
+          "isCorrect": true
+        },
+        {
+          "text": "Com tristeza",
+          "isCorrect": false
+        },
+        {
+          "text": "Por obrigação",
+          "isCorrect": false
+        },
+        {
+          "text": "Em segredo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o salmista louvará o nome do SENHOR?",
+      "explanation": "O versículo 6 diz que ele louvará o nome do SENHOR porque é bom.",
+      "bibleReference": "Salmos 54:6",
+      "answers": [
+        {
+          "text": "Porque é antigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque é temível",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque é bom",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque é secreto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quanta angústia o salmista diz que Deus o tem livrado?",
+      "explanation": "O versículo 7 diz que Deus o tem livrado de toda angústia.",
+      "bibleReference": "Salmos 54:7",
+      "answers": [
+        {
+          "text": "Da maior parte da angústia",
+          "isCorrect": false
+        },
+        {
+          "text": "De algumas angústias",
+          "isCorrect": false
+        },
+        {
+          "text": "Só da angústia da guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "De toda angústia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os olhos do salmista verão, segundo o versículo 7?",
+      "explanation": "O versículo 7 diz que seus olhos verão o fim de seus inimigos.",
+      "bibleReference": "Salmos 54:7",
+      "answers": [
+        {
+          "text": "A glória do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "O rosto de Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "O fim de seus inimigos",
+          "isCorrect": true
+        },
+        {
+          "text": "A terra de seus pais",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
