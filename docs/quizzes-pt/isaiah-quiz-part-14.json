@@ -1,0 +1,242 @@
+{
+  "title": "Isaías Quiz bíblico - Capítulo 14",
+  "description": "Dez perguntas sobre Isaías 14: a piedade do SENHOR por Jacó, o escárnio contra o rei da Babilônia, a queda do luminoso e as revelações sobre a Assíria e a Filisteia.",
+  "slug": "isaiah-quiz-part-14",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o SENHOR terá de Jacó, segundo o versículo 1?",
+      "explanation": "O versículo diz que o SENHOR terá piedade de Jacó e ainda escolherá Israel.",
+      "bibleReference": "Isaías 14:1",
+      "answers": [
+        {
+          "text": "Ira",
+          "isCorrect": false
+        },
+        {
+          "text": "Desprezo",
+          "isCorrect": false
+        },
+        {
+          "text": "Esquecimento",
+          "isCorrect": false
+        },
+        {
+          "text": "Piedade",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Contra quem se levantarão palavras de escárnio?",
+      "explanation": "O versículo diz que levantarão palavras de escárnio contra o rei da Babilônia.",
+      "bibleReference": "Isaías 14:4",
+      "answers": [
+        {
+          "text": "O rei da Assíria",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei da Babilônia",
+          "isCorrect": true
+        },
+        {
+          "text": "O rei do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei de Damasco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais árvores se alegram, dizendo que ninguém mais sobe contra elas para cortá-las?",
+      "explanation": "Os pinheiros e os cedros do Líbano se alegram porque, desde que ele caiu, ninguém mais sobe para cortá-los.",
+      "bibleReference": "Isaías 14:8",
+      "answers": [
+        {
+          "text": "As oliveiras e as figueiras",
+          "isCorrect": false
+        },
+        {
+          "text": "Os carvalhos e os salgueiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pinheiros e os cedros do Líbano",
+          "isCorrect": true
+        },
+        {
+          "text": "As palmeiras e as videiras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o Xeol fez levantar de seus tronos?",
+      "explanation": "O Xeol despertou os mortos e fez levantar de seus tronos todos os reis das nações.",
+      "bibleReference": "Isaías 14:9",
+      "answers": [
+        {
+          "text": "Todos os reis das nações",
+          "isCorrect": true
+        },
+        {
+          "text": "Todos os sacerdotes da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos os anciãos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos os profetas dos povos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o texto chama aquele que caiu do céu?",
+      "explanation": "O versículo diz: Como caíste do céu, ó luminoso, filho do amanhecer!",
+      "bibleReference": "Isaías 14:12",
+      "answers": [
+        {
+          "text": "Guardião, filho do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Luminoso, filho do amanhecer",
+          "isCorrect": true
+        },
+        {
+          "text": "Príncipe, senhor da noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Rei, filho da tempestade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que ele dizia em seu coração, segundo o versículo 13?",
+      "explanation": "Ele dizia que subiria ao céu e levantaria o seu trono acima das estrelas de Deus.",
+      "bibleReference": "Isaías 14:13",
+      "answers": [
+        {
+          "text": "Que construiria um templo no monte de Sião",
+          "isCorrect": false
+        },
+        {
+          "text": "Que reinaria sobre todas as cidades do mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que subiria ao céu e levantaria seu trono acima das estrelas",
+          "isCorrect": true
+        },
+        {
+          "text": "Que dominaria os mares e todos os rios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o SENHOR dos exércitos diz que quebrará em sua terra?",
+      "explanation": "O SENHOR diz que quebrará a Assíria em sua terra e a esmagará em suas montanhas.",
+      "bibleReference": "Isaías 14:25",
+      "answers": [
+        {
+          "text": "A Assíria",
+          "isCorrect": true
+        },
+        {
+          "text": "Edom",
+          "isCorrect": false
+        },
+        {
+          "text": "O Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Damasco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que ano veio a revelação dos versículos 28 a 32?",
+      "explanation": "O versículo diz que a revelação veio no ano em que o rei Acaz morreu.",
+      "bibleReference": "Isaías 14:28",
+      "answers": [
+        {
+          "text": "No ano em que o rei Uzias morreu",
+          "isCorrect": false
+        },
+        {
+          "text": "No ano em que Sargom tomou Asdode",
+          "isCorrect": false
+        },
+        {
+          "text": "No ano em que Ezequias adoeceu",
+          "isCorrect": false
+        },
+        {
+          "text": "No ano em que o rei Acaz morreu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que sairá da raiz da cobra, segundo o versículo 29?",
+      "explanation": "O texto diz que da raiz da cobra sairá uma víbora.",
+      "bibleReference": "Isaías 14:29",
+      "answers": [
+        {
+          "text": "Um leão",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma víbora",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma águia",
+          "isCorrect": false
+        },
+        {
+          "text": "Um escorpião",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem terá refúgio em Sião, segundo o versículo 32?",
+      "explanation": "O texto diz que o SENHOR fundou Sião e que nela os oprimidos de seu povo terão refúgio.",
+      "bibleReference": "Isaías 14:32",
+      "answers": [
+        {
+          "text": "Os reis das nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Os estrangeiros da Filisteia",
+          "isCorrect": false
+        },
+        {
+          "text": "Os moradores de Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Os oprimidos de seu povo",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

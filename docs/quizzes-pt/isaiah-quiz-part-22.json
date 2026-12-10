@@ -1,0 +1,242 @@
+{
+  "title": "Isaías Quiz bíblico - Capítulo 22",
+  "description": "Dez perguntas sobre Isaías 22: a revelação sobre o vale da visão, o povo que festeja em vez de chorar e o mordomo Sebna substituído por Eliaquim.",
+  "slug": "isaiah-quiz-part-22",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual é o título da revelação do versículo 1?",
+      "explanation": "O versículo começa: Revelação sobre o vale da visão.",
+      "bibleReference": "Isaías 22:1",
+      "answers": [
+        {
+          "text": "O deserto do mar",
+          "isCorrect": false
+        },
+        {
+          "text": "O monte de Sião",
+          "isCorrect": false
+        },
+        {
+          "text": "O vale de Refaim",
+          "isCorrect": false
+        },
+        {
+          "text": "O vale da visão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o falante diz que fará, por causa da destruição da filha do seu povo?",
+      "explanation": "O falante diz: chorarei amargamente; não insistais em me consolar.",
+      "bibleReference": "Isaías 22:4",
+      "answers": [
+        {
+          "text": "Cantará um cântico de vitória",
+          "isCorrect": false
+        },
+        {
+          "text": "Chorará amargamente",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedirá justiça ao rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugirá para o deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem tomou a aljava, segundo o versículo 6?",
+      "explanation": "O versículo diz que Elão tomou a aljava.",
+      "bibleReference": "Isaías 22:6",
+      "answers": [
+        {
+          "text": "Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Sebna",
+          "isCorrect": false
+        },
+        {
+          "text": "Elão",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuxe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o povo viu nos muros da cidade de Davi?",
+      "explanation": "O versículo diz que viram as brechas dos muros da cidade de Davi, que eram muitas.",
+      "bibleReference": "Isaías 22:9",
+      "answers": [
+        {
+          "text": "Muitas brechas",
+          "isCorrect": true
+        },
+        {
+          "text": "Torres novas",
+          "isCorrect": false
+        },
+        {
+          "text": "Portões de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Inscrições antigas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que o Senhor DEUS dos exércitos chamou naquele dia?",
+      "explanation": "O versículo diz que ele chamou ao choro, ao lamento, ao raspar de cabelos e ao vestir de saco.",
+      "bibleReference": "Isaías 22:12",
+      "answers": [
+        {
+          "text": "À alegria e ao festejo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao choro e ao lamento",
+          "isCorrect": true
+        },
+        {
+          "text": "À guerra contra Elão",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao silêncio e à espera",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o povo dizia, comendo carne e bebendo vinho?",
+      "explanation": "O versículo diz que eles diziam: Comamos e bebamos, porque amanhã morreremos!",
+      "bibleReference": "Isaías 22:13",
+      "answers": [
+        {
+          "text": "Oremos e jejuemos, pois o SENHOR nos ouvirá",
+          "isCorrect": false
+        },
+        {
+          "text": "Construamos os muros, pois o inimigo vem",
+          "isCorrect": false
+        },
+        {
+          "text": "Comamos e bebamos, porque amanhã morreremos",
+          "isCorrect": true
+        },
+        {
+          "text": "Louvemos o SENHOR, pois ele nos livrou",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que mordomo, administrador da casa real, o SENHOR mandou visitar?",
+      "explanation": "O versículo diz: Vai, visita este mordomo, Sebna, que administra a casa real.",
+      "bibleReference": "Isaías 22:15",
+      "answers": [
+        {
+          "text": "Sebna",
+          "isCorrect": true
+        },
+        {
+          "text": "Hilquias",
+          "isCorrect": false
+        },
+        {
+          "text": "Sargom",
+          "isCorrect": false
+        },
+        {
+          "text": "Amoz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o SENHOR chamará, como seu servo?",
+      "explanation": "O SENHOR diz que, naquele dia, chamará a seu servo Eliaquim, filho de Hilquias.",
+      "bibleReference": "Isaías 22:20",
+      "answers": [
+        {
+          "text": "Isaías, filho de Amoz",
+          "isCorrect": false
+        },
+        {
+          "text": "Hilquias, filho de Eliaquim",
+          "isCorrect": false
+        },
+        {
+          "text": "Sargom, rei da Assíria",
+          "isCorrect": false
+        },
+        {
+          "text": "Eliaquim, filho de Hilquias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR porá sobre o ombro de Eliaquim?",
+      "explanation": "O SENHOR diz que porá a chave da casa de Davi sobre o seu ombro.",
+      "bibleReference": "Isaías 22:22",
+      "answers": [
+        {
+          "text": "A coroa de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "A chave da casa de Davi",
+          "isCorrect": true
+        },
+        {
+          "text": "O cetro de Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "A espada do rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que o SENHOR compara Eliaquim, fincado em lugar firme?",
+      "explanation": "O SENHOR diz que o fincará como a um prego em um lugar firme.",
+      "bibleReference": "Isaías 22:23",
+      "answers": [
+        {
+          "text": "Uma rocha",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma coluna",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma árvore",
+          "isCorrect": false
+        },
+        {
+          "text": "Um prego",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
