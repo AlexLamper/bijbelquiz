@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 16",
+  "description": "Dez perguntas sobre Provérbios 16: os planos do coração, a sabedoria melhor que o ouro e a arrogância antes da queda.",
+  "slug": "proverbs-quiz-part-16",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Segundo o versículo 2, o que o SENHOR pesa, embora todos os caminhos do homem pareçam puros aos seus olhos?",
+      "explanation": "Provérbios 16:2 diz que todos os caminhos do homem são puros aos seus próprios olhos, mas o SENHOR pesa os espíritos.",
+      "bibleReference": "Provérbios 16:2",
+      "answers": [
+        {
+          "text": "Os tesouros dos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Os espíritos",
+          "isCorrect": true
+        },
+        {
+          "text": "As colheitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os reinos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 8, o que é melhor do que a abundância de rendas com injustiça?",
+      "explanation": "O versículo diz que é melhor o pouco com justiça do que a abundância de rendas com injustiça.",
+      "bibleReference": "Provérbios 16:8",
+      "answers": [
+        {
+          "text": "O pouco com preguiça",
+          "isCorrect": false
+        },
+        {
+          "text": "A prata sem sabedoria",
+          "isCorrect": false
+        },
+        {
+          "text": "Muito ouro com astúcia",
+          "isCorrect": false
+        },
+        {
+          "text": "O pouco com justiça",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem dirige os passos do homem, cujo coração planeja seu caminho?",
+      "explanation": "Provérbios 16:9 diz que o coração do homem planeja seu caminho, mas é o SENHOR que dirige seus passos.",
+      "bibleReference": "Provérbios 16:9",
+      "answers": [
+        {
+          "text": "O SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "O rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pais",
+          "isCorrect": false
+        },
+        {
+          "text": "O mensageiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o versículo 14 compara a ira do rei?",
+      "explanation": "A ira do rei é como mensageiros de morte, mas o homem sábio a apaziguará.",
+      "bibleReference": "Provérbios 16:14",
+      "answers": [
+        {
+          "text": "Com uma nuvem de chuva tardia",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um favo de mel",
+          "isCorrect": false
+        },
+        {
+          "text": "Com mensageiros de morte",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma cidade tomada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 16, o que é mais excelente do que a prata?",
+      "explanation": "Provérbios 16:16 diz que obter sabedoria é melhor do que o ouro e mais excelente do que a prata.",
+      "bibleReference": "Provérbios 16:16",
+      "answers": [
+        {
+          "text": "Obter muitos servos",
+          "isCorrect": false
+        },
+        {
+          "text": "Obter terras",
+          "isCorrect": false
+        },
+        {
+          "text": "Obter sabedoria",
+          "isCorrect": true
+        },
+        {
+          "text": "Obter honra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que vem antes da destruição, segundo o versículo 18?",
+      "explanation": "O versículo diz que antes da destruição vem a arrogância, e antes da queda vem a soberba de espírito.",
+      "bibleReference": "Provérbios 16:18",
+      "answers": [
+        {
+          "text": "A arrogância",
+          "isCorrect": true
+        },
+        {
+          "text": "A humildade",
+          "isCorrect": false
+        },
+        {
+          "text": "A sabedoria",
+          "isCorrect": false
+        },
+        {
+          "text": "A mansidão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 24, o que são as palavras suaves?",
+      "explanation": "Provérbios 16:24 diz que as palavras suaves são favo de mel, doces para a alma e remédio para os ossos.",
+      "bibleReference": "Provérbios 16:24",
+      "answers": [
+        {
+          "text": "Uma coroa de honra",
+          "isCorrect": false
+        },
+        {
+          "text": "Um fogo ardente",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma nuvem de chuva",
+          "isCorrect": false
+        },
+        {
+          "text": "Favo de mel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que acontece, segundo o versículo 25, com o caminho que parece direito ao homem?",
+      "explanation": "O versículo diz que há um caminho que parece direito ao homem, porém seu fim são caminhos de morte.",
+      "bibleReference": "Provérbios 16:25",
+      "answers": [
+        {
+          "text": "Seu fim é descanso e paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu fim são caminhos de morte",
+          "isCorrect": true
+        },
+        {
+          "text": "Seu fim é riqueza e honra",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu fim é uma vida longa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 31, o que são os cabelos grisalhos, caso se encontrem no caminho de justiça?",
+      "explanation": "Provérbios 16:31 diz que cabelos grisalhos são uma coroa de honra, caso se encontrem no caminho de justiça.",
+      "bibleReference": "Provérbios 16:31",
+      "answers": [
+        {
+          "text": "Uma coroa de honra",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sinal de tolice",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma torre forte",
+          "isCorrect": false
+        },
+        {
+          "text": "A força do jovem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 32, quem é melhor do que o valente?",
+      "explanation": "O versículo diz que é melhor o que demora para se irritar do que o valente.",
+      "bibleReference": "Provérbios 16:32",
+      "answers": [
+        {
+          "text": "O que toma muitos presentes",
+          "isCorrect": false
+        },
+        {
+          "text": "O que fala com ousadia",
+          "isCorrect": false
+        },
+        {
+          "text": "O que repete sua loucura",
+          "isCorrect": false
+        },
+        {
+          "text": "O que demora para se irritar",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

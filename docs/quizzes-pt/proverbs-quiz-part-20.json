@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 20",
+  "description": "Dez perguntas sobre Provérbios 20: o vinho zombador, o preguiçoso na ceifa, os pesos falsos e os cabelos brancos dos velhos.",
+  "slug": "proverbs-quiz-part-20",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Como o versículo 1 descreve o vinho?",
+      "explanation": "Provérbios 20:1 diz que o vinho é zombador e a bebida forte é causadora de alvoroços.",
+      "bibleReference": "Provérbios 20:1",
+      "answers": [
+        {
+          "text": "Fiel",
+          "isCorrect": false
+        },
+        {
+          "text": "Zombador",
+          "isCorrect": true
+        },
+        {
+          "text": "Prudente",
+          "isCorrect": false
+        },
+        {
+          "text": "Justo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o preguiçoso fará durante a ceifa, segundo o versículo 4?",
+      "explanation": "O versículo diz que o preguiçoso não lavra no inverno e por isso mendigará durante a ceifa, pois nada terá.",
+      "bibleReference": "Provérbios 20:4",
+      "answers": [
+        {
+          "text": "Colherá em abundância",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardará pão para o inverno",
+          "isCorrect": false
+        },
+        {
+          "text": "Pagará seus fiadores",
+          "isCorrect": false
+        },
+        {
+          "text": "Mendigará",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que é abominação ao SENHOR, segundo o versículo 10?",
+      "explanation": "Provérbios 20:10 diz que dois pesos e duas medidas, ambos são abominação ao SENHOR.",
+      "bibleReference": "Provérbios 20:10",
+      "answers": [
+        {
+          "text": "Dois pesos e duas medidas",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma balança de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "O sacrifício dos justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um presente em segredo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem fez o ouvido que ouve e o olho que vê, segundo o versículo 12?",
+      "explanation": "O versículo diz que o ouvido que ouve e o olho que vê, o SENHOR os fez ambos.",
+      "bibleReference": "Provérbios 20:12",
+      "answers": [
+        {
+          "text": "O rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pais",
+          "isCorrect": false
+        },
+        {
+          "text": "O SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Os sábios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que não empobreças, o que o versículo 13 manda não amar?",
+      "explanation": "Provérbios 20:13 diz: não ames ao sono, para que não empobreças; abre teus olhos, e te fartarás de pão.",
+      "bibleReference": "Provérbios 20:13",
+      "answers": [
+        {
+          "text": "O trabalho",
+          "isCorrect": false
+        },
+        {
+          "text": "O ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "O sono",
+          "isCorrect": true
+        },
+        {
+          "text": "O pão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que faz o comprador, segundo o versículo 14, quando vai embora?",
+      "explanation": "O versículo diz que o comprador afirma que o preço é ruim, mas quando vai embora, então se gaba.",
+      "bibleReference": "Provérbios 20:14",
+      "answers": [
+        {
+          "text": "Se gaba",
+          "isCorrect": true
+        },
+        {
+          "text": "Volta para pagar mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Pede perdão",
+          "isCorrect": false
+        },
+        {
+          "text": "Reclama com o rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece, segundo o versículo 20, a quem amaldiçoa o pai ou a mãe?",
+      "explanation": "Provérbios 20:20 diz que quem amaldiçoar o pai ou a mãe terá sua lâmpada apagada em trevas profundas.",
+      "bibleReference": "Provérbios 20:20",
+      "answers": [
+        {
+          "text": "Seus filhos serão bem-aventurados",
+          "isCorrect": false
+        },
+        {
+          "text": "Será honrado como os velhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus passos serão guiados pelo rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua lâmpada será apagada em trevas profundas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o versículo 22 manda esperar, em vez de dizer: Devolverei o mal?",
+      "explanation": "O versículo diz: Não digas: Devolverei o mal; espera pelo SENHOR, e ele te livrará.",
+      "bibleReference": "Provérbios 20:22",
+      "answers": [
+        {
+          "text": "Esperar o conselho do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperar pelo SENHOR, que te livrará",
+          "isCorrect": true
+        },
+        {
+          "text": "Esperar o fim do inverno",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperar que o vizinho te peça perdão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 25, o que é armadilha ao homem?",
+      "explanation": "Provérbios 20:25 diz que é armadilha ao homem prometer precipitadamente algo como sagrado e somente depois pensar na seriedade dos votos que fez.",
+      "bibleReference": "Provérbios 20:25",
+      "answers": [
+        {
+          "text": "Prometer precipitadamente algo como sagrado",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedir conselho antes de decidir",
+          "isCorrect": false
+        },
+        {
+          "text": "Cumprir à risca um voto",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar em segredo o que prometeu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 29, qual é a honra dos velhos?",
+      "explanation": "O versículo diz que a beleza dos jovens é sua força, e a honra dos velhos são seus cabelos brancos.",
+      "bibleReference": "Provérbios 20:29",
+      "answers": [
+        {
+          "text": "Seus filhos e netos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua grande riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua beleza de outros tempos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus cabelos brancos",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

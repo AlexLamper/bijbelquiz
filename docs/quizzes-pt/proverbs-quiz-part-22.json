@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 22",
+  "description": "Dez perguntas sobre Provérbios 22: o bom nome, o rico e o pobre, a instrução do menino e a defesa do pobre pelo SENHOR.",
+  "slug": "proverbs-quiz-part-22",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que é preferível a muitas riquezas, segundo o versículo 1?",
+      "explanation": "Provérbios 22:1 diz que é preferível ter um bom nome do que muitas riquezas.",
+      "bibleReference": "Provérbios 22:1",
+      "answers": [
+        {
+          "text": "Ter um trono",
+          "isCorrect": false
+        },
+        {
+          "text": "Ter muitos filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ter um campo grande",
+          "isCorrect": false
+        },
+        {
+          "text": "Ter um bom nome",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 2, quem fez o rico e o pobre?",
+      "explanation": "O versículo diz que o rico e o pobre se encontram, e que todos eles foram feitos pelo SENHOR.",
+      "bibleReference": "Provérbios 22:2",
+      "answers": [
+        {
+          "text": "O rei",
+          "isCorrect": false
+        },
+        {
+          "text": "O SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Os pais",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sábios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece, segundo o versículo 6, ao menino instruído em seu caminho, quando envelhecer?",
+      "explanation": "Provérbios 22:6 diz que, se o menino for instruído em seu caminho, até quando envelhecer não se desviará dele.",
+      "bibleReference": "Provérbios 22:6",
+      "answers": [
+        {
+          "text": "Voltará a ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Esquecerá a lição",
+          "isCorrect": false
+        },
+        {
+          "text": "Não se desviará dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedirá ajuda ao rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 7, de quem é servo quem toma emprestado?",
+      "explanation": "O versículo diz que o rico domina sobre os pobres e quem toma emprestado é servo daquele que empresta.",
+      "bibleReference": "Provérbios 22:7",
+      "answers": [
+        {
+          "text": "Daquele que empresta",
+          "isCorrect": true
+        },
+        {
+          "text": "Do rei da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Do pobre que recebe",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos sábios do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 9, por que será abençoado quem tem olhos bondosos?",
+      "explanation": "Provérbios 22:9 diz que quem tem olhos bondosos será abençoado, porque deu de seu pão ao pobre.",
+      "bibleReference": "Provérbios 22:9",
+      "answers": [
+        {
+          "text": "Porque honrou o rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque deu de seu pão ao pobre",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque instruiu o menino",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque guardou o conhecimento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece, segundo o versículo 10, quando se expulsa o zombador?",
+      "explanation": "O versículo diz que, expulso o zombador, a briga terminará, e cessarão a disputa e a vergonha.",
+      "bibleReference": "Provérbios 22:10",
+      "answers": [
+        {
+          "text": "A briga terminará",
+          "isCorrect": true
+        },
+        {
+          "text": "A riqueza aumentará",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei virá",
+          "isCorrect": false
+        },
+        {
+          "text": "O pobre será ajudado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que diz o preguiçoso, segundo o versículo 13?",
+      "explanation": "Provérbios 22:13 diz que o preguiçoso diz: Há um leão lá fora! Ele me matará nas ruas!",
+      "bibleReference": "Provérbios 22:13",
+      "answers": [
+        {
+          "text": "Há um ladrão na porta",
+          "isCorrect": false
+        },
+        {
+          "text": "Há um inverno rigoroso",
+          "isCorrect": false
+        },
+        {
+          "text": "Há um leão lá fora",
+          "isCorrect": true
+        },
+        {
+          "text": "Há uma cova no caminho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que mandará para longe a tolice amarrada ao coração do menino (versículo 15)?",
+      "explanation": "O versículo diz que a tolice está amarrada ao coração do menino, mas a vara da correção a mandará para longe dele.",
+      "bibleReference": "Provérbios 22:15",
+      "answers": [
+        {
+          "text": "A riqueza do pai",
+          "isCorrect": false
+        },
+        {
+          "text": "O conselho dos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "O silêncio dos sábios",
+          "isCorrect": false
+        },
+        {
+          "text": "A vara da correção",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fará, segundo o versículo 23, com os que roubam o pobre e o aflito?",
+      "explanation": "Provérbios 22:23 diz que o SENHOR defenderá a causa deles em juízo, e quanto aos que os roubam, ele lhes roubará a alma.",
+      "bibleReference": "Provérbios 22:23",
+      "answers": [
+        {
+          "text": "Lhes dará riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os porá diante dos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Lhes roubará a alma",
+          "isCorrect": true
+        },
+        {
+          "text": "Os instruirá na verdade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Diante de quem será posto o homem habilidoso em sua obra, segundo o versículo 29?",
+      "explanation": "O versículo diz que o homem habilidoso em sua obra será posto perante a face dos reis, e não diante de pessoas sem honra.",
+      "bibleReference": "Provérbios 22:29",
+      "answers": [
+        {
+          "text": "Diante dos juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "Perante a face dos reis",
+          "isCorrect": true
+        },
+        {
+          "text": "Diante dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Diante dos preguiçosos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

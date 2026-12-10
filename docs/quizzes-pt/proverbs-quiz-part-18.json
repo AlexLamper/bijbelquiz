@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 18",
+  "description": "Dez perguntas sobre Provérbios 18: o nome do SENHOR como torre forte, o poder da língua e o amigo mais chegado que um irmão.",
+  "slug": "proverbs-quiz-part-18",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o tolo deseja, em vez de ter prazer no entendimento (versículo 2)?",
+      "explanation": "Provérbios 18:2 diz que o tolo não tem prazer no entendimento, mas sim em revelar sua própria opinião.",
+      "bibleReference": "Provérbios 18:2",
+      "answers": [
+        {
+          "text": "Aprender com os sábios",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar silêncio diante dos outros",
+          "isCorrect": false
+        },
+        {
+          "text": "Buscar o conselho dos prudentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Revelar sua própria opinião",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 8, com o que se parecem as palavras do fofoqueiro?",
+      "explanation": "O versículo diz que as palavras do fofoqueiro são como alimentos deliciosos, que descem até o interior do ventre.",
+      "bibleReference": "Provérbios 18:8",
+      "answers": [
+        {
+          "text": "Com pedras no caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "Com alimentos deliciosos",
+          "isCorrect": true
+        },
+        {
+          "text": "Com espinhos na mão",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um fogo ardente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que é o nome do SENHOR, segundo o versículo 10?",
+      "explanation": "Provérbios 18:10 diz que o nome do SENHOR é uma torre forte, e o justo correrá até ele e ficará seguro.",
+      "bibleReference": "Provérbios 18:10",
+      "answers": [
+        {
+          "text": "Um escudo de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Um monte alto",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma torre forte",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma lâmpada acesa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que são comparados os bens do rico, em sua imaginação?",
+      "explanation": "O versículo 11 diz que os bens do rico são como uma cidade fortificada e como um muro alto em sua imaginação.",
+      "bibleReference": "Provérbios 18:11",
+      "answers": [
+        {
+          "text": "Com uma cidade fortificada",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma fonte de água viva",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma árvore de vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um tesouro escondido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se diz, no versículo 13, de quem responde antes de ouvir?",
+      "explanation": "Provérbios 18:13 diz que quem responde antes de ouvir age como tolo e causa vergonha para si.",
+      "bibleReference": "Provérbios 18:13",
+      "answers": [
+        {
+          "text": "É considerado prudente por todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Age como tolo e causa vergonha para si",
+          "isCorrect": true
+        },
+        {
+          "text": "Encontra o favor do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Ganha muitos amigos fiéis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que sustentará o homem quando doente, segundo o versículo 14?",
+      "explanation": "O versículo diz que o espírito do homem o sustentará quando doente, mas o espírito abatido, quem o levantará?",
+      "bibleReference": "Provérbios 18:14",
+      "answers": [
+        {
+          "text": "Seu espírito",
+          "isCorrect": true
+        },
+        {
+          "text": "Seus irmãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus conselheiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 17, o que acontece com quem primeiro apresenta sua causa?",
+      "explanation": "Provérbios 18:17 diz que quem primeiro mostra sua causa parece ser justo, somente até que outro venha e o investigue.",
+      "bibleReference": "Provérbios 18:17",
+      "answers": [
+        {
+          "text": "É logo condenado pelo rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Perde a causa de imediato",
+          "isCorrect": false
+        },
+        {
+          "text": "Parece justo até ser investigado",
+          "isCorrect": true
+        },
+        {
+          "text": "Recebe um presente do juiz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "No que estão a morte e a vida, segundo o versículo 21?",
+      "explanation": "O versículo diz que a morte e a vida estão no poder da língua.",
+      "bibleReference": "Provérbios 18:21",
+      "answers": [
+        {
+          "text": "Na mão do rei e dos grandes",
+          "isCorrect": false
+        },
+        {
+          "text": "No dinheiro dos ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos amigos mais chegados",
+          "isCorrect": false
+        },
+        {
+          "text": "No poder da língua",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 22, o que encontrou quem encontrou esposa?",
+      "explanation": "Provérbios 18:22 diz que quem encontrou esposa encontrou o bem e obteve o favor do SENHOR.",
+      "bibleReference": "Provérbios 18:22",
+      "answers": [
+        {
+          "text": "A ruína e a vergonha",
+          "isCorrect": false
+        },
+        {
+          "text": "Um tesouro e uma casa",
+          "isCorrect": false
+        },
+        {
+          "text": "O bem e o favor do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Prazer sem preocupação",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 24, quem é mais chegado que um irmão?",
+      "explanation": "O versículo diz que há um amigo mais chegado que um irmão.",
+      "bibleReference": "Provérbios 18:24",
+      "answers": [
+        {
+          "text": "Um vizinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Um amigo",
+          "isCorrect": true
+        },
+        {
+          "text": "Um servo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um mestre",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
