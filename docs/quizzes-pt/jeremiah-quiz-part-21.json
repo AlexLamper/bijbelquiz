@@ -1,0 +1,242 @@
+{
+  "title": "Jeremias Quiz bíblico - Capítulo 21",
+  "description": "Dez perguntas sobre Jeremias 21: o pedido do rei Zedequias, o caminho de vida e de morte e a palavra à casa de Davi.",
+  "slug": "jeremiah-quiz-part-21",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem era Sofonias, enviado pelo rei Zedequias a Jeremias?",
+      "explanation": "Zedequias enviou Pasur, filho de Malquias, e Sofonias, sacerdote, filho de Maaseias.",
+      "bibleReference": "Jeremias 21:1",
+      "answers": [
+        {
+          "text": "Rei de Judá, filho de Josias",
+          "isCorrect": false
+        },
+        {
+          "text": "Profeta, filho de Hilquias",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacerdote, filho de Maaseias",
+          "isCorrect": true
+        },
+        {
+          "text": "Comandante dos Caldeus, filho de Malquias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual rei estava fazendo guerra contra Judá, segundo o pedido enviado a Jeremias?",
+      "explanation": "Os enviados disseram que Nabucodonosor, rei da Babilônia, estava fazendo guerra contra eles.",
+      "bibleReference": "Jeremias 21:2",
+      "answers": [
+        {
+          "text": "Nabucodonosor, rei da Babilônia",
+          "isCorrect": true
+        },
+        {
+          "text": "Faraó, rei do Egito, e seu exército",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei de Edom e seu exército",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei de Tiro e seu exército",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR disse que faria com as armas de guerra que estavam nas mãos do povo?",
+      "explanation": "O SENHOR disse que viraria para trás as armas de guerra com que lutavam contra o rei da Babilônia e os Caldeus.",
+      "bibleReference": "Jeremias 21:4",
+      "answers": [
+        {
+          "text": "Abençoaria essas armas para vencerem os Caldeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Esconderia essas armas no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Multiplicaria essas armas",
+          "isCorrect": false
+        },
+        {
+          "text": "Viraria para trás essas armas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De que os moradores da cidade, homens e animais, morreriam?",
+      "explanation": "O SENHOR disse que feriria os moradores da cidade, homens e animais, e que morreriam de grande pestilência.",
+      "bibleReference": "Jeremias 21:6",
+      "answers": [
+        {
+          "text": "De um grande terremoto",
+          "isCorrect": false
+        },
+        {
+          "text": "De grande pestilência",
+          "isCorrect": true
+        },
+        {
+          "text": "De uma inundação",
+          "isCorrect": false
+        },
+        {
+          "text": "De uma seca de sete anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR pôs diante do povo?",
+      "explanation": "O SENHOR disse que punha diante do povo o caminho de vida e o caminho de morte.",
+      "bibleReference": "Jeremias 21:8",
+      "answers": [
+        {
+          "text": "O caminho de vida e o caminho de morte",
+          "isCorrect": true
+        },
+        {
+          "text": "O caminho de paz e o caminho de guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "O caminho de riqueza e o caminho de pobreza",
+          "isCorrect": false
+        },
+        {
+          "text": "O caminho de Judá e o caminho de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceria a quem saísse da cidade e se rendesse aos Caldeus?",
+      "explanation": "O SENHOR disse que quem saísse e se rendesse aos Caldeus viveria e teria sua vida como despojo.",
+      "bibleReference": "Jeremias 21:9",
+      "answers": [
+        {
+          "text": "Seria morto à espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria levado cativo ao Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Viveria e teria sua vida como despojo",
+          "isCorrect": true
+        },
+        {
+          "text": "Seria feito rei sobre a cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o rei da Babilônia faria com a cidade?",
+      "explanation": "O SENHOR disse que a cidade seria entregue nas mãos do rei de Babilônia, que a queimaria a fogo.",
+      "bibleReference": "Jeremias 21:10",
+      "answers": [
+        {
+          "text": "Faria dela sua capital",
+          "isCorrect": false
+        },
+        {
+          "text": "Queimaria a cidade a fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "A entregaria a Zedequias",
+          "isCorrect": false
+        },
+        {
+          "text": "A reconstruiria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR mandou a casa de Davi fazer de manhã?",
+      "explanation": "O SENHOR mandou a casa de Davi julgar de manhã com justiça e livrar a vítima de roubo da mão do opressor.",
+      "bibleReference": "Jeremias 21:12",
+      "answers": [
+        {
+          "text": "Oferecer sacrifícios no templo todas as manhãs",
+          "isCorrect": false
+        },
+        {
+          "text": "Construir uma muralha mais alta em volta da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviar tributo ao rei da Babilônia todo ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Julgar com justiça e livrar a vítima do opressor",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que o SENHOR compara sua ira, se a casa de Davi não agir com justiça?",
+      "explanation": "O SENHOR diz que sua ira sairia como fogo e incendiaria sem que houvesse quem a apagasse.",
+      "bibleReference": "Jeremias 21:12",
+      "answers": [
+        {
+          "text": "Com um fogo que ninguém apaga",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma inundação que cobre a cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um vento forte vindo do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma tempestade de granizo sobre a terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que dizem os que moram no vale, na rocha do planalto, contra os quais o SENHOR se volta?",
+      "explanation": "O SENHOR diz estar contra os que dizem: “Quem descerá contra nós? E quem entrará em nossas moradas?”",
+      "bibleReference": "Jeremias 21:13",
+      "answers": [
+        {
+          "text": "“O SENHOR nos livrará da espada.”",
+          "isCorrect": false
+        },
+        {
+          "text": "“Serviremos ao rei da Babilônia.”",
+          "isCorrect": false
+        },
+        {
+          "text": "“Quem descerá contra nós?”",
+          "isCorrect": true
+        },
+        {
+          "text": "“Edificaremos novas muralhas.”",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
