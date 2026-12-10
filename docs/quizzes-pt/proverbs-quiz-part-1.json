@@ -1,0 +1,242 @@
+{
+  "title": "Provérbios Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Provérbios 1: o propósito dos provérbios, o temor ao SENHOR, o aviso contra os pecadores e o grito da sabedoria.",
+  "slug": "proverbs-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De quem são os provérbios do versículo 1?",
+      "explanation": "O versículo diz: Provérbios de Salomão, filho de Davi, rei de Israel.",
+      "bibleReference": "Provérbios 1:1",
+      "answers": [
+        {
+          "text": "De Davi, filho de Jessé",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés, servo do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "De Salomão, filho de Davi",
+          "isCorrect": true
+        },
+        {
+          "text": "De Samuel, o profeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os provérbios dão aos simples?",
+      "explanation": "O versículo diz que os provérbios são para dar inteligência aos simples, e conhecimento e bom senso aos jovens.",
+      "bibleReference": "Provérbios 1:4",
+      "answers": [
+        {
+          "text": "Inteligência",
+          "isCorrect": true
+        },
+        {
+          "text": "Muitas riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Terras e rebanhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Honra e fama",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual é o princípio do conhecimento, segundo o versículo 7?",
+      "explanation": "O versículo diz que o temor ao SENHOR é o princípio do conhecimento.",
+      "bibleReference": "Provérbios 1:7",
+      "answers": [
+        {
+          "text": "O estudo das leis",
+          "isCorrect": false
+        },
+        {
+          "text": "A experiência dos anos",
+          "isCorrect": false
+        },
+        {
+          "text": "O conselho dos ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "O temor ao SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a instrução do pai e a doutrina da mãe serão, segundo o versículo 9?",
+      "explanation": "O versículo diz que serão um ornamento gracioso para a cabeça e colares para o pescoço.",
+      "bibleReference": "Provérbios 1:8-9",
+      "answers": [
+        {
+          "text": "Um fardo pesado sobre os ombros e o peito",
+          "isCorrect": false
+        },
+        {
+          "text": "Um ornamento para a cabeça e colares para o pescoço",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma armadura de guerra para o dia da batalha",
+          "isCorrect": false
+        },
+        {
+          "text": "Um tesouro escondido debaixo da terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os pecadores propõem fazer contra o inocente?",
+      "explanation": "Os pecadores dizem: Vem conosco; preparemos uma emboscada ao inocente sem razão.",
+      "bibleReference": "Provérbios 1:10-11",
+      "answers": [
+        {
+          "text": "Plantar uma vinha em terra distante",
+          "isCorrect": false
+        },
+        {
+          "text": "Construir uma cidade junto ao rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Preparar uma emboscada",
+          "isCorrect": true
+        },
+        {
+          "text": "Fazer um pacto de paz com o rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Diante da vista de quem é inútil estender a rede, segundo o versículo 17?",
+      "explanation": "O versículo diz que é inútil estender a rede diante da vista de todas as aves.",
+      "bibleReference": "Provérbios 1:17",
+      "answers": [
+        {
+          "text": "De todas as aves",
+          "isCorrect": true
+        },
+        {
+          "text": "De todos os peixes",
+          "isCorrect": false
+        },
+        {
+          "text": "De todas as feras",
+          "isCorrect": false
+        },
+        {
+          "text": "De todos os rebanhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde a sabedoria grita, segundo os versículos 20 e 21?",
+      "explanation": "O texto diz que a sabedoria grita pelas ruas e levanta sua voz nas praças.",
+      "bibleReference": "Provérbios 1:20-21",
+      "answers": [
+        {
+          "text": "No santuário do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "No deserto, longe da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas montanhas de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelas ruas e nas praças",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a sabedoria diz que fará quando os que a rejeitaram clamarem a ela na angústia?",
+      "explanation": "Ela diz que eles clamarão a ela, mas que ela não responderá.",
+      "bibleReference": "Provérbios 1:27-28",
+      "answers": [
+        {
+          "text": "Responderá depressa",
+          "isCorrect": false
+        },
+        {
+          "text": "Não responderá",
+          "isCorrect": true
+        },
+        {
+          "text": "Os perdoará",
+          "isCorrect": false
+        },
+        {
+          "text": "Lhes dará tesouros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Do que comerão os que odiaram o conhecimento?",
+      "explanation": "O versículo diz que comerão do fruto do seu próprio caminho.",
+      "bibleReference": "Provérbios 1:29-31",
+      "answers": [
+        {
+          "text": "Do fruto da sabedoria dos sábios",
+          "isCorrect": false
+        },
+        {
+          "text": "Do pão da casa dos justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Do trigo dos campos férteis",
+          "isCorrect": false
+        },
+        {
+          "text": "Do fruto do seu próprio caminho",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem habitará em segurança, segundo o último versículo?",
+      "explanation": "O versículo diz que aquele que ouvir a sabedoria habitará em segurança e estará tranquilo do temor do mal.",
+      "bibleReference": "Provérbios 1:33",
+      "answers": [
+        {
+          "text": "Aquele que ouvir a sabedoria",
+          "isCorrect": true
+        },
+        {
+          "text": "Aquele que juntar riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquele que tiver muitos filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquele que fugir da cidade",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

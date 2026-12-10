@@ -1,0 +1,242 @@
+{
+  "title": "Salmos Quiz bíblico - Capítulo 147",
+  "description": "Dez perguntas sobre Salmos 147: o louvor ao SENHOR que cura os de coração partido, conta as estrelas, cobre o céu de nuvens e fala a Jacó.",
+  "slug": "psalms-quiz-part-147",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o SENHOR edifica e o que ele ajunta?",
+      "explanation": "O salmo diz que o SENHOR edifica Jerusalém e ajunta os dispersos de Israel.",
+      "bibleReference": "Salmos 147:2",
+      "answers": [
+        {
+          "text": "Edifica Jerusalém e ajunta os dispersos de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Edifica Belém e reúne os rebanhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Edifica o templo e reúne os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Edifica Babilônia e reúne os cativos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR faz com os de coração partido?",
+      "explanation": "O salmo diz que ele sara os de coração partido e os cura de suas dores.",
+      "bibleReference": "Salmos 147:3",
+      "answers": [
+        {
+          "text": "Repreende-os e os manda embora",
+          "isCorrect": false
+        },
+        {
+          "text": "Esquece-os e os deixa sozinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Põe-nos diante dos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Sara-os e cura suas dores",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR conta e chama pelos nomes?",
+      "explanation": "O salmo diz que ele conta o número das estrelas e chama todas elas pelos seus nomes.",
+      "bibleReference": "Salmos 147:4",
+      "answers": [
+        {
+          "text": "Os montes",
+          "isCorrect": false
+        },
+        {
+          "text": "As estrelas",
+          "isCorrect": true
+        },
+        {
+          "text": "As nuvens",
+          "isCorrect": false
+        },
+        {
+          "text": "Os rebanhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR faz com os mansos?",
+      "explanation": "O salmo diz que o SENHOR levanta os mansos e abate os perversos até a terra.",
+      "bibleReference": "Salmos 147:6",
+      "answers": [
+        {
+          "text": "Abate-os até a terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixa-os dispersos",
+          "isCorrect": false
+        },
+        {
+          "text": "Levanta-os",
+          "isCorrect": true
+        },
+        {
+          "text": "Põe-nos na prisão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR cobre com nuvens?",
+      "explanation": "O salmo diz que ele cobre o céu com nuvens e prepara chuva para a terra.",
+      "bibleReference": "Salmos 147:8",
+      "answers": [
+        {
+          "text": "A terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Os montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "O céu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem recebe alimento do SENHOR quando clama, além do gado?",
+      "explanation": "O salmo diz que ele dá ao gado seu pasto e também aos filhos dos corvos, quando clamam.",
+      "bibleReference": "Salmos 147:9",
+      "answers": [
+        {
+          "text": "Os filhos dos corvos",
+          "isCorrect": true
+        },
+        {
+          "text": "Os filhos dos leões",
+          "isCorrect": false
+        },
+        {
+          "text": "Os filhos das águias",
+          "isCorrect": false
+        },
+        {
+          "text": "Os filhos das pombas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem o SENHOR se agrada?",
+      "explanation": "O salmo diz que o SENHOR se agrada dos que o temem, daqueles que esperam por sua bondade.",
+      "bibleReference": "Salmos 147:11",
+      "answers": [
+        {
+          "text": "Dos que confiam na força do cavalo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos que correm mais rápido que todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos que o temem e esperam por sua bondade",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos mais fortes entre os homens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR dá às fronteiras de Jerusalém?",
+      "explanation": "O salmo diz que ele dá paz às fronteiras e farta o povo com o melhor trigo.",
+      "bibleReference": "Salmos 147:14",
+      "answers": [
+        {
+          "text": "Muralhas altas",
+          "isCorrect": false
+        },
+        {
+          "text": "Paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Guardas armados",
+          "isCorrect": false
+        },
+        {
+          "text": "Grandes exércitos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que o salmo compara a neve que o SENHOR dá?",
+      "explanation": "O salmo diz que ele dá a neve como a lã e espalha a geada como a cinza.",
+      "bibleReference": "Salmos 147:16",
+      "answers": [
+        {
+          "text": "À lã",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao linho",
+          "isCorrect": false
+        },
+        {
+          "text": "À areia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao sal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o SENHOR declara suas palavras, seus estatutos e seus juízos?",
+      "explanation": "O salmo diz que ele declara suas palavras, estatutos e juízos a Jacó e a Israel, e que não fez assim a nenhuma outra nação.",
+      "bibleReference": "Salmos 147:19-20",
+      "answers": [
+        {
+          "text": "A todas as nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos reis da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jacó e a Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos anjos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
