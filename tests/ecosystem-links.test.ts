@@ -8,6 +8,7 @@ import {
   studieLinkForPassage,
   STUDIE_PROMO_CODE,
   STUDIE_PROMO_EXPIRES_AT,
+  studieBookHref,
   studiePricingHref,
   studiePromo,
   studieReadHref,
@@ -170,4 +171,15 @@ test('the pricing link goes to the subscription page with the attribution', () =
   assert.equal(url.origin, 'https://www.bijbelstudie.io');
   assert.equal(url.pathname, '/abonnement');
   assert.equal(url.searchParams.get('utm_medium'), 'interstitial_offer');
+});
+
+test('book pages link to BijbelStudie /bijbelboeken/<slug> with its own slugs', () => {
+  assert.equal(studieBookHref('GEN'), 'https://www.bijbelstudie.io/bijbelboeken/genesis');
+  assert.equal(studieBookHref('1COR'), 'https://www.bijbelstudie.io/bijbelboeken/1-corinthiers');
+  assert.equal(studieBookHref('HEB'), 'https://www.bijbelstudie.io/bijbelboeken/hebreeen');
+  // Any spelling book-canon knows resolves too.
+  assert.equal(studieBookHref('Matteüs'), 'https://www.bijbelstudie.io/bijbelboeken/mattheus');
+  assert.equal(studieBookHref('Haggaï'), 'https://www.bijbelstudie.io/bijbelboeken/haggai');
+  assert.equal(studieBookHref('Onbekend'), null);
+  assert.equal(studieBookHref(null), null);
 });

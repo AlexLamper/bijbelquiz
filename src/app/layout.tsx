@@ -8,6 +8,7 @@ import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { Analytics } from "@vercel/analytics/next";
 import { getSiteConfig, isNlSite } from "@/config/site";
 import { getDefaultLocale, t, tList } from "@/i18n";
+import { AL_DESIGN_URL } from "@/lib/ecosystem-links";
 
 // The two faces of the 2.0 design: Nunito for all UI text, Fredoka 600 for
 // titles. `globals.css` maps them onto `font-sans` and `font-display`.
@@ -81,10 +82,14 @@ export default function RootLayout({
 }>) {
   const site = getSiteConfig();
   // bijbelstudie.io and bijbelapi.com are Dutch-language sister sites; only the
-  // NL site links to them.
-  const sisterSites = isNlSite()
-    ? ["https://www.bijbelstudie.io", "https://www.bijbelapi.com"]
-    : [];
+  // NL site links to them. They are NOT `sameAs`: that property says "the same
+  // entity", and they are other products of the same publisher, AL Design,
+  // which is said through `parentOrganization` instead (both builds).
+  const publisher = {
+    "@type": "Organization",
+    "name": "AL Design",
+    "url": AL_DESIGN_URL,
+  };
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -103,7 +108,6 @@ export default function RootLayout({
           "url": "https://www.bijbelapi.com"
         }
       ],
-      "sameAs": sisterSites,
     }),
     "potentialAction": {
       "@type": "SearchAction",
@@ -116,7 +120,7 @@ export default function RootLayout({
     "@type": "Organization",
     "name": site.brand,
     "url": site.baseUrl,
-    ...(isNlSite() && { "sameAs": sisterSites }),
+    "parentOrganization": publisher,
     "knowsAbout": tList("meta.knowsAbout")
   };
 

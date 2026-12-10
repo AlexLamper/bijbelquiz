@@ -14,7 +14,7 @@ import StudieLink from '@/components/StudieLink';
 import { connectDB, Quiz } from '@/database';
 import { authOptions } from '@/lib/auth';
 import { bookByCode } from '@/lib/bible-books';
-import { passageFromBookName } from '@/lib/ecosystem-links';
+import { passageFromBookName, studieBookHref } from '@/lib/ecosystem-links';
 import { getFreeQuizAllowanceForUser } from '@/lib/free-quiz-limit-server';
 import { loadBrowseCatalogue } from '@/lib/quiz-browse';
 import { resolveQuizImageUrl } from '@/lib/quiz-image';
@@ -188,6 +188,9 @@ export default async function QuizLandingPage({ params }: PageProps) {
   const span = passage && bookCode ? verseSpan(questions, bookCode, passage.chapter) : null;
   const passageTitle = passage ? (span ? `${passageBook?.title ?? passage.book} ${span}` : passageLabel) : null;
   const studiePassage = passage ? passageFromBookName(passage.book, passage.chapter) : null;
+  // The whole book on BijbelStudie (NL only: it is a Dutch sister site).
+  const studieBookName = bookCode ? bookByCode(bookCode)?.title ?? null : null;
+  const studieBookUrl = isNlSite() && studieBookName ? studieBookHref(bookCode) : null;
 
   const reference = card?.reference ?? passageLabel;
   const kicker = book && reference ? t('pagesBody.quiz.kickerAbout', { reference }) : t('pagesBody.quiz.kickerCategory', { category });
@@ -330,6 +333,19 @@ export default async function QuizLandingPage({ params }: PageProps) {
                 )}
               </div>
             </section>
+          )}
+
+          {studieBookUrl && studieBookName && (
+            <p className="m-0 px-1 text-sm font-semibold leading-[21px] text-ink-muted">
+              <a
+                href={studieBookUrl}
+                rel="noopener"
+                data-analytics-id="studie.quiz_detail_book"
+                className="font-bold text-lapis no-underline hover:text-lapis-edge"
+              >
+                {t('pagesBody.quiz.studieBook', { book: studieBookName })}
+              </a>
+            </p>
           )}
 
           {groupTitle && listed.length > 0 && (
