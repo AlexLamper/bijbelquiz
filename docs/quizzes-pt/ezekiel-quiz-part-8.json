@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Ezequiel 8: a visão em Jerusalém: a imagem do ciúme, os ídolos pintados na parede, as mulheres chorando a Tamuz e os homens voltados ao sol.",
+  "slug": "ezekiel-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem estava sentado diante de Ezequiel, em sua casa, quando a mão do Senhor DEUS caiu sobre ele?",
+      "explanation": "O versículo diz que Ezequiel estava sentado em sua casa e os anciãos de Judá estavam sentados diante dele.",
+      "bibleReference": "Ezequiel 8:1",
+      "answers": [
+        {
+          "text": "Os sacerdotes de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anciãos de Judá",
+          "isCorrect": true
+        },
+        {
+          "text": "Os príncipes dos exilados",
+          "isCorrect": false
+        },
+        {
+          "text": "Os profetas de Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Ezequiel foi levado a Jerusalém, em visões de Deus?",
+      "explanation": "O versículo diz que foi tomado pelos cabelos da cabeça, e o espírito o levantou entre a terra e o céu e o trouxe a Jerusalém.",
+      "bibleReference": "Ezequiel 8:3",
+      "answers": [
+        {
+          "text": "Num carro de fogo vindo do norte",
+          "isCorrect": false
+        },
+        {
+          "text": "Caminhando junto com os anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Num barco pelo rio Quebar",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelos cabelos, entre a terra e o céu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde Ezequiel viu a imagem do ciúme?",
+      "explanation": "O versículo diz que a imagem do ciúme estava ao lado norte, junto à porta do altar, na entrada.",
+      "bibleReference": "Ezequiel 8:5",
+      "answers": [
+        {
+          "text": "Ao lado norte, junto à porta do altar",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao lado sul, junto ao pórtico",
+          "isCorrect": false
+        },
+        {
+          "text": "No oriente, junto ao templo",
+          "isCorrect": false
+        },
+        {
+          "text": "No oeste, dentro de uma câmara",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Ezequiel encontrou ao cavar na parede?",
+      "explanation": "O versículo diz que, quando Ezequiel cavou na parede, havia uma porta.",
+      "bibleReference": "Ezequiel 8:8",
+      "answers": [
+        {
+          "text": "Um tesouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma escada",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma porta",
+          "isCorrect": true
+        },
+        {
+          "text": "Um altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que estava pintado na parede ao redor?",
+      "explanation": "O versículo diz que estavam pintados na parede toda figura de répteis, animais abomináveis e todos os ídolos da casa de Israel.",
+      "bibleReference": "Ezequiel 8:10",
+      "answers": [
+        {
+          "text": "Répteis, animais abomináveis e ídolos",
+          "isCorrect": true
+        },
+        {
+          "text": "Anjos e querubins com asas abertas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cenas de batalhas entre os reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Reis e profetas da casa de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem estava no meio dos setenta anciãos, cada um com seu incensário?",
+      "explanation": "O versículo diz que Jazanias filho de Safã estava no meio dos setenta anciãos.",
+      "bibleReference": "Ezequiel 8:11",
+      "answers": [
+        {
+          "text": "Jazanias filho de Buzi",
+          "isCorrect": false
+        },
+        {
+          "text": "Joaquim filho de Safã",
+          "isCorrect": false
+        },
+        {
+          "text": "Safã filho de Jazanias",
+          "isCorrect": false
+        },
+        {
+          "text": "Jazanias filho de Safã",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que diziam os anciãos nas trevas, em suas câmaras pintadas?",
+      "explanation": "Eles diziam: O SENHOR não nos vê; o SENHOR abandonou a terra.",
+      "bibleReference": "Ezequiel 8:12",
+      "answers": [
+        {
+          "text": "O SENHOR nos protegerá",
+          "isCorrect": false
+        },
+        {
+          "text": "O SENHOR não nos vê",
+          "isCorrect": true
+        },
+        {
+          "text": "O SENHOR já perdoou nossos pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "O SENHOR voltará em breve",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem as mulheres estavam chorando, à entrada da porta da casa do SENHOR?",
+      "explanation": "O versículo diz que havia ali mulheres sentadas, chorando a Tamuz.",
+      "bibleReference": "Ezequiel 8:14",
+      "answers": [
+        {
+          "text": "A Baal",
+          "isCorrect": false
+        },
+        {
+          "text": "A Dagom",
+          "isCorrect": false
+        },
+        {
+          "text": "A Tamuz",
+          "isCorrect": true
+        },
+        {
+          "text": "A Moloque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para quem os cerca de vinte e cinco homens se prostravam, ao oriente?",
+      "explanation": "O versículo diz que eles estavam com as costas voltadas ao templo e se prostravam ao oriente, para o sol.",
+      "bibleReference": "Ezequiel 8:16",
+      "answers": [
+        {
+          "text": "Para a lua",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o sol",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Deus diz que fará se gritarem em seus ouvidos com alta voz?",
+      "explanation": "Deus diz que não poupará nem terá compaixão e que, ainda que gritem em seus ouvidos, não os ouvirá.",
+      "bibleReference": "Ezequiel 8:18",
+      "answers": [
+        {
+          "text": "Não os ouvirá",
+          "isCorrect": true
+        },
+        {
+          "text": "Os ouvirá e os perdoará",
+          "isCorrect": false
+        },
+        {
+          "text": "Os ouvirá e os levará de volta",
+          "isCorrect": false
+        },
+        {
+          "text": "Os ouvirá se oferecerem sacrifícios",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
