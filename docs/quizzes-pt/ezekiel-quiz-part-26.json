@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 26",
+  "description": "Dez perguntas sobre Ezequiel 26: a profecia contra Tiro, a invasão de Nabucodonosor e a lamentação dos príncipes do mar.",
+  "slug": "ezekiel-quiz-part-26",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Tiro disse sobre Jerusalém?",
+      "explanation": "Tiro disse: Ha, ha!, quebrada está a porta das nações; agora que ela está assolada, eu me encherei de riquezas.",
+      "bibleReference": "Ezequiel 26:2",
+      "answers": [
+        {
+          "text": "Que a porta das nações estava quebrada",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Jerusalém seria sua aliada",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o templo era belo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jerusalém venceria a guerra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR comparou as nações que viriam contra Tiro?",
+      "explanation": "O SENHOR disse que faria subir contra Tiro muitas nações, tal como o mar faz subir suas ondas.",
+      "bibleReference": "Ezequiel 26:3",
+      "answers": [
+        {
+          "text": "A um enxame de gafanhotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Às ondas que o mar faz subir",
+          "isCorrect": true
+        },
+        {
+          "text": "A um rio que transborda",
+          "isCorrect": false
+        },
+        {
+          "text": "A uma nuvem de poeira",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que o SENHOR deixaria Tiro, depois de varrer seu pó?",
+      "explanation": "O SENHOR disse que a deixaria como uma rocha exposta.",
+      "bibleReference": "Ezequiel 26:4",
+      "answers": [
+        {
+          "text": "Como um campo de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um poço seco",
+          "isCorrect": false
+        },
+        {
+          "text": "Como uma rocha exposta",
+          "isCorrect": true
+        },
+        {
+          "text": "Como uma floresta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que serviria Tiro depois de destruída?",
+      "explanation": "O SENHOR disse que ela serviria para estender redes no meio do mar.",
+      "bibleReference": "Ezequiel 26:5",
+      "answers": [
+        {
+          "text": "Para guardar rebanhos de ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Para plantar vinhas e figueiras",
+          "isCorrect": false
+        },
+        {
+          "text": "Para armazenar trigo e azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Para estender redes no meio do mar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem o SENHOR disse que traria do norte contra Tiro?",
+      "explanation": "O SENHOR disse que traria do norte Nabucodonosor, rei da Babilônia, rei de reis, com cavalos, carruagens, cavaleiros, tropas e muito povo.",
+      "bibleReference": "Ezequiel 26:7",
+      "answers": [
+        {
+          "text": "O faraó do Egito, com seus carros",
+          "isCorrect": false
+        },
+        {
+          "text": "Nabucodonosor, rei da Babilônia",
+          "isCorrect": true
+        },
+        {
+          "text": "O rei da Assíria, com seu exército",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei de Sidom, com seus navios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que seria feito com os muros e as torres de Tiro?",
+      "explanation": "O texto diz que aríetes bateriam contra os muros e que ele derrubaria as torres com suas espadas.",
+      "bibleReference": "Ezequiel 26:9",
+      "answers": [
+        {
+          "text": "Seriam reforçados",
+          "isCorrect": false
+        },
+        {
+          "text": "Seriam pintados",
+          "isCorrect": false
+        },
+        {
+          "text": "Seriam doados ao rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Seriam derrubados",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que deixaria de ser ouvido em Tiro?",
+      "explanation": "O SENHOR disse que faria cessar o ruído de suas canções e que o som de suas harpas não seria mais ouvido.",
+      "bibleReference": "Ezequiel 26:13",
+      "answers": [
+        {
+          "text": "O som das trombetas",
+          "isCorrect": false
+        },
+        {
+          "text": "O grito dos soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "O som de suas harpas",
+          "isCorrect": true
+        },
+        {
+          "text": "O sino do templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os príncipes do mar fariam ao saber da queda de Tiro?",
+      "explanation": "Eles descerão de seus tronos, tirarão seus mantos e despirão suas roupas bordadas.",
+      "bibleReference": "Ezequiel 26:16",
+      "answers": [
+        {
+          "text": "Desceriam de seus tronos e tirariam seus mantos",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandariam socorro a Tiro com navios",
+          "isCorrect": false
+        },
+        {
+          "text": "Celebrariam a queda de Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Construiriam novos navios de guerra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que lamentação os príncipes do mar levantariam por Tiro?",
+      "explanation": "Eles diriam: Como pereceste tu, povoada dos mares, famosa cidade, que foi forte no mar.",
+      "bibleReference": "Ezequiel 26:17",
+      "answers": [
+        {
+          "text": "Como cresceste, cidade abençoada",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem nos livrará de Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Como pereceste tu, povoada dos mares",
+          "isCorrect": true
+        },
+        {
+          "text": "Onde estão os teus deuses",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o SENHOR disse que poria Tiro, para que não fosse mais habitada?",
+      "explanation": "O SENHOR disse que a faria descer com os que descem à cova e a poria nas profundezas da terra.",
+      "bibleReference": "Ezequiel 26:20",
+      "answers": [
+        {
+          "text": "Entre os que descem à cova, nas profundezas da terra",
+          "isCorrect": true
+        },
+        {
+          "text": "No alto das montanhas, entre os cedros do Líbano",
+          "isCorrect": false
+        },
+        {
+          "text": "Em uma ilha distante no meio do mar, sozinha",
+          "isCorrect": false
+        },
+        {
+          "text": "No meio do deserto, sem água e sem caminho",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
