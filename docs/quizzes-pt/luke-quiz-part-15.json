@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 15",
+  "description": "Dez perguntas sobre Lucas 15: a ovelha perdida, a moeda perdida e o filho que voltou para casa.",
+  "slug": "luke-quiz-part-15",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que os fariseus e escribas murmuravam contra Jesus?",
+      "explanation": "Eles diziam: Este recebe aos pecadores, e come com eles.",
+      "bibleReference": "Lucas 15:2",
+      "answers": [
+        {
+          "text": "Porque ele recebia os pecadores e comia com eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ele curava no sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele não lavava as mãos antes de comer",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele ensinava dentro do Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o homem deixou as noventa e nove ovelhas para ir atrás da perdida?",
+      "explanation": "Jesus disse que ele deixa no deserto as noventa e nove.",
+      "bibleReference": "Lucas 15:4",
+      "answers": [
+        {
+          "text": "No monte",
+          "isCorrect": false
+        },
+        {
+          "text": "No deserto",
+          "isCorrect": true
+        },
+        {
+          "text": "Na vinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Em casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quem Jesus disse que há mais alegria no céu?",
+      "explanation": "Jesus disse que há mais alegria no céu por um pecador que se arrepende do que por noventa e nove justos que não precisam de arrependimento.",
+      "bibleReference": "Lucas 15:7",
+      "answers": [
+        {
+          "text": "Por noventa e nove justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por um sacerdote que ora",
+          "isCorrect": false
+        },
+        {
+          "text": "Por um rico que dá esmola",
+          "isCorrect": false
+        },
+        {
+          "text": "Por um pecador que se arrepende",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantas moedas de prata a mulher tinha?",
+      "explanation": "Jesus falou de uma mulher que tinha dez moedas de prata e perdeu uma.",
+      "bibleReference": "Lucas 15:8",
+      "answers": [
+        {
+          "text": "Doze",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o filho mais jovem pediu ao pai?",
+      "explanation": "Ele disse: Pai, dá-me a parte dos bens que me pertencem.",
+      "bibleReference": "Lucas 15:12",
+      "answers": [
+        {
+          "text": "Que o deixasse trabalhar nos campos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cabrito para festejar",
+          "isCorrect": false
+        },
+        {
+          "text": "A parte dos bens que lhe pertencia",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o fizesse como um dos empregados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que trabalho o filho mais jovem recebeu na terra distante?",
+      "explanation": "Um dos cidadãos daquela terra o mandou a seus campos para alimentar porcos.",
+      "bibleReference": "Lucas 15:15",
+      "answers": [
+        {
+          "text": "Guardar ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Colher figos",
+          "isCorrect": false
+        },
+        {
+          "text": "Alimentar porcos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cavar a terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o pai fez ao ver o filho ainda longe?",
+      "explanation": "O pai teve compaixão, correu, caiu ao pescoço do filho e o beijou.",
+      "bibleReference": "Lucas 15:20",
+      "answers": [
+        {
+          "text": "Teve compaixão, correu e o beijou",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandou os servos expulsá-lo",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperou-o sentado à mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Perguntou onde estavam seus bens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o pai mandou pôr na mão do filho?",
+      "explanation": "O pai mandou pôr um anel em sua mão e sandálias nos pés.",
+      "bibleReference": "Lucas 15:22",
+      "answers": [
+        {
+          "text": "Uma moeda de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma bolsa",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cajado",
+          "isCorrect": false
+        },
+        {
+          "text": "Um anel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o filho mais velho ouviu ao chegar perto da casa?",
+      "explanation": "Ele ouviu a música e as danças.",
+      "bibleReference": "Lucas 15:25",
+      "answers": [
+        {
+          "text": "A música e as danças",
+          "isCorrect": true
+        },
+        {
+          "text": "O choro dos servos",
+          "isCorrect": false
+        },
+        {
+          "text": "O barulho dos porcos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um grande lamento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o filho mais velho disse que o pai nunca lhe tinha dado?",
+      "explanation": "Ele disse que o pai nunca lhe deu um cabrito para se alegrar com seus amigos.",
+      "bibleReference": "Lucas 15:29",
+      "answers": [
+        {
+          "text": "Uma ovelha",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma túnica",
+          "isCorrect": false
+        },
+        {
+          "text": "Um jumento",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cabrito",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

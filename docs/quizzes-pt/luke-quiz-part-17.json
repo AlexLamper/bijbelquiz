@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 17",
+  "description": "Dez perguntas sobre Lucas 17: o perdão, os dez leprosos, a vinda do Reino e os dias do Filho do homem.",
+  "slug": "luke-quiz-part-17",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus disse que seria melhor do que conduzir ao pecado um destes pequenos?",
+      "explanation": "Jesus disse que seria melhor atar ao pescoço uma grande pedra de moinho e ser lançado no mar.",
+      "bibleReference": "Lucas 17:2",
+      "answers": [
+        {
+          "text": "Ser lançado no mar com uma pedra de moinho",
+          "isCorrect": true
+        },
+        {
+          "text": "Ser expulso de todas as sinagogas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser lançado num forno de fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser deixado sozinho no deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas vezes ao dia Jesus disse que se deve perdoar o irmão que se arrepende?",
+      "explanation": "Jesus disse que, se ele pecar sete vezes ao dia e sete vezes voltar dizendo que está arrependido, deve-se perdoar.",
+      "bibleReference": "Lucas 17:3-4",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": true
+        },
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que árvore Jesus disse que obedeceria a quem tivesse fé como um grão de mostarda?",
+      "explanation": "Jesus disse que poderiam dizer a esta árvore de amoras que se arrancasse e se plantasse no mar, e ela obedeceria.",
+      "bibleReference": "Lucas 17:6",
+      "answers": [
+        {
+          "text": "A figueira da vinha",
+          "isCorrect": false
+        },
+        {
+          "text": "A oliveira do monte",
+          "isCorrect": false
+        },
+        {
+          "text": "O cedro do Líbano",
+          "isCorrect": false
+        },
+        {
+          "text": "A árvore de amoras",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que os apóstolos deviam dizer depois de fazer tudo o que lhes fosse mandado?",
+      "explanation": "Jesus disse que deviam dizer: Somos servos inúteis, porque fizemos somente o que devíamos fazer.",
+      "bibleReference": "Lucas 17:10",
+      "answers": [
+        {
+          "text": "Somos servos fiéis e dignos de salário",
+          "isCorrect": false
+        },
+        {
+          "text": "Somos amigos do Senhor e herdeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Somos servos inúteis; fizemos somente o que devíamos",
+          "isCorrect": true
+        },
+        {
+          "text": "Somos os maiores no Reino de Deus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens leprosos saíram ao encontro de Jesus na aldeia?",
+      "explanation": "Saíram-lhe ao encontro dez homens leprosos, que pararam de longe.",
+      "bibleReference": "Lucas 17:12",
+      "answers": [
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era o leproso que voltou para agradecer a Jesus?",
+      "explanation": "O leproso que voltou, caiu aos pés de Jesus e agradeceu era samaritano.",
+      "bibleReference": "Lucas 17:15-16",
+      "answers": [
+        {
+          "text": "Um fariseu",
+          "isCorrect": false
+        },
+        {
+          "text": "Um samaritano",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Um galileu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Jesus disse que estava o Reino de Deus?",
+      "explanation": "Jesus disse: o Reino de Deus está entre vós.",
+      "bibleReference": "Lucas 17:21",
+      "answers": [
+        {
+          "text": "No Templo de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Na Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente no alto das montanhas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que Jesus comparou o Filho do homem em seu dia?",
+      "explanation": "Jesus disse que, como o relâmpago brilha de um extremo ao outro do céu, assim será o Filho do homem em seu dia.",
+      "bibleReference": "Lucas 17:24",
+      "answers": [
+        {
+          "text": "Com uma tempestade no mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o relâmpago",
+          "isCorrect": true
+        },
+        {
+          "text": "Com um fogo na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma colheita",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que as pessoas faziam nos dias de Noé até ele entrar na arca?",
+      "explanation": "Elas comiam, bebiam, se casavam e se davam em casamento até o dia em que Noé entrou na arca.",
+      "bibleReference": "Lucas 17:26-27",
+      "answers": [
+        {
+          "text": "Construíam um grande templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuavam e oravam todos os dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Guerreavam entre si sem parar",
+          "isCorrect": false
+        },
+        {
+          "text": "Comiam, bebiam e se casavam",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que aconteceria a dois que estivessem em uma cama naquela noite?",
+      "explanation": "Jesus disse que um seria tomado e o outro deixado.",
+      "bibleReference": "Lucas 17:34",
+      "answers": [
+        {
+          "text": "Um seria tomado e o outro deixado",
+          "isCorrect": true
+        },
+        {
+          "text": "Ambos seriam deixados",
+          "isCorrect": false
+        },
+        {
+          "text": "Ambos seriam tomados",
+          "isCorrect": false
+        },
+        {
+          "text": "Ambos acordariam com medo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

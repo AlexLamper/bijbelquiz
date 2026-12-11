@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Lucas 8: a parábola do semeador, a tempestade no lago, o endemoninhado de Legião e a filha de Jairo.",
+  "slug": "luke-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantos demônios tinham saído de Maria, chamada Madalena, uma das mulheres que serviam a Jesus?",
+      "explanation": "O texto diz que dela saíram sete demônios.",
+      "bibleReference": "Lucas 8:2",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": true
+        },
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Na parábola do semeador, o que aconteceu com a semente que caiu entre espinhos?",
+      "explanation": "Os espinhos nasceram com ela e a sufocaram.",
+      "bibleReference": "Lucas 8:7",
+      "answers": [
+        {
+          "text": "Foi pisada e as aves do céu a comeram",
+          "isCorrect": false
+        },
+        {
+          "text": "Secou porque não tinha umidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Os espinhos nasceram com ela e a sufocaram",
+          "isCorrect": true
+        },
+        {
+          "text": "Produziu fruto a cem por um",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, o que é a semente da parábola?",
+      "explanation": "Jesus explica: a semente é a palavra de Deus.",
+      "bibleReference": "Lucas 8:11",
+      "answers": [
+        {
+          "text": "A luz da lâmpada",
+          "isCorrect": false
+        },
+        {
+          "text": "A palavra de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "O coração honesto e bom",
+          "isCorrect": false
+        },
+        {
+          "text": "Os mistérios do reino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando lhe avisaram que sua mãe e seus irmãos estavam fora, quem Jesus disse que eram sua mãe e seus irmãos?",
+      "explanation": "Jesus respondeu que sua mãe e seus irmãos são aqueles que ouvem a palavra de Deus e a praticam.",
+      "bibleReference": "Lucas 8:20-21",
+      "answers": [
+        {
+          "text": "Os doze que andavam com ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Aqueles que ouvem a palavra de Deus e a praticam",
+          "isCorrect": true
+        },
+        {
+          "text": "Os que o serviam com seus bens",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que o recebiam em suas casas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus fez quando os discípulos o despertaram no meio da tempestade?",
+      "explanation": "Ele se levantou, repreendeu o vento e as ondas da água, e fez-se bonança.",
+      "bibleReference": "Lucas 8:24",
+      "answers": [
+        {
+          "text": "Mandou os discípulos remar até a margem",
+          "isCorrect": false
+        },
+        {
+          "text": "Entrou na água e puxou o barco",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediu aos discípulos que esperassem calmos",
+          "isCorrect": false
+        },
+        {
+          "text": "Repreendeu o vento e as ondas da água",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que nome o homem que tinha demônios deu quando Jesus lhe perguntou o nome?",
+      "explanation": "Ele respondeu: Legião, porque muitos demônios tinham entrado nele.",
+      "bibleReference": "Lucas 8:30",
+      "answers": [
+        {
+          "text": "Abismo",
+          "isCorrect": false
+        },
+        {
+          "text": "Gadareno",
+          "isCorrect": false
+        },
+        {
+          "text": "Legião",
+          "isCorrect": true
+        },
+        {
+          "text": "Cuza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com a manada de porcos depois que os demônios entraram neles?",
+      "explanation": "A manada se lançou de um precipício no lago e se afogou.",
+      "bibleReference": "Lucas 8:33",
+      "answers": [
+        {
+          "text": "Lançou-se de um precipício no lago e se afogou",
+          "isCorrect": true
+        },
+        {
+          "text": "Fugiu para a cidade e para os campos",
+          "isCorrect": false
+        },
+        {
+          "text": "Correu para os sepulcros",
+          "isCorrect": false
+        },
+        {
+          "text": "Continuou pastando tranquila no monte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem se prostrou aos pés de Jesus e lhe rogou que entrasse em sua casa, porque sua filha única estava a ponto de morrer?",
+      "explanation": "Jairo, chefe da sinagoga, rogou a Jesus que entrasse em sua casa porque tinha uma filha única, de doze anos, a ponto de morrer.",
+      "bibleReference": "Lucas 8:41-42",
+      "answers": [
+        {
+          "text": "Cuza, mordomo de Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro, um dos discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um fariseu daquela cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Jairo, chefe da sinagoga",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a mulher que tinha um fluxo de sangue tocou em Jesus?",
+      "explanation": "Ela se aproximou por detrás e tocou a borda de sua roupa, e logo o fluxo de sangue parou.",
+      "bibleReference": "Lucas 8:43-44",
+      "answers": [
+        {
+          "text": "A borda de sua roupa",
+          "isCorrect": true
+        },
+        {
+          "text": "A mão de Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pés de Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "O cinto de Jesus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse à menina quando segurou a mão dela?",
+      "explanation": "Jesus segurou a mão dela e clamou: Levanta-te, menina.",
+      "bibleReference": "Lucas 8:54",
+      "answers": [
+        {
+          "text": "Não temas, menina",
+          "isCorrect": false
+        },
+        {
+          "text": "Levanta-te, menina",
+          "isCorrect": true
+        },
+        {
+          "text": "Vem a mim, menina",
+          "isCorrect": false
+        },
+        {
+          "text": "Vai em paz, menina",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

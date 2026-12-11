@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre Lucas 9: o envio dos doze, a multiplicação dos pães, a confissão de Pedro, a transfiguração e o caminho para Jerusalém.",
+  "slug": "luke-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus mandou os doze fazerem quando saíssem de uma cidade cujo povo não os recebesse?",
+      "explanation": "Jesus mandou que sacudissem até o pó dos pés, em testemunho contra eles.",
+      "bibleReference": "Lucas 9:5",
+      "answers": [
+        {
+          "text": "Ficar ali até o povo recebê-los",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacudir até o pó dos pés",
+          "isCorrect": true
+        },
+        {
+          "text": "Deixar uma das duas túnicas na porta",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedir ajuda ao tetrarca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Herodes disse sobre João quando ouviu falar de tudo o que Jesus fazia?",
+      "explanation": "Herodes disse: A João mandei degolar; quem, pois, é este?",
+      "bibleReference": "Lucas 9:9",
+      "answers": [
+        {
+          "text": "Que o havia mandado prender no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que João agora seguia Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "Que João estava escondido em Betsaida",
+          "isCorrect": false
+        },
+        {
+          "text": "Que havia mandado degolá-lo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quando Jesus mandou os discípulos dar de comer à multidão, o que eles disseram que tinham?",
+      "explanation": "Eles disseram que não tinham mais que cinco pães e dois peixes.",
+      "bibleReference": "Lucas 9:13",
+      "answers": [
+        {
+          "text": "Sete pães e alguns peixes",
+          "isCorrect": false
+        },
+        {
+          "text": "Três pães e cinco peixes",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze pães e dois peixes",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco pães e dois peixes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em grupos de quantas pessoas Jesus mandou a multidão sentar-se?",
+      "explanation": "Jesus disse: Fazei-os se sentarem em grupos de cinquenta em cinquenta.",
+      "bibleReference": "Lucas 9:14",
+      "answers": [
+        {
+          "text": "Cinquenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Quarenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando Jesus perguntou quem os discípulos diziam que ele era, o que Pedro respondeu?",
+      "explanation": "Pedro respondeu: O Cristo de Deus.",
+      "bibleReference": "Lucas 9:20",
+      "answers": [
+        {
+          "text": "João Batista",
+          "isCorrect": false
+        },
+        {
+          "text": "Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos profetas antigos",
+          "isCorrect": false
+        },
+        {
+          "text": "O Cristo de Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, quando o Filho do homem seria ressuscitado?",
+      "explanation": "Jesus disse que o Filho do homem seria ressuscitado ao terceiro dia.",
+      "bibleReference": "Lucas 9:22",
+      "answers": [
+        {
+          "text": "No dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Depois de sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao terceiro dia",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao quinto dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem estava falando com Jesus quando seu rosto se transfigurou no monte?",
+      "explanation": "Dois homens falavam com ele: Moisés e Elias.",
+      "bibleReference": "Lucas 9:29-30",
+      "answers": [
+        {
+          "text": "Abraão e Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés e Elias",
+          "isCorrect": true
+        },
+        {
+          "text": "João Batista e Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés e Abraão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a voz que veio da nuvem disse?",
+      "explanation": "A voz disse: Este é o meu Filho amado; a ele ouvi.",
+      "bibleReference": "Lucas 9:35",
+      "answers": [
+        {
+          "text": "Este é o meu Filho amado; a ele ouvi",
+          "isCorrect": true
+        },
+        {
+          "text": "Este é o Cristo de Deus; segui-o",
+          "isCorrect": false
+        },
+        {
+          "text": "Este é o meu servo; obedecei-lhe",
+          "isCorrect": false
+        },
+        {
+          "text": "Este é o Filho do homem; temei-o",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o pai do menino disse sobre os discípulos de Jesus?",
+      "explanation": "Ele disse que rogou aos discípulos que expulsassem o espírito, mas eles não conseguiram.",
+      "bibleReference": "Lucas 9:38-40",
+      "answers": [
+        {
+          "text": "Que o espírito saiu quando oraram",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se recusaram a descer do monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pediu a eles que expulsassem o espírito, mas não conseguiram",
+          "isCorrect": true
+        },
+        {
+          "text": "Que levaram o menino a Herodes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Sobre o que os discípulos discutiram entre si?",
+      "explanation": "Levantou-se entre eles uma discussão sobre qual deles seria o maior.",
+      "bibleReference": "Lucas 9:46",
+      "answers": [
+        {
+          "text": "Qual deles seria o maior",
+          "isCorrect": true
+        },
+        {
+          "text": "Quem iria comprar comida para a multidão",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem entenderia as palavras de Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem carregaria a bolsa",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre Lucas 13: o arrependimento, a figueira sem fruto, a mulher encurvada, a porta estreita e o lamento sobre Jerusalém.",
+  "slug": "luke-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus disse que aconteceria a todos se eles não se arrependessem?",
+      "explanation": "Jesus disse que, se não se arrependessem, todos de modo semelhante pereceriam.",
+      "bibleReference": "Lucas 13:3",
+      "answers": [
+        {
+          "text": "Seriam expulsos da sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos pereceriam de modo semelhante",
+          "isCorrect": true
+        },
+        {
+          "text": "Seriam entregues a Pilatos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seriam lançados no forno",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas pessoas morreram quando a torre em Siloé caiu?",
+      "explanation": "Jesus falou daqueles dezoito sobre os quais a torre em Siloé caiu, matando-os.",
+      "bibleReference": "Lucas 13:4",
+      "answers": [
+        {
+          "text": "Dezesseis",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        },
+        {
+          "text": "Dezoito",
+          "isCorrect": true
+        },
+        {
+          "text": "Vinte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Há quanto tempo o homem vinha buscar fruto na figueira sem achar?",
+      "explanation": "O homem disse que havia três anos que vinha buscar fruto na figueira e não achava.",
+      "bibleReference": "Lucas 13:7",
+      "answers": [
+        {
+          "text": "Dois anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Três anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem ficou irritado porque Jesus tinha curado a mulher encurvada no sábado?",
+      "explanation": "O chefe da sinagoga, irritado por Jesus ter curado no sábado, disse à multidão que se devia vir para ser curado nos outros dias.",
+      "bibleReference": "Lucas 13:14",
+      "answers": [
+        {
+          "text": "Pilatos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os escribas da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "O dono do boi",
+          "isCorrect": false
+        },
+        {
+          "text": "O chefe da sinagoga",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com que Jesus comparou primeiro o Reino de Deus?",
+      "explanation": "Jesus disse que o Reino de Deus é semelhante ao grão da mostarda, que cresceu e fez-se uma grande árvore.",
+      "bibleReference": "Lucas 13:18-19",
+      "answers": [
+        {
+          "text": "Com um grão de mostarda",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma videira",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma lâmpada",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma rede",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por qual porta Jesus disse que se devia trabalhar para entrar?",
+      "explanation": "Jesus disse: Trabalhai para entrar pela porta estreita.",
+      "bibleReference": "Lucas 13:24",
+      "answers": [
+        {
+          "text": "Pela porta larga",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela porta estreita",
+          "isCorrect": true
+        },
+        {
+          "text": "Pela porta do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela porta da sinagoga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Jesus disse que os que ficassem de fora veriam no Reino de Deus?",
+      "explanation": "Jesus disse que veriam Abraão, Isaque, Jacó e todos os profetas no Reino de Deus.",
+      "bibleReference": "Lucas 13:28",
+      "answers": [
+        {
+          "text": "Moisés, Elias e todos os reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi, Salomão e todos os juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "Abraão, Isaque, Jacó e todos os profetas",
+          "isCorrect": true
+        },
+        {
+          "text": "Noé, Ló e todos os sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando os fariseus disseram que Herodes queria matá-lo, como Jesus chamou Herodes?",
+      "explanation": "Jesus disse: Ide, e dizei a aquela raposa.",
+      "bibleReference": "Lucas 13:31-32",
+      "answers": [
+        {
+          "text": "Raposa",
+          "isCorrect": true
+        },
+        {
+          "text": "Lobo",
+          "isCorrect": false
+        },
+        {
+          "text": "Serpente",
+          "isCorrect": false
+        },
+        {
+          "text": "Leão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que Jesus comparou seu desejo de juntar os filhos de Jerusalém?",
+      "explanation": "Jesus disse que quis juntar os filhos de Jerusalém como a galinha junta seus pintos debaixo de suas asas.",
+      "bibleReference": "Lucas 13:34",
+      "answers": [
+        {
+          "text": "Com um pastor que reúne suas ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um semeador que junta a colheita",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma águia que protege o ninho",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma galinha que junta seus pintos debaixo das asas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que Jerusalém diria até que ele fosse visto de novo?",
+      "explanation": "Jesus disse que não o veriam até que viesse o tempo em que dissessem: Bendito aquele que vem no nome do Senhor.",
+      "bibleReference": "Lucas 13:35",
+      "answers": [
+        {
+          "text": "Hosana nas alturas",
+          "isCorrect": false
+        },
+        {
+          "text": "Santo é o Senhor dos exércitos",
+          "isCorrect": false
+        },
+        {
+          "text": "Bendito aquele que vem no nome do Senhor",
+          "isCorrect": true
+        },
+        {
+          "text": "Paz no céu e glória nas alturas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

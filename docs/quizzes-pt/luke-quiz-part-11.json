@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 11",
+  "description": "Dez perguntas sobre Lucas 11: a oração do Pai nosso, a acusação de Belzebu, o sinal de Jonas e as palavras de Jesus aos fariseus.",
+  "slug": "luke-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que um dos discípulos pediu a Jesus quando ele terminou de orar?",
+      "explanation": "O discípulo disse: Senhor, ensina-nos a orar, como João também ensinou a seus discípulos.",
+      "bibleReference": "Lucas 11:1",
+      "answers": [
+        {
+          "text": "Que lhes desse um sinal do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os ensinasse a orar",
+          "isCorrect": true
+        },
+        {
+          "text": "Que os ensinasse a jejuar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os batizasse",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Na oração que Jesus ensinou, que motivo é dado ao pedir perdão dos pecados?",
+      "explanation": "A oração diz: perdoa-nos nossos pecados, pois também perdoamos a todo aquele que nos deve.",
+      "bibleReference": "Lucas 11:4",
+      "answers": [
+        {
+          "text": "Pois somos filhos do Deus Altíssimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pois o teu nome é santificado no céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Pois sempre guardamos toda a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Pois também perdoamos a todo aquele que nos deve",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos pães o homem pediu emprestados ao amigo à meia-noite?",
+      "explanation": "Ele disse: Amigo, empresta-me três pães.",
+      "bibleReference": "Lucas 11:5",
+      "answers": [
+        {
+          "text": "Dois",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        },
+        {
+          "text": "Três",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, o que o Pai celestial dará aos que lhe pedirem?",
+      "explanation": "Jesus disse que o Pai celestial dará o Espírito Santo aos que lhe pedirem.",
+      "bibleReference": "Lucas 11:13",
+      "answers": [
+        {
+          "text": "Anjos para os proteger",
+          "isCorrect": false
+        },
+        {
+          "text": "Riquezas em abundância",
+          "isCorrect": false
+        },
+        {
+          "text": "Poder para pisar serpentes",
+          "isCorrect": false
+        },
+        {
+          "text": "O Espírito Santo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por quem alguns da multidão diziam que Jesus expulsava os demônios?",
+      "explanation": "Alguns diziam: Ele expulsa aos demônios por Belzebu, príncipe dos demônios.",
+      "bibleReference": "Lucas 11:15",
+      "answers": [
+        {
+          "text": "Por Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Belzebu",
+          "isCorrect": true
+        },
+        {
+          "text": "Por Salomão",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Jonas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que sinal Jesus disse que seria dado a esta geração?",
+      "explanation": "Jesus disse que não lhe seria dado sinal, a não ser o sinal de Jonas, o profeta.",
+      "bibleReference": "Lucas 11:29",
+      "answers": [
+        {
+          "text": "O sinal de Salomão, o rei",
+          "isCorrect": false
+        },
+        {
+          "text": "O sinal de Jonas, o profeta",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sinal vindo do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "O sinal de Elias, o profeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que a rainha do Sul veio dos fins da terra?",
+      "explanation": "Ela veio para ouvir a sabedoria de Salomão.",
+      "bibleReference": "Lucas 11:31",
+      "answers": [
+        {
+          "text": "Para ouvir a sabedoria de Salomão",
+          "isCorrect": true
+        },
+        {
+          "text": "Para trazer presentes ao rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Para conhecer o Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ver os profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, o que é a lâmpada do corpo?",
+      "explanation": "Jesus disse: A lâmpada do corpo é o olho.",
+      "bibleReference": "Lucas 11:34",
+      "answers": [
+        {
+          "text": "O coração",
+          "isCorrect": false
+        },
+        {
+          "text": "A boca",
+          "isCorrect": false
+        },
+        {
+          "text": "O olho",
+          "isCorrect": true
+        },
+        {
+          "text": "A mão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que os fariseus dizimavam?",
+      "explanation": "Jesus disse que os fariseus dizimavam a hortelã, a arruda e toda hortaliça, mas passavam longe do juízo e do amor de Deus.",
+      "bibleReference": "Lucas 11:42",
+      "answers": [
+        {
+          "text": "A hortelã, a arruda e toda hortaliça",
+          "isCorrect": true
+        },
+        {
+          "text": "O trigo, o azeite e o vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "A cevada, os figos e as uvas",
+          "isCorrect": false
+        },
+        {
+          "text": "As ovelhas, os bois e os cabritos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os escribas e fariseus procuravam fazer depois que Jesus lhes disse essas coisas?",
+      "explanation": "Eles armavam ciladas e procuravam caçar alguma coisa da boca de Jesus para poderem acusá-lo.",
+      "bibleReference": "Lucas 11:53-54",
+      "answers": [
+        {
+          "text": "Caçar alguma coisa da boca dele para poder acusá-lo",
+          "isCorrect": true
+        },
+        {
+          "text": "Convidá-lo a ensinar na sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedir que se retirasse da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Levá-lo a Herodes",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

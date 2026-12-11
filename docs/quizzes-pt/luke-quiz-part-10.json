@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 10",
+  "description": "Dez perguntas sobre Lucas 10: o envio dos setenta, o bom samaritano e a visita a Marta e Maria.",
+  "slug": "luke-quiz-part-10",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantos outros o Senhor ordenou e mandou de dois em dois adiante de si?",
+      "explanation": "O Senhor ordenou ainda outros setenta e os mandou de dois em dois.",
+      "bibleReference": "Lucas 10:1",
+      "answers": [
+        {
+          "text": "Setenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Quarenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Noventa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus mandou os discípulos pedirem ao Senhor da colheita?",
+      "explanation": "Jesus disse que a colheita é grande e os trabalhadores são poucos, por isso devem rogar que o Senhor envie trabalhadores.",
+      "bibleReference": "Lucas 10:2",
+      "answers": [
+        {
+          "text": "Que fizesse a colheita crescer",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes desse pão para o caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "Que enviasse trabalhadores para a sua colheita",
+          "isCorrect": true
+        },
+        {
+          "text": "Que os livrasse dos lobos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus disse que enviava os discípulos?",
+      "explanation": "Jesus disse: eu vos mando como cordeiros no meio dos lobos.",
+      "bibleReference": "Lucas 10:3",
+      "answers": [
+        {
+          "text": "Como lobos no meio dos cordeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Como pastores no meio das ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Como leões no meio das ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Como cordeiros no meio dos lobos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que viu cair do céu como um raio?",
+      "explanation": "Jesus disse: Eu vi a Satanás, que caía do céu como um raio.",
+      "bibleReference": "Lucas 10:18",
+      "answers": [
+        {
+          "text": "Um anjo",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma estrela",
+          "isCorrect": false
+        },
+        {
+          "text": "Satanás",
+          "isCorrect": true
+        },
+        {
+          "text": "Fogo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Do que Jesus disse que os discípulos deviam se alegrar, em vez de se alegrarem porque os espíritos se sujeitavam a eles?",
+      "explanation": "Jesus disse que deviam se alegrar por seus nomes estarem escritos nos céus.",
+      "bibleReference": "Lucas 10:20",
+      "answers": [
+        {
+          "text": "Por terem poder sobre as serpentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Por seus nomes estarem escritos nos céus",
+          "isCorrect": true
+        },
+        {
+          "text": "Por serem enviados de dois em dois",
+          "isCorrect": false
+        },
+        {
+          "text": "Por receberem salário",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o Pai revelou estas coisas, segundo a oração de Jesus?",
+      "explanation": "Jesus agradeceu ao Pai porque escondeu estas coisas aos sábios e instruídos e as revelou às crianças.",
+      "bibleReference": "Lucas 10:21",
+      "answers": [
+        {
+          "text": "Aos sábios e instruídos",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos estudiosos da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Às crianças",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo o estudioso da Lei, como se deve amar o próximo?",
+      "explanation": "Ele respondeu que se deve amar o próximo como a si mesmo.",
+      "bibleReference": "Lucas 10:27",
+      "answers": [
+        {
+          "text": "Mais do que a si mesmo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a um irmão",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a si mesmo",
+          "isCorrect": true
+        },
+        {
+          "text": "Como a um amigo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem teve compaixão do homem que foi atacado por assaltantes?",
+      "explanation": "Um samaritano que ia pelo caminho o viu e teve compaixão dele.",
+      "bibleReference": "Lucas 10:31-33",
+      "answers": [
+        {
+          "text": "Um sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Um samaritano",
+          "isCorrect": true
+        },
+        {
+          "text": "Um levita",
+          "isCorrect": false
+        },
+        {
+          "text": "O hospedeiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o samaritano deu ao hospedeiro no outro dia?",
+      "explanation": "Ele tirou dois dinheiros e os deu ao hospedeiro, pedindo que cuidasse do homem.",
+      "bibleReference": "Lucas 10:35",
+      "answers": [
+        {
+          "text": "Três dinheiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois dinheiros",
+          "isCorrect": true
+        },
+        {
+          "text": "Cinco dinheiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem dinheiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que Maria, irmã de Marta, tinha escolhido?",
+      "explanation": "Jesus disse que Maria escolheu a parte boa, a qual não lhe será tirada.",
+      "bibleReference": "Lucas 10:42",
+      "answers": [
+        {
+          "text": "A parte boa",
+          "isCorrect": true
+        },
+        {
+          "text": "O serviço da casa",
+          "isCorrect": false
+        },
+        {
+          "text": "O primeiro lugar à mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Um bom salário",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

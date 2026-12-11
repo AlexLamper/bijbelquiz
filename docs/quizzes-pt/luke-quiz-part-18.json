@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 18",
+  "description": "Dez perguntas sobre Lucas 18: a viúva e o juiz, o fariseu e o publicano, o líder rico e o cego de Jericó.",
+  "slug": "luke-quiz-part-18",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Sobre o que Jesus disse a parábola do juiz e da viúva?",
+      "explanation": "Jesus a disse sobre o dever de sempre orar e nunca se cansar.",
+      "bibleReference": "Lucas 18:1",
+      "answers": [
+        {
+          "text": "O dever de perdoar sete vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "O dever de sempre orar e nunca se cansar",
+          "isCorrect": true
+        },
+        {
+          "text": "O dever de jejuar duas vezes por semana",
+          "isCorrect": false
+        },
+        {
+          "text": "O dever de dar o dízimo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o juiz decidiu fazer justiça à viúva?",
+      "explanation": "Ele disse que, porque a viúva o incomodava, lhe faria justiça, para que ela parasse de vir chateá-lo.",
+      "bibleReference": "Lucas 18:5",
+      "answers": [
+        {
+          "text": "Para que ela parasse de incomodá-lo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque temia a Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque respeitava a viúva",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque recebeu um presente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas vezes por semana o fariseu disse que jejuava?",
+      "explanation": "O fariseu orou: Jejuo duas vezes por semana.",
+      "bibleReference": "Lucas 18:12",
+      "answers": [
+        {
+          "text": "Uma",
+          "isCorrect": false
+        },
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o publicano fazia enquanto orava?",
+      "explanation": "O publicano batia em seu peito, dizendo: Ó Deus, tem misericórdia de mim, que sou pecador.",
+      "bibleReference": "Lucas 18:13",
+      "answers": [
+        {
+          "text": "Levantava os olhos ao céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuava de pé no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Erguia as mãos sobre a cabeça",
+          "isCorrect": false
+        },
+        {
+          "text": "Batia em seu peito",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse aos discípulos que repreendiam os que traziam crianças?",
+      "explanation": "Jesus disse: Deixai as crianças virem a mim, e não as impeçais.",
+      "bibleReference": "Lucas 18:15-16",
+      "answers": [
+        {
+          "text": "Que deixassem as crianças virem a ele",
+          "isCorrect": true
+        },
+        {
+          "text": "Que as crianças esperassem do lado de fora",
+          "isCorrect": false
+        },
+        {
+          "text": "Que só os pais se aproximassem dele",
+          "isCorrect": false
+        },
+        {
+          "text": "Que as crianças voltassem em outro dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus mandou o líder rico fazer para ter um tesouro no céu?",
+      "explanation": "Jesus disse que vendesse tudo o que tinha, repartisse entre os pobres, e o seguisse.",
+      "bibleReference": "Lucas 18:22",
+      "answers": [
+        {
+          "text": "Oferecer um sacrifício no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltar para a casa de seu pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Vender tudo e repartir entre os pobres",
+          "isCorrect": true
+        },
+        {
+          "text": "Jejuar duas vezes por semana",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse ser mais fácil do que um rico entrar no Reino de Deus?",
+      "explanation": "Jesus disse que é mais fácil um camelo entrar pelo olho de uma agulha.",
+      "bibleReference": "Lucas 18:25",
+      "answers": [
+        {
+          "text": "Um boi passar pela porta estreita",
+          "isCorrect": false
+        },
+        {
+          "text": "Um jumento entrar numa torre",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cego ver o céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Um camelo entrar pelo olho de uma agulha",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A quem Jesus disse que o Filho do homem seria entregue?",
+      "explanation": "Jesus disse que ele seria entregue aos gentios, escarnecido, injuriado e cuspido.",
+      "bibleReference": "Lucas 18:32",
+      "answers": [
+        {
+          "text": "Aos gentios",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "A Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos samaritanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o cego de Jericó chamou Jesus ao pedir misericórdia?",
+      "explanation": "Ele clamou: Jesus, Filho de Davi, tem misericórdia de mim!",
+      "bibleReference": "Lucas 18:38",
+      "answers": [
+        {
+          "text": "Filho de Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Filho de Davi",
+          "isCorrect": true
+        },
+        {
+          "text": "Filho do homem",
+          "isCorrect": false
+        },
+        {
+          "text": "Rei de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o cego fez depois de ver?",
+      "explanation": "Logo ele viu e seguia Jesus, glorificando a Deus.",
+      "bibleReference": "Lucas 18:43",
+      "answers": [
+        {
+          "text": "Voltou para casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi mostrar-se aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Seguiu Jesus, glorificando a Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficou sentado mendigando",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

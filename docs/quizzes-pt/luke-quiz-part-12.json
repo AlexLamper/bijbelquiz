@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 12",
+  "description": "Dez perguntas sobre Lucas 12: o fermento dos fariseus, o rico insensato, a confiança em Deus e a vigilância.",
+  "slug": "luke-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus disse que é o fermento dos fariseus?",
+      "explanation": "Jesus disse: Guardai-vos do fermento dos fariseus, que é hipocrisia.",
+      "bibleReference": "Lucas 12:1",
+      "answers": [
+        {
+          "text": "Orgulho",
+          "isCorrect": false
+        },
+        {
+          "text": "Mentira",
+          "isCorrect": false
+        },
+        {
+          "text": "Hipocrisia",
+          "isCorrect": true
+        },
+        {
+          "text": "Ganância",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto se vendem cinco passarinhos, segundo Jesus?",
+      "explanation": "Jesus perguntou se cinco passarinhos não se vendem por duas pequenas moedas.",
+      "bibleReference": "Lucas 12:6",
+      "answers": [
+        {
+          "text": "Por duas pequenas moedas",
+          "isCorrect": true
+        },
+        {
+          "text": "Por uma pequena moeda",
+          "isCorrect": false
+        },
+        {
+          "text": "Por cinco moedas",
+          "isCorrect": false
+        },
+        {
+          "text": "Por dez moedas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Contra quem Jesus disse que a blasfêmia não seria perdoada?",
+      "explanation": "Jesus disse que quem blasfemar contra o Espírito Santo não será perdoado.",
+      "bibleReference": "Lucas 12:10",
+      "answers": [
+        {
+          "text": "Contra o Filho do homem",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra os magistrados",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra os anjos de Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra o Espírito Santo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que um da multidão pediu a Jesus?",
+      "explanation": "Ele pediu que Jesus dissesse a seu irmão que repartisse a herança com ele.",
+      "bibleReference": "Lucas 12:13",
+      "answers": [
+        {
+          "text": "Que mandasse seu irmão repartir a herança",
+          "isCorrect": true
+        },
+        {
+          "text": "Que curasse seu irmão enfermo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o ensinasse a orar a Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhe desse um sinal do céu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o homem rico decidiu fazer, já que não tinha onde juntar seus frutos?",
+      "explanation": "Ele disse que derrubaria seus celeiros e construiria maiores.",
+      "bibleReference": "Lucas 12:17-18",
+      "answers": [
+        {
+          "text": "Vender a colheita aos gentios",
+          "isCorrect": false
+        },
+        {
+          "text": "Dar a colheita aos pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Derrubar os celeiros e construir maiores",
+          "isCorrect": true
+        },
+        {
+          "text": "Plantar outra vinha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando Deus disse que pediriam a alma do homem rico?",
+      "explanation": "Deus lhe disse: Louco, esta noite te pedirão tua alma.",
+      "bibleReference": "Lucas 12:20",
+      "answers": [
+        {
+          "text": "Dentro de muitos anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Naquela mesma noite",
+          "isCorrect": true
+        },
+        {
+          "text": "Quando terminasse de construir os celeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Daí a três dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Jesus disse que, em toda sua glória, não se vestiu como os lírios?",
+      "explanation": "Jesus disse que nem mesmo Salomão, em toda sua glória, chegou a se vestir como um dos lírios.",
+      "bibleReference": "Lucas 12:27",
+      "answers": [
+        {
+          "text": "Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Salomão",
+          "isCorrect": true
+        },
+        {
+          "text": "Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que o Pai se agradou de dar ao pequeno rebanho?",
+      "explanation": "Jesus disse que o Pai se agradou de dar o Reino a eles.",
+      "bibleReference": "Lucas 12:32",
+      "answers": [
+        {
+          "text": "Pão em abundância",
+          "isCorrect": false
+        },
+        {
+          "text": "Poder sobre os demônios",
+          "isCorrect": false
+        },
+        {
+          "text": "Bolsas que não envelhecem",
+          "isCorrect": false
+        },
+        {
+          "text": "O Reino",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que o senhor fará pelos servos que achar vigiando quando vier?",
+      "explanation": "Ele se vestirá, os fará sentar à mesa e os servirá.",
+      "bibleReference": "Lucas 12:37",
+      "answers": [
+        {
+          "text": "Entregará todos os bens ao mais velho",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandará que sirvam aos hóspedes",
+          "isCorrect": false
+        },
+        {
+          "text": "Fará deles os juízes da casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Fará que se sentem à mesa e os servirá",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em vez de paz à terra, o que Jesus disse que veio trazer?",
+      "explanation": "Jesus disse que veio trazer divisão, e não paz à terra.",
+      "bibleReference": "Lucas 12:51",
+      "answers": [
+        {
+          "text": "Abundância",
+          "isCorrect": false
+        },
+        {
+          "text": "Divisão",
+          "isCorrect": true
+        },
+        {
+          "text": "Silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma nova Lei",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

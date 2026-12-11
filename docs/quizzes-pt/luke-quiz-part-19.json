@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 19",
+  "description": "Dez perguntas sobre Lucas 19: Zaqueu, a parábola das minas, a entrada em Jerusalém e a purificação do Templo.",
+  "slug": "luke-quiz-part-19",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que Zaqueu não conseguia ver quem era Jesus?",
+      "explanation": "Ele não podia, por causa da multidão, pois era pequeno de altura.",
+      "bibleReference": "Lucas 19:3",
+      "answers": [
+        {
+          "text": "Porque Jesus passou à noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estava muito doente",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os fariseus o impediam",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da multidão e por ser pequeno",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse a Zaqueu quando o viu na árvore?",
+      "explanation": "Jesus disse: Zaqueu, apressa-te, e desce; porque hoje é necessário que eu fique em tua casa.",
+      "bibleReference": "Lucas 19:5",
+      "answers": [
+        {
+          "text": "Que descesse, pois ficaria em sua casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o seguisse pelo caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "Que vendesse tudo o que tinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhe desse água para beber",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto a mais Zaqueu disse que devolveria se tivesse conseguido algo enganando alguém?",
+      "explanation": "Zaqueu disse que devolveria quatro vezes mais.",
+      "bibleReference": "Lucas 19:8",
+      "answers": [
+        {
+          "text": "Duas vezes mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro vezes mais",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete vezes mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez vezes mais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que Jesus disse que o Filho do homem veio?",
+      "explanation": "Jesus disse que o Filho do homem veio para buscar e para salvar o que tinha se perdido.",
+      "bibleReference": "Lucas 19:10",
+      "answers": [
+        {
+          "text": "Para trazer divisão à terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Para julgar os que o rejeitaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Para buscar e salvar o que tinha se perdido",
+          "isCorrect": true
+        },
+        {
+          "text": "Para cobrar o que lhe era devido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o homem nobre disse aos dez servos ao dar-lhes as minas?",
+      "explanation": "Ele disse: Investi até que eu venha.",
+      "bibleReference": "Lucas 19:13",
+      "answers": [
+        {
+          "text": "Guardai bem até que eu volte",
+          "isCorrect": false
+        },
+        {
+          "text": "Dai tudo aos pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Investi até que eu venha",
+          "isCorrect": true
+        },
+        {
+          "text": "Plantai uma vinha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que recompensa recebeu o primeiro servo, cuja mina rendeu outras dez?",
+      "explanation": "O senhor lhe disse que, por ter sido fiel no pouco, teria autoridade sobre dez cidades.",
+      "bibleReference": "Lucas 19:16-17",
+      "answers": [
+        {
+          "text": "Uma casa e um campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Autoridade sobre dez cidades",
+          "isCorrect": true
+        },
+        {
+          "text": "A metade dos bens do senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem minas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o terceiro servo guardou a mina?",
+      "explanation": "Ele disse que guardou a mina em um lenço.",
+      "bibleReference": "Lucas 19:20",
+      "answers": [
+        {
+          "text": "Em um lenço",
+          "isCorrect": true
+        },
+        {
+          "text": "Em um buraco na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um celeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um cofre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os discípulos deviam responder se alguém perguntasse por que soltavam o potro?",
+      "explanation": "Jesus mandou que dissessem: Porque o Senhor precisa dele.",
+      "bibleReference": "Lucas 19:31",
+      "answers": [
+        {
+          "text": "Porque o dono o emprestou",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o sacerdote o pediu",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o Senhor precisa dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque vamos devolvê-lo à noite",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus respondeu aos fariseus que pediram que repreendesse seus discípulos?",
+      "explanation": "Jesus disse que, se estes se calassem, as pedras clamariam.",
+      "bibleReference": "Lucas 19:39-40",
+      "answers": [
+        {
+          "text": "Que, se eles se calassem, as árvores se curvariam",
+          "isCorrect": false
+        },
+        {
+          "text": "Que, se eles se calassem, o mar rugiria mais alto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que, se eles se calassem, os anjos cantariam no céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Que, se os discípulos se calassem, as pedras clamariam",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que tinham feito da casa que é casa de oração?",
+      "explanation": "Jesus disse: Minha casa é casa de oração; mas vós a tendes feito um esconderijo de ladrões.",
+      "bibleReference": "Lucas 19:46",
+      "answers": [
+        {
+          "text": "Um mercado de animais",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma casa de festas",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma sinagoga de fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Um esconderijo de ladrões",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

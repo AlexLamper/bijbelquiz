@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 14",
+  "description": "Dez perguntas sobre Lucas 14: a cura no sábado, os lugares à mesa, o grande jantar e o preço de ser discípulo.",
+  "slug": "luke-quiz-part-14",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Que pergunta Jesus fez aos estudiosos da Lei e aos fariseus antes de curar o homem de corpo inchado?",
+      "explanation": "Jesus perguntou: É lícito curar no sábado?",
+      "bibleReference": "Lucas 14:3",
+      "answers": [
+        {
+          "text": "É lícito curar no sábado?",
+          "isCorrect": true
+        },
+        {
+          "text": "É lícito comer pão na casa de um fariseu?",
+          "isCorrect": false
+        },
+        {
+          "text": "É lícito pagar tributo?",
+          "isCorrect": false
+        },
+        {
+          "text": "É lícito desatar o boi no sábado?",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que qualquer um faria se seu jumento ou seu boi caísse em um poço no sábado?",
+      "explanation": "Jesus perguntou quem não tiraria logo o jumento ou o boi do poço, mesmo no sábado.",
+      "bibleReference": "Lucas 14:5",
+      "answers": [
+        {
+          "text": "Esperaria passar o sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiraria o animal logo",
+          "isCorrect": true
+        },
+        {
+          "text": "Chamaria um vizinho para decidir",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixaria o animal no poço",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Jesus aconselhou sentar-se quem fosse convidado?",
+      "explanation": "Jesus disse que, ao ser convidado, a pessoa deve ir e sentar-se no último lugar.",
+      "bibleReference": "Lucas 14:10",
+      "answers": [
+        {
+          "text": "No primeiro assento",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao lado de quem convidou",
+          "isCorrect": false
+        },
+        {
+          "text": "No lugar do mais digno",
+          "isCorrect": false
+        },
+        {
+          "text": "No último lugar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem Jesus disse que se deve chamar ao fazer um convite?",
+      "explanation": "Jesus disse para chamar os pobres, aleijados, mancos e cegos.",
+      "bibleReference": "Lucas 14:13",
+      "answers": [
+        {
+          "text": "Os amigos e os irmãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os parentes e os vizinhos ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os fariseus e os escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pobres, aleijados, mancos e cegos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que um dos convidados do jantar disse que tinha comprado e ia testar?",
+      "explanation": "Um deles disse: Comprei cinco pares de bois, e vou testá-los.",
+      "bibleReference": "Lucas 14:19",
+      "answers": [
+        {
+          "text": "Cinco pares de bois",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois burros novos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma casa nova",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o senhor disse sobre os homens que foram convidados e deram desculpas?",
+      "explanation": "Ele disse que nenhum daqueles homens convidados experimentaria da sua ceia.",
+      "bibleReference": "Lucas 14:24",
+      "answers": [
+        {
+          "text": "Que voltariam no dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seriam recebidos por último",
+          "isCorrect": false
+        },
+        {
+          "text": "Que nenhum deles experimentaria da sua ceia",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ficariam com o último lugar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, quem não pode ser seu discípulo, se não levar o quê?",
+      "explanation": "Jesus disse que quem não levar sua cruz e vier após ele não pode ser seu discípulo.",
+      "bibleReference": "Lucas 14:27",
+      "answers": [
+        {
+          "text": "Sua túnica",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua cruz",
+          "isCorrect": true
+        },
+        {
+          "text": "Sua lâmpada",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu cajado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que faz primeiro quem quer edificar uma torre, segundo Jesus?",
+      "explanation": "Ele se senta primeiro para fazer as contas dos gastos e ver se tem o suficiente para completá-la.",
+      "bibleReference": "Lucas 14:28",
+      "answers": [
+        {
+          "text": "Chama os amigos para ajudar",
+          "isCorrect": false
+        },
+        {
+          "text": "Senta-se para fazer as contas dos gastos",
+          "isCorrect": true
+        },
+        {
+          "text": "Escolhe o lugar mais alto",
+          "isCorrect": false
+        },
+        {
+          "text": "Consulta um rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos soldados Jesus disse que vinham contra o rei que tinha dez mil?",
+      "explanation": "Jesus falou de um rei que ia ao encontro de outro com dez mil, vindo contra ele vinte mil.",
+      "bibleReference": "Lucas 14:31",
+      "answers": [
+        {
+          "text": "Trinta mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se faz com o sal que perdeu o sabor, segundo Jesus?",
+      "explanation": "Jesus disse que o sal que perdeu o sabor não serve nem para a terra nem para adubo, e o lançam fora.",
+      "bibleReference": "Lucas 14:34-35",
+      "answers": [
+        {
+          "text": "Guarda-se para o ano seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Mistura-se à farinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Usa-se para curar",
+          "isCorrect": false
+        },
+        {
+          "text": "Lança-se fora",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

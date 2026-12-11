@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 16",
+  "description": "Dez perguntas sobre Lucas 16: o mordomo infiel, a escolha entre Deus e as riquezas e o rico e Lázaro.",
+  "slug": "luke-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o homem rico disse ao mordomo quando o chamou?",
+      "explanation": "Ele disse: Presta contas de teu trabalho, porque não poderás mais ser meu mordomo.",
+      "bibleReference": "Lucas 16:2",
+      "answers": [
+        {
+          "text": "Que ficasse mais um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Que partisse para uma terra distante",
+          "isCorrect": false
+        },
+        {
+          "text": "Que prestasse contas de seu trabalho",
+          "isCorrect": true
+        },
+        {
+          "text": "Que dobrasse as dívidas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas medidas de azeite o mordomo mandou o primeiro devedor escrever na conta?",
+      "explanation": "O devedor devia cem medidas de azeite, e o mordomo mandou escrever cinquenta.",
+      "bibleReference": "Lucas 16:6",
+      "answers": [
+        {
+          "text": "Vinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Trinta",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o senhor fez ao saber do que o mordomo tinha feito?",
+      "explanation": "O senhor elogiou o mordomo injusto por ter feito prudentemente.",
+      "bibleReference": "Lucas 16:8",
+      "answers": [
+        {
+          "text": "Elogiou o mordomo",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandou prendê-lo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobrou dele em dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "Chamou os devedores para pagar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais dois senhores Jesus disse que ninguém pode servir ao mesmo tempo?",
+      "explanation": "Jesus disse: Não podeis servir a Deus e às riquezas.",
+      "bibleReference": "Lucas 16:13",
+      "answers": [
+        {
+          "text": "Deus e os fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "A Lei e os profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "O senhor e o mordomo",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus e as riquezas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual era o nome do mendigo que ficava deitado à porta do rico?",
+      "explanation": "O mendigo se chamava Lázaro e estava cheio de feridas.",
+      "bibleReference": "Lucas 16:20",
+      "answers": [
+        {
+          "text": "Zacarias",
+          "isCorrect": false
+        },
+        {
+          "text": "Lázaro",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Simão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde os anjos levaram o mendigo quando ele morreu?",
+      "explanation": "O mendigo morreu e foi levado pelos anjos para o colo de Abraão.",
+      "bibleReference": "Lucas 16:22",
+      "answers": [
+        {
+          "text": "Para o Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a casa do rico",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o colo de Abraão",
+          "isCorrect": true
+        },
+        {
+          "text": "Para o fundo do Xeol",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o rico pediu a Abraão que Lázaro fizesse?",
+      "explanation": "Ele pediu que Lázaro molhasse a ponta do dedo na água e refrescasse sua língua.",
+      "bibleReference": "Lucas 16:24",
+      "answers": [
+        {
+          "text": "Que lhe trouxesse pão e vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhe emprestasse uma veste",
+          "isCorrect": false
+        },
+        {
+          "text": "Que molhasse o dedo na água para refrescá-lo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o tirasse do Xeol e o levasse",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Abraão disse que estava posto entre ele e o rico?",
+      "explanation": "Abraão disse que um grande abismo estava posto entre eles.",
+      "bibleReference": "Lucas 16:26",
+      "answers": [
+        {
+          "text": "Um grande muro",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma porta fechada",
+          "isCorrect": false
+        },
+        {
+          "text": "Um rio",
+          "isCorrect": false
+        },
+        {
+          "text": "Um grande abismo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos irmãos o rico disse que tinha?",
+      "explanation": "O rico disse: Tenho cinco irmãos.",
+      "bibleReference": "Lucas 16:27-28",
+      "answers": [
+        {
+          "text": "Cinco",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Abraão, quem os irmãos do rico tinham para ouvir?",
+      "explanation": "Abraão disse: Eles têm a Moisés e aos profetas, ouçam-lhes.",
+      "bibleReference": "Lucas 16:29",
+      "answers": [
+        {
+          "text": "Moisés e os profetas",
+          "isCorrect": true
+        },
+        {
+          "text": "Os sacerdotes e levitas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os fariseus e escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anjos e apóstolos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
