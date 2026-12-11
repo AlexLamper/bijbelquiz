@@ -1,0 +1,242 @@
+{
+  "title": "Malaquias Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Malaquias 4: o dia que vem ardendo como forno, o Sol da justiça, a lei de Moisés e a vinda do profeta Elias.",
+  "slug": "malachi-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Em que serão os soberbos e os que praticam perversidade, quando o dia vier ardendo como forno?",
+      "explanation": "O texto diz que todos os soberbos e os que praticam perversidade serão como a palha.",
+      "bibleReference": "Malaquias 4:1",
+      "answers": [
+        {
+          "text": "Como a palha",
+          "isCorrect": true
+        },
+        {
+          "text": "Como lenha seca",
+          "isCorrect": false
+        },
+        {
+          "text": "Como espinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como pó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o dia que vem não deixará aos soberbos?",
+      "explanation": "O texto diz que o dia os queimará, de maneira que não lhes deixará nem raiz nem ramo.",
+      "bibleReference": "Malaquias 4:1",
+      "answers": [
+        {
+          "text": "Nem casa nem campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nem filhos nem herança",
+          "isCorrect": false
+        },
+        {
+          "text": "Nem raiz nem ramo",
+          "isCorrect": true
+        },
+        {
+          "text": "Nem nome nem memória",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para quem o Sol da justiça nascerá?",
+      "explanation": "O SENHOR diz: \"Para vós, que temeis o meu nome, o Sol da justiça nascerá\".",
+      "bibleReference": "Malaquias 4:2",
+      "answers": [
+        {
+          "text": "Para os reis de Judá e seus filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os que temem o nome do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Para os sacerdotes do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os estrangeiros da terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Sol da justiça trará em suas asas?",
+      "explanation": "O texto diz que o Sol da justiça nascerá trazendo cura em suas asas.",
+      "bibleReference": "Malaquias 4:2",
+      "answers": [
+        {
+          "text": "Luz",
+          "isCorrect": false
+        },
+        {
+          "text": "Paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cura",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como saltarão de alegria os que temem o nome do SENHOR?",
+      "explanation": "O texto diz que saltarão de alegria como bezerros do curral.",
+      "bibleReference": "Malaquias 4:2",
+      "answers": [
+        {
+          "text": "Como leões jovens",
+          "isCorrect": false
+        },
+        {
+          "text": "Como bezerros do curral",
+          "isCorrect": true
+        },
+        {
+          "text": "Como cervos nos montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Como cordeiros no campo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que os perversos se tornarão debaixo das plantas dos pés dos que temem o SENHOR?",
+      "explanation": "O texto diz que os perversos serão cinza debaixo das plantas dos pés deles.",
+      "bibleReference": "Malaquias 4:3",
+      "answers": [
+        {
+          "text": "Cinza",
+          "isCorrect": true
+        },
+        {
+          "text": "Pó",
+          "isCorrect": false
+        },
+        {
+          "text": "Lama",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A lei de quem o SENHOR manda lembrar?",
+      "explanation": "O SENHOR diz: \"Lembrai-vos da lei de meu servo Moisés\".",
+      "bibleReference": "Malaquias 4:4",
+      "answers": [
+        {
+          "text": "A lei de Aarão",
+          "isCorrect": false
+        },
+        {
+          "text": "A lei de Josué",
+          "isCorrect": false
+        },
+        {
+          "text": "A lei de Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "A lei de Moisés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que profeta o SENHOR diz que enviará, antes do grande e temível dia?",
+      "explanation": "O SENHOR diz: \"Eu vos envio o profeta Elias, antes que venha o grande e temível dia do SENHOR\".",
+      "bibleReference": "Malaquias 4:5",
+      "answers": [
+        {
+          "text": "Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Jeremias",
+          "isCorrect": false
+        },
+        {
+          "text": "Elias",
+          "isCorrect": true
+        },
+        {
+          "text": "Samuel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Elias fará, segundo o texto?",
+      "explanation": "O texto diz que ele converterá o coração dos pais aos filhos e o coração dos filhos aos pais.",
+      "bibleReference": "Malaquias 4:6",
+      "answers": [
+        {
+          "text": "Converterá o coração de pais e filhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Reconstruirá o altar do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Reunirá as tribos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Guiará o povo para fora da terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR quer evitar, ao enviar Elias?",
+      "explanation": "O SENHOR envia Elias para que ele não venha e fira a terra com maldição.",
+      "bibleReference": "Malaquias 4:6",
+      "answers": [
+        {
+          "text": "Retirar sua lei do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Destruir o templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviar fome sobre a terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Vir e ferir a terra com maldição",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

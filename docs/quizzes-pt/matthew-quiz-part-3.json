@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Mateus 3: a pregação de João Batista, o batismo no Jordão e o batismo de Jesus.",
+  "slug": "matthew-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde João Batista veio pregar?",
+      "explanation": "O texto diz que João Batista veio pregando no deserto da Judeia.",
+      "bibleReference": "Mateus 3:1",
+      "answers": [
+        {
+          "text": "Nas ruas de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Na cidade de Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Na aldeia de Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "No deserto da Judeia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que João Batista dizia em sua pregação?",
+      "explanation": "João dizia: \"Arrependei-vos, porque perto está o Reino dos céus\".",
+      "bibleReference": "Mateus 3:2",
+      "answers": [
+        {
+          "text": "Preparai as ofertas para o templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Arrependei-vos, porque perto está o Reino dos céus",
+          "isCorrect": true
+        },
+        {
+          "text": "Guardai o sábado com cuidado",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltai para a terra de vossos pais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o alimento de João?",
+      "explanation": "O texto diz que seu alimento era gafanhotos e mel silvestre.",
+      "bibleReference": "Mateus 3:4",
+      "answers": [
+        {
+          "text": "Pão, peixe e vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Figos e tâmaras secas",
+          "isCorrect": false
+        },
+        {
+          "text": "Gafanhotos e mel silvestre",
+          "isCorrect": true
+        },
+        {
+          "text": "Trigo e azeite novo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como João chamou muitos dos fariseus e dos saduceus que vinham ao seu batismo?",
+      "explanation": "O texto diz que ele lhes disse: \"Ninhada de víboras!\".",
+      "bibleReference": "Mateus 3:7",
+      "answers": [
+        {
+          "text": "Ninhada de víboras",
+          "isCorrect": true
+        },
+        {
+          "text": "Filhos do diabo",
+          "isCorrect": false
+        },
+        {
+          "text": "Cegos guias",
+          "isCorrect": false
+        },
+        {
+          "text": "Lobos famintos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que João diz que Deus pode fazer surgir das pedras?",
+      "explanation": "João diz que até das pedras Deus pode fazer surgir filhos a Abraão.",
+      "bibleReference": "Mateus 3:9",
+      "answers": [
+        {
+          "text": "Novos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Um novo templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Filhos a Abraão",
+          "isCorrect": true
+        },
+        {
+          "text": "Soldados para Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece com toda árvore que não dá bom fruto?",
+      "explanation": "O texto diz que ela é cortada e lançada ao fogo.",
+      "bibleReference": "Mateus 3:10",
+      "answers": [
+        {
+          "text": "É regada e adubada",
+          "isCorrect": false
+        },
+        {
+          "text": "É deixada em pé",
+          "isCorrect": false
+        },
+        {
+          "text": "É arrancada e plantada em outro lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "É cortada e lançada ao fogo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que aquele que vem depois de João batizará?",
+      "explanation": "João diz que ele batizará com o Espírito Santo e com fogo.",
+      "bibleReference": "Mateus 3:11",
+      "answers": [
+        {
+          "text": "Com o Espírito Santo e com fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Com água do rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Com sangue e com azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Com luz e com vento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus disse a João: \"Permite por agora\"?",
+      "explanation": "Jesus disse: \"Assim nos convém cumprir toda a justiça\".",
+      "bibleReference": "Mateus 3:15",
+      "answers": [
+        {
+          "text": "Porque a multidão lhe pediu",
+          "isCorrect": false
+        },
+        {
+          "text": "Para cumprir toda a justiça",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque os saduceus o mandaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque João já era famoso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o Espírito de Deus desceu sobre Jesus, depois do batismo?",
+      "explanation": "O texto diz que Jesus viu o Espírito de Deus descendo como uma pomba.",
+      "bibleReference": "Mateus 3:16",
+      "answers": [
+        {
+          "text": "Como fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como vento",
+          "isCorrect": false
+        },
+        {
+          "text": "Como uma pomba",
+          "isCorrect": true
+        },
+        {
+          "text": "Como uma estrela",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que disse a voz dos céus?",
+      "explanation": "A voz disse: \"Este é o meu Filho amado, em quem me agrado\".",
+      "bibleReference": "Mateus 3:17",
+      "answers": [
+        {
+          "text": "Este é o Rei dos judeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Este é o meu Filho amado, em quem me agrado",
+          "isCorrect": true
+        },
+        {
+          "text": "Este é o profeta que havia de vir",
+          "isCorrect": false
+        },
+        {
+          "text": "Este é o servo fiel do Senhor",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

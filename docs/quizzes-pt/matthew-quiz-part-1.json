@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Mateus 1: a genealogia de Jesus Cristo, o sonho de José e o nascimento de Jesus de Maria.",
+  "slug": "matthew-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De quem, além de Davi, Jesus Cristo é chamado filho no primeiro versículo?",
+      "explanation": "O texto diz: \"Jesus Cristo, filho de Davi, filho de Abraão\".",
+      "bibleReference": "Mateus 1:1",
+      "answers": [
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Abraão",
+          "isCorrect": true
+        },
+        {
+          "text": "De Noé",
+          "isCorrect": false
+        },
+        {
+          "text": "De Adão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De qual mulher Boaz gerou Obede?",
+      "explanation": "O texto diz: \"Boaz gerou de Rute a Obede\".",
+      "bibleReference": "Mateus 1:5",
+      "answers": [
+        {
+          "text": "De Tamar",
+          "isCorrect": false
+        },
+        {
+          "text": "De Raabe",
+          "isCorrect": false
+        },
+        {
+          "text": "De Maria",
+          "isCorrect": false
+        },
+        {
+          "text": "De Rute",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Davi gerou Salomão da que fora mulher de quem?",
+      "explanation": "O texto diz que Davi gerou Salomão da que fora mulher de Urias.",
+      "bibleReference": "Mateus 1:6",
+      "answers": [
+        {
+          "text": "De Urias",
+          "isCorrect": true
+        },
+        {
+          "text": "De Jessé",
+          "isCorrect": false
+        },
+        {
+          "text": "De Boaz",
+          "isCorrect": false
+        },
+        {
+          "text": "De Obede",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era o marido de Maria, da qual nasceu Jesus?",
+      "explanation": "O texto diz que Jacó gerou a José, o marido de Maria, da qual nasceu Jesus.",
+      "bibleReference": "Mateus 1:16",
+      "answers": [
+        {
+          "text": "Matã",
+          "isCorrect": false
+        },
+        {
+          "text": "Eleazar",
+          "isCorrect": false
+        },
+        {
+          "text": "José",
+          "isCorrect": true
+        },
+        {
+          "text": "Eliúde",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas gerações há desde Abraão até Davi, segundo o texto?",
+      "explanation": "O texto diz que todas as gerações desde Abraão até Davi são catorze gerações.",
+      "bibleReference": "Mateus 1:17",
+      "answers": [
+        {
+          "text": "Sete gerações",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze gerações",
+          "isCorrect": false
+        },
+        {
+          "text": "Dezessete gerações",
+          "isCorrect": false
+        },
+        {
+          "text": "Catorze gerações",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De quem Maria foi achada grávida?",
+      "explanation": "O texto diz que, antes que se ajuntassem, Maria foi achada grávida do Espírito Santo.",
+      "bibleReference": "Mateus 1:18",
+      "answers": [
+        {
+          "text": "De um anjo do Senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Do Espírito Santo",
+          "isCorrect": true
+        },
+        {
+          "text": "De um dos magos",
+          "isCorrect": false
+        },
+        {
+          "text": "De um homem de Belém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que José, sendo justo, pensou em fazer ao saber da gravidez de Maria?",
+      "explanation": "O texto diz que, não querendo expô-la à infâmia, ele pensou em deixá-la secretamente.",
+      "bibleReference": "Mateus 1:19",
+      "answers": [
+        {
+          "text": "Deixá-la secretamente",
+          "isCorrect": true
+        },
+        {
+          "text": "Levá-la a Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedir conselho aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Casar-se logo com ela",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o anjo disse que o nome do filho seria Jesus?",
+      "explanation": "O anjo disse que o chamaria Jesus porque ele salvará seu povo de seus pecados.",
+      "bibleReference": "Mateus 1:21",
+      "answers": [
+        {
+          "text": "Porque será rei de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque vencerá os inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque salvará seu povo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque nascerá em Belém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que significa Emanuel, segundo o texto?",
+      "explanation": "O texto diz que Emanuel, traduzido, é: Deus conosco.",
+      "bibleReference": "Mateus 1:23",
+      "answers": [
+        {
+          "text": "Deus salva",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus conosco",
+          "isCorrect": true
+        },
+        {
+          "text": "Deus é justo",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus nos guarda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que José fez ao despertar do sonho?",
+      "explanation": "O texto diz que José fez como o anjo do Senhor lhe tinha mandado e recebeu sua mulher.",
+      "bibleReference": "Mateus 1:24",
+      "answers": [
+        {
+          "text": "Recebeu sua mulher",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi consultar os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Partiu para o Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixou Maria em segredo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

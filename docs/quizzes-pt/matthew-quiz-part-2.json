@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Mateus 2: os magos do oriente, o rei Herodes, a fuga para o Egito e a volta a Nazaré.",
+  "slug": "matthew-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Em que cidade Jesus nasceu, segundo o texto?",
+      "explanation": "O texto diz que Jesus nasceu em Belém da Judeia, nos dias do rei Herodes.",
+      "bibleReference": "Mateus 2:1",
+      "answers": [
+        {
+          "text": "Em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Belém",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os magos disseram que tinham visto no oriente?",
+      "explanation": "Os magos disseram: \"Vimos sua estrela no oriente, e viemos adorá-lo\".",
+      "bibleReference": "Mateus 2:2",
+      "answers": [
+        {
+          "text": "A estrela do Rei nascido",
+          "isCorrect": true
+        },
+        {
+          "text": "Um anjo do Senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma nuvem de fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um grande clarão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o rei Herodes reagiu ao ouvir os magos?",
+      "explanation": "O texto diz que Herodes ficou perturbado, e com ele toda Jerusalém.",
+      "bibleReference": "Mateus 2:3",
+      "answers": [
+        {
+          "text": "Ficou alegre e mandou festejar",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou prender os magos",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi logo adorar o menino",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou perturbado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Herodes perguntou aos chefes dos sacerdotes e escribas do povo?",
+      "explanation": "O texto diz que ele lhes perguntou onde o Cristo havia de nascer.",
+      "bibleReference": "Mateus 2:4",
+      "answers": [
+        {
+          "text": "Quando a estrela apareceria",
+          "isCorrect": false
+        },
+        {
+          "text": "Onde o Cristo havia de nascer",
+          "isCorrect": true
+        },
+        {
+          "text": "Quem eram os magos",
+          "isCorrect": false
+        },
+        {
+          "text": "Onde o Cristo estaria escondido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que presentes os magos ofereceram ao menino?",
+      "explanation": "O texto diz que ofereceram presentes: ouro, incenso e mirra.",
+      "bibleReference": "Mateus 2:11",
+      "answers": [
+        {
+          "text": "Ouro, incenso e mirra",
+          "isCorrect": true
+        },
+        {
+          "text": "Prata, azeite e vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Pão, mel e lã",
+          "isCorrect": false
+        },
+        {
+          "text": "Linho, bronze e especiarias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os magos fizeram depois de serem avisados em sonho para não voltarem a Herodes?",
+      "explanation": "O texto diz que partiram para sua terra por outro caminho.",
+      "bibleReference": "Mateus 2:12",
+      "answers": [
+        {
+          "text": "Voltaram a Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficaram em Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltaram por outro caminho",
+          "isCorrect": true
+        },
+        {
+          "text": "Seguiram para o Egito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde o anjo mandou José fugir com o menino e sua mãe?",
+      "explanation": "O anjo disse a José: \"Foge para o Egito\".",
+      "bibleReference": "Mateus 2:13",
+      "answers": [
+        {
+          "text": "Para a Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "Para Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a Babilônia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que meninos Herodes mandou matar?",
+      "explanation": "O texto diz que mandou matar todos os meninos em Belém e em todos os seus limites, de dois anos e abaixo.",
+      "bibleReference": "Mateus 2:16",
+      "answers": [
+        {
+          "text": "Todos os meninos de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Apenas os primogênitos de Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Os de dez anos e abaixo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os de dois anos e abaixo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem chorava por seus filhos em Ramá, segundo o profeta Jeremias?",
+      "explanation": "O texto cita: \"Raquel chorava por seus filhos, e não quis ser consolada\".",
+      "bibleReference": "Mateus 2:17-18",
+      "answers": [
+        {
+          "text": "Maria",
+          "isCorrect": false
+        },
+        {
+          "text": "Sara",
+          "isCorrect": false
+        },
+        {
+          "text": "Lia",
+          "isCorrect": false
+        },
+        {
+          "text": "Raquel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em que cidade José foi habitar, depois de ir para a região da Galileia?",
+      "explanation": "O texto diz que ele veio a habitar na cidade chamada Nazaré.",
+      "bibleReference": "Mateus 2:22-23",
+      "answers": [
+        {
+          "text": "Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiberíades",
+          "isCorrect": false
+        },
+        {
+          "text": "Nazaré",
+          "isCorrect": true
+        },
+        {
+          "text": "Cesareia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
