@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 15",
+  "description": "Dez perguntas sobre Mateus 15: a tradição dos anciãos, o que contamina, a mulher cananeia e a multiplicação dos sete pães.",
+  "slug": "matthew-quiz-part-15",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que os escribas e fariseus acusaram os discípulos de Jesus?",
+      "explanation": "Eles perguntaram por que os discípulos transgrediam a tradição dos anciãos, pois não lavavam as mãos quando comiam pão.",
+      "bibleReference": "Mateus 15:2",
+      "answers": [
+        {
+          "text": "De não lavar as mãos ao comer pão",
+          "isCorrect": true
+        },
+        {
+          "text": "De não guardar o sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "De não pagar o imposto",
+          "isCorrect": false
+        },
+        {
+          "text": "De comer com publicanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que mandamento de Deus Jesus cita sobre os pais?",
+      "explanation": "Jesus cita: \"Honra ao teu pai e à tua mãe\"; e quem maldisser ao pai ou à mãe seja sentenciado à morte.",
+      "bibleReference": "Mateus 15:4",
+      "answers": [
+        {
+          "text": "Obedecer só ao pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Sustentá-los com ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Honrar pai e mãe",
+          "isCorrect": true
+        },
+        {
+          "text": "Deixá-los para seguir um mestre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que, segundo Isaías, este povo honra a Deus, embora o coração esteja longe?",
+      "explanation": "Isaías diz que este povo com sua boca se aproxima e com os lábios honra a Deus, mas o coração está longe.",
+      "bibleReference": "Mateus 15:8",
+      "answers": [
+        {
+          "text": "Com ofertas de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Com os lábios",
+          "isCorrect": true
+        },
+        {
+          "text": "Com jejuns",
+          "isCorrect": false
+        },
+        {
+          "text": "Com cantos de flauta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que, segundo Jesus, contamina o ser humano?",
+      "explanation": "Jesus disse que não é o que entra na boca que contamina, mas o que sai da boca.",
+      "bibleReference": "Mateus 15:11",
+      "answers": [
+        {
+          "text": "O que entra na boca",
+          "isCorrect": false
+        },
+        {
+          "text": "Viajar no sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Ouvir os escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "O que sai da boca",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus chamou os fariseus que se ofenderam?",
+      "explanation": "Jesus disse: \"Deixai-os, são guias cegos de cegos.\"",
+      "bibleReference": "Mateus 15:12-14",
+      "answers": [
+        {
+          "text": "Pastores sem rebanho",
+          "isCorrect": false
+        },
+        {
+          "text": "Guias cegos de cegos",
+          "isCorrect": true
+        },
+        {
+          "text": "Servos preguiçosos",
+          "isCorrect": false
+        },
+        {
+          "text": "Pescadores de gente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas coisas Jesus diz que procede do coração?",
+      "explanation": "Jesus disse que do coração procedem maus pensamentos, mortes, adultérios, pecados sexuais, furtos, falsos testemunhos e blasfêmias.",
+      "bibleReference": "Mateus 15:19",
+      "answers": [
+        {
+          "text": "Falsos testemunhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Tradições dos anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacrifícios no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Orações em público",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a mulher cananeia disse sobre a sua filha?",
+      "explanation": "Ela clamou: \"Minha filha está miseravelmente endemoninhada.\"",
+      "bibleReference": "Mateus 15:22",
+      "answers": [
+        {
+          "text": "Que estava cega desde o nascimento",
+          "isCorrect": false
+        },
+        {
+          "text": "Que estava paralítica numa cama",
+          "isCorrect": false
+        },
+        {
+          "text": "Que já estava morta em casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Que estava miseravelmente endemoninhada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os cachorrinhos comem, segundo a resposta da mulher?",
+      "explanation": "A mulher respondeu que os cachorrinhos comem das migalhas que caem da mesa dos seus senhores.",
+      "bibleReference": "Mateus 15:27",
+      "answers": [
+        {
+          "text": "O pão dos filhos da casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Os peixes que vêm do mar",
+          "isCorrect": false
+        },
+        {
+          "text": "As migalhas que caem da mesa",
+          "isCorrect": true
+        },
+        {
+          "text": "As sobras guardadas no Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus disse estar compadecido da multidão?",
+      "explanation": "Jesus disse que já havia três dias que estavam com ele e não tinham o que comer.",
+      "bibleReference": "Mateus 15:32",
+      "answers": [
+        {
+          "text": "Porque estavam todos muito doentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tinham perdido o caminho de volta",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque já não havia água no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque já havia três dias que estavam com ele",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos cestos cheios sobraram dos pedaços?",
+      "explanation": "Dos pedaços que sobraram, levantaram sete cestos cheios.",
+      "bibleReference": "Mateus 15:37",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": true
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

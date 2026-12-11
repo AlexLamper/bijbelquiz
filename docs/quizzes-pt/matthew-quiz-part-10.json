@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 10",
+  "description": "Dez perguntas sobre Mateus 10: a escolha e o envio dos doze apóstolos, suas instruções e as palavras de Jesus sobre seguir e confessar.",
+  "slug": "matthew-quiz-part-10",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Que poder Jesus deu aos seus doze discípulos?",
+      "explanation": "Jesus deu-lhes poder sobre os espíritos imundos, para os expulsarem, e para curarem toda enfermidade e toda doença.",
+      "bibleReference": "Mateus 10:1",
+      "answers": [
+        {
+          "text": "Poder para governar as cidades de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Poder sobre os espíritos imundos e sobre as doenças",
+          "isCorrect": true
+        },
+        {
+          "text": "Poder para perdoar as dívidas do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Poder sobre o mar e sobre os ventos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual dos doze é descrito como o que traiu Jesus?",
+      "explanation": "A lista termina com Judas Iscariotes, o mesmo que o traiu.",
+      "bibleReference": "Mateus 10:4",
+      "answers": [
+        {
+          "text": "Judas Iscariotes",
+          "isCorrect": true
+        },
+        {
+          "text": "Simão, chamado Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiago, filho de Alfeu",
+          "isCorrect": false
+        },
+        {
+          "text": "Mateus, o publicano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Jesus mandou os doze irem?",
+      "explanation": "Jesus mandou que fossem às ovelhas perdidas da casa de Israel.",
+      "bibleReference": "Mateus 10:5-6",
+      "answers": [
+        {
+          "text": "Aos gentios das cidades vizinhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos samaritanos de qualquer cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Às ovelhas perdidas da casa de Israel",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos governadores e aos reis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus mandou fazer com os mortos?",
+      "explanation": "Jesus disse: \"Curai os doentes, limpai os leprosos, ressuscitai os mortos, expulsai os demônios.\"",
+      "bibleReference": "Mateus 10:8",
+      "answers": [
+        {
+          "text": "Enterrá-los",
+          "isCorrect": false
+        },
+        {
+          "text": "Honrá-los",
+          "isCorrect": false
+        },
+        {
+          "text": "Evitá-los",
+          "isCorrect": false
+        },
+        {
+          "text": "Ressuscitá-los",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De que, segundo Jesus, o trabalhador é digno?",
+      "explanation": "Jesus disse que o trabalhador é digno de seu alimento.",
+      "bibleReference": "Mateus 10:10",
+      "answers": [
+        {
+          "text": "De muita prata",
+          "isCorrect": false
+        },
+        {
+          "text": "De uma túnica extra",
+          "isCorrect": false
+        },
+        {
+          "text": "De seu alimento",
+          "isCorrect": true
+        },
+        {
+          "text": "De um bordão novo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus mandou fazer a quem não os recebesse nem ouvisse suas palavras?",
+      "explanation": "Jesus mandou sacudir o pó dos pés ao sair daquela casa ou cidade.",
+      "bibleReference": "Mateus 10:14",
+      "answers": [
+        {
+          "text": "Pagar a quem os hospedou",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacudir o pó dos pés",
+          "isCorrect": true
+        },
+        {
+          "text": "Orar três dias diante da porta",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficar mais um dia na casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que qualidade Jesus pediu aos discípulos, comparando-os às serpentes?",
+      "explanation": "Jesus disse: \"sede prudentes como as serpentes e inofensivos como pombas.\"",
+      "bibleReference": "Mateus 10:16",
+      "answers": [
+        {
+          "text": "Que fossem prudentes",
+          "isCorrect": true
+        },
+        {
+          "text": "Que fossem inofensivos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fossem ferozes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fossem silenciosos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem falará nos discípulos quando eles forem entregues?",
+      "explanation": "Jesus disse que não são eles que falam, mas o Espírito do seu Pai que fala neles.",
+      "bibleReference": "Mateus 10:19-20",
+      "answers": [
+        {
+          "text": "Os anjos do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Os profetas antigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os mestres da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "O Espírito do Pai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que, segundo Jesus, está contado?",
+      "explanation": "Jesus disse que até os cabelos das cabeças dos discípulos estão todos contados.",
+      "bibleReference": "Mateus 10:30",
+      "answers": [
+        {
+          "text": "As estrelas do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Os cabelos das cabeças",
+          "isCorrect": true
+        },
+        {
+          "text": "Os grãos de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os dias de cada pessoa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que não perderá quem der um copo de água fria a um destes pequenos?",
+      "explanation": "Quem der um copo de água fria a um destes pequenos por reconhecê-lo como discípulo de maneira nenhuma perderá sua recompensa.",
+      "bibleReference": "Mateus 10:42",
+      "answers": [
+        {
+          "text": "Seu lugar à mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus bens",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua recompensa",
+          "isCorrect": true
+        },
+        {
+          "text": "Sua túnica",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

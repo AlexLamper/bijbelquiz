@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Mateus 5: o início do Sermão do Monte: as bem-aventuranças, o sal e a luz, e as palavras de Jesus sobre a Lei.",
+  "slug": "matthew-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde Jesus estava quando seus discípulos se achegaram a ele para ouvi-lo?",
+      "explanation": "Ao ver as multidões, Jesus subiu a um monte e sentou-se, e seus discípulos se achegaram a ele.",
+      "bibleReference": "Mateus 5:1",
+      "answers": [
+        {
+          "text": "Dentro de um barco",
+          "isCorrect": false
+        },
+        {
+          "text": "Na sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um monte",
+          "isCorrect": true
+        },
+        {
+          "text": "No Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, de quem é o Reino dos céus, no início das bem-aventuranças?",
+      "explanation": "Jesus disse: \"Benditos são os humildes de espírito, porque deles é o Reino dos céus.\"",
+      "bibleReference": "Mateus 5:3",
+      "answers": [
+        {
+          "text": "Dos que sabem a Lei de cor",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos que jejuam todos os dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos que oferecem muitos sacrifícios",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos humildes de espírito",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem, segundo Jesus, será chamado filho de Deus?",
+      "explanation": "Jesus disse que os pacíficos serão chamados filhos de Deus.",
+      "bibleReference": "Mateus 5:9",
+      "answers": [
+        {
+          "text": "Os pacíficos",
+          "isCorrect": true
+        },
+        {
+          "text": "Os poderosos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Os escribas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece com o sal que perde o seu sabor?",
+      "explanation": "Para nada mais presta, a não ser para ser lançado fora e pisado pelas pessoas.",
+      "bibleReference": "Mateus 5:13",
+      "answers": [
+        {
+          "text": "É guardado para a colheita",
+          "isCorrect": false
+        },
+        {
+          "text": "É lançado fora e pisado pelas pessoas",
+          "isCorrect": true
+        },
+        {
+          "text": "É misturado à farinha",
+          "isCorrect": false
+        },
+        {
+          "text": "É usado para acender a lâmpada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde se coloca a lâmpada acesa, segundo Jesus?",
+      "explanation": "Não se põe a lâmpada debaixo de um cesto, mas na luminária, para iluminar a todos na casa.",
+      "bibleReference": "Mateus 5:15",
+      "answers": [
+        {
+          "text": "Dentro de um cofre",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto à porta da rua",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um canto escuro",
+          "isCorrect": false
+        },
+        {
+          "text": "Na luminária",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, para que ele veio, em relação à Lei e aos Profetas?",
+      "explanation": "Jesus disse que não veio para revogar a Lei ou os Profetas, mas para cumprir.",
+      "bibleReference": "Mateus 5:17",
+      "answers": [
+        {
+          "text": "Para revogar",
+          "isCorrect": false
+        },
+        {
+          "text": "Para substituí-los por novos escritos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para cumprir",
+          "isCorrect": true
+        },
+        {
+          "text": "Para ensinar só aos escribas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que fazer se, ao trazer a oferta ao altar, alguém se lembra de que seu irmão tem algo contra ele?",
+      "explanation": "Deve deixar a oferta diante do altar, ir primeiro reconciliar-se com o irmão e só então voltar para oferecer a oferta.",
+      "bibleReference": "Mateus 5:23-24",
+      "answers": [
+        {
+          "text": "Deixar a oferta ali e primeiro reconciliar-se com o irmão",
+          "isCorrect": true
+        },
+        {
+          "text": "Oferecer a oferta e pedir perdão depois",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregar a oferta ao sacerdote e ir embora",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperar que o irmão venha procurá-lo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus disse para não jurar pelo céu?",
+      "explanation": "Jesus disse para não jurar pelo céu, porque ele é o trono de Deus.",
+      "bibleReference": "Mateus 5:34",
+      "answers": [
+        {
+          "text": "Porque é a casa dos anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque é o trono de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque é o lugar de descanso dos justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque é alto demais para as pessoas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse a quem for obrigado a caminhar uma milha com alguém?",
+      "explanation": "Jesus disse: \"E se qualquer um te obrigar a caminhar uma milha, vai com ele duas.\"",
+      "bibleReference": "Mateus 5:41",
+      "answers": [
+        {
+          "text": "Que se recuse a ir",
+          "isCorrect": false
+        },
+        {
+          "text": "Que volte depois de uma milha",
+          "isCorrect": false
+        },
+        {
+          "text": "Que vá com ele duas",
+          "isCorrect": true
+        },
+        {
+          "text": "Que cobre pelo caminho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus manda fazer pelos que maltratam e perseguem?",
+      "explanation": "Jesus disse: amai vossos inimigos e orai pelos que vos maltratam e vos perseguem.",
+      "bibleReference": "Mateus 5:44",
+      "answers": [
+        {
+          "text": "Orar por eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Evitá-los",
+          "isCorrect": false
+        },
+        {
+          "text": "Levá-los ao juiz",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedir que sejam castigados",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre Mateus 9: o paralítico perdoado, o chamado de Mateus, a filha do chefe, os cegos e a colheita grande.",
+  "slug": "matthew-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus disse ao paralítico que lhe estava perdoado?",
+      "explanation": "Jesus disse ao paralítico: \"Tem bom ânimo, filho! Teus pecados são perdoados.\"",
+      "bibleReference": "Mateus 9:2",
+      "answers": [
+        {
+          "text": "Os seus pecados",
+          "isCorrect": true
+        },
+        {
+          "text": "Suas dívidas",
+          "isCorrect": false
+        },
+        {
+          "text": "Suas ofertas",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus juramentos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde estava sentado Mateus quando Jesus o chamou?",
+      "explanation": "Jesus viu um homem chamado Mateus sentado na coletoria de impostos e disse-lhe: \"Segue-me.\"",
+      "bibleReference": "Mateus 9:9",
+      "answers": [
+        {
+          "text": "Dentro de um barco no mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Na sinagoga da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Na coletoria de impostos",
+          "isCorrect": true
+        },
+        {
+          "text": "Nos pátios do Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, quem precisa de médico?",
+      "explanation": "Jesus disse: \"Os que têm saúde não precisam de médico, mas sim os que estão doentes.\"",
+      "bibleReference": "Mateus 9:12",
+      "answers": [
+        {
+          "text": "Os que têm saúde",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que estão doentes",
+          "isCorrect": true
+        },
+        {
+          "text": "Os mais velhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que moram longe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Jesus disse que será tirado dos convidados do casamento?",
+      "explanation": "Jesus disse que dias virão em que o noivo lhes será tirado, e então jejuarão.",
+      "bibleReference": "Mateus 9:15",
+      "answers": [
+        {
+          "text": "O pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "O mestre da festa",
+          "isCorrect": false
+        },
+        {
+          "text": "O padrinho",
+          "isCorrect": false
+        },
+        {
+          "text": "O noivo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o chefe disse a Jesus sobre sua filha?",
+      "explanation": "O chefe disse que a filha tinha falecido ainda agora e pediu que Jesus pusesse a mão sobre ela.",
+      "bibleReference": "Mateus 9:18",
+      "answers": [
+        {
+          "text": "Que ela estava cega desde pequena",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ela tinha falecido ainda agora",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ela estava com muita febre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ela estava muda havia anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Há quanto tempo a mulher que tocou a borda da roupa de Jesus sofria de fluxo de sangue?",
+      "explanation": "O texto diz que a mulher estava enferma de um fluxo de sangue havia doze anos.",
+      "bibleReference": "Mateus 9:20",
+      "answers": [
+        {
+          "text": "Doze anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse sobre a menina ao chegar à casa do chefe?",
+      "explanation": "Jesus disse: \"a menina não está morta, mas sim dormindo.\"",
+      "bibleReference": "Mateus 9:23-24",
+      "answers": [
+        {
+          "text": "Que estava só doente e cansada",
+          "isCorrect": false
+        },
+        {
+          "text": "Que já tinha acordado sozinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Que estava morta havia três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não estava morta, mas dormindo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que título os dois cegos deram a Jesus ao gritar por compaixão?",
+      "explanation": "Os dois cegos gritaram: \"Tem compaixão de nós, Filho de Davi!\"",
+      "bibleReference": "Mateus 9:27",
+      "answers": [
+        {
+          "text": "Mestre",
+          "isCorrect": false
+        },
+        {
+          "text": "Filho de Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Filho de Davi",
+          "isCorrect": true
+        },
+        {
+          "text": "Rei de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os fariseus diziam quando o mudo endemoninhado passou a falar?",
+      "explanation": "Os fariseus diziam: \"É pelo chefe dos demônios que ele expulsa os demônios.\"",
+      "bibleReference": "Mateus 9:34",
+      "answers": [
+        {
+          "text": "Que ele era João Batista ressuscitado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele era um grande profeta de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele não tinha nenhum poder sobre eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele expulsava os demônios pelo chefe dos demônios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que Jesus comparou as multidões cansadas e desamparadas?",
+      "explanation": "Ao ver as multidões, Jesus teve compaixão, porque andavam cansadas e desamparadas como ovelhas que não têm pastor.",
+      "bibleReference": "Mateus 9:36",
+      "answers": [
+        {
+          "text": "Com ovelhas que não têm pastor",
+          "isCorrect": true
+        },
+        {
+          "text": "Com aves que não têm ninho",
+          "isCorrect": false
+        },
+        {
+          "text": "Com peixes que não têm rede",
+          "isCorrect": false
+        },
+        {
+          "text": "Com lobos que não têm comida",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

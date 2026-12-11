@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Mateus 8: curas e milagres de Jesus: o leproso, o centurião, a tempestade e os endemoninhados.",
+  "slug": "matthew-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que aconteceu quando Jesus tocou o leproso e disse \"Quero, sê limpo\"?",
+      "explanation": "Jesus estendeu a mão, tocou o leproso e logo ele ficou limpo de sua lepra.",
+      "bibleReference": "Mateus 8:2-3",
+      "answers": [
+        {
+          "text": "Ele ficou cego",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele foi expulso da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Nada mudou naquele dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Logo ele ficou limpo da lepra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A quem Jesus mandou o leproso curado mostrar-se?",
+      "explanation": "Jesus disse ao homem: \"vai mostrar-te ao sacerdote\".",
+      "bibleReference": "Mateus 8:4",
+      "answers": [
+        {
+          "text": "Aos escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao sacerdote",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao centurião",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era a situação do servo do centurião?",
+      "explanation": "O centurião disse que o servo jazia em casa, paralítico e gravemente atormentado.",
+      "bibleReference": "Mateus 8:5-6",
+      "answers": [
+        {
+          "text": "Estava cego e mudo havia anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Estava com febre, deitado em casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Estava paralítico e gravemente atormentado",
+          "isCorrect": true
+        },
+        {
+          "text": "Já tinha morrido naquele dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse ao ficar maravilhado com o centurião?",
+      "explanation": "Jesus disse que nem mesmo em Israel tinha encontrado tanta fé.",
+      "bibleReference": "Mateus 8:10",
+      "answers": [
+        {
+          "text": "Que nem em Israel encontrou tanta fé",
+          "isCorrect": true
+        },
+        {
+          "text": "Que nenhum soldado era tão corajoso",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o centurião deveria ir ao Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele devia ficar calado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a sogra de Pedro fez depois que a febre a deixou?",
+      "explanation": "Ela se levantou e começou a servi-los.",
+      "bibleReference": "Mateus 8:14-15",
+      "answers": [
+        {
+          "text": "Foi até a sinagoga de Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediu pão aos discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltou a deitar-se e dormiu",
+          "isCorrect": false
+        },
+        {
+          "text": "Levantou-se e começou a servi-los",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que o Filho do homem não tem?",
+      "explanation": "Jesus disse que as raposas têm covis e as aves ninhos, mas o Filho do homem não tem onde recostar a cabeça.",
+      "bibleReference": "Mateus 8:20",
+      "answers": [
+        {
+          "text": "Onde recostar a cabeça",
+          "isCorrect": true
+        },
+        {
+          "text": "Um barco para pescar",
+          "isCorrect": false
+        },
+        {
+          "text": "Um burro para viajar",
+          "isCorrect": false
+        },
+        {
+          "text": "Um servo para acompanhá-lo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus fazia quando o barco era coberto pelas ondas?",
+      "explanation": "Quando se levantou a grande tormenta no mar, Jesus dormia.",
+      "bibleReference": "Mateus 8:24",
+      "answers": [
+        {
+          "text": "Orava em pé",
+          "isCorrect": false
+        },
+        {
+          "text": "Remava o barco",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormia",
+          "isCorrect": true
+        },
+        {
+          "text": "Pescava com a rede",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus fez depois que os discípulos o acordaram?",
+      "explanation": "Jesus se levantou, repreendeu os ventos e o mar, e houve grande calmaria.",
+      "bibleReference": "Mateus 8:25-26",
+      "answers": [
+        {
+          "text": "Mandou os discípulos remar mais forte",
+          "isCorrect": false
+        },
+        {
+          "text": "Repreendeu os ventos e o mar",
+          "isCorrect": true
+        },
+        {
+          "text": "Orou em silêncio no barco",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltou a dormir",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que terra Jesus chegou, onde vieram ao seu encontro dois endemoninhados?",
+      "explanation": "Jesus chegou à outra margem, à terra dos gergesenos.",
+      "bibleReference": "Mateus 8:28",
+      "answers": [
+        {
+          "text": "À terra dos gergesenos",
+          "isCorrect": true
+        },
+        {
+          "text": "À terra de Genesaré",
+          "isCorrect": false
+        },
+        {
+          "text": "À região de Magdala",
+          "isCorrect": false
+        },
+        {
+          "text": "À terra de Tiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com a manada de porcos depois que os demônios entraram nela?",
+      "explanation": "Toda a manada se lançou de um precipício ao mar e morreu nas águas.",
+      "bibleReference": "Mateus 8:32",
+      "answers": [
+        {
+          "text": "Fugiu correndo para a cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Continuou pastando em paz no campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançou-se de um precipício ao mar",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi levada embora pelos pastores",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

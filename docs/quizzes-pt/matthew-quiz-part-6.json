@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre Mateus 6: esmola, oração e jejum em segredo, o Pai nosso, os tesouros no céu e o cuidado de Deus.",
+  "slug": "matthew-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que a mão esquerda não deve saber, quando se faz esmola?",
+      "explanation": "O texto diz: \"não saiba tua mão esquerda o que faz a tua direita\", para que a esmola seja em segredo.",
+      "bibleReference": "Mateus 6:3-4",
+      "answers": [
+        {
+          "text": "Quanto há no cinto",
+          "isCorrect": false
+        },
+        {
+          "text": "O que faz a mão direita",
+          "isCorrect": true
+        },
+        {
+          "text": "O nome do pobre",
+          "isCorrect": false
+        },
+        {
+          "text": "Onde fica o altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde se deve orar, segundo o texto, a quem quer orar ao Pai em segredo?",
+      "explanation": "O texto diz: \"entra em teu quarto, fecha tua porta, e ora a teu Pai, que está em segredo\".",
+      "bibleReference": "Mateus 6:6",
+      "answers": [
+        {
+          "text": "Nas esquinas das ruas",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas sinagogas",
+          "isCorrect": false
+        },
+        {
+          "text": "Em pé diante da multidão",
+          "isCorrect": false
+        },
+        {
+          "text": "No quarto, com a porta fechada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se pede a Deus hoje, na oração do Pai nosso deste capítulo?",
+      "explanation": "Na oração está escrito: \"O pão nosso de cada dia nos dá hoje.\"",
+      "bibleReference": "Mateus 6:11",
+      "answers": [
+        {
+          "text": "O pão de cada dia",
+          "isCorrect": true
+        },
+        {
+          "text": "Ouro e prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma casa nova",
+          "isCorrect": false
+        },
+        {
+          "text": "Descanso no sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece, segundo o texto, se perdoarmos às pessoas suas ofensas?",
+      "explanation": "Se perdoarmos às pessoas suas ofensas, o Pai celestial também nos perdoará.",
+      "bibleReference": "Mateus 6:14",
+      "answers": [
+        {
+          "text": "Receberemos ouro e prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Seremos honrados em público",
+          "isCorrect": false
+        },
+        {
+          "text": "O Pai celestial também nos perdoará",
+          "isCorrect": true
+        },
+        {
+          "text": "Seremos chamados grandes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto manda fazer a quem jejua?",
+      "explanation": "O texto diz: \"unge a tua cabeça e lava o teu rosto\", para não parecer às pessoas que jejua.",
+      "bibleReference": "Mateus 6:17-18",
+      "answers": [
+        {
+          "text": "Mostrar-se tristonho diante de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ungir a cabeça e lavar o rosto",
+          "isCorrect": true
+        },
+        {
+          "text": "Desfigurar o rosto para ser visto",
+          "isCorrect": false
+        },
+        {
+          "text": "Vestir-se de saco e cinza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde se manda ajuntar tesouros?",
+      "explanation": "O texto diz: \"ajuntai para vós tesouros no céu\", onde nem a traça nem a ferrugem gastam.",
+      "bibleReference": "Mateus 6:19-20",
+      "answers": [
+        {
+          "text": "Na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos celeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas sinagogas",
+          "isCorrect": false
+        },
+        {
+          "text": "No céu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo o texto, a quem não se pode servir ao mesmo tempo que a Deus?",
+      "explanation": "O texto diz: \"Não podeis servir a Deus e às riquezas.\"",
+      "bibleReference": "Mateus 6:24",
+      "answers": [
+        {
+          "text": "Aos anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Às riquezas",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos gentios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz sobre as aves do céu?",
+      "explanation": "As aves não semeiam, nem ceifam, nem ajuntam em celeiros, e mesmo assim o Pai celestial as alimenta.",
+      "bibleReference": "Mateus 6:26",
+      "answers": [
+        {
+          "text": "Que o Pai celestial as alimenta",
+          "isCorrect": true
+        },
+        {
+          "text": "Que os ceifeiros as alimentam",
+          "isCorrect": false
+        },
+        {
+          "text": "Que elas guardam comida em celeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Que elas não precisam de alimento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem, em toda a sua glória, não se vestiu como os lírios do campo?",
+      "explanation": "O texto diz que nem mesmo Salomão, em toda a sua glória, se vestiu como um dos lírios do campo.",
+      "bibleReference": "Mateus 6:28-29",
+      "answers": [
+        {
+          "text": "Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Salomão",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto manda buscar primeiramente?",
+      "explanation": "O texto diz: \"buscai primeiramente o Reino de Deus e a sua justiça, e todas estas coisas vos serão acrescentadas.\"",
+      "bibleReference": "Mateus 6:33",
+      "answers": [
+        {
+          "text": "Riquezas e honra diante das pessoas",
+          "isCorrect": false
+        },
+        {
+          "text": "Comida, bebida e roupa para cada dia",
+          "isCorrect": false
+        },
+        {
+          "text": "O Reino de Deus e a sua justiça",
+          "isCorrect": true
+        },
+        {
+          "text": "Descanso e paz para o coração",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

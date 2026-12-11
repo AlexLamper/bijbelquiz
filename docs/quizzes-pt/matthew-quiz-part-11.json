@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 11",
+  "description": "Dez perguntas sobre Mateus 11: a pergunta de João, o que Jesus disse sobre ele, as cidades que não se arrependeram e o convite aos cansados.",
+  "slug": "matthew-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que João perguntou a Jesus por meio de seus discípulos?",
+      "explanation": "João, na prisão, mandou perguntar: \"És tu aquele que havia de vir, ou esperamos outro?\"",
+      "bibleReference": "Mateus 11:2-3",
+      "answers": [
+        {
+          "text": "Se ele era o Filho de Davi prometido",
+          "isCorrect": false
+        },
+        {
+          "text": "Se já era hora de os discípulos jejuarem",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ele era aquele que havia de vir, ou se esperavam outro",
+          "isCorrect": true
+        },
+        {
+          "text": "Quando ele iria visitá-lo na prisão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que acontece com os mortos, na resposta aos discípulos de João?",
+      "explanation": "Jesus disse: \"os mortos são ressuscitados, e aos pobres é anunciado o Evangelho\".",
+      "bibleReference": "Mateus 11:5",
+      "answers": [
+        {
+          "text": "Dormem em paz",
+          "isCorrect": false
+        },
+        {
+          "text": "São lembrados pelos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "São consolados",
+          "isCorrect": false
+        },
+        {
+          "text": "São ressuscitados",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, quem era João Batista?",
+      "explanation": "Jesus disse que João era um profeta, e muito mais que um profeta.",
+      "bibleReference": "Mateus 11:9",
+      "answers": [
+        {
+          "text": "Um profeta, e muito mais que um profeta",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sacerdote do Templo, e mais nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Um rei vestido com roupas delicadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Um escriba, mestre da Lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com quem Jesus identifica João Batista, para quem está disposto a aceitar?",
+      "explanation": "Jesus disse: \"se estais dispostos a aceitar, este é o Elias que havia de vir.\"",
+      "bibleReference": "Mateus 11:14",
+      "answers": [
+        {
+          "text": "Com Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Com Elias",
+          "isCorrect": true
+        },
+        {
+          "text": "Com Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Com Davi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que dizem do Filho do homem, que come e bebe?",
+      "explanation": "Dizem: \"Eis aqui um homem comilão e beberrão, amigo de publicanos e pecadores!\"",
+      "bibleReference": "Mateus 11:19",
+      "answers": [
+        {
+          "text": "Que ele tem demônio e vive no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é um falso profeta e um enganador",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é inimigo de todo o povo de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que é comilão e beberrão, amigo de pecadores",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quais cidades Jesus repreendeu com \"Ai de ti\", ao falar dos milagres sem arrependimento?",
+      "explanation": "Jesus disse: \"Ai de ti Corazim! Ai de ti Betsaida!\"",
+      "bibleReference": "Mateus 11:20-21",
+      "answers": [
+        {
+          "text": "Tiro e Sidom",
+          "isCorrect": false
+        },
+        {
+          "text": "Jericó e Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Corazim e Betsaida",
+          "isCorrect": true
+        },
+        {
+          "text": "Magdala e Genesaré",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde Jesus disse que Cafarnaum seria derrubada?",
+      "explanation": "Jesus disse a Cafarnaum: \"ao Xeol serás derrubada!\"",
+      "bibleReference": "Mateus 11:23",
+      "answers": [
+        {
+          "text": "Ao Xeol",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao vale de Sodoma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o Pai revelou estas coisas, segundo Jesus?",
+      "explanation": "Jesus disse ao Pai que escondeu estas coisas aos sábios e entendidos e as revelou às crianças.",
+      "bibleReference": "Mateus 11:25",
+      "answers": [
+        {
+          "text": "Aos sábios e entendidos",
+          "isCorrect": false
+        },
+        {
+          "text": "Às crianças",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Jesus convida a vir a ele para descansar?",
+      "explanation": "Jesus disse: \"Vinde a mim todos vós que estais cansados e sobrecarregados, e eu vos farei descansar.\"",
+      "bibleReference": "Mateus 11:28",
+      "answers": [
+        {
+          "text": "Somente os ricos e os sábios",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os sacerdotes do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os cansados e sobrecarregados",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente os doze discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus descreve a sua carga?",
+      "explanation": "Jesus disse: \"o meu jugo é suave, e minha carga é leve.\"",
+      "bibleReference": "Mateus 11:30",
+      "answers": [
+        {
+          "text": "Leve",
+          "isCorrect": true
+        },
+        {
+          "text": "Pesada",
+          "isCorrect": false
+        },
+        {
+          "text": "Escondida",
+          "isCorrect": false
+        },
+        {
+          "text": "Dupla",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

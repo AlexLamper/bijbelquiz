@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre Mateus 13: as parábolas do Reino: o semeador, o joio, a mostarda, o fermento, o tesouro, a pérola e a rede.",
+  "slug": "matthew-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que aconteceu à semente que caiu junto ao caminho?",
+      "explanation": "Na parábola, a semente que caiu junto ao caminho foi comida pelas aves.",
+      "bibleReference": "Mateus 13:4",
+      "answers": [
+        {
+          "text": "Os espinhos a sufocaram",
+          "isCorrect": false
+        },
+        {
+          "text": "O sol a queimou",
+          "isCorrect": false
+        },
+        {
+          "text": "As aves vieram e a comeram",
+          "isCorrect": true
+        },
+        {
+          "text": "Rendeu cem por um",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto rendeu a semente que caiu em boa terra?",
+      "explanation": "A semente da boa terra rendeu fruto: um a cem, outro a sessenta, e outro a trinta.",
+      "bibleReference": "Mateus 13:8",
+      "answers": [
+        {
+          "text": "Um a cem, outro a sessenta e outro a trinta",
+          "isCorrect": true
+        },
+        {
+          "text": "Um a mil, outro a quinhentos e outro a cem",
+          "isCorrect": false
+        },
+        {
+          "text": "Um a dez, outro a vinte e outro a trinta",
+          "isCorrect": false
+        },
+        {
+          "text": "Um a sete, outro a doze e outro a quarenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que é dado aos discípulos?",
+      "explanation": "Jesus disse: \"a vós é dado saber os mistérios do Reino dos céus, mas a eles não é dado.\"",
+      "bibleReference": "Mateus 13:11",
+      "answers": [
+        {
+          "text": "Governar as cidades de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Expulsar todos os demônios",
+          "isCorrect": false
+        },
+        {
+          "text": "Ver os anjos descendo do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Saber os mistérios do Reino dos céus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o inimigo fez enquanto as pessoas dormiam?",
+      "explanation": "O inimigo veio, semeou joio entre o trigo e foi embora.",
+      "bibleReference": "Mateus 13:25",
+      "answers": [
+        {
+          "text": "Queimou o campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Semeou joio entre o trigo",
+          "isCorrect": true
+        },
+        {
+          "text": "Arrancou o trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Roubou os servos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o grão de mostarda se torna quando cresce?",
+      "explanation": "Quando cresce, o grão de mostarda é a maior das hortaliças e se torna uma árvore, onde as aves do céu se aninham.",
+      "bibleReference": "Mateus 13:31-32",
+      "answers": [
+        {
+          "text": "A maior das hortaliças, uma árvore para as aves",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma videira cheia de uvas doces",
+          "isCorrect": false
+        },
+        {
+          "text": "Um arbusto seco, sem folhas e sem fruto",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma erva rasteira junto ao caminho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em quantas medidas de farinha a mulher misturou o fermento?",
+      "explanation": "A mulher tomou o fermento e o misturou em três medidas de farinha, até que tudo ficasse fermentado.",
+      "bibleReference": "Mateus 13:33",
+      "answers": [
+        {
+          "text": "Em duas medidas",
+          "isCorrect": false
+        },
+        {
+          "text": "Em cinco medidas",
+          "isCorrect": false
+        },
+        {
+          "text": "Em três medidas",
+          "isCorrect": true
+        },
+        {
+          "text": "Em sete medidas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem semeia a boa semente, segundo a explicação de Jesus?",
+      "explanation": "Jesus explicou: \"O que semeia a boa semente é o Filho do homem.\"",
+      "bibleReference": "Mateus 13:37",
+      "answers": [
+        {
+          "text": "O diabo, o inimigo",
+          "isCorrect": false
+        },
+        {
+          "text": "O Filho do homem",
+          "isCorrect": true
+        },
+        {
+          "text": "Os anjos da colheita",
+          "isCorrect": false
+        },
+        {
+          "text": "Os profetas do campo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o homem fez depois de achar o tesouro escondido no campo?",
+      "explanation": "Em sua alegria, ele foi, vendeu tudo quanto tinha e comprou aquele campo.",
+      "bibleReference": "Mateus 13:44",
+      "answers": [
+        {
+          "text": "Guardou o segredo e foi embora para casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Deu o tesouro aos pobres da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Cavou mais fundo para achar outro tesouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendeu tudo o que tinha e comprou o campo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os pescadores fazem com os peixes da rede cheia?",
+      "explanation": "Eles recolhem os bons em cestos e lançam fora os ruins.",
+      "bibleReference": "Mateus 13:48",
+      "answers": [
+        {
+          "text": "Devolvem todos os peixes ao mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendem todos os peixes na praia",
+          "isCorrect": false
+        },
+        {
+          "text": "Recolhem os bons em cestos e lançam fora os ruins",
+          "isCorrect": true
+        },
+        {
+          "text": "Queimam todos os peixes na praia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus não fez ali muitos milagres, na sua terra?",
+      "explanation": "O texto diz que ele não fez ali muitos milagres por causa da incredulidade deles.",
+      "bibleReference": "Mateus 13:58",
+      "answers": [
+        {
+          "text": "Porque não havia doentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da incredulidade deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque os fariseus o expulsaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estava cansado",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 12",
+  "description": "Dez perguntas sobre Mateus 12: o sábado, a mão restaurada, o servo escolhido, a acusação de Belzebu e o sinal de Jonas.",
+  "slug": "matthew-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que os discípulos fizeram, com fome, que os fariseus criticaram?",
+      "explanation": "Os discípulos, com fome, começaram a arrancar espigas e a comer, e os fariseus disseram que isso não era lícito no sábado.",
+      "bibleReference": "Mateus 12:1-2",
+      "answers": [
+        {
+          "text": "Colheram uvas e as comeram",
+          "isCorrect": false
+        },
+        {
+          "text": "Arrancaram espigas e comeram",
+          "isCorrect": true
+        },
+        {
+          "text": "Pescaram no mar e comeram",
+          "isCorrect": false
+        },
+        {
+          "text": "Acenderam fogo e assaram pão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Davi comeu quando entrou na casa de Deus?",
+      "explanation": "Jesus lembra que Davi entrou na casa de Deus e comeu os pães da proposição.",
+      "bibleReference": "Mateus 12:3-4",
+      "answers": [
+        {
+          "text": "Os primeiros frutos",
+          "isCorrect": false
+        },
+        {
+          "text": "O cordeiro da Páscoa",
+          "isCorrect": false
+        },
+        {
+          "text": "Pães sem fermento",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pães da proposição",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Deus quer, e não sacrifício, segundo as palavras que Jesus cita?",
+      "explanation": "Jesus cita: \"Quero misericórdia, e não sacrifício.\"",
+      "bibleReference": "Mateus 12:7",
+      "answers": [
+        {
+          "text": "Misericórdia",
+          "isCorrect": true
+        },
+        {
+          "text": "Jejum",
+          "isCorrect": false
+        },
+        {
+          "text": "Ouro e prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar o sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus mandou ao homem da mão definhada?",
+      "explanation": "Jesus disse ao homem: \"Estende a tua mão.\" Ele a estendeu, e foi-lhe restaurada.",
+      "bibleReference": "Mateus 12:13",
+      "answers": [
+        {
+          "text": "Levantar-se e andar",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir ao sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Estender a mão",
+          "isCorrect": true
+        },
+        {
+          "text": "Lavar a mão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os fariseus fizeram ao sair da sinagoga?",
+      "explanation": "Os fariseus saíram e se reuniram para planejar como matariam Jesus.",
+      "bibleReference": "Mateus 12:14",
+      "answers": [
+        {
+          "text": "Louvaram a Deus pelo milagre",
+          "isCorrect": false
+        },
+        {
+          "text": "Reuniram-se para planejar como matá-lo",
+          "isCorrect": true
+        },
+        {
+          "text": "Pediram que ele ficasse com eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofereceram-lhe um grande banquete",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quem os fariseus diziam que Jesus expulsava os demônios?",
+      "explanation": "Os fariseus diziam que ele não expulsava os demônios, a não ser por Belzebu, o chefe dos demônios.",
+      "bibleReference": "Mateus 12:24",
+      "answers": [
+        {
+          "text": "Por Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Por João Batista",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Belzebu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que blasfêmia, segundo Jesus, não será perdoada?",
+      "explanation": "Jesus disse que a blasfêmia contra o Espírito não será perdoada aos seres humanos.",
+      "bibleReference": "Mateus 12:31",
+      "answers": [
+        {
+          "text": "A blasfêmia contra o Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A blasfêmia contra Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "A blasfêmia contra o Espírito",
+          "isCorrect": true
+        },
+        {
+          "text": "A blasfêmia contra o sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, do que a boca fala?",
+      "explanation": "Jesus disse: \"a boca fala do que o coração tem em abundância.\"",
+      "bibleReference": "Mateus 12:34",
+      "answers": [
+        {
+          "text": "Do que o coração tem em abundância",
+          "isCorrect": true
+        },
+        {
+          "text": "Do que os olhos veem",
+          "isCorrect": false
+        },
+        {
+          "text": "Do que os ouvidos ouvem",
+          "isCorrect": false
+        },
+        {
+          "text": "Do que a pessoa decorou",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o único sinal que seria dado a uma geração má e adúltera?",
+      "explanation": "Jesus disse que não lhe seria dado sinal, exceto o sinal do profeta Jonas.",
+      "bibleReference": "Mateus 12:39",
+      "answers": [
+        {
+          "text": "O sinal do profeta Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "O sinal do profeta Jonas",
+          "isCorrect": true
+        },
+        {
+          "text": "O sinal do profeta Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "O sinal de Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem são a mãe e os irmãos de Jesus, segundo ele?",
+      "explanation": "Jesus disse: \"qualquer um que fizer a vontade do meu Pai, que está nos céus, esse é meu irmão, e irmã, e mãe.\"",
+      "bibleReference": "Mateus 12:50",
+      "answers": [
+        {
+          "text": "Todos os que moram em Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que jejuam com frequência",
+          "isCorrect": false
+        },
+        {
+          "text": "Qualquer um que fizer a vontade do Pai",
+          "isCorrect": true
+        },
+        {
+          "text": "Os que guardam o sábado",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

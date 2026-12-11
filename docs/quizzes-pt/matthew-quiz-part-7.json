@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Mateus 7: não julgar, pedir ao Pai, a porta estreita, os frutos e as duas casas.",
+  "slug": "matthew-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual é a primeira ordem de Jesus neste capítulo?",
+      "explanation": "Jesus disse: \"Não julgueis, para que não sejais julgados.\"",
+      "bibleReference": "Mateus 7:1",
+      "answers": [
+        {
+          "text": "Não jurar",
+          "isCorrect": false
+        },
+        {
+          "text": "Não orar em público",
+          "isCorrect": false
+        },
+        {
+          "text": "Não julgar",
+          "isCorrect": true
+        },
+        {
+          "text": "Não ajuntar tesouros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que há no próprio olho de quem vê o cisco no olho do irmão?",
+      "explanation": "Jesus pergunta por que alguém vê o cisco no olho do irmão e não enxerga a trave que está em seu próprio olho.",
+      "bibleReference": "Mateus 7:3",
+      "answers": [
+        {
+          "text": "Uma trave",
+          "isCorrect": true
+        },
+        {
+          "text": "Um espinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Um grão de areia",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma lâmina",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Se o filho pedir peixe, o que o pai não lhe dará, segundo Jesus?",
+      "explanation": "Jesus pergunta: \"E se pedir peixe, lhe dará uma serpente?\"",
+      "bibleReference": "Mateus 7:10",
+      "answers": [
+        {
+          "text": "Um escorpião",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma raposa",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cordeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma serpente",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que, segundo Jesus, é a Lei e os Profetas?",
+      "explanation": "Jesus disse que tudo o que quisermos que os outros nos façam, devemos fazer a eles também, pois esta é a Lei e os Profetas.",
+      "bibleReference": "Mateus 7:12",
+      "answers": [
+        {
+          "text": "Guardar o sábado todas as semanas",
+          "isCorrect": false
+        },
+        {
+          "text": "Fazer aos outros o que queremos que nos façam",
+          "isCorrect": true
+        },
+        {
+          "text": "Oferecer sacrifícios todos os dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuar com frequência",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde leva o caminho espaçoso, segundo Jesus?",
+      "explanation": "Larga é a porta e espaçoso o caminho que leva à perdição, e muitos entram por ela.",
+      "bibleReference": "Mateus 7:13",
+      "answers": [
+        {
+          "text": "À perdição",
+          "isCorrect": true
+        },
+        {
+          "text": "À vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como os falsos profetas vêm até as pessoas?",
+      "explanation": "Os falsos profetas vêm com roupa de ovelhas, mas por dentro são lobos vorazes.",
+      "bibleReference": "Mateus 7:15",
+      "answers": [
+        {
+          "text": "Vestidos como reis, com coroa e manto",
+          "isCorrect": false
+        },
+        {
+          "text": "Com cajado e bolsa, como pastores",
+          "isCorrect": false
+        },
+        {
+          "text": "Com roupa de ovelhas, mas lobos por dentro",
+          "isCorrect": true
+        },
+        {
+          "text": "Em barcos, à noite, pelo mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Pelo que, segundo Jesus, os falsos profetas serão conhecidos?",
+      "explanation": "Jesus disse: \"Vós os conhecereis pelos seus frutos.\"",
+      "bibleReference": "Mateus 7:16",
+      "answers": [
+        {
+          "text": "Pelas suas roupas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelos seus frutos",
+          "isCorrect": true
+        },
+        {
+          "text": "Pelo seu número",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelas suas orações longas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem entrará no Reino dos céus, segundo Jesus?",
+      "explanation": "Entrará no Reino dos céus aquele que faz a vontade do Pai que está nos céus, e não qualquer um que apenas diz \"Senhor, Senhor\".",
+      "bibleReference": "Mateus 7:21",
+      "answers": [
+        {
+          "text": "Quem diz sempre \"Senhor, Senhor\"",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem tem muitos bens",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem oferece mais ofertas",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquele que faz a vontade do Pai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde o homem prudente construiu a sua casa?",
+      "explanation": "Jesus compara o homem prudente a quem construiu sua casa sobre a rocha.",
+      "bibleReference": "Mateus 7:24-25",
+      "answers": [
+        {
+          "text": "Sobre a areia",
+          "isCorrect": false
+        },
+        {
+          "text": "No alto do monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre a rocha",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto ao mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como as multidões viram o ensino de Jesus ao final do sermão?",
+      "explanation": "As multidões estavam admiradas porque Jesus os ensinava como tendo autoridade, e não como os escribas.",
+      "bibleReference": "Mateus 7:28-29",
+      "answers": [
+        {
+          "text": "Como os escribas, citando os antigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como quem tem autoridade, não como os escribas",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente em parábolas difíceis de entender",
+          "isCorrect": false
+        },
+        {
+          "text": "Em voz baixa, só para os discípulos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 14",
+  "description": "Dez perguntas sobre Mateus 14: a morte de João Batista, a multiplicação dos pães e Jesus andando sobre o mar.",
+  "slug": "matthew-quiz-part-14",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem Herodes disse que Jesus era, ao ouvir o relato a respeito dele?",
+      "explanation": "Herodes disse a seus servos: \"Este é João Batista; ele ressuscitou dos mortos.\"",
+      "bibleReference": "Mateus 14:1-2",
+      "answers": [
+        {
+          "text": "Elias, que voltou",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés, o profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Jonas, o profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "João Batista, ressuscitado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por causa de quem Herodes prendeu João?",
+      "explanation": "Herodes prendeu João por causa de Herodias, mulher do seu irmão Filipe.",
+      "bibleReference": "Mateus 14:3",
+      "answers": [
+        {
+          "text": "Por causa de Isabel",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa de Herodias",
+          "isCorrect": true
+        },
+        {
+          "text": "Por causa de Maria",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa de Marta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a filha de Herodias pediu, induzida por sua mãe?",
+      "explanation": "Ela disse: \"Dá-me aqui num prato a cabeça de João Batista.\"",
+      "bibleReference": "Mateus 14:8",
+      "answers": [
+        {
+          "text": "A liberdade de João Batista",
+          "isCorrect": false
+        },
+        {
+          "text": "Um anel de ouro do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "A cabeça de João Batista num prato",
+          "isCorrect": true
+        },
+        {
+          "text": "Metade do reino de Herodes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus fez ao ouvir a notícia da morte de João?",
+      "explanation": "Jesus retirou-se num barco a um lugar deserto, sozinho.",
+      "bibleReference": "Mateus 14:12-13",
+      "answers": [
+        {
+          "text": "Retirou-se num barco, sozinho, a um lugar deserto",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi a Jerusalém para orar no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Subiu ao Templo para ensinar",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou chamar Herodes para falar com ele",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos cestos cheios sobraram dos pedaços de pão?",
+      "explanation": "Do que sobrou dos pedaços levantaram doze cestos cheios.",
+      "bibleReference": "Mateus 14:20",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens comeram, sem contar as mulheres e as crianças?",
+      "explanation": "Os que comeram foram quase cinco mil homens, sem contar as mulheres e as crianças.",
+      "bibleReference": "Mateus 14:21",
+      "answers": [
+        {
+          "text": "Quase cinco mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Quase quatro mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de doze mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os discípulos disseram ao ver Jesus andar sobre o mar?",
+      "explanation": "Apavorados, disseram: \"É um fantasma!\" e gritaram de medo.",
+      "bibleReference": "Mateus 14:25-26",
+      "answers": [
+        {
+          "text": "É um profeta!",
+          "isCorrect": false
+        },
+        {
+          "text": "É João Batista!",
+          "isCorrect": false
+        },
+        {
+          "text": "É um fantasma!",
+          "isCorrect": true
+        },
+        {
+          "text": "É um anjo!",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu a Pedro quando viu o vento forte?",
+      "explanation": "Pedro teve medo e, começando a afundar, gritou: \"Senhor, salva-me!\"",
+      "bibleReference": "Mateus 14:30",
+      "answers": [
+        {
+          "text": "Voltou ao barco sozinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Teve medo e começou a afundar",
+          "isCorrect": true
+        },
+        {
+          "text": "Seguiu andando sem medo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou parado sobre a água",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que disseram os que estavam no barco ao adorarem Jesus?",
+      "explanation": "Eles disseram: \"Verdadeiramente tu és o Filho de Deus.\"",
+      "bibleReference": "Mateus 14:33",
+      "answers": [
+        {
+          "text": "Verdadeiramente tu és o Filho de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Este é João Batista, que ressuscitou",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu és o Filho de Davi, o rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Este é o Elias que havia de vir",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os enfermos pediam a Jesus em Genesaré?",
+      "explanation": "Eles rogavam que tão somente tocassem a borda de sua roupa, e todos os que tocavam ficaram curados.",
+      "bibleReference": "Mateus 14:36",
+      "answers": [
+        {
+          "text": "Que Jesus orasse por eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Que entrasse na sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Tocar a borda da roupa de Jesus",
+          "isCorrect": true
+        },
+        {
+          "text": "Que os abençoasse com óleo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

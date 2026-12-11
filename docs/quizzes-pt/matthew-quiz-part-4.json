@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Mateus 4: a tentação no deserto, o chamado dos primeiros discípulos e as curas pela Galileia.",
+  "slug": "matthew-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem levou Jesus ao deserto para ser tentado pelo diabo?",
+      "explanation": "Mateus 4:1 diz que Jesus foi levado pelo Espírito ao deserto para ser tentado pelo diabo.",
+      "bibleReference": "Mateus 4:1",
+      "answers": [
+        {
+          "text": "Um anjo",
+          "isCorrect": false
+        },
+        {
+          "text": "O Espírito",
+          "isCorrect": true
+        },
+        {
+          "text": "João",
+          "isCorrect": false
+        },
+        {
+          "text": "Os discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo Jesus jejuou antes de sentir fome?",
+      "explanation": "Depois de jejuar quarenta dias e quarenta noites, Jesus teve fome.",
+      "bibleReference": "Mateus 4:2",
+      "answers": [
+        {
+          "text": "Quarenta dias e quarenta noites",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete dias e sete noites",
+          "isCorrect": false
+        },
+        {
+          "text": "Três dias e três noites",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze dias e doze noites",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o tentador disse a Jesus que se transformasse em pães?",
+      "explanation": "O tentador disse: \"Se tu és o Filho de Deus, dize que estas pedras se tornem pães.\"",
+      "bibleReference": "Mateus 4:3",
+      "answers": [
+        {
+          "text": "A areia",
+          "isCorrect": false
+        },
+        {
+          "text": "A água",
+          "isCorrect": false
+        },
+        {
+          "text": "As pedras",
+          "isCorrect": true
+        },
+        {
+          "text": "A madeira",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o diabo colocou Jesus, na santa cidade?",
+      "explanation": "O diabo levou Jesus à santa cidade e o pôs sobre o ponto mais alto do Templo.",
+      "bibleReference": "Mateus 4:5",
+      "answers": [
+        {
+          "text": "No telhado de uma sinagoga em Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Na muralha da cidade de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Diante do altar dos sacrifícios",
+          "isCorrect": false
+        },
+        {
+          "text": "No ponto mais alto do Templo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o diabo disse que daria a Jesus se, prostrado, o adorasse?",
+      "explanation": "O diabo mostrou a Jesus todos os reinos do mundo e a glória deles, e disse: \"Tudo isto te darei se, prostrado, me adorares.\"",
+      "bibleReference": "Mateus 4:8-9",
+      "answers": [
+        {
+          "text": "Pães para todo o povo do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Um exército de anjos do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos os reinos do mundo e sua glória",
+          "isCorrect": true
+        },
+        {
+          "text": "A cidade santa de Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse a Satanás ao responder à última tentação?",
+      "explanation": "Jesus disse: \"Vai embora, Satanás!\", pois está escrito que só ao Senhor Deus se deve adorar.",
+      "bibleReference": "Mateus 4:10",
+      "answers": [
+        {
+          "text": "Cala-te, Satanás!",
+          "isCorrect": false
+        },
+        {
+          "text": "Vai embora, Satanás!",
+          "isCorrect": true
+        },
+        {
+          "text": "Desce daqui!",
+          "isCorrect": false
+        },
+        {
+          "text": "Arrepende-te, Satanás!",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Jesus foi morar depois de deixar Nazaré?",
+      "explanation": "Deixando Nazaré, Jesus veio a morar em Cafarnaum, cidade marítima nos limites de Zebulom e Naftali.",
+      "bibleReference": "Mateus 4:13",
+      "answers": [
+        {
+          "text": "Em Cafarnaum",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Nazaré mesmo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus começou a pregar e a dizer?",
+      "explanation": "Jesus começou a dizer: \"Arrependei-vos, porque perto está o Reino dos céus.\"",
+      "bibleReference": "Mateus 4:17",
+      "answers": [
+        {
+          "text": "Que as pessoas fossem batizadas no Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o Reino dos céus ainda estava longe",
+          "isCorrect": false
+        },
+        {
+          "text": "Que todos jejuassem quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se arrependessem, porque o Reino dos céus estava perto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que faria de Simão Pedro e André?",
+      "explanation": "Jesus disse a Simão e André: \"Vinde após mim, e eu vos farei pescadores de gente.\"",
+      "bibleReference": "Mateus 4:18-19",
+      "answers": [
+        {
+          "text": "Pastores de ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pescadores de gente",
+          "isCorrect": true
+        },
+        {
+          "text": "Cobradores de impostos",
+          "isCorrect": false
+        },
+        {
+          "text": "Mestres da Lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Tiago e João deixaram quando Jesus os chamou?",
+      "explanation": "Tiago e João logo deixaram o barco e seu pai, Zebedeu, e seguiram Jesus.",
+      "bibleReference": "Mateus 4:21-22",
+      "answers": [
+        {
+          "text": "Apenas as redes",
+          "isCorrect": false
+        },
+        {
+          "text": "A coletoria e a casa",
+          "isCorrect": false
+        },
+        {
+          "text": "O barco e seu pai",
+          "isCorrect": true
+        },
+        {
+          "text": "As ovelhas e o campo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
