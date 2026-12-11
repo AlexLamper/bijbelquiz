@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Daniel 3: a estátua de ouro, a fidelidade de Sadraque, Mesaque e Abednego e o livramento da fornalha.",
+  "slug": "daniel-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde o rei Nabucodonosor ergueu a estátua de ouro?",
+      "explanation": "O versículo diz que ele a ergueu no campo de Dura, na província da Babilônia.",
+      "bibleReference": "Daniel 3:1",
+      "answers": [
+        {
+          "text": "Na fortaleza de Susã",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "No campo de Dura",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto ao rio Tigre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceria a quem não se prostrasse e adorasse a estátua?",
+      "explanation": "O arauto proclamou que quem não se prostrasse e adorasse seria lançado dentro de uma fornalha de fogo ardente.",
+      "bibleReference": "Daniel 3:6",
+      "answers": [
+        {
+          "text": "Seria lançado na cova dos leões",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria lançado numa fornalha de fogo ardente",
+          "isCorrect": true
+        },
+        {
+          "text": "Seria expulso da província",
+          "isCorrect": false
+        },
+        {
+          "text": "Perderia todos os seus bens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem acusou os judeus diante do rei?",
+      "explanation": "O texto diz que alguns homens caldeus se chegaram e acusaram os judeus.",
+      "bibleReference": "Daniel 3:8",
+      "answers": [
+        {
+          "text": "O arauto do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Os conselheiros do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sábios da Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Alguns homens caldeus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quais eram os três judeus acusados de não adorar a estátua?",
+      "explanation": "Os acusadores citaram Sadraque, Mesaque e Abednego.",
+      "bibleReference": "Daniel 3:12",
+      "answers": [
+        {
+          "text": "Sadraque, Mesaque e Abednego",
+          "isCorrect": true
+        },
+        {
+          "text": "Daniel, Misael e Azarias",
+          "isCorrect": false
+        },
+        {
+          "text": "Arioque, Mesaque e Abednego",
+          "isCorrect": false
+        },
+        {
+          "text": "Dario, Ciro e Belsazar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os três responderam ao rei sobre servir a seus deuses, mesmo que Deus não os livrasse?",
+      "explanation": "Eles disseram que, mesmo se não os livrasse, não serviriam aos deuses do rei nem adorariam a estátua.",
+      "bibleReference": "Daniel 3:18",
+      "answers": [
+        {
+          "text": "Que adorariam a estátua apenas uma vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pediriam mais tempo para pensar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não serviriam aos deuses do rei nem adorariam a estátua",
+          "isCorrect": true
+        },
+        {
+          "text": "Que deixariam a província da Babilônia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas vezes mais do que o costume o rei mandou acender a fornalha?",
+      "explanation": "O rei mandou que o forno fosse aceso sete vezes mais do que costumava se acender.",
+      "bibleReference": "Daniel 3:19",
+      "answers": [
+        {
+          "text": "Duas vezes mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Três vezes mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez vezes mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete vezes mais",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu aos homens que levantaram Sadraque, Mesaque e Abednego?",
+      "explanation": "A chama do fogo matou aqueles homens que tinham levantado os três.",
+      "bibleReference": "Daniel 3:22",
+      "answers": [
+        {
+          "text": "A chama do fogo os matou",
+          "isCorrect": true
+        },
+        {
+          "text": "Fugiram da fornalha",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram recompensados pelo rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram lançados no fogo pelo rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o rei viu no meio do fogo?",
+      "explanation": "O rei viu quatro homens soltos andando no meio do fogo, sem dano algum.",
+      "bibleReference": "Daniel 3:25",
+      "answers": [
+        {
+          "text": "Três homens atados deitados no chão",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro homens soltos andando, sem dano algum",
+          "isCorrect": true
+        },
+        {
+          "text": "Apenas cinzas e brasas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os três homens ajoelhados em oração",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Nabucodonosor, como o Deus deles livrou seus servos?",
+      "explanation": "Nabucodonosor disse que Deus enviou seu anjo e livrou seus servos que confiaram nele.",
+      "bibleReference": "Daniel 3:28",
+      "answers": [
+        {
+          "text": "Enviou seu anjo",
+          "isCorrect": true
+        },
+        {
+          "text": "Fez cair uma chuva",
+          "isCorrect": false
+        },
+        {
+          "text": "Falou ao rei em sonho",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviou um vento forte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o rei fez com Sadraque, Mesaque e Abednego depois que saíram do fogo?",
+      "explanation": "O rei fez com que eles fossem prósperos na província da Babilônia.",
+      "bibleReference": "Daniel 3:30",
+      "answers": [
+        {
+          "text": "Mandou-os de volta para a terra de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregou-lhes o trono do reino da Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou-os para o exílio numa terra distante",
+          "isCorrect": false
+        },
+        {
+          "text": "Fê-los prosperar na província da Babilônia",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

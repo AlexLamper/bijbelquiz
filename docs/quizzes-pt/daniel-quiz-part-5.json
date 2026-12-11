@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Daniel 5: o banquete de Belsazar, a mão que escreveu na parede e o fim do reino dos caldeus.",
+  "slug": "daniel-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quantos de seus maiorais Belsazar ofereceu um grande banquete?",
+      "explanation": "O texto diz que o rei Belsazar fez um grande banquete a mil de seus maiorais.",
+      "bibleReference": "Daniel 5:1",
+      "answers": [
+        {
+          "text": "A cem",
+          "isCorrect": false
+        },
+        {
+          "text": "A quinhentos",
+          "isCorrect": false
+        },
+        {
+          "text": "A dez mil",
+          "isCorrect": false
+        },
+        {
+          "text": "A mil",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que objetos Belsazar mandou trazer para beberem vinho?",
+      "explanation": "Ele mandou trazer os vasos de ouro e de prata que Nabucodonosor tirara do templo de Jerusalém.",
+      "bibleReference": "Daniel 5:2",
+      "answers": [
+        {
+          "text": "As coroas e os cetros dos reis de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Os cálices de ouro de seus ancestrais caldeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os vasos de ouro e de prata do templo de Jerusalém",
+          "isCorrect": true
+        },
+        {
+          "text": "As taças e os pratos do tesouro de Ciro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que apareceu e escreveu na parede do palácio real?",
+      "explanation": "Saíram dedos de uma mão de homem e escreveram na parede do palácio real.",
+      "bibleReference": "Daniel 5:5",
+      "answers": [
+        {
+          "text": "Dedos de uma mão de homem",
+          "isCorrect": true
+        },
+        {
+          "text": "Um anjo com uma espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Um vento forte",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma luz sem forma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que recompensa o rei prometeu a quem lesse a escritura e mostrasse sua interpretação?",
+      "explanation": "O rei prometeu púrpura, uma corrente de ouro no pescoço e ser o terceiro líder no reino.",
+      "bibleReference": "Daniel 5:7",
+      "answers": [
+        {
+          "text": "A metade do reino e uma coroa de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Púrpura, corrente de ouro e ser o terceiro líder do reino",
+          "isCorrect": true
+        },
+        {
+          "text": "Ser capitão da guarda e receber uma casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Muitos presentes e a volta a Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem entrou na casa do banquete e lembrou ao rei que havia um homem com o espírito dos deuses santos?",
+      "explanation": "A rainha entrou e disse ao rei que havia em seu reino um homem no qual morava o espírito dos deuses santos.",
+      "bibleReference": "Daniel 5:10-11",
+      "answers": [
+        {
+          "text": "O arauto",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos astrólogos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos maiorais",
+          "isCorrect": false
+        },
+        {
+          "text": "A rainha",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Daniel respondeu à promessa de presentes do rei?",
+      "explanation": "Daniel disse que o rei ficasse com suas dádivas e desse os presentes a outro, mas que ainda assim leria a escritura.",
+      "bibleReference": "Daniel 5:17",
+      "answers": [
+        {
+          "text": "Que queria mais riquezas e honras antes de ler",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o rei ficasse com seus presentes, mas ele leria a escritura",
+          "isCorrect": true
+        },
+        {
+          "text": "Que não conseguia ler aquela escritura de modo algum",
+          "isCorrect": false
+        },
+        {
+          "text": "Que precisava de sete dias para pensar na resposta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu a Nabucodonosor quando seu coração se exaltou e seu espírito se endureceu em soberba?",
+      "explanation": "Ele foi deposto do trono de seu reino, e a glória lhe foi tirada.",
+      "bibleReference": "Daniel 5:20",
+      "answers": [
+        {
+          "text": "Recebeu mais reinos para governar",
+          "isCorrect": false
+        },
+        {
+          "text": "Morreu numa guerra contra os persas",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi deposto do trono e a glória lhe foi tirada",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi elogiado e exaltado pelos caldeus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Daniel disse que Belsazar tinha feito, mesmo sabendo de tudo isso?",
+      "explanation": "Daniel disse que Belsazar se exaltou contra o Senhor do céu e não glorificou o Deus em cuja mão estava sua vida.",
+      "bibleReference": "Daniel 5:22-23",
+      "answers": [
+        {
+          "text": "Exaltou-se contra o Senhor do céu e não glorificou a Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Tomou à força o trono de seu pai Nabucodonosor",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou matar todos os sábios da Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixou de oferecer sacrifícios no templo de Deus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que significa TEQUEL, segundo a interpretação de Daniel?",
+      "explanation": "Daniel disse que TEQUEL significa: pesado foste na balança, e foste achado em falta.",
+      "bibleReference": "Daniel 5:27",
+      "answers": [
+        {
+          "text": "Contou Deus o teu reino, e o acabou",
+          "isCorrect": false
+        },
+        {
+          "text": "Dividido foi teu reino, e entregue aos medos",
+          "isCorrect": false
+        },
+        {
+          "text": "Teu reino durará por muitos anos ainda",
+          "isCorrect": false
+        },
+        {
+          "text": "Pesado foste na balança, e foste achado em falta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem tomou o reino depois que Belsazar foi morto?",
+      "explanation": "O texto diz que Dario, o medo, tomou o reino, sendo da idade de sessenta e dois anos.",
+      "bibleReference": "Daniel 5:30-31",
+      "answers": [
+        {
+          "text": "Dario, o medo",
+          "isCorrect": true
+        },
+        {
+          "text": "Ciro, o persa",
+          "isCorrect": false
+        },
+        {
+          "text": "Nabucodonosor",
+          "isCorrect": false
+        },
+        {
+          "text": "Daniel",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

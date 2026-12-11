@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre Daniel 9: a oração de Daniel pelo seu povo e a visita de Gabriel com as setenta semanas.",
+  "slug": "daniel-quiz-part-9",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quantos anos, segundo o que o SENHOR falara ao profeta Jeremias, deveria durar a assolação de Jerusalém?",
+      "explanation": "Daniel entendeu pelos livros que a assolação de Jerusalém era de setenta anos.",
+      "bibleReference": "Daniel 9:2",
+      "answers": [
+        {
+          "text": "Quarenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cento e vinte anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que Daniel buscou o Senhor Deus?",
+      "explanation": "Daniel dirigiu o rosto ao Senhor Deus com oração e rogos, em jejum, saco e cinza.",
+      "bibleReference": "Daniel 9:3",
+      "answers": [
+        {
+          "text": "Com sacrifícios e incenso no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com cânticos e instrumentos musicais",
+          "isCorrect": false
+        },
+        {
+          "text": "Com ofertas de ouro e de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Com oração e rogos, em jejum, saco e cinza",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Daniel chamou o Senhor no início de sua oração?",
+      "explanation": "Daniel disse: Ó Senhor, Deus grande e temível, que guarda o pacto e a misericórdia com os que o amam.",
+      "bibleReference": "Daniel 9:4",
+      "answers": [
+        {
+          "text": "Deus escondido, que não ouve os rogos",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus grande e temível, que guarda o pacto e a misericórdia",
+          "isCorrect": true
+        },
+        {
+          "text": "Juiz que não perdoa ninguém",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus distante que esquece seus servos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o povo não deu ouvido, mesmo tendo falado em nome do Senhor aos reis, príncipes e pais?",
+      "explanation": "Daniel diz que não deram ouvido aos servos do Senhor, os profetas, que falaram em seu nome.",
+      "bibleReference": "Daniel 9:6",
+      "answers": [
+        {
+          "text": "Aos profetas",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos sacerdotes do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos sábios da Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos juízes de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que, segundo Daniel, pertence ao SENHOR nosso Deus, ainda que o povo tenha se rebelado?",
+      "explanation": "Daniel diz que ao SENHOR nosso Deus pertencem a misericórdia e os perdões.",
+      "bibleReference": "Daniel 9:9",
+      "answers": [
+        {
+          "text": "A vingança e o castigo",
+          "isCorrect": false
+        },
+        {
+          "text": "A glória dos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "O descanso do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "A misericórdia e os perdões",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde estava escrita a maldição que foi derramada sobre Israel?",
+      "explanation": "Daniel diz que a maldição e o juramento estão escritos na lei de Moisés, servo de Deus.",
+      "bibleReference": "Daniel 9:11",
+      "answers": [
+        {
+          "text": "Na lei de Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Nos escritos dos sábios caldeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Na sentença do rei Dario",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas crônicas dos reis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De onde o Senhor tirou seu povo com mão poderosa?",
+      "explanation": "Daniel diz que o Senhor tirou seu povo da terra do Egito com mão poderosa.",
+      "bibleReference": "Daniel 9:15",
+      "answers": [
+        {
+          "text": "Da Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Da Pérsia",
+          "isCorrect": false
+        },
+        {
+          "text": "Da terra do Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "Da terra de Sinar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Daniel pediu que o Senhor desviasse de Jerusalém?",
+      "explanation": "Daniel pediu que o Senhor desviasse sua ira e seu furor de sobre Jerusalém, seu santo monte.",
+      "bibleReference": "Daniel 9:16",
+      "answers": [
+        {
+          "text": "Seus profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua ira e seu furor",
+          "isCorrect": true
+        },
+        {
+          "text": "Sua mão poderosa",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus anjos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem veio voando apressadamente e tocou em Daniel enquanto ele orava?",
+      "explanation": "O texto diz que aquele varão Gabriel, que Daniel tinha visto em visão antes, veio voando e o tocou.",
+      "bibleReference": "Daniel 9:21",
+      "answers": [
+        {
+          "text": "Miguel",
+          "isCorrect": false
+        },
+        {
+          "text": "Jeremias",
+          "isCorrect": false
+        },
+        {
+          "text": "Beltessazar",
+          "isCorrect": false
+        },
+        {
+          "text": "Gabriel",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que acontecerá ao Messias depois das sessenta e duas semanas?",
+      "explanation": "O texto diz que depois das sessenta e duas semanas o Messias será exterminado e nada terá para si.",
+      "bibleReference": "Daniel 9:26",
+      "answers": [
+        {
+          "text": "Será exterminado e nada terá para si",
+          "isCorrect": true
+        },
+        {
+          "text": "Será coroado rei em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Reconstruirá o santuário assolado",
+          "isCorrect": false
+        },
+        {
+          "text": "Será levado ao céu em nuvens",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

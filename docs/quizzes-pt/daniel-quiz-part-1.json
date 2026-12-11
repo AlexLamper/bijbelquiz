@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Daniel 1: os jovens levados à Babilônia, o teste dos legumes e a sabedoria que Deus lhes deu.",
+  "slug": "daniel-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem veio a Jerusalém e a cercou no terceiro ano do reinado de Jeoaquim?",
+      "explanation": "O versículo diz que Nabucodonosor, rei da Babilônia, veio a Jerusalém e a cercou.",
+      "bibleReference": "Daniel 1:1",
+      "answers": [
+        {
+          "text": "Ciro, rei da Pérsia",
+          "isCorrect": false
+        },
+        {
+          "text": "Aspenaz, chefe dos eunucos",
+          "isCorrect": false
+        },
+        {
+          "text": "Melsar, o encarregado",
+          "isCorrect": false
+        },
+        {
+          "text": "Nabucodonosor, rei da Babilônia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para onde Nabucodonosor levou os vasos da casa de Deus?",
+      "explanation": "Ele os trouxe à terra de Sinar, para a casa de seu deus, e os pôs na casa do tesouro de seu deus.",
+      "bibleReference": "Daniel 1:2",
+      "answers": [
+        {
+          "text": "Para a terra de Sinar, à casa de seu deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Para a terra do Egito, ao palácio de Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o campo de Dura, à casa do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a cidade de Susã, ao templo de Elão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o rei mandou ensinar aos rapazes escolhidos?",
+      "explanation": "O rei mandou que os ensinassem as letras e a língua dos caldeus.",
+      "bibleReference": "Daniel 1:4",
+      "answers": [
+        {
+          "text": "Os cânticos e a língua dos egípcios",
+          "isCorrect": false
+        },
+        {
+          "text": "A arte da guerra e a língua dos persas",
+          "isCorrect": false
+        },
+        {
+          "text": "As letras e a língua dos caldeus",
+          "isCorrect": true
+        },
+        {
+          "text": "As leis dos medos e dos persas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que nome o chefe dos eunucos deu a Daniel?",
+      "explanation": "O chefe dos eunucos pôs a Daniel o nome de Beltessazar.",
+      "bibleReference": "Daniel 1:7",
+      "answers": [
+        {
+          "text": "Sadraque",
+          "isCorrect": false
+        },
+        {
+          "text": "Beltessazar",
+          "isCorrect": true
+        },
+        {
+          "text": "Mesaque",
+          "isCorrect": false
+        },
+        {
+          "text": "Abednego",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Do que Daniel decidiu em seu coração não se contaminar?",
+      "explanation": "Daniel propôs não se contaminar com a porção diária de alimento da comida do rei nem com o vinho que ele bebia.",
+      "bibleReference": "Daniel 1:8",
+      "answers": [
+        {
+          "text": "Do alimento da comida do rei e do vinho que ele bebia",
+          "isCorrect": true
+        },
+        {
+          "text": "Das roupas e dos adornos da corte da Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Do trabalho no palácio do rei Nabucodonosor",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos nomes que o chefe dos eunucos deu a eles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Daniel pediu que lhes dessem durante o teste de dez dias?",
+      "explanation": "Daniel pediu legumes para comer e água para beber.",
+      "bibleReference": "Daniel 1:12",
+      "answers": [
+        {
+          "text": "Pão com azeite e vinho misturado",
+          "isCorrect": false
+        },
+        {
+          "text": "Frutas, leite e mel de abelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Carne assada com água fresca",
+          "isCorrect": false
+        },
+        {
+          "text": "Legumes para comer e água para beber",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se viu ao fim dos dez dias?",
+      "explanation": "Ao fim dos dez dias, eles estavam com rostos de melhor aparência e mais bem nutridos que os outros rapazes.",
+      "bibleReference": "Daniel 1:15",
+      "answers": [
+        {
+          "text": "Estavam mais magros e com pior aparência que os outros",
+          "isCorrect": false
+        },
+        {
+          "text": "Estavam com melhor aparência e mais bem nutridos que os outros",
+          "isCorrect": true
+        },
+        {
+          "text": "Estavam todos iguais aos outros rapazes de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Estavam doentes e foram levados de volta ao rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que Daniel teve entendimento especial?",
+      "explanation": "O texto diz que Daniel teve entendimento em toda visão e sonhos.",
+      "bibleReference": "Daniel 1:17",
+      "answers": [
+        {
+          "text": "Em medicina e ervas",
+          "isCorrect": false
+        },
+        {
+          "text": "Em construir cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Em toda visão e sonhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Em todas as línguas dos povos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas vezes melhores que todos os magos e astrólogos o rei os achou?",
+      "explanation": "O rei achou os quatro dez vezes melhores que todos os magos e astrólogos de seu reino.",
+      "bibleReference": "Daniel 1:20",
+      "answers": [
+        {
+          "text": "Dez vezes",
+          "isCorrect": true
+        },
+        {
+          "text": "Duas vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Três vezes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até o primeiro ano de que rei Daniel esteve ali?",
+      "explanation": "O último versículo diz que Daniel esteve até o primeiro ano do rei Ciro.",
+      "bibleReference": "Daniel 1:21",
+      "answers": [
+        {
+          "text": "Jeoaquim",
+          "isCorrect": false
+        },
+        {
+          "text": "Ciro",
+          "isCorrect": true
+        },
+        {
+          "text": "Dario",
+          "isCorrect": false
+        },
+        {
+          "text": "Belsazar",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

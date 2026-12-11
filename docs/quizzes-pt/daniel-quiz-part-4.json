@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Daniel 4: o sonho da grande árvore, a loucura de Nabucodonosor e o louvor ao Altíssimo.",
+  "slug": "daniel-quiz-part-4",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Como estava Nabucodonosor quando viu o sonho que o espantou?",
+      "explanation": "O rei diz que estava tranquilo em sua casa e próspero em seu palácio.",
+      "bibleReference": "Daniel 4:4-5",
+      "answers": [
+        {
+          "text": "Em guerra contra seus inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Tranquilo em sua casa e próspero em seu palácio",
+          "isCorrect": true
+        },
+        {
+          "text": "Doente e aflito em sua cama",
+          "isCorrect": false
+        },
+        {
+          "text": "Viajando por províncias distantes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem veio por fim diante do rei, depois que magos, astrólogos, caldeus e adivinhos não conseguiram interpretar o sonho?",
+      "explanation": "O rei diz que, por fim, veio diante dele Daniel, cujo nome é Beltessazar.",
+      "bibleReference": "Daniel 4:7-8",
+      "answers": [
+        {
+          "text": "Daniel (Beltessazar)",
+          "isCorrect": true
+        },
+        {
+          "text": "O capitão Arioque",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei Dario, o medo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos magos caldeus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até onde chegava a altura da árvore do sonho?",
+      "explanation": "O rei viu que a árvore crescia e se fortalecia, e que sua altura chegava até o céu.",
+      "bibleReference": "Daniel 4:11",
+      "answers": [
+        {
+          "text": "Apenas à altura do palácio",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o topo dos montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Até as muralhas da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o céu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem desceu do céu e mandou cortar a árvore?",
+      "explanation": "O rei viu um vigilante e santo que descia do céu e gritava: Cortai a árvore.",
+      "bibleReference": "Daniel 4:13-14",
+      "answers": [
+        {
+          "text": "Um profeta de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Um mago da Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Um vigilante e santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Um príncipe dos deuses",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que deveria ser deixado na terra quando a árvore fosse cortada?",
+      "explanation": "A voz do céu mandou deixar o tronco com suas raízes na terra.",
+      "bibleReference": "Daniel 4:15",
+      "answers": [
+        {
+          "text": "O tronco com suas raízes",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente os ramos",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os frutos",
+          "isCorrect": false
+        },
+        {
+          "text": "A folhagem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Daniel, a quem representava a árvore?",
+      "explanation": "Daniel disse ao rei: Ela és tu, ó rei, que cresceste e te fizeste forte.",
+      "bibleReference": "Daniel 4:22",
+      "answers": [
+        {
+          "text": "Ao reino de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "À cidade da Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao Altíssimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao rei Nabucodonosor",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o rei teria de entender durante os sete tempos fora do meio dos homens?",
+      "explanation": "O rei seria expulso até entender que o Altíssimo tem o domínio sobre os reinos humanos e os dá a quem quer.",
+      "bibleReference": "Daniel 4:25",
+      "answers": [
+        {
+          "text": "Que o rei é senhor de todos os animais e aves",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o Altíssimo domina os reinos humanos e os dá a quem quer",
+          "isCorrect": true
+        },
+        {
+          "text": "Que a Babilônia nunca será vencida por inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os sábios da corte sabem todos os mistérios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que conselho Daniel deu ao rei?",
+      "explanation": "Daniel o aconselhou a desfazer seus pecados por meio da justiça e suas maldades por meio da misericórdia para com os pobres.",
+      "bibleReference": "Daniel 4:27",
+      "answers": [
+        {
+          "text": "Edificar um grande templo em honra do Altíssimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferecer sacrifícios aos deuses da Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandar matar os magos e os adivinhos do reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Desfazer seus pecados com justiça e ter misericórdia dos pobres",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o rei disse ao passear sobre o palácio real, ao fim de doze meses?",
+      "explanation": "Ele disse que a grande Babilônia fora edificada por ele com a força de seu poder e para a glória de sua majestade.",
+      "bibleReference": "Daniel 4:29-30",
+      "answers": [
+        {
+          "text": "Que agradecia ao Altíssimo pela Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a Babilônia logo cairia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele mesmo edificou a grande Babilônia",
+          "isCorrect": true
+        },
+        {
+          "text": "Que entregaria o reino a seu filho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu quando Nabucodonosor levantou os olhos ao céu?",
+      "explanation": "Seu entendimento voltou a ele, e ele bendisse o Altíssimo e louvou e glorificou o que vive para sempre.",
+      "bibleReference": "Daniel 4:34",
+      "answers": [
+        {
+          "text": "Seu entendimento voltou, e ele bendisse o Altíssimo",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi lançado de novo dentre os homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Viu um vigilante descer do céu outra vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Perdeu o reino para outro rei da terra",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

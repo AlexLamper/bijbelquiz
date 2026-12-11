@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Daniel 2: o sonho esquecido de Nabucodonosor, a estátua de vários metais e o reino que nunca será destruído.",
+  "slug": "daniel-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que aconteceu a Nabucodonosor no segundo ano de seu reinado?",
+      "explanation": "Ele sonhou, seu espírito se perturbou e ele perdeu o sono.",
+      "bibleReference": "Daniel 2:1",
+      "answers": [
+        {
+          "text": "Sonhou, ficou perturbado e perdeu o sono",
+          "isCorrect": true
+        },
+        {
+          "text": "Adoeceu gravemente",
+          "isCorrect": false
+        },
+        {
+          "text": "Perdeu o reino numa guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Viu uma mão escrevendo na parede",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o rei disse que aconteceria aos sábios se não mostrassem o sonho e sua interpretação?",
+      "explanation": "O rei disse que seriam despedaçados e que suas casas se tornariam em monturos.",
+      "bibleReference": "Daniel 2:5",
+      "answers": [
+        {
+          "text": "Seriam lançados na fornalha de fogo ardente",
+          "isCorrect": false
+        },
+        {
+          "text": "Seriam expulsos da Babilônia com suas famílias",
+          "isCorrect": false
+        },
+        {
+          "text": "Perderiam seus cargos no palácio do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Seriam despedaçados e suas casas virariam monturos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo os caldeus, quem poderia revelar o que o rei exigia?",
+      "explanation": "Eles disseram que só os deuses, cuja morada não é entre a raça humana, poderiam revelá-lo.",
+      "bibleReference": "Daniel 2:10-11",
+      "answers": [
+        {
+          "text": "Qualquer príncipe ou governante da corte",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os deuses, que não moram entre os humanos",
+          "isCorrect": true
+        },
+        {
+          "text": "Os governadores das províncias do reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes do templo da Babilônia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Daniel pediu a seus companheiros que buscassem misericórdia do Deus do céu?",
+      "explanation": "Daniel queria que ele e seus companheiros não perecessem junto com os demais sábios da Babilônia.",
+      "bibleReference": "Daniel 2:17-18",
+      "answers": [
+        {
+          "text": "Para que o rei esquecesse o sonho",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que os magos revelassem o sonho",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que não perecessem junto com os demais sábios",
+          "isCorrect": true
+        },
+        {
+          "text": "Para que o rei adiasse o julgamento por um ano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que modo o mistério foi revelado a Daniel?",
+      "explanation": "O texto diz que o mistério foi revelado a Daniel em visão de noite.",
+      "bibleReference": "Daniel 2:19",
+      "answers": [
+        {
+          "text": "Por uma carta do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela boca de Arioque",
+          "isCorrect": false
+        },
+        {
+          "text": "Por um anjo no palácio",
+          "isCorrect": false
+        },
+        {
+          "text": "Em visão de noite",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Daniel diz que Deus faz com os reis?",
+      "explanation": "Daniel diz que Deus tira os reis e confirma os reis.",
+      "bibleReference": "Daniel 2:21",
+      "answers": [
+        {
+          "text": "Tira os reis e confirma os reis",
+          "isCorrect": true
+        },
+        {
+          "text": "Ensina os reis a guerrear",
+          "isCorrect": false
+        },
+        {
+          "text": "Esconde dos reis os mistérios",
+          "isCorrect": false
+        },
+        {
+          "text": "Dá a todos os reis vida longa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que parte da estátua a pedra bateu?",
+      "explanation": "A pedra foi cortada sem auxílio de mãos e feriu a estátua em seus pés de ferro e de barro.",
+      "bibleReference": "Daniel 2:34",
+      "answers": [
+        {
+          "text": "Na cabeça de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "No peito de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos pés de ferro e de barro",
+          "isCorrect": true
+        },
+        {
+          "text": "Nas coxas de bronze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Daniel, quem era a cabeça de ouro da estátua?",
+      "explanation": "Daniel disse ao rei que Deus lhe deu o reino e que ele era a cabeça de ouro.",
+      "bibleReference": "Daniel 2:37-38",
+      "answers": [
+        {
+          "text": "O rei Dario, o medo",
+          "isCorrect": false
+        },
+        {
+          "text": "O rei Nabucodonosor",
+          "isCorrect": true
+        },
+        {
+          "text": "O próprio Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "O reino de Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Deus do céu levantará nos dias destes reis?",
+      "explanation": "Daniel diz que o Deus do céu levantará um reino que nunca será destruído.",
+      "bibleReference": "Daniel 2:44",
+      "answers": [
+        {
+          "text": "Uma cidade com muros de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Um reino que nunca será destruído",
+          "isCorrect": true
+        },
+        {
+          "text": "Um templo de ouro puro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um exército de caldeus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o rei fez com Daniel depois de ouvir a interpretação?",
+      "explanation": "O rei engrandeceu Daniel, deu-lhe muitos presentes e o pôs por governador de toda a província da Babilônia.",
+      "bibleReference": "Daniel 2:48",
+      "answers": [
+        {
+          "text": "Mandou-o de volta para a terra de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançou-o na prisão por ter ousado falar",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez dele rei no lugar de Nabucodonosor",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez dele governador de toda a província da Babilônia",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

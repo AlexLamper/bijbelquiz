@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Daniel 7: os quatro animais que sobem do mar, o Ancião de dias e o reino dado aos santos do Altíssimo.",
+  "slug": "daniel-quiz-part-7",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que atormentava o grande mar na visão de Daniel?",
+      "explanation": "Daniel viu que os quatro ventos do céu atormentavam o grande mar.",
+      "bibleReference": "Daniel 7:2",
+      "answers": [
+        {
+          "text": "Um rio de fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os quatro ventos do céu",
+          "isCorrect": true
+        },
+        {
+          "text": "Quatro rodas ardentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro grandes animais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como era o primeiro animal que subiu do mar?",
+      "explanation": "O primeiro era como leão e tinha asas de águia.",
+      "bibleReference": "Daniel 7:4",
+      "answers": [
+        {
+          "text": "Como um urso, com três costelas na boca",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um leopardo, com asas de ave nas costas",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um leão, com asas de águia",
+          "isCorrect": true
+        },
+        {
+          "text": "Com dentes de ferro e dez chifres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas cabeças tinha o animal semelhante a um leopardo?",
+      "explanation": "O animal semelhante a um leopardo tinha quatro asas de ave nas costas e também quatro cabeças.",
+      "bibleReference": "Daniel 7:6",
+      "answers": [
+        {
+          "text": "Quatro",
+          "isCorrect": true
+        },
+        {
+          "text": "Duas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que havia no chifre pequeno que subiu entre os dez chifres?",
+      "explanation": "O texto diz que neste chifre havia olhos como olhos humanos e uma boca que falava coisas arrogantes.",
+      "bibleReference": "Daniel 7:8",
+      "answers": [
+        {
+          "text": "Asas de águia e garras como as de um leão",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro cabeças e quatro asas de ave nas costas",
+          "isCorrect": false
+        },
+        {
+          "text": "Dentes de ferro e unhas de bronze grandes",
+          "isCorrect": false
+        },
+        {
+          "text": "Olhos como olhos humanos e uma boca arrogante",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como era a veste do Ancião de dias?",
+      "explanation": "A veste do Ancião de dias era branca como a neve.",
+      "bibleReference": "Daniel 7:9",
+      "answers": [
+        {
+          "text": "Púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "Branca como a neve",
+          "isCorrect": true
+        },
+        {
+          "text": "Azul como o céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Vermelha como o fogo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu quando o julgamento começou?",
+      "explanation": "O texto diz que o julgamento começou e os livros foram abertos.",
+      "bibleReference": "Daniel 7:10",
+      "answers": [
+        {
+          "text": "Os tronos foram derrubados",
+          "isCorrect": false
+        },
+        {
+          "text": "As trombetas soaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Os santos fugiram",
+          "isCorrect": false
+        },
+        {
+          "text": "Os livros foram abertos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem veio nas nuvens do céu até o Ancião de dias?",
+      "explanation": "Daniel viu vir nas nuvens do céu alguém como um filho do homem, que chegou até o Ancião de dias.",
+      "bibleReference": "Daniel 7:13",
+      "answers": [
+        {
+          "text": "Alguém como um filho do homem",
+          "isCorrect": true
+        },
+        {
+          "text": "O chifre pequeno dos dez reis",
+          "isCorrect": false
+        },
+        {
+          "text": "O quarto animal de dentes de ferro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos reis que se levantarão da terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo a interpretação, quem receberá o reino e o possuirá para todo o sempre?",
+      "explanation": "O texto diz que os santos do Altíssimo receberão o reino e o possuirão para todo o sempre.",
+      "bibleReference": "Daniel 7:18",
+      "answers": [
+        {
+          "text": "Os quatro reis da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "O chifre pequeno",
+          "isCorrect": false
+        },
+        {
+          "text": "Os santos do Altíssimo",
+          "isCorrect": true
+        },
+        {
+          "text": "Os dez reis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que significam os dez chifres, segundo a interpretação?",
+      "explanation": "Os dez chifres significam que daquele reino se levantarão dez reis.",
+      "bibleReference": "Daniel 7:24",
+      "answers": [
+        {
+          "text": "Dez ventos que atormentam o grande mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez santos que serviam ao Altíssimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez livros que foram abertos no julgamento",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez reis que se levantarão daquele reino",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o rei que se levantará depois dos dez pensará em mudar?",
+      "explanation": "O texto diz que ele pensará em mudar os tempos e a lei.",
+      "bibleReference": "Daniel 7:25",
+      "answers": [
+        {
+          "text": "Os tempos e a lei",
+          "isCorrect": true
+        },
+        {
+          "text": "Os nomes dos reinos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os limites das terras",
+          "isCorrect": false
+        },
+        {
+          "text": "Os livros do julgamento",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

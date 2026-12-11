@@ -1,0 +1,242 @@
+{
+  "title": "Daniel Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Daniel 8: o carneiro e o bode, o chifre pequeno e a explicação dada por Gabriel.",
+  "slug": "daniel-quiz-part-8",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Junto a que rio Daniel estava quando teve a visão?",
+      "explanation": "Daniel diz que estava junto ao rio Ulai, na fortaleza de Susã.",
+      "bibleReference": "Daniel 8:2",
+      "answers": [
+        {
+          "text": "O rio Tigre",
+          "isCorrect": false
+        },
+        {
+          "text": "O rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "O rio Eufrates",
+          "isCorrect": false
+        },
+        {
+          "text": "O rio Ulai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Daniel viu diante do rio ao levantar os olhos?",
+      "explanation": "Ele viu um carneiro que tinha dois chifres altos, um mais alto que o outro.",
+      "bibleReference": "Daniel 8:3",
+      "answers": [
+        {
+          "text": "Um carneiro com dois chifres",
+          "isCorrect": true
+        },
+        {
+          "text": "Um leão com asas de águia",
+          "isCorrect": false
+        },
+        {
+          "text": "Um urso com três costelas na boca",
+          "isCorrect": false
+        },
+        {
+          "text": "Um leopardo com quatro asas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que direção vinha o bode?",
+      "explanation": "O texto diz que o bode vinha do ocidente sobre a face de toda a terra.",
+      "bibleReference": "Daniel 8:5",
+      "answers": [
+        {
+          "text": "Do oriente",
+          "isCorrect": false
+        },
+        {
+          "text": "Do ocidente",
+          "isCorrect": true
+        },
+        {
+          "text": "Do norte",
+          "isCorrect": false
+        },
+        {
+          "text": "Do sul",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o bode fez com o carneiro?",
+      "explanation": "O bode feriu o carneiro, quebrou seus dois chifres, derrubou-o por terra e o pisou.",
+      "bibleReference": "Daniel 8:7",
+      "answers": [
+        {
+          "text": "Fugiu dele sem chegar a lutar",
+          "isCorrect": false
+        },
+        {
+          "text": "Aliou-se a ele contra os outros animais",
+          "isCorrect": false
+        },
+        {
+          "text": "Feriu-o e quebrou seus dois chifres",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi derrotado e pisado pelo carneiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos chifres muito visíveis subiram no lugar do grande chifre do bode, quando ele foi quebrado?",
+      "explanation": "Em lugar do grande chifre quebrado subiram quatro chifres muito visíveis, na direção dos quatro ventos do céu.",
+      "bibleReference": "Daniel 8:8",
+      "answers": [
+        {
+          "text": "Quatro",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando um santo perguntou até quando duraria a visão, que resposta foi dada a Daniel sobre o santuário ser purificado?",
+      "explanation": "Foi dito a Daniel: até duas mil e trezentas tardes e manhãs; e o santuário será purificado.",
+      "bibleReference": "Daniel 8:13-14",
+      "answers": [
+        {
+          "text": "Até setenta semanas determinadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Até sete tempos passarem sobre ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Até quarenta dias e quarenta noites",
+          "isCorrect": false
+        },
+        {
+          "text": "Até duas mil e trezentas tardes e manhãs",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem foi mandado explicar a visão a Daniel?",
+      "explanation": "Uma voz de homem gritou: Gabriel, explica a visão a este.",
+      "bibleReference": "Daniel 8:16",
+      "answers": [
+        {
+          "text": "Miguel",
+          "isCorrect": false
+        },
+        {
+          "text": "Beltessazar",
+          "isCorrect": false
+        },
+        {
+          "text": "Gabriel",
+          "isCorrect": true
+        },
+        {
+          "text": "Arioque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem representa o carneiro de dois chifres, segundo a explicação?",
+      "explanation": "A explicação diz que o carneiro com dois chifres são os reis da Média e da Pérsia.",
+      "bibleReference": "Daniel 8:20",
+      "answers": [
+        {
+          "text": "O rei da Grécia, o primeiro rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Os reis da Média e da Pérsia",
+          "isCorrect": true
+        },
+        {
+          "text": "Os reis da Babilônia e de Elão",
+          "isCorrect": false
+        },
+        {
+          "text": "Os reis de Judá e de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual será o fim do rei de rosto feroz que se levantará contra o Príncipe dos príncipes?",
+      "explanation": "O texto diz que ele se levantará contra o Príncipe dos príncipes, porém sem mão será quebrantado.",
+      "bibleReference": "Daniel 8:23-25",
+      "answers": [
+        {
+          "text": "Será quebrantado sem mão",
+          "isCorrect": true
+        },
+        {
+          "text": "Será morto numa batalha contra os persas",
+          "isCorrect": false
+        },
+        {
+          "text": "Será lançado numa fornalha",
+          "isCorrect": false
+        },
+        {
+          "text": "Será derrubado pelo exército do céu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Gabriel disse a Daniel para fazer com a visão?",
+      "explanation": "Disse-lhe que guardasse a visão em segredo, porque é para muitos dias.",
+      "bibleReference": "Daniel 8:26",
+      "answers": [
+        {
+          "text": "Anunciá-la logo a todos os reis da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardá-la em segredo, pois é para muitos dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Lê-la em voz alta diante de todo o povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregá-la aos sacerdotes para ser escrita",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
