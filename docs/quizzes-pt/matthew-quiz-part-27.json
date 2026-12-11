@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 27",
+  "description": "Dez perguntas sobre Mateus 27: Judas, Pilatos e Barrabás, a crucificação, a morte de Jesus e o sepultamento.",
+  "slug": "matthew-quiz-part-27",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quem os chefes dos sacerdotes e anciãos entregaram Jesus, depois de amarrá-lo?",
+      "explanation": "Eles levaram Jesus amarrado e o entregaram a Pôncio Pilatos, o governador.",
+      "bibleReference": "Mateus 27:1-2",
+      "answers": [
+        {
+          "text": "A Caifás, o sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "A Herodes, o governador",
+          "isCorrect": false
+        },
+        {
+          "text": "A César, o imperador",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pôncio Pilatos, o governador",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Judas fez com as trinta moedas de prata, antes de sair e se enforcar?",
+      "explanation": "Judas lançou as moedas de prata no templo, saiu e foi enforcar-se.",
+      "bibleReference": "Mateus 27:3-5",
+      "answers": [
+        {
+          "text": "Lançou-as no templo",
+          "isCorrect": true
+        },
+        {
+          "text": "Deu-as aos pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardou-as para si",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregou-as a Pilatos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem a multidão pediu que Pilatos soltasse?",
+      "explanation": "Quando Pilatos perguntou qual dos dois queriam que soltasse, eles responderam: Barrabás!",
+      "bibleReference": "Mateus 27:20-21",
+      "answers": [
+        {
+          "text": "Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "Barrabás",
+          "isCorrect": true
+        },
+        {
+          "text": "Simão",
+          "isCorrect": false
+        },
+        {
+          "text": "Judas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que a mulher de Pilatos mandou dizer que ele nada fizesse àquele justo?",
+      "explanation": "Ela mandou dizer: Nada faças com aquele justo, pois hoje sofri muito em sonhos por causa dele.",
+      "bibleReference": "Mateus 27:19",
+      "answers": [
+        {
+          "text": "Porque os discípulos lhe pediram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ouviu Jesus ensinar no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque sofreu muito em sonhos por causa dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque os anciãos a avisaram",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Pilatos fez diante da multidão ao dizer que estava inocente do sangue de Jesus?",
+      "explanation": "Pilatos pegou água, lavou as mãos diante da multidão e disse que estava inocente do sangue deste justo.",
+      "bibleReference": "Mateus 27:24",
+      "answers": [
+        {
+          "text": "Lavou as mãos",
+          "isCorrect": true
+        },
+        {
+          "text": "Rasgou as suas roupas",
+          "isCorrect": false
+        },
+        {
+          "text": "Quebrou a cana",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregou a espada a um soldado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os soldados puseram sobre a cabeça de Jesus?",
+      "explanation": "Os soldados teceram uma coroa de espinhos e a puseram sobre a cabeça de Jesus.",
+      "bibleReference": "Mateus 27:29",
+      "answers": [
+        {
+          "text": "Uma coroa de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um turbante vermelho",
+          "isCorrect": false
+        },
+        {
+          "text": "Um capuz de linho",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma coroa de espinhos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem foi obrigado a levar a cruz de Jesus?",
+      "explanation": "Encontraram um homem de Cirene, por nome Simão, e o obrigaram a levar a cruz de Jesus.",
+      "bibleReference": "Mateus 27:32",
+      "answers": [
+        {
+          "text": "Simão Pedro, o discípulo",
+          "isCorrect": false
+        },
+        {
+          "text": "Barrabás, o preso",
+          "isCorrect": false
+        },
+        {
+          "text": "Simão, um homem de Cirene",
+          "isCorrect": true
+        },
+        {
+          "text": "Judas Iscariotes, o traidor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus gritou em alta voz, perto da hora nona?",
+      "explanation": "Perto da hora nona, Jesus gritou: Eli, Eli, lamá sabactâni?, isto é: Deus meu, Deus meu, porque me desamparaste?",
+      "bibleReference": "Mateus 27:46",
+      "answers": [
+        {
+          "text": "Meu Pai, faça-se a tua vontade",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus meu, Deus meu, porque me desamparaste?",
+          "isCorrect": true
+        },
+        {
+          "text": "Senhor, tem misericórdia de mim",
+          "isCorrect": false
+        },
+        {
+          "text": "Pai, chegou a hora",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com o véu do Templo quando Jesus entregou o espírito?",
+      "explanation": "Quando Jesus entregou o espírito, o véu do Templo se rasgou em dois, de cima até embaixo.",
+      "bibleReference": "Mateus 27:50-51",
+      "answers": [
+        {
+          "text": "Pegou fogo e se queimou",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi retirado pelos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Rasgou-se em dois, de cima até embaixo",
+          "isCorrect": true
+        },
+        {
+          "text": "Caiu no chão de uma só vez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde José de Arimateia pôs o corpo de Jesus?",
+      "explanation": "José tomou o corpo, o envolveu em um lençol limpo e o pôs em seu sepulcro novo, que tinha escavado numa rocha.",
+      "bibleReference": "Mateus 27:57-60",
+      "answers": [
+        {
+          "text": "No campo do oleiro, para estrangeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "No jardim do templo de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de Pilatos, o governador",
+          "isCorrect": false
+        },
+        {
+          "text": "Em seu sepulcro novo, escavado numa rocha",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

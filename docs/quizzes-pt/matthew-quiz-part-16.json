@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 16",
+  "description": "Dez perguntas sobre Mateus 16: o sinal de Jonas, o fermento dos fariseus, a confissão de Pedro e o chamado a tomar a cruz.",
+  "slug": "matthew-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem pediu a Jesus que mostrasse um sinal do céu, a fim de tentá-lo?",
+      "explanation": "Os fariseus e os saduceus se aproximaram dele e, para tentá-lo, pediram um sinal do céu.",
+      "bibleReference": "Mateus 16:1",
+      "answers": [
+        {
+          "text": "Os fariseus e os saduceus",
+          "isCorrect": true
+        },
+        {
+          "text": "Os escribas e os anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os discípulos de João",
+          "isCorrect": false
+        },
+        {
+          "text": "Os cobradores de impostos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual foi o único sinal que Jesus disse que seria dado àquela geração má e adúltera?",
+      "explanation": "Jesus disse que nenhum sinal lhe seria dado, a não ser o sinal do profeta Jonas.",
+      "bibleReference": "Mateus 16:4",
+      "answers": [
+        {
+          "text": "O sinal do profeta Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "O sinal do profeta Jonas",
+          "isCorrect": true
+        },
+        {
+          "text": "O sinal do profeta Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "O sinal de Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os discípulos se esqueceram de levar quando chegaram à outra margem?",
+      "explanation": "Os discípulos vieram para a outra margem e esqueceram-se de tomar pão.",
+      "bibleReference": "Mateus 16:5",
+      "answers": [
+        {
+          "text": "Água",
+          "isCorrect": false
+        },
+        {
+          "text": "Redes",
+          "isCorrect": false
+        },
+        {
+          "text": "Pão",
+          "isCorrect": true
+        },
+        {
+          "text": "Dinheiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Do que Jesus mandou ter cuidado, em relação aos fariseus e saduceus?",
+      "explanation": "Jesus disse: Ficai atentos, e tende cuidado com o fermento dos fariseus e saduceus.",
+      "bibleReference": "Mateus 16:6",
+      "answers": [
+        {
+          "text": "Do sal",
+          "isCorrect": false
+        },
+        {
+          "text": "Do vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Do incenso",
+          "isCorrect": false
+        },
+        {
+          "text": "Do fermento",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Entre as respostas que as pessoas davam sobre quem Jesus era, qual dos nomes foi citado?",
+      "explanation": "Os discípulos responderam que alguns diziam João Batista, outros Elias, e outros Jeremias ou algum dos profetas.",
+      "bibleReference": "Mateus 16:13-14",
+      "answers": [
+        {
+          "text": "Moisés, o legislador",
+          "isCorrect": false
+        },
+        {
+          "text": "João Batista",
+          "isCorrect": true
+        },
+        {
+          "text": "Isaías, o profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi, o rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Simão Pedro respondeu quando Jesus perguntou quem os discípulos diziam que ele era?",
+      "explanation": "Pedro respondeu: Tu és o Cristo, o Filho do Deus vivo!",
+      "bibleReference": "Mateus 16:15-16",
+      "answers": [
+        {
+          "text": "Tu és o Cristo, o Filho do Deus vivo",
+          "isCorrect": true
+        },
+        {
+          "text": "Tu és o Filho de Davi, o Rei de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu és o Profeta de Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu és o Senhor dos exércitos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que daria a Pedro?",
+      "explanation": "Jesus disse a Pedro: A ti darei as chaves do Reino dos céus.",
+      "bibleReference": "Mateus 16:19",
+      "answers": [
+        {
+          "text": "Uma espada de ferro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cajado de pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma coroa de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "As chaves do Reino dos céus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para qual cidade Jesus disse que tinha que ir, para sofrer muito, ser morto e ressuscitar ao terceiro dia?",
+      "explanation": "Jesus começou a mostrar que tinha que ir a Jerusalém, sofrer muito, ser morto e ser ressuscitado ao terceiro dia.",
+      "bibleReference": "Mateus 16:21",
+      "answers": [
+        {
+          "text": "Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Jerusalém",
+          "isCorrect": true
+        },
+        {
+          "text": "Belém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse a Pedro depois que Pedro o repreendeu?",
+      "explanation": "Jesus se virou e disse a Pedro: Para trás de mim, Satanás! Tu és um meio de tropeço.",
+      "bibleReference": "Mateus 16:22-23",
+      "answers": [
+        {
+          "text": "Levanta-te, e não tenhas medo!",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu me negarás três vezes.",
+          "isCorrect": false
+        },
+        {
+          "text": "Põe de volta a tua espada ao seu lugar.",
+          "isCorrect": false
+        },
+        {
+          "text": "Para trás de mim, Satanás!",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que deve fazer quem quiser vir após ele?",
+      "explanation": "Quem quiser vir após Jesus deve negar-se a si mesmo, tomar sobre si a sua cruz e segui-lo.",
+      "bibleReference": "Mateus 16:24",
+      "answers": [
+        {
+          "text": "Negar-se a si mesmo, tomar sua cruz e segui-lo",
+          "isCorrect": true
+        },
+        {
+          "text": "Vender tudo o que tem e dar aos pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuar e orar todos os dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar o sábado e pagar o dízimo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

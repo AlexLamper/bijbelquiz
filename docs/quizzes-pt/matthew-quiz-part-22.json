@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 22",
+  "description": "Dez perguntas sobre Mateus 22: a festa de casamento, o tributo a César, a ressurreição e o grande mandamento.",
+  "slug": "matthew-quiz-part-22",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A que Jesus disse que o reino dos céus é semelhante, nesta parábola?",
+      "explanation": "Jesus disse que o reino dos céus é semelhante a um rei que fez uma festa de casamento para o seu filho.",
+      "bibleReference": "Mateus 22:2",
+      "answers": [
+        {
+          "text": "A um semeador que saiu para semear o campo",
+          "isCorrect": false
+        },
+        {
+          "text": "A um homem que construiu uma torre na vinha",
+          "isCorrect": false
+        },
+        {
+          "text": "A um rei que fez uma festa de casamento para o seu filho",
+          "isCorrect": true
+        },
+        {
+          "text": "A uma mulher que perdeu uma moeda de prata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde foram os dois convidados que não deram importância ao chamado?",
+      "explanation": "Eles não deram importância e foram embora, um ao seu campo, e outro ao seu comércio.",
+      "bibleReference": "Mateus 22:5",
+      "answers": [
+        {
+          "text": "Um à vinha e outro à praça",
+          "isCorrect": false
+        },
+        {
+          "text": "Um à sinagoga e outro ao mercado",
+          "isCorrect": false
+        },
+        {
+          "text": "Um ao mar e outro ao deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Um ao seu campo e outro ao seu comércio",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o homem sem roupa adequada fez quando o rei lhe perguntou como tinha entrado ali?",
+      "explanation": "O rei perguntou como ele entrou sem roupa para a festa, e ele emudeceu.",
+      "bibleReference": "Mateus 22:11-12",
+      "answers": [
+        {
+          "text": "Emudeceu",
+          "isCorrect": true
+        },
+        {
+          "text": "Pediu perdão e saiu",
+          "isCorrect": false
+        },
+        {
+          "text": "Disse que não tinha sido avisado",
+          "isCorrect": false
+        },
+        {
+          "text": "Culpou os servos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde o rei mandou lançar o homem amarrado nos pés e nas mãos?",
+      "explanation": "O rei mandou amarrá-lo nos pés e nas mãos e lançá-lo nas trevas de fora.",
+      "bibleReference": "Mateus 22:13",
+      "answers": [
+        {
+          "text": "Ao fundo do mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas trevas de fora",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao deserto distante",
+          "isCorrect": false
+        },
+        {
+          "text": "Na prisão da cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que pergunta os discípulos dos fariseus fizeram a Jesus para apanhá-lo em cilada?",
+      "explanation": "Eles perguntaram: é lícito dar tributo a César, ou não?",
+      "bibleReference": "Mateus 22:15-17",
+      "answers": [
+        {
+          "text": "Se era lícito curar em dia de sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Se era lícito jurar pelo templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Se era preciso pagar o dízimo da hortelã",
+          "isCorrect": false
+        },
+        {
+          "text": "Se era lícito dar tributo a César",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De quem era a imagem e a inscrição na moeda do tributo?",
+      "explanation": "Os que lhe trouxeram o denário responderam que a imagem e a inscrição eram de César.",
+      "bibleReference": "Mateus 22:19-21",
+      "answers": [
+        {
+          "text": "De Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "De Pilatos",
+          "isCorrect": false
+        },
+        {
+          "text": "De César",
+          "isCorrect": true
+        },
+        {
+          "text": "De Davi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que dizem os saduceus sobre a ressurreição?",
+      "explanation": "Os saduceus são descritos como os que dizem não haver ressurreição.",
+      "bibleReference": "Mateus 22:23",
+      "answers": [
+        {
+          "text": "Que ela acontece ao terceiro dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não há ressurreição",
+          "isCorrect": true
+        },
+        {
+          "text": "Que só os justos ressuscitam",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ela acontece a cada geração",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, como são os que ressuscitam, quanto ao casamento?",
+      "explanation": "Jesus disse que na ressurreição nem se tomam, nem se dão em casamento, mas são como os anjos de Deus no céu.",
+      "bibleReference": "Mateus 22:30",
+      "answers": [
+        {
+          "text": "Nem se casam nem se dão em casamento; são como os anjos de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Casam-se de novo com os que ainda vivem na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltam a viver na terra como viviam antes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficam nos sepulcros até o fim dos tempos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual é o primeiro e grande mandamento, segundo Jesus?",
+      "explanation": "Jesus disse: Amarás ao Senhor teu Deus com todo o teu coração, com toda a tua alma, e com todo o teu entendimento: este é o primeiro e grande mandamento.",
+      "bibleReference": "Mateus 22:36-38",
+      "answers": [
+        {
+          "text": "Guardar o dia de sábado e não trabalhar",
+          "isCorrect": false
+        },
+        {
+          "text": "Amar ao Senhor, seu Deus, com todo o coração",
+          "isCorrect": true
+        },
+        {
+          "text": "Oferecer sacrifícios no templo todo dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Dar o dízimo de tudo o que se possui",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem os fariseus responderam que o Cristo é filho?",
+      "explanation": "Jesus perguntou de quem o Cristo é filho, e eles responderam: De Davi.",
+      "bibleReference": "Mateus 22:42",
+      "answers": [
+        {
+          "text": "De Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Davi",
+          "isCorrect": true
+        },
+        {
+          "text": "De Elias",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

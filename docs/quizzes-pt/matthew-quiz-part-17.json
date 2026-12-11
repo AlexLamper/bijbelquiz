@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 17",
+  "description": "Dez perguntas sobre Mateus 17: a transfiguração, o menino curado, o anúncio da ressurreição e a moeda na boca do peixe.",
+  "slug": "matthew-quiz-part-17",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem Jesus levou consigo a um monte alto?",
+      "explanation": "Seis dias depois, Jesus tomou consigo Pedro, Tiago e seu irmão João, e os levou a um monte alto.",
+      "bibleReference": "Mateus 17:1",
+      "answers": [
+        {
+          "text": "Pedro, André e Filipe",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro, Tiago e João",
+          "isCorrect": true
+        },
+        {
+          "text": "André, Filipe e João",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro, João e Judas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o rosto de Jesus brilhou quando ele se transfigurou?",
+      "explanation": "Seu rosto brilhou como o sol, e suas roupas se tornaram brancas como a luz.",
+      "bibleReference": "Mateus 17:2",
+      "answers": [
+        {
+          "text": "Com a lua",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma chama",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o sol",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma estrela",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais dois homens apareceram falando com Jesus?",
+      "explanation": "Apareceram a Jesus Moisés e Elias, falando com ele.",
+      "bibleReference": "Mateus 17:3",
+      "answers": [
+        {
+          "text": "Abraão e Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaías e Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "Jacó e Josué",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés e Elias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro se ofereceu para fazer no monte?",
+      "explanation": "Pedro disse que, se Jesus quisesse, fariam ali três tendas: uma para Jesus, uma para Moisés e uma para Elias.",
+      "bibleReference": "Mateus 17:4",
+      "answers": [
+        {
+          "text": "Três tendas",
+          "isCorrect": true
+        },
+        {
+          "text": "Três altares",
+          "isCorrect": false
+        },
+        {
+          "text": "Três fogueiras",
+          "isCorrect": false
+        },
+        {
+          "text": "Três muros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que disse a voz que saiu da nuvem brilhante?",
+      "explanation": "Uma voz da nuvem disse: Este é o meu Filho amado, em quem me agrado; a ele ouvi.",
+      "bibleReference": "Mateus 17:5",
+      "answers": [
+        {
+          "text": "Este é o Cristo, o Filho do Deus vivo",
+          "isCorrect": false
+        },
+        {
+          "text": "Este é o meu servo, a quem escolhi",
+          "isCorrect": false
+        },
+        {
+          "text": "Este é o meu Filho amado, em quem me agrado",
+          "isCorrect": true
+        },
+        {
+          "text": "Este é o Profeta de Nazaré",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até quando Jesus mandou que os discípulos não contassem a visão a ninguém?",
+      "explanation": "Ao descerem do monte, Jesus ordenou que não contassem a visão a ninguém até que o Filho do homem fosse ressuscitado dos mortos.",
+      "bibleReference": "Mateus 17:9",
+      "answers": [
+        {
+          "text": "Até a chegada da próxima Páscoa",
+          "isCorrect": false
+        },
+        {
+          "text": "Até a ressurreição do Filho do homem",
+          "isCorrect": true
+        },
+        {
+          "text": "Até o sábado da semana seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o fim da festa de Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o pai do menino, onde o filho dele caía muitas vezes?",
+      "explanation": "O homem disse que o filho caía muitas vezes no fogo, e muitas vezes na água.",
+      "bibleReference": "Mateus 17:15",
+      "answers": [
+        {
+          "text": "No fogo e na água",
+          "isCorrect": true
+        },
+        {
+          "text": "No mar e no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Em poços e em valas",
+          "isCorrect": false
+        },
+        {
+          "text": "Na neve e no gelo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus disse que os discípulos não puderam expulsar o demônio?",
+      "explanation": "Jesus respondeu que foi por causa da incredulidade deles.",
+      "bibleReference": "Mateus 17:19-20",
+      "answers": [
+        {
+          "text": "Porque os escribas os impediram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque eram poucos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o menino estava longe",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da incredulidade deles",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quando Jesus disse que o Filho do homem seria ressuscitado, depois de ser morto?",
+      "explanation": "Jesus disse que o Filho do homem seria entregue em mãos de homens, que o matariam e que ele seria ressuscitado ao terceiro dia.",
+      "bibleReference": "Mateus 17:22-23",
+      "answers": [
+        {
+          "text": "Ao terceiro dia",
+          "isCorrect": true
+        },
+        {
+          "text": "No quinto dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Na semana seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Depois de sete dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que Pedro acharia na boca do primeiro peixe que subisse?",
+      "explanation": "Jesus mandou Pedro tomar o primeiro peixe que subisse, pois na boca dele acharia uma moeda de quatro dracmas.",
+      "bibleReference": "Mateus 17:27",
+      "answers": [
+        {
+          "text": "Uma pérola de grande valor",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma moeda de quatro dracmas",
+          "isCorrect": true
+        },
+        {
+          "text": "Um anel de ouro fino",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma pedra preciosa rara",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

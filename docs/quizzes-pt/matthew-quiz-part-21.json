@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 21",
+  "description": "Dez perguntas sobre Mateus 21: a entrada em Jerusalém, a figueira seca, a autoridade de Jesus e a parábola dos lavradores.",
+  "slug": "matthew-quiz-part-21",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus disse que os dois discípulos achariam na aldeia?",
+      "explanation": "Jesus disse que logo achariam uma jumenta amarrada e um jumentinho com ela.",
+      "bibleReference": "Mateus 21:1-2",
+      "answers": [
+        {
+          "text": "Dois cavalos brancos amarrados a uma árvore",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma jumenta amarrada e um jumentinho com ela",
+          "isCorrect": true
+        },
+        {
+          "text": "Um boi e uma ovelha amarrados na entrada",
+          "isCorrect": false
+        },
+        {
+          "text": "Um camelo e um jumento soltos pelo caminho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a grande multidão fez pelo caminho?",
+      "explanation": "Uma grande multidão estendia suas roupas pelo caminho, e outros cortavam ramos das árvores e os espalhavam.",
+      "bibleReference": "Mateus 21:8",
+      "answers": [
+        {
+          "text": "Espalhou flores e incenso pelas ruas",
+          "isCorrect": false
+        },
+        {
+          "text": "Jogou moedas ao chão diante dele",
+          "isCorrect": false
+        },
+        {
+          "text": "Estendeu as roupas e espalhou ramos",
+          "isCorrect": true
+        },
+        {
+          "text": "Acendeu tochas ao longo da estrada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que as multidões clamavam, ao irem adiante e ao seguirem Jesus?",
+      "explanation": "As multidões clamavam: Hosana ao Filho de Davi! Bendito o que vem no nome do Senhor! Hosana nas alturas!",
+      "bibleReference": "Mateus 21:9",
+      "answers": [
+        {
+          "text": "Salve, rei de Israel!",
+          "isCorrect": false
+        },
+        {
+          "text": "Santo, santo, santo é o Senhor!",
+          "isCorrect": false
+        },
+        {
+          "text": "Glória a Deus nas alturas!",
+          "isCorrect": false
+        },
+        {
+          "text": "Hosana ao Filho de Davi!",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus virou no Templo ao expulsar os que vendiam e compravam?",
+      "explanation": "Jesus virou as mesas dos cambistas e as cadeiras dos que vendiam pombas.",
+      "bibleReference": "Mateus 21:12",
+      "answers": [
+        {
+          "text": "As mesas dos cambistas e as cadeiras dos que vendiam pombas",
+          "isCorrect": true
+        },
+        {
+          "text": "Os altares dos sacrifícios e as lâmpadas do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "As portas do Templo e os cofres das ofertas",
+          "isCorrect": false
+        },
+        {
+          "text": "As tendas dos mercadores e as jarras de vinho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus achou na figueira perto do caminho?",
+      "explanation": "Jesus veio à figueira, mas nada achou nela a não ser somente folhas.",
+      "bibleReference": "Mateus 21:19",
+      "answers": [
+        {
+          "text": "Figos verdes",
+          "isCorrect": false
+        },
+        {
+          "text": "Flores",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente folhas",
+          "isCorrect": true
+        },
+        {
+          "text": "Ramos secos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os chefes dos sacerdotes e os anciãos responderam à pergunta de Jesus sobre o batismo de João?",
+      "explanation": "Eles responderam a Jesus: Não sabemos.",
+      "bibleReference": "Mateus 21:23-27",
+      "answers": [
+        {
+          "text": "Do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Não sabemos",
+          "isCorrect": true
+        },
+        {
+          "text": "Era o batismo de Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Ninguém nos disse nada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual dos dois filhos fez a vontade do pai, segundo a resposta dos chefes dos sacerdotes e anciãos?",
+      "explanation": "O primeiro filho disse: Não quero, mas depois se arrependeu e foi; eles responderam que ele fez a vontade do pai.",
+      "bibleReference": "Mateus 21:28-31",
+      "answers": [
+        {
+          "text": "O primeiro, que se arrependeu e foi",
+          "isCorrect": true
+        },
+        {
+          "text": "O segundo, que disse: Eu vou, senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Os dois filhos, igualmente",
+          "isCorrect": false
+        },
+        {
+          "text": "Nenhum dos dois filhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o dono da vinha enviou por último aos lavradores?",
+      "explanation": "Por último o dono da vinha enviou aos lavradores o seu filho, dizendo: Respeitarão ao meu filho.",
+      "bibleReference": "Mateus 21:37",
+      "answers": [
+        {
+          "text": "O seu mordomo",
+          "isCorrect": false
+        },
+        {
+          "text": "O seu irmão",
+          "isCorrect": false
+        },
+        {
+          "text": "Um grupo de soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "O seu filho",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se tornou cabeça da esquina, segundo as Escrituras que Jesus citou?",
+      "explanation": "Jesus citou: A pedra que os construtores rejeitaram, essa se tornou cabeça da esquina.",
+      "bibleReference": "Mateus 21:42",
+      "answers": [
+        {
+          "text": "A pedra que os construtores rejeitaram",
+          "isCorrect": true
+        },
+        {
+          "text": "A torre que o dono construiu na vinha",
+          "isCorrect": false
+        },
+        {
+          "text": "A prensa de uvas que ele fundou",
+          "isCorrect": false
+        },
+        {
+          "text": "A casa de oração do Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que aconteceria com o reino de Deus?",
+      "explanation": "Jesus disse que o reino de Deus seria tirado deles e dado a um povo que produza os frutos dele.",
+      "bibleReference": "Mateus 21:43",
+      "answers": [
+        {
+          "text": "Seria dado aos fariseus e saduceus do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria dado a um povo que produza os frutos dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Seria guardado até o fim de todos os tempos",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria entregue aos escribas mais velhos de Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

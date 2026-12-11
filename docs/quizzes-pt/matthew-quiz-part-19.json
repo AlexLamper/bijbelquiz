@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 19",
+  "description": "Dez perguntas sobre Mateus 19: o divórcio, as crianças, o jovem rico e a recompensa dos que seguem Jesus.",
+  "slug": "matthew-quiz-part-19",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Sobre qual assunto os fariseus perguntaram a Jesus, para o provar?",
+      "explanation": "Os fariseus perguntaram a Jesus se era lícito ao homem se divorciar da sua mulher por qualquer causa.",
+      "bibleReference": "Mateus 19:3",
+      "answers": [
+        {
+          "text": "Se era lícito curar uma pessoa doente em dia de sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Se era lícito dar tributo a César e aos romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Se era preciso jejuar duas vezes por semana",
+          "isCorrect": false
+        },
+        {
+          "text": "Se o homem podia se divorciar por qualquer causa",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse sobre o que Deus juntou?",
+      "explanation": "Jesus disse: o que Deus juntou, o ser humano não separe.",
+      "bibleReference": "Mateus 19:6",
+      "answers": [
+        {
+          "text": "Que o ser humano não o separe",
+          "isCorrect": true
+        },
+        {
+          "text": "Que só o juiz o separe",
+          "isCorrect": false
+        },
+        {
+          "text": "Que só o sumo sacerdote o separe",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se separe depois de três anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus disse que Moisés permitiu divorciar-se das mulheres?",
+      "explanation": "Jesus disse que, por causa da dureza dos corações deles, Moisés permitiu que se divorciassem, mas no princípio não foi assim.",
+      "bibleReference": "Mateus 19:8",
+      "answers": [
+        {
+          "text": "Por causa da pobreza do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da dureza dos corações",
+          "isCorrect": true
+        },
+        {
+          "text": "Por causa da lei dos escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da ordem dos anciãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse sobre as crianças que lhe trouxeram?",
+      "explanation": "Jesus disse: Deixai as crianças, e não as impeçais de vir a mim, porque delas é o Reino dos céus.",
+      "bibleReference": "Mateus 19:13-14",
+      "answers": [
+        {
+          "text": "Que deviam esperar fora da casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Que primeiro deviam aprender a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Que delas é o Reino dos céus",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ainda não tinham parte no Reino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Jesus disse que é bom, quando alguém o chamou de Bom Mestre?",
+      "explanation": "Jesus disse: Ninguém há bom, a não ser um: Deus.",
+      "bibleReference": "Mateus 19:16-17",
+      "answers": [
+        {
+          "text": "Somente Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "O sumo sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o rapaz foi embora triste depois de ouvir Jesus?",
+      "explanation": "Quando o rapaz ouviu a palavra de Jesus, foi embora triste, porque tinha muitos bens.",
+      "bibleReference": "Mateus 19:21-22",
+      "answers": [
+        {
+          "text": "Porque Jesus o repreendeu em público",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não conhecia os mandamentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os discípulos riram dele",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tinha muitos bens",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que Jesus comparou a dificuldade de um rico entrar no reino de Deus?",
+      "explanation": "Jesus disse que é mais fácil um camelo passar pela abertura de uma agulha do que o rico entrar no reino de Deus.",
+      "bibleReference": "Mateus 19:24",
+      "answers": [
+        {
+          "text": "Com um boi entrando por uma porta estreita",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um jumento carregando uma pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um camelo passando pela abertura de uma agulha",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma corda passando por uma rede",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus respondeu quando os discípulos perguntaram quem pode se salvar?",
+      "explanation": "Jesus respondeu: Para os seres humanos, isto é impossível; mas para Deus tudo é possível.",
+      "bibleReference": "Mateus 19:25-26",
+      "answers": [
+        {
+          "text": "Somente quem guarda toda a Lei pode se salvar",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os seres humanos é impossível, mas para Deus tudo é possível",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente os doze podem se salvar",
+          "isCorrect": false
+        },
+        {
+          "text": "Nem com a ajuda de Deus alguém pode se salvar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em quantos tronos Jesus disse que os discípulos se sentariam, para julgar as tribos de Israel?",
+      "explanation": "Jesus disse que os que o seguiram se sentariam sobre doze tronos, para julgar as doze tribos de Israel.",
+      "bibleReference": "Mateus 19:28",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": true
+        },
+        {
+          "text": "Vinte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto receberá, segundo Jesus, quem deixar casas, irmãos ou terras por causa do nome dele?",
+      "explanation": "Quem deixar casas, irmãos ou terras por causa do nome de Jesus receberá cem vezes tanto e herdará a vida eterna.",
+      "bibleReference": "Mateus 19:29",
+      "answers": [
+        {
+          "text": "Dez vezes tanto",
+          "isCorrect": false
+        },
+        {
+          "text": "O dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete vezes tanto",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem vezes tanto",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

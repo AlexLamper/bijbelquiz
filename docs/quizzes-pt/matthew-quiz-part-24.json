@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 24",
+  "description": "Dez perguntas sobre Mateus 24: a destruição do templo, os sinais do fim, a vinda do Filho do homem e a necessidade de vigiar.",
+  "slug": "matthew-quiz-part-24",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus disse sobre os edifícios do templo?",
+      "explanation": "Jesus disse que não seria deixada ali pedra sobre pedra que não fosse derrubada.",
+      "bibleReference": "Mateus 24:1-2",
+      "answers": [
+        {
+          "text": "Que não ficaria pedra sobre pedra sem ser derrubada",
+          "isCorrect": true
+        },
+        {
+          "text": "Que seriam reconstruídos em apenas três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ficariam de pé até o fim da era",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seriam entregues aos gentios para sempre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Jesus estava assentado quando os discípulos lhe perguntaram sobre os sinais da sua vinda?",
+      "explanation": "Depois de se assentar no monte das Oliveiras, os discípulos se aproximaram dele e perguntaram sobre os sinais.",
+      "bibleReference": "Mateus 24:3",
+      "answers": [
+        {
+          "text": "No pátio do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte das Oliveiras",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto ao mar da Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de Caifás",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que muitos diriam, ao virem em seu nome?",
+      "explanation": "Jesus disse que muitos virão em seu nome, dizendo: Eu sou o Cristo, e enganarão a muitos.",
+      "bibleReference": "Mateus 24:5",
+      "answers": [
+        {
+          "text": "Eu sou Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Eu sou o Filho de Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Eu sou o Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Eu sou João Batista",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que três coisas Jesus disse que haveria em diversos lugares, junto com nação contra nação?",
+      "explanation": "Jesus disse que se levantaria nação contra nação, e reino contra reino, e que haveria fomes, pestilências e terremotos em diversos lugares.",
+      "bibleReference": "Mateus 24:7",
+      "answers": [
+        {
+          "text": "Secas, dilúvios e incêndios",
+          "isCorrect": false
+        },
+        {
+          "text": "Eclipses, geadas e tempestades",
+          "isCorrect": false
+        },
+        {
+          "text": "Inundações, ventos e granizo",
+          "isCorrect": false
+        },
+        {
+          "text": "Fomes, pestilências e terremotos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem Jesus disse que será salvo?",
+      "explanation": "Jesus disse: o que perseverar até o fim, esse será salvo.",
+      "bibleReference": "Mateus 24:13",
+      "answers": [
+        {
+          "text": "O que jejuar nos dias de aflição",
+          "isCorrect": false
+        },
+        {
+          "text": "O que perseverar até o fim",
+          "isCorrect": true
+        },
+        {
+          "text": "O que mais ensinar",
+          "isCorrect": false
+        },
+        {
+          "text": "O que for chamado de rabi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que Jesus comparou a vinda do Filho do homem, que sai do oriente e aparece até o ocidente?",
+      "explanation": "Assim como o relâmpago sai do oriente e aparece até o ocidente, assim também será a vinda do Filho do homem.",
+      "bibleReference": "Mateus 24:27",
+      "answers": [
+        {
+          "text": "Ao relâmpago",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao trovão",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao nascer do sol",
+          "isCorrect": false
+        },
+        {
+          "text": "A uma estrela cadente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os anjos farão, enviados com grande som de trombeta?",
+      "explanation": "O Filho do homem enviará os seus anjos com grande som de trombeta, e eles ajuntarão os seus escolhidos desde os quatro ventos.",
+      "bibleReference": "Mateus 24:31",
+      "answers": [
+        {
+          "text": "Derrubarão o templo pedra por pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Levarão os falsos profetas para o deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Fecharão as portas do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Ajuntarão os escolhidos desde os quatro ventos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem sabe o dia e a hora, segundo Jesus?",
+      "explanation": "Daquele dia e hora ninguém sabe, nem os anjos do céu, a não ser o Pai somente.",
+      "bibleReference": "Mateus 24:36",
+      "answers": [
+        {
+          "text": "Os anjos do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Os escolhidos",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente o Pai",
+          "isCorrect": true
+        },
+        {
+          "text": "Os profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que as pessoas faziam nos dias antes do dilúvio, até o dia em que Noé entrou na arca?",
+      "explanation": "Nos dias antes do dilúvio comiam, bebiam, casavam e davam-se em casamento, até o dia em que Noé entrou na arca.",
+      "bibleReference": "Mateus 24:37-38",
+      "answers": [
+        {
+          "text": "Construíam torres e muros ao redor das cidades",
+          "isCorrect": false
+        },
+        {
+          "text": "Plantavam vinhas e colhiam muitos frutos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofereciam sacrifícios no templo todos os dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Comiam, bebiam, casavam e davam-se em casamento",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o dono de casa faria se soubesse a que hora da noite o ladrão viria?",
+      "explanation": "Se o dono de casa soubesse a que hora da noite o ladrão viria, vigiaria e não deixaria invadir a sua casa.",
+      "bibleReference": "Mateus 24:43",
+      "answers": [
+        {
+          "text": "Vigiaria e não deixaria invadir a sua casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Chamaria os vizinhos para ajudá-lo",
+          "isCorrect": false
+        },
+        {
+          "text": "Sairia de casa e iria ao campo",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormiria tranquilo durante a noite",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

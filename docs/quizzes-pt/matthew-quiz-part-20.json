@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 20",
+  "description": "Dez perguntas sobre Mateus 20: os trabalhadores da vinha, o pedido da mãe de Tiago e João e os dois cegos curados.",
+  "slug": "matthew-quiz-part-20",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quanto o dono da propriedade combinou pagar aos trabalhadores da vinha?",
+      "explanation": "O dono entrou em acordo com os trabalhadores por um denário ao dia.",
+      "bibleReference": "Mateus 20:1-2",
+      "answers": [
+        {
+          "text": "Um denário ao dia",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois denários ao dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Meio denário ao dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Um talento ao dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que responderam os que estavam desocupados, quando o dono perguntou por que estavam ali o dia todo?",
+      "explanation": "Eles disseram: Porque ninguém nos empregou.",
+      "bibleReference": "Mateus 20:6-7",
+      "answers": [
+        {
+          "text": "Porque preferiam descansar",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ninguém os empregou",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque chegaram tarde à cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o dono os recusou",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que ordem o senhor da vinha mandou pagar os trabalhadores?",
+      "explanation": "O senhor da vinha mandou pagar o salário começando dos últimos, até os primeiros.",
+      "bibleReference": "Mateus 20:8",
+      "answers": [
+        {
+          "text": "Começando dos primeiros, até os últimos",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos ao mesmo tempo",
+          "isCorrect": false
+        },
+        {
+          "text": "Começando dos últimos, até os primeiros",
+          "isCorrect": true
+        },
+        {
+          "text": "Só os que vieram de madrugada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Do que os primeiros trabalhadores reclamaram ao receber o denário?",
+      "explanation": "Eles murmuraram porque os últimos trabalharam uma única hora e foram igualados a eles, que suportaram a carga e o calor do dia.",
+      "bibleReference": "Mateus 20:11-12",
+      "answers": [
+        {
+          "text": "De que o dono pagou menos do que o combinado",
+          "isCorrect": false
+        },
+        {
+          "text": "De que o mordomo demorou para chamá-los",
+          "isCorrect": false
+        },
+        {
+          "text": "De que a vinha tinha poucas uvas",
+          "isCorrect": false
+        },
+        {
+          "text": "De que os últimos foram igualados a eles",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus concluiu a parábola dos trabalhadores?",
+      "explanation": "Jesus disse: Assim os últimos serão primeiros; e os primeiros, últimos.",
+      "bibleReference": "Mateus 20:16",
+      "answers": [
+        {
+          "text": "Os que trabalham mais recebem mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Os últimos serão primeiros, e os primeiros, últimos",
+          "isCorrect": true
+        },
+        {
+          "text": "Os primeiros serão sempre os primeiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem suporta o calor será o maior",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Jesus disse que o Filho do homem seria entregue, para que dele escarneçam, o açoitem e o crucifiquem?",
+      "explanation": "Jesus disse que o Filho do homem seria entregue aos chefes dos sacerdotes e escribas e, depois, aos gentios, para que escarneçam, açoitem e crucifiquem.",
+      "bibleReference": "Mateus 20:18-19",
+      "answers": [
+        {
+          "text": "Aos gentios",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos saduceus",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos apoiadores de Herodes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a mãe dos filhos de Zebedeu pediu a Jesus?",
+      "explanation": "Ela pediu que os dois filhos se sentassem, um à direita e outro à esquerda de Jesus, no Reino dele.",
+      "bibleReference": "Mateus 20:20-21",
+      "answers": [
+        {
+          "text": "Que seus filhos fossem poupados da prisão e da morte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seus filhos fossem chamados de mestres em Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seus filhos recebessem a vinha do senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seus filhos se sentassem à direita e à esquerda dele",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, para que o Filho do homem veio?",
+      "explanation": "O Filho do homem não veio para ser servido, mas para servir e dar a sua vida em resgate por muitos.",
+      "bibleReference": "Mateus 20:28",
+      "answers": [
+        {
+          "text": "Para ser servido pelos grandes e poderosos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para cobrar os frutos da vinha de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Para servir e dar a sua vida em resgate por muitos",
+          "isCorrect": true
+        },
+        {
+          "text": "Para julgar as doze tribos de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como os dois cegos chamaram Jesus, ao clamarem por misericórdia?",
+      "explanation": "Os dois cegos clamaram: Senhor, Filho de Davi, tem misericórdia de nós!",
+      "bibleReference": "Mateus 20:30",
+      "answers": [
+        {
+          "text": "Mestre, Filho de Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Rabi, Profeta de Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Senhor, Rei de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Senhor, Filho de Davi",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus fez, compadecido dos dois cegos?",
+      "explanation": "Jesus, compadecido, tocou-lhes os olhos, e logo eles enxergaram e o seguiram.",
+      "bibleReference": "Mateus 20:34",
+      "answers": [
+        {
+          "text": "Tocou-lhes os olhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandou-os lavar-se no tanque",
+          "isCorrect": false
+        },
+        {
+          "text": "Pôs as mãos sobre a cabeça deles",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuspiu nos olhos deles",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

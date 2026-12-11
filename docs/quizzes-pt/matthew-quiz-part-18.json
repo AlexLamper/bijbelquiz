@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 18",
+  "description": "Dez perguntas sobre Mateus 18: a criança no meio deles, a ovelha desviada, o perdão e o servo que não perdoou.",
+  "slug": "matthew-quiz-part-18",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem Jesus chamou a si e pôs no meio dos discípulos quando eles perguntaram quem é o maior?",
+      "explanation": "Jesus chamou a si uma criança e a pôs no meio deles.",
+      "bibleReference": "Mateus 18:1-2",
+      "answers": [
+        {
+          "text": "Um servo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um ancião",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma criança",
+          "isCorrect": true
+        },
+        {
+          "text": "Um pastor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que seria melhor para quem conduzisse ao pecado um dos pequeninos que creem nele?",
+      "explanation": "Melhor lhe fora que uma grande pedra de moinho lhe fosse pendurada ao pescoço e se afundasse no fundo do mar.",
+      "bibleReference": "Mateus 18:6",
+      "answers": [
+        {
+          "text": "Perder todos os seus bens e a sua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser expulso da cidade e do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficar mudo para o resto da vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser afundado no mar com uma pedra de moinho",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse para fazer se o teu olho te faz pecar?",
+      "explanation": "Se o olho faz pecar, Jesus diz para arrancá-lo e lançá-lo de si, pois é melhor entrar na vida com um olho.",
+      "bibleReference": "Mateus 18:9",
+      "answers": [
+        {
+          "text": "Arrancá-lo e lançá-lo de si",
+          "isCorrect": true
+        },
+        {
+          "text": "Fechá-lo durante todo o dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobri-lo com um pano escuro",
+          "isCorrect": false
+        },
+        {
+          "text": "Lavá-lo com água corrente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que faz o homem que tem cem ovelhas, quando uma delas se desvia?",
+      "explanation": "Ele iria pelos montes, deixando as noventa e nove, em busca da desviada.",
+      "bibleReference": "Mateus 18:12",
+      "answers": [
+        {
+          "text": "Espera que ela volte sozinha para o rebanho",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixa as noventa e nove e vai procurá-la",
+          "isCorrect": true
+        },
+        {
+          "text": "Manda os servos procurá-la nos montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Esquece-a e cuida das outras noventa e nove",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse para fazer primeiro se o teu irmão pecar contra ti?",
+      "explanation": "Jesus disse: vai repreendê-lo entre ti e ele só; se te ouvir, ganhaste o teu irmão.",
+      "bibleReference": "Mateus 18:15",
+      "answers": [
+        {
+          "text": "Evitá-lo e nunca mais lhe falar",
+          "isCorrect": false
+        },
+        {
+          "text": "Contar o caso à vizinhança",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficar em silêncio e esperar",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir repreendê-lo a sós, entre ti e ele",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde Jesus disse que ele está, quando há pessoas reunidas em seu nome?",
+      "explanation": "Jesus disse: onde dois ou três estiverem reunidos em meu nome, ali eu estou no meio deles.",
+      "bibleReference": "Mateus 18:20",
+      "answers": [
+        {
+          "text": "Apenas no Templo, em dias de festa",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente com os doze discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "No meio de dois ou três reunidos em seu nome",
+          "isCorrect": true
+        },
+        {
+          "text": "Só no alto dos montes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas vezes Jesus respondeu a Pedro que ele deveria perdoar o irmão?",
+      "explanation": "Pedro perguntou se era até sete; Jesus respondeu: não até sete, mas sim até setenta vezes sete.",
+      "bibleReference": "Mateus 18:21-22",
+      "answers": [
+        {
+          "text": "Até sete vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Até setenta vezes sete",
+          "isCorrect": true
+        },
+        {
+          "text": "Até dez vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Até doze vezes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto devia ao rei o servo que lhe foi apresentado no acerto de contas?",
+      "explanation": "Foi apresentado ao rei um servo que lhe devia dez mil talentos.",
+      "bibleReference": "Mateus 18:23-24",
+      "answers": [
+        {
+          "text": "Dez mil talentos",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem talentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil talentos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco mil talentos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto devia ao primeiro servo o seu companheiro de serviço?",
+      "explanation": "O primeiro servo achou um companheiro que lhe devia cem denários e o agarrou, pedindo o pagamento.",
+      "bibleReference": "Mateus 18:28",
+      "answers": [
+        {
+          "text": "Dez denários",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem denários",
+          "isCorrect": true
+        },
+        {
+          "text": "Mil denários",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez mil denários",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Enfurecido, o que o senhor fez com o servo mau?",
+      "explanation": "Enfurecido, o senhor o entregou aos torturadores até que pagasse tudo o que lhe devia.",
+      "bibleReference": "Mateus 18:34",
+      "answers": [
+        {
+          "text": "Expulsou-o da cidade para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandou-o trabalhar na vinha por um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregou-o aos torturadores até pagar tudo",
+          "isCorrect": true
+        },
+        {
+          "text": "Perdoou-lhe a dívida outra vez",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 26",
+  "description": "Dez perguntas sobre Mateus 26: a unção em Betânia, a Última Ceia, o Getsêmani, a prisão de Jesus e a negação de Pedro.",
+  "slug": "matthew-quiz-part-26",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quando Jesus disse que seria a Páscoa?",
+      "explanation": "Jesus disse que daí a dois dias era a Páscoa, e que o Filho do homem seria entregue para ser crucificado.",
+      "bibleReference": "Mateus 26:2",
+      "answers": [
+        {
+          "text": "Dali a sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "No dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Dali a dois dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Dali a três dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a mulher derramou sobre a cabeça de Jesus em Betânia?",
+      "explanation": "Uma mulher veio com um vaso de alabastro de óleo perfumado de grande valor e derramou sobre a cabeça de Jesus.",
+      "bibleReference": "Mateus 26:6-7",
+      "answers": [
+        {
+          "text": "Água do rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinho novo de grande valor",
+          "isCorrect": false
+        },
+        {
+          "text": "Azeite das lâmpadas do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Óleo perfumado de grande valor",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quanto os chefes dos sacerdotes determinaram pagar a Judas Iscariotes?",
+      "explanation": "Judas perguntou o que lhe dariam para entregar Jesus, e eles lhe determinaram trinta moedas de prata.",
+      "bibleReference": "Mateus 26:14-15",
+      "answers": [
+        {
+          "text": "Trinta moedas de prata",
+          "isCorrect": true
+        },
+        {
+          "text": "Vinte moedas de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem moedas de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez mil moedas de prata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que Jesus disse que o seu sangue é derramado por muitos?",
+      "explanation": "Jesus disse que este é o seu sangue, do novo testamento, derramado por muitos, para o perdão de pecados.",
+      "bibleReference": "Mateus 26:28",
+      "answers": [
+        {
+          "text": "Para a libertação do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o perdão de pecados",
+          "isCorrect": true
+        },
+        {
+          "text": "Para a purificação do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a vitória sobre os inimigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas vezes Jesus disse que Pedro o negaria, antes do galo cantar?",
+      "explanation": "Jesus disse a Pedro que, nesta mesma noite, antes do galo cantar, ele o negaria três vezes.",
+      "bibleReference": "Mateus 26:34",
+      "answers": [
+        {
+          "text": "Duas vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Três vezes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A que lugar Jesus foi com os discípulos para orar?",
+      "explanation": "Jesus veio com eles a um lugar chamado Getsêmani e disse que ia ali orar.",
+      "bibleReference": "Mateus 26:36",
+      "answers": [
+        {
+          "text": "Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Getsêmani",
+          "isCorrect": true
+        },
+        {
+          "text": "Betfagé",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus encontrou os discípulos fazendo quando voltou da oração?",
+      "explanation": "Jesus voltou aos seus discípulos e os encontrou dormindo.",
+      "bibleReference": "Mateus 26:40",
+      "answers": [
+        {
+          "text": "Orando",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormindo",
+          "isCorrect": true
+        },
+        {
+          "text": "Conversando",
+          "isCorrect": false
+        },
+        {
+          "text": "Discutindo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual foi o sinal que Judas combinou com a multidão para identificar Jesus?",
+      "explanation": "Judas disse que aquele a quem ele beijasse seria o que deviam prender, e depois beijou Jesus.",
+      "bibleReference": "Mateus 26:47-49",
+      "answers": [
+        {
+          "text": "Beijar aquele que deveriam prender",
+          "isCorrect": true
+        },
+        {
+          "text": "Apontar para ele com o dedo",
+          "isCorrect": false
+        },
+        {
+          "text": "Gritar o nome dele diante de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Tocar-lhe o ombro na hora da prisão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que um dos que estavam com Jesus fez ao servo do sumo sacerdote?",
+      "explanation": "Um dos que estavam com Jesus puxou a espada e feriu o servo do sumo sacerdote, cortando-lhe uma orelha.",
+      "bibleReference": "Mateus 26:51",
+      "answers": [
+        {
+          "text": "Feriu-lhe a mão",
+          "isCorrect": false
+        },
+        {
+          "text": "Cortou-lhe uma orelha",
+          "isCorrect": true
+        },
+        {
+          "text": "Cortou-lhe os cabelos",
+          "isCorrect": false
+        },
+        {
+          "text": "Derrubou-o no chão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro fez quando se lembrou da palavra de Jesus, depois que o galo cantou?",
+      "explanation": "Pedro se lembrou da palavra de Jesus, saiu e chorou amargamente.",
+      "bibleReference": "Mateus 26:74-75",
+      "answers": [
+        {
+          "text": "Voltou e confessou diante de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi ao sumo sacerdote pedir perdão",
+          "isCorrect": false
+        },
+        {
+          "text": "Saiu e chorou amargamente",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficou calado e foi dormir",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

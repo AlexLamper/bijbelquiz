@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 25",
+  "description": "Dez perguntas sobre Mateus 25: as dez virgens, os talentos e o juízo das ovelhas e dos bodes.",
+  "slug": "matthew-quiz-part-25",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que as cinco virgens tolas não levaram com as suas lâmpadas?",
+      "explanation": "As tolas, quando tomaram as suas lâmpadas, não tomaram azeite consigo.",
+      "bibleReference": "Mateus 25:2-3",
+      "answers": [
+        {
+          "text": "Mantos",
+          "isCorrect": false
+        },
+        {
+          "text": "Azeite",
+          "isCorrect": true
+        },
+        {
+          "text": "Pão",
+          "isCorrect": false
+        },
+        {
+          "text": "Água",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando houve o grito de que o noivo vinha?",
+      "explanation": "À meia-noite houve um grito: Eis que vem o noivo! Ide ao seu encontro!",
+      "bibleReference": "Mateus 25:6",
+      "answers": [
+        {
+          "text": "Ao amanhecer",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao entardecer",
+          "isCorrect": false
+        },
+        {
+          "text": "À meia-noite",
+          "isCorrect": true
+        },
+        {
+          "text": "Na hora nona",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que as prudentes responderam quando as tolas pediram azeite?",
+      "explanation": "As prudentes disseram que não, e mandaram as tolas ir aos vendedores e comprar para si mesmas.",
+      "bibleReference": "Mateus 25:8-9",
+      "answers": [
+        {
+          "text": "Que esperassem até a manhã para comprar azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pedissem mais azeite ao noivo quando chegasse",
+          "isCorrect": false
+        },
+        {
+          "text": "Que dividissem as lâmpadas entre todas elas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fossem aos vendedores comprar para si mesmas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos talentos o terceiro servo recebeu?",
+      "explanation": "O homem deu a um servo cinco talentos, a outro dois, e ao terceiro um.",
+      "bibleReference": "Mateus 25:15",
+      "answers": [
+        {
+          "text": "Um",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois",
+          "isCorrect": false
+        },
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que fez o servo que havia recebido um talento?",
+      "explanation": "O que tinha recebido um talento foi cavar a terra e escondeu o dinheiro do seu senhor.",
+      "bibleReference": "Mateus 25:18",
+      "answers": [
+        {
+          "text": "Fez negócios e ganhou outro talento",
+          "isCorrect": false
+        },
+        {
+          "text": "Deu-o aos pobres da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Cavou a terra e escondeu o dinheiro",
+          "isCorrect": true
+        },
+        {
+          "text": "Perdeu-o durante a viagem do senhor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o senhor chamou os dois servos que multiplicaram os talentos?",
+      "explanation": "O senhor disse a cada um deles: Muito bem, servo bom e fiel!",
+      "bibleReference": "Mateus 25:21-23",
+      "answers": [
+        {
+          "text": "Servo sábio e justo",
+          "isCorrect": false
+        },
+        {
+          "text": "Servo bom e fiel",
+          "isCorrect": true
+        },
+        {
+          "text": "Servo manso e humilde",
+          "isCorrect": false
+        },
+        {
+          "text": "Servo forte e valente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde o senhor mandou lançar o servo inútil?",
+      "explanation": "O senhor mandou lançar o servo inútil às trevas de fora.",
+      "bibleReference": "Mateus 25:30",
+      "answers": [
+        {
+          "text": "Às trevas de fora",
+          "isCorrect": true
+        },
+        {
+          "text": "À prisão da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao deserto distante",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao fundo do mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o Rei porá as ovelhas, quando separar as nações?",
+      "explanation": "O Rei porá as ovelhas à sua direita, e os bodes à esquerda.",
+      "bibleReference": "Mateus 25:32-33",
+      "answers": [
+        {
+          "text": "À sua esquerda",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao redor do trono",
+          "isCorrect": false
+        },
+        {
+          "text": "No pátio do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "À sua direita",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o Rei disse que os justos fizeram quando ele esteve na prisão?",
+      "explanation": "O Rei disse: estive na prisão, e me visitastes.",
+      "bibleReference": "Mateus 25:36",
+      "answers": [
+        {
+          "text": "Visitaram-no",
+          "isCorrect": true
+        },
+        {
+          "text": "Pagaram a sua dívida",
+          "isCorrect": false
+        },
+        {
+          "text": "Escreveram ao governador",
+          "isCorrect": false
+        },
+        {
+          "text": "Levaram-lhe pão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde os justos irão, no final?",
+      "explanation": "Os outros irão ao tormento eterno, porém os justos à vida eterna.",
+      "bibleReference": "Mateus 25:46",
+      "answers": [
+        {
+          "text": "Para o seio de Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a vida eterna",
+          "isCorrect": true
+        },
+        {
+          "text": "Para o Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o reino de Davi",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
