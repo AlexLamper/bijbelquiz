@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Marcos 7: a tradição dos antigos, o que contamina o ser humano, a mulher sirofenícia e a cura do surdo.",
+  "slug": "mark-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que os fariseus e escribas criticaram alguns dos discípulos de Jesus?",
+      "explanation": "Eles viram que alguns discípulos comiam pão com mãos impuras, isto é, sem lavar.",
+      "bibleReference": "Marcos 7:2",
+      "answers": [
+        {
+          "text": "Porque colhiam espigas no sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não jejuavam",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tocaram num leproso",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque comiam pão sem lavar as mãos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que profeta Jesus citou ao chamar os fariseus e escribas de hipócritas?",
+      "explanation": "Jesus disse: Bem profetizou Isaías acerca de vós, hipócritas!",
+      "bibleReference": "Marcos 7:6",
+      "answers": [
+        {
+          "text": "Jeremias",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaías",
+          "isCorrect": true
+        },
+        {
+          "text": "Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Daniel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que significa a palavra corbã, segundo o texto?",
+      "explanation": "O texto explica que corbã quer dizer oferta.",
+      "bibleReference": "Marcos 7:11",
+      "answers": [
+        {
+          "text": "Oferta",
+          "isCorrect": true
+        },
+        {
+          "text": "Herança",
+          "isCorrect": false
+        },
+        {
+          "text": "Dívida",
+          "isCorrect": false
+        },
+        {
+          "text": "Castigo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que, segundo Jesus, contamina o ser humano?",
+      "explanation": "Jesus disse que nada fora do ser humano que nele entre o pode contaminar, mas o que dele sai é que o contamina.",
+      "bibleReference": "Marcos 7:15",
+      "answers": [
+        {
+          "text": "O que entra nele vindo de fora",
+          "isCorrect": false
+        },
+        {
+          "text": "Comer pão sem lavar as mãos",
+          "isCorrect": false
+        },
+        {
+          "text": "O que sai dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Tocar em copos e vasilhas não lavados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De onde vêm os maus pensamentos, os adultérios, os roubos e a soberba?",
+      "explanation": "Jesus disse que vêm de dentro do coração humano.",
+      "bibleReference": "Marcos 7:21-23",
+      "answers": [
+        {
+          "text": "De dentro do coração humano",
+          "isCorrect": true
+        },
+        {
+          "text": "Do ventre",
+          "isCorrect": false
+        },
+        {
+          "text": "Da tradição dos antigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Das coisas que vêm de fora",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que nacionalidade era a mulher cuja filhinha tinha um espírito imundo?",
+      "explanation": "O texto diz que a mulher era grega, de nacionalidade sirofenícia.",
+      "bibleReference": "Marcos 7:25-26",
+      "answers": [
+        {
+          "text": "Judia, da Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Samaritana, de Sicar",
+          "isCorrect": false
+        },
+        {
+          "text": "Egípcia, de Alexandria",
+          "isCorrect": false
+        },
+        {
+          "text": "Grega, sirofenícia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a mulher respondeu que os cachorrinhos comem debaixo da mesa?",
+      "explanation": "Ela disse que os cachorrinhos comem, debaixo da mesa, das migalhas que os filhos deixam.",
+      "bibleReference": "Marcos 7:28",
+      "answers": [
+        {
+          "text": "Os ossos que caem da mesa",
+          "isCorrect": false
+        },
+        {
+          "text": "Os restos de peixe das redes",
+          "isCorrect": false
+        },
+        {
+          "text": "As migalhas que os filhos deixam",
+          "isCorrect": true
+        },
+        {
+          "text": "Os pães de cevada dos pobres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que estado a mulher encontrou a filha ao chegar em casa?",
+      "explanation": "Ela encontrou que o demônio já havia saído, e a filha estava deitada sobre a cama.",
+      "bibleReference": "Marcos 7:30",
+      "answers": [
+        {
+          "text": "Correndo pela rua, ainda atormentada",
+          "isCorrect": false
+        },
+        {
+          "text": "Deitada sobre a cama, sem o demônio",
+          "isCorrect": true
+        },
+        {
+          "text": "Dormindo no telhado da casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Sentada à porta, esperando por Jesus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que significa a palavra Efatá, que Jesus disse ao surdo?",
+      "explanation": "O texto explica que Efatá quer dizer abre-te.",
+      "bibleReference": "Marcos 7:34",
+      "answers": [
+        {
+          "text": "Levanta-te",
+          "isCorrect": false
+        },
+        {
+          "text": "Cala-te",
+          "isCorrect": false
+        },
+        {
+          "text": "Abre-te",
+          "isCorrect": true
+        },
+        {
+          "text": "Sê limpo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu quando Jesus mandou que ninguém dissesse nada sobre a cura do surdo?",
+      "explanation": "Quanto mais ele lhes mandava, mais eles divulgavam.",
+      "bibleReference": "Marcos 7:36",
+      "answers": [
+        {
+          "text": "Todos guardaram silêncio, como ele pediu",
+          "isCorrect": false
+        },
+        {
+          "text": "Ninguém acreditou no que viram",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos foram embora da região",
+          "isCorrect": false
+        },
+        {
+          "text": "Quanto mais ele mandava, mais divulgavam",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

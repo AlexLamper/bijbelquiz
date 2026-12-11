@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Marcos 4: a parábola do semeador, a lâmpada, a semente que cresce, o grão de mostarda e a tempestade acalmada no mar.",
+  "slug": "mark-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De onde Jesus ensinava a multidão que estava em terra junto ao mar?",
+      "explanation": "Jesus entrou num barco e ficou sentado no mar, enquanto toda a multidão estava em terra.",
+      "bibleReference": "Marcos 4:1",
+      "answers": [
+        {
+          "text": "De um barco no mar",
+          "isCorrect": true
+        },
+        {
+          "text": "De um monte perto do mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Da sinagoga de Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "De uma casa na cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu à semente que caiu junto ao caminho?",
+      "explanation": "Os pássaros do céu vieram e a comeram.",
+      "bibleReference": "Marcos 4:4",
+      "answers": [
+        {
+          "text": "Os espinhos a sufocaram",
+          "isCorrect": false
+        },
+        {
+          "text": "O sol a queimou",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pássaros a comeram",
+          "isCorrect": true
+        },
+        {
+          "text": "Deu cem por um",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quanto deu a semente que caiu em boa terra?",
+      "explanation": "Ela deu fruto: um deu trinta, outro sessenta e outro cem.",
+      "bibleReference": "Marcos 4:8",
+      "answers": [
+        {
+          "text": "Dez, vinte e trinta",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta, sessenta e cem",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete, doze e cem",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta, cinquenta e setenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o semeador semeia, segundo Jesus?",
+      "explanation": "Jesus explicou: O semeador semeia a palavra.",
+      "bibleReference": "Marcos 4:14",
+      "answers": [
+        {
+          "text": "A lei de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "As riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "A tribulação",
+          "isCorrect": false
+        },
+        {
+          "text": "A palavra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo a explicação de Jesus, o que sufoca a palavra nos que foram semeados entre espinhos?",
+      "explanation": "As preocupações deste mundo, a sedução das riquezas e as cobiças por outras coisas sufocam a palavra.",
+      "bibleReference": "Marcos 4:18-19",
+      "answers": [
+        {
+          "text": "A tribulação e a perseguição por causa da palavra",
+          "isCorrect": false
+        },
+        {
+          "text": "As preocupações do mundo, as riquezas e as cobiças",
+          "isCorrect": true
+        },
+        {
+          "text": "Satanás, que tira a palavra dos corações",
+          "isCorrect": false
+        },
+        {
+          "text": "A falta de terra profunda e de raiz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Jesus disse que se deve pôr a lâmpada?",
+      "explanation": "Jesus perguntou se a lâmpada vem para ser posta debaixo de uma caixa ou sob a cama, e disse que deve ser posta na luminária.",
+      "bibleReference": "Marcos 4:21",
+      "answers": [
+        {
+          "text": "Na luminária",
+          "isCorrect": true
+        },
+        {
+          "text": "Debaixo de uma caixa",
+          "isCorrect": false
+        },
+        {
+          "text": "Sob a cama",
+          "isCorrect": false
+        },
+        {
+          "text": "Escondida num canto da casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que semente Jesus comparou o Reino de Deus, ao perguntar a que o assemelhariam?",
+      "explanation": "Ele o comparou a um grão de mostarda, a menor de todas as sementes, que depois cresce e se torna a maior das hortaliças.",
+      "bibleReference": "Marcos 4:30-32",
+      "answers": [
+        {
+          "text": "Um grão de cevada",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma semente de figueira",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma semente de oliveira",
+          "isCorrect": false
+        },
+        {
+          "text": "Um grão de mostarda",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus fazia com as parábolas quando estava a sós com os seus discípulos?",
+      "explanation": "Jesus não lhes falava sem parábola, mas aos seus discípulos explicava tudo em particular.",
+      "bibleReference": "Marcos 4:34",
+      "answers": [
+        {
+          "text": "Mandava que guardassem silêncio sobre elas",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixava que descobrissem sozinhos o significado",
+          "isCorrect": false
+        },
+        {
+          "text": "Explicava tudo em particular",
+          "isCorrect": true
+        },
+        {
+          "text": "Proibia que fizessem perguntas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus fazia no barco durante a grande tempestade?",
+      "explanation": "Ele estava na popa, dormindo sobre uma almofada.",
+      "bibleReference": "Marcos 4:37-38",
+      "answers": [
+        {
+          "text": "Remava ao lado dos discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ensinava a multidão da popa",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançava a rede ao mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormia na popa, sobre uma almofada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse ao mar depois de repreender o vento?",
+      "explanation": "Jesus repreendeu o vento e disse ao mar: Cala-te, aquieta-te! Então o vento se aquietou.",
+      "bibleReference": "Marcos 4:39",
+      "answers": [
+        {
+          "text": "Cala-te, aquieta-te!",
+          "isCorrect": true
+        },
+        {
+          "text": "Volta ao teu lugar!",
+          "isCorrect": false
+        },
+        {
+          "text": "Abre-te e deixa-nos passar!",
+          "isCorrect": false
+        },
+        {
+          "text": "Obedece ao Senhor!",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

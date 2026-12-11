@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre Marcos 9: a transfiguração, o menino com espírito mudo, a discussão sobre quem seria o maior e os ensinos sobre o sal.",
+  "slug": "mark-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quais discípulos Jesus levou consigo a um alto monte, seis dias depois?",
+      "explanation": "Jesus tomou consigo Pedro, Tiago e João e os levou à parte, sozinhos, para um alto monte.",
+      "bibleReference": "Marcos 9:2",
+      "answers": [
+        {
+          "text": "Pedro, André e Filipe",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro, Tiago e João",
+          "isCorrect": true
+        },
+        {
+          "text": "Os doze discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiago, João e Judas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem apareceu aos discípulos e falava com Jesus no monte?",
+      "explanation": "Apareceu-lhes Elias com Moisés, e falavam com Jesus.",
+      "bibleReference": "Marcos 9:4",
+      "answers": [
+        {
+          "text": "Abraão e Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi e Samuel",
+          "isCorrect": false
+        },
+        {
+          "text": "Noé e Jó",
+          "isCorrect": false
+        },
+        {
+          "text": "Elias e Moisés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro propôs fazer no monte?",
+      "explanation": "Pedro disse: façamos três tendas: uma para ti, uma para Moisés, e uma para Elias.",
+      "bibleReference": "Marcos 9:5",
+      "answers": [
+        {
+          "text": "Construir um altar de pedras",
+          "isCorrect": false
+        },
+        {
+          "text": "Descer ao encontro do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Fazer três tendas",
+          "isCorrect": true
+        },
+        {
+          "text": "Orar durante toda a noite",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que ordem a voz que veio da nuvem deu sobre o Filho amado?",
+      "explanation": "A voz disse: Este é meu Filho amado; a ele ouvi.",
+      "bibleReference": "Marcos 9:7",
+      "answers": [
+        {
+          "text": "Ouvi-o",
+          "isCorrect": true
+        },
+        {
+          "text": "Fazei três tendas",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardai silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Prostrai-vos com o rosto em terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o pai disse que os discípulos de Jesus não conseguiram fazer?",
+      "explanation": "O pai disse que pediu aos discípulos que expulsassem o espírito mudo do seu filho, mas não conseguiram.",
+      "bibleReference": "Marcos 9:17-18",
+      "answers": [
+        {
+          "text": "Curar a mão definhada do seu filho",
+          "isCorrect": false
+        },
+        {
+          "text": "Acalmar a tempestade no mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Expulsar o espírito mudo do seu filho",
+          "isCorrect": true
+        },
+        {
+          "text": "Dar de comer à multidão no deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o pai do menino disse, clamando com lágrimas?",
+      "explanation": "O pai clamou: Creio, Senhor! Ajuda-me na minha incredulidade.",
+      "bibleReference": "Marcos 9:24",
+      "answers": [
+        {
+          "text": "Se quiseres, tu podes limpar-me",
+          "isCorrect": false
+        },
+        {
+          "text": "Creio, Senhor! Ajuda-me na minha incredulidade",
+          "isCorrect": true
+        },
+        {
+          "text": "Mestre, que eu veja",
+          "isCorrect": false
+        },
+        {
+          "text": "Mestre, não te importas que pereçamos?",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse aos discípulos sobre como se expulsa esse tipo de espírito?",
+      "explanation": "Jesus respondeu que esse tipo não pode sair por coisa alguma, a não ser com oração e jejum.",
+      "bibleReference": "Marcos 9:29",
+      "answers": [
+        {
+          "text": "Somente com oração e jejum",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente com azeite e imposição de mãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente com uma oferta no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente com palavras de ordem em voz alta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Sobre o que os discípulos haviam discutido pelo caminho?",
+      "explanation": "Eles haviam discutido uns com os outros qual deles seria o maior.",
+      "bibleReference": "Marcos 9:33-34",
+      "answers": [
+        {
+          "text": "Quem se sentaria à direita de Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "Onde fariam a próxima refeição",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem já tinha expulsado demônios",
+          "isCorrect": false
+        },
+        {
+          "text": "Qual deles seria o maior",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse sobre quem der um copo d'água em seu nome?",
+      "explanation": "Jesus disse que quem lhes der um copo d'água em seu nome, porque são de Cristo, não perderá sua recompensa.",
+      "bibleReference": "Marcos 9:41",
+      "answers": [
+        {
+          "text": "Não perderá sua recompensa",
+          "isCorrect": true
+        },
+        {
+          "text": "Será perdoado de todos os pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "Receberá cem vezes tanto",
+          "isCorrect": false
+        },
+        {
+          "text": "Será chamado grande no Reino",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que se deve ter em si mesmos, para ter paz uns com os outros?",
+      "explanation": "Jesus disse: Tende sal em vós mesmos, e paz uns com os outros.",
+      "bibleReference": "Marcos 9:50",
+      "answers": [
+        {
+          "text": "Fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Sal",
+          "isCorrect": true
+        },
+        {
+          "text": "Azeite",
+          "isCorrect": false
+        },
+        {
+          "text": "Luz",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

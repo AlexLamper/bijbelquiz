@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre Marcos 6: Jesus rejeitado em sua terra, o envio dos doze, a morte de João Batista, os cinco pães e dois peixes, e Jesus andando sobre o mar.",
+  "slug": "mark-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Segundo Jesus, onde um profeta não tem honra?",
+      "explanation": "Jesus disse que todo profeta tem honra, menos em sua terra, entre os parentes e em sua própria casa.",
+      "bibleReference": "Marcos 6:4",
+      "answers": [
+        {
+          "text": "Entre os escribas de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas cidades de Tiro e Sidom",
+          "isCorrect": false
+        },
+        {
+          "text": "Em sua terra, entre os parentes e em sua casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Entre os fariseus e os herodianos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus começou a enviar os doze?",
+      "explanation": "Jesus chamou a si os doze e começou a enviá-los de dois em dois.",
+      "bibleReference": "Marcos 6:7",
+      "answers": [
+        {
+          "text": "De dois em dois",
+          "isCorrect": true
+        },
+        {
+          "text": "De três em três",
+          "isCorrect": false
+        },
+        {
+          "text": "Cada um sozinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos juntos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que João Batista dizia a Herodes?",
+      "explanation": "João dizia a Herodes: Não te é lícito possuir a mulher do teu irmão.",
+      "bibleReference": "Marcos 6:17-18",
+      "answers": [
+        {
+          "text": "Que devia entregar o reino a Filipe",
+          "isCorrect": false
+        },
+        {
+          "text": "Que devia expulsar Herodias do palácio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não devia dar ceias aos grandes da corte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não lhe era lícito possuir a mulher do seu irmão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que Herodes temia João?",
+      "explanation": "Herodes temia João, sabendo que era um homem justo e santo, e o estimava.",
+      "bibleReference": "Marcos 6:20",
+      "answers": [
+        {
+          "text": "Porque João tinha um grande exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque sabia que ele era um homem justo e santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque João era seu irmão",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque João era o sumo sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Herodes jurou dar à filha de Herodias?",
+      "explanation": "Ele jurou que daria tudo o que ela pedisse, até a metade do seu reino.",
+      "bibleReference": "Marcos 6:22-23",
+      "answers": [
+        {
+          "text": "O anel do rei e o seu manto",
+          "isCorrect": false
+        },
+        {
+          "text": "Um palácio em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "A liberdade de João Batista",
+          "isCorrect": false
+        },
+        {
+          "text": "Até a metade do seu reino",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a garota pediu, depois de consultar a mãe?",
+      "explanation": "A mãe respondeu: A cabeça de João Batista, e a garota pediu que lhe dessem num prato.",
+      "bibleReference": "Marcos 6:24-25",
+      "answers": [
+        {
+          "text": "O trono de Herodes e a coroa",
+          "isCorrect": false
+        },
+        {
+          "text": "Metade das terras de Filipe",
+          "isCorrect": false
+        },
+        {
+          "text": "A cabeça de João Batista num prato",
+          "isCorrect": true
+        },
+        {
+          "text": "A prisão de Jesus e dos doze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos pães e quantos peixes os discípulos tinham para a multidão?",
+      "explanation": "Quando Jesus perguntou quantos pães tinham, disseram: Cinco, e dois peixes.",
+      "bibleReference": "Marcos 6:38",
+      "answers": [
+        {
+          "text": "Sete pães e alguns peixinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco pães e dois peixes",
+          "isCorrect": true
+        },
+        {
+          "text": "Três pães e cinco peixes",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze pães e dois peixes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens, aproximadamente, comeram os pães?",
+      "explanation": "Marcos 6:44 diz que os que comeram os pães eram quase cinco mil homens.",
+      "bibleReference": "Marcos 6:44",
+      "answers": [
+        {
+          "text": "Quase cinco mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Quase quatro mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quase dois mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quase mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os discípulos pensaram quando viram Jesus andando sobre o mar?",
+      "explanation": "Eles pensaram que era um fantasma e gritaram.",
+      "bibleReference": "Marcos 6:48-49",
+      "answers": [
+        {
+          "text": "Que era Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era um fantasma",
+          "isCorrect": true
+        },
+        {
+          "text": "Que era um anjo do Senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era um pescador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que as pessoas pediam a Jesus que pudessem fazer nas praças?",
+      "explanation": "Elas rogavam que ao menos tocassem a borda de sua roupa, e todos os que o tocavam ficavam sarados.",
+      "bibleReference": "Marcos 6:56",
+      "answers": [
+        {
+          "text": "Ouvi-lo ensinar na sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Seguir com ele no barco",
+          "isCorrect": false
+        },
+        {
+          "text": "Tocar ao menos a borda da sua roupa",
+          "isCorrect": true
+        },
+        {
+          "text": "Beber da água do mar",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

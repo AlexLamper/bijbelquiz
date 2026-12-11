@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Marcos 5: o endemoninhado de Legião, a filha de Jairo e a mulher com fluxo de sangue.",
+  "slug": "mark-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A que terra Jesus e os discípulos chegaram do outro lado do mar?",
+      "explanation": "Marcos 5:1 diz que chegaram à terra dos Gadarenos.",
+      "bibleReference": "Marcos 5:1",
+      "answers": [
+        {
+          "text": "À terra de Genesaré",
+          "isCorrect": false
+        },
+        {
+          "text": "À terra dos Gadarenos",
+          "isCorrect": true
+        },
+        {
+          "text": "À região de Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "À terra de Moabe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde morava o homem com um espírito imundo?",
+      "explanation": "Ele morava nas sepulturas, e nem mesmo com correntes conseguiam prendê-lo.",
+      "bibleReference": "Marcos 5:2-3",
+      "answers": [
+        {
+          "text": "Numa casa em Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Numa caverna junto ao mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Numa aldeia no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas sepulturas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que nome o homem deu quando Jesus perguntou qual era o seu nome?",
+      "explanation": "Ele respondeu: Legião é o meu nome, porque somos muitos.",
+      "bibleReference": "Marcos 5:9",
+      "answers": [
+        {
+          "text": "Belzebu",
+          "isCorrect": false
+        },
+        {
+          "text": "Satanás",
+          "isCorrect": false
+        },
+        {
+          "text": "Legião",
+          "isCorrect": true
+        },
+        {
+          "text": "Gadareno",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu à manada de porcos depois que os espíritos imundos entraram nela?",
+      "explanation": "A manada se lançou no mar abaixo, eram quase dois mil, e se afogaram.",
+      "bibleReference": "Marcos 5:13",
+      "answers": [
+        {
+          "text": "Lançou-se no mar e se afogou",
+          "isCorrect": true
+        },
+        {
+          "text": "Fugiu para os montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Correu para a cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi morta pelos moradores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus mandou o homem curado fazer, quando ele pediu para ficar com Jesus?",
+      "explanation": "Jesus se recusou e lhe disse que fosse para casa, aos seus, e anunciasse quão grandes coisas o Senhor tinha feito por ele.",
+      "bibleReference": "Marcos 5:18-19",
+      "answers": [
+        {
+          "text": "Seguir Jesus no barco",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficar calado e não contar a ninguém",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir para casa e anunciar o que o Senhor fez por ele",
+          "isCorrect": true
+        },
+        {
+          "text": "Ir ao Templo oferecer um sacrifício",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o nome do líder de sinagoga que pediu a Jesus que curasse a sua filhinha?",
+      "explanation": "Marcos 5:22 diz que veio um dos líderes de sinagoga, por nome Jairo.",
+      "bibleReference": "Marcos 5:22-23",
+      "answers": [
+        {
+          "text": "Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "Jairo",
+          "isCorrect": true
+        },
+        {
+          "text": "Zebedeu",
+          "isCorrect": false
+        },
+        {
+          "text": "Simão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Há quanto tempo a mulher tinha um fluxo de sangue?",
+      "explanation": "O texto diz que ela tinha um fluxo de sangue havia doze anos.",
+      "bibleReference": "Marcos 5:25",
+      "answers": [
+        {
+          "text": "Doze anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Três anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse à mulher que lhe tocou a roupa e foi curada?",
+      "explanation": "Jesus disse: Filha, a tua fé te salvou. Vai em paz, e estejas curada deste teu flagelo.",
+      "bibleReference": "Marcos 5:34",
+      "answers": [
+        {
+          "text": "Filha, volta e oferece um sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "Mulher, por que me tocaste sem pedir?",
+          "isCorrect": false
+        },
+        {
+          "text": "Levanta-te e ensina a multidão",
+          "isCorrect": false
+        },
+        {
+          "text": "Filha, a tua fé te salvou; vai em paz",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quais discípulos Jesus permitiu que o seguissem até a casa do líder de sinagoga?",
+      "explanation": "Jesus não permitiu que ninguém o seguisse, a não ser Pedro, Tiago e João, irmão de Tiago.",
+      "bibleReference": "Marcos 5:37",
+      "answers": [
+        {
+          "text": "Pedro, Tiago e João",
+          "isCorrect": true
+        },
+        {
+          "text": "Os doze discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "André, Filipe e Mateus",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os pais da menina",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que significam as palavras de Jesus à menina, Talita cumi?",
+      "explanation": "O texto explica que significa: Menina, eu te digo, levanta-te.",
+      "bibleReference": "Marcos 5:41",
+      "answers": [
+        {
+          "text": "Filha, a tua fé te salvou",
+          "isCorrect": false
+        },
+        {
+          "text": "Menina, eu te digo, levanta-te",
+          "isCorrect": true
+        },
+        {
+          "text": "Não temas, crê somente",
+          "isCorrect": false
+        },
+        {
+          "text": "Cala-te e aquieta-te",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

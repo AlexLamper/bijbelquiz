@@ -1,0 +1,242 @@
+{
+  "title": "Mateus Quiz bíblico - Capítulo 28",
+  "description": "Dez perguntas sobre Mateus 28: a ressurreição de Jesus, o anjo no sepulcro, o encontro na Galileia e a ordem de fazer discípulos de todas as nações.",
+  "slug": "matthew-quiz-part-28",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quais mulheres foram ver o sepulcro no início do primeiro dia da semana?",
+      "explanation": "Mateus 28:1 diz que Maria Madalena e a outra Maria vieram ver o sepulcro.",
+      "bibleReference": "Mateus 28:1",
+      "answers": [
+        {
+          "text": "Maria Madalena e a outra Maria",
+          "isCorrect": true
+        },
+        {
+          "text": "Marta e a mãe de Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "Joana e Susana, de Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Isabel e a irmã de Marta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo do Senhor fez com a pedra da entrada do sepulcro?",
+      "explanation": "O anjo desceu do céu, moveu a pedra da entrada e ficou sentado sobre ela.",
+      "bibleReference": "Mateus 28:2",
+      "answers": [
+        {
+          "text": "Quebrou a pedra em pedaços",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixou a pedra no lugar e ficou de pé",
+          "isCorrect": false
+        },
+        {
+          "text": "Moveu a pedra e sentou-se sobre ela",
+          "isCorrect": true
+        },
+        {
+          "text": "Cobriu a pedra com a sua roupa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como era a roupa do anjo?",
+      "explanation": "Mateus 28:3 diz que a aparência do anjo era como um relâmpago e a sua roupa, branca como neve.",
+      "bibleReference": "Mateus 28:3",
+      "answers": [
+        {
+          "text": "Vermelha como sangue",
+          "isCorrect": false
+        },
+        {
+          "text": "Branca como neve",
+          "isCorrect": true
+        },
+        {
+          "text": "Dourada como o sol",
+          "isCorrect": false
+        },
+        {
+          "text": "Azul como o céu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo disse às mulheres sobre Jesus?",
+      "explanation": "O anjo disse que Jesus não estava ali, pois já tinha ressuscitado, como ele havia dito.",
+      "bibleReference": "Mateus 28:5-6",
+      "answers": [
+        {
+          "text": "Que ele havia sido levado pelos guardas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele estava no Templo ensinando",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele voltaria somente depois de muitos anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele não estava ali, pois já tinha ressuscitado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para onde o anjo disse que Jesus iria adiante dos discípulos?",
+      "explanation": "O anjo disse que Jesus ia adiante deles para a Galileia, onde o veriam.",
+      "bibleReference": "Mateus 28:7",
+      "answers": [
+        {
+          "text": "Para Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a Galileia",
+          "isCorrect": true
+        },
+        {
+          "text": "Para Betânia",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Cafarnaum",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que as mulheres fizeram quando Jesus veio ao encontro delas?",
+      "explanation": "Elas se aproximaram, pegaram os pés dele e o adoraram.",
+      "bibleReference": "Mateus 28:9",
+      "answers": [
+        {
+          "text": "Pegaram os pés dele e o adoraram",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltaram correndo para o sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficaram em silêncio e não o reconheceram",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediram-lhe um sinal do céu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os chefes dos sacerdotes e os anciãos deram aos soldados?",
+      "explanation": "Eles se reuniram, decidiram em conjunto e deram muito dinheiro aos soldados.",
+      "bibleReference": "Mateus 28:12",
+      "answers": [
+        {
+          "text": "Roupas novas",
+          "isCorrect": false
+        },
+        {
+          "text": "Terras para morar",
+          "isCorrect": false
+        },
+        {
+          "text": "Cargos no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Muito dinheiro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que lhe foi dado no céu e na terra?",
+      "explanation": "Mateus 28:18 registra: Todo o poder me é dado no céu e na terra.",
+      "bibleReference": "Mateus 28:18",
+      "answers": [
+        {
+          "text": "O reino de Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Autoridade apenas sobre Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo o poder",
+          "isCorrect": true
+        },
+        {
+          "text": "Um trono em Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em nome de quem Jesus mandou batizar os que se tornarem discípulos?",
+      "explanation": "Jesus mandou batizá-los em nome do Pai, do Filho e do Espírito Santo.",
+      "bibleReference": "Mateus 28:19",
+      "answers": [
+        {
+          "text": "De Moisés e dos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "De Abraão, Isaque e Jacó",
+          "isCorrect": false
+        },
+        {
+          "text": "Do Senhor e do seu anjo",
+          "isCorrect": false
+        },
+        {
+          "text": "Do Pai, do Filho e do Espírito Santo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Até quando Jesus disse que estaria com os discípulos?",
+      "explanation": "Jesus disse que estaria com eles todos os dias, até o fim dos tempos.",
+      "bibleReference": "Mateus 28:20",
+      "answers": [
+        {
+          "text": "Todos os dias, até o fim dos tempos",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente por quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Até a próxima Páscoa",
+          "isCorrect": false
+        },
+        {
+          "text": "Até eles chegarem à Galileia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

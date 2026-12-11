@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Marcos 3: a mão restaurada no sábado, a escolha dos doze, a acusação de Belzebu e quem são a mãe e os irmãos de Jesus.",
+  "slug": "mark-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que havia de errado com o homem que estava na sinagoga?",
+      "explanation": "Marcos 3:1 diz que ali estava um homem que tinha uma mão definhada.",
+      "bibleReference": "Marcos 3:1",
+      "answers": [
+        {
+          "text": "Estava cego e não via nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Era surdo e não falava",
+          "isCorrect": false
+        },
+        {
+          "text": "Estava paralítico num leito",
+          "isCorrect": false
+        },
+        {
+          "text": "Tinha uma mão definhada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como reagiram os que estavam na sinagoga quando Jesus perguntou se é lícito no sábado fazer o bem ou o mal?",
+      "explanation": "Depois da pergunta de Jesus, eles se mantiveram calados.",
+      "bibleReference": "Marcos 3:4",
+      "answers": [
+        {
+          "text": "Responderam que era lícito",
+          "isCorrect": false
+        },
+        {
+          "text": "Mantiveram-se calados",
+          "isCorrect": true
+        },
+        {
+          "text": "Começaram a discutir com ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Saíram da sinagoga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com quem os fariseus se reuniram para combinar como matariam Jesus?",
+      "explanation": "Assim que os fariseus saíram, tiveram reunião com os herodianos contra ele.",
+      "bibleReference": "Marcos 3:6",
+      "answers": [
+        {
+          "text": "Com os herodianos",
+          "isCorrect": true
+        },
+        {
+          "text": "Com os saduceus",
+          "isCorrect": false
+        },
+        {
+          "text": "Com os publicanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com os anciãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os espíritos imundos exclamavam ao ver Jesus?",
+      "explanation": "Os espíritos imundos se prostravam diante dele e exclamavam: Tu és o Filho de Deus.",
+      "bibleReference": "Marcos 3:11",
+      "answers": [
+        {
+          "text": "Tu és Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu és o carpinteiro de Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu és o Filho de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Tu és João Batista",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que finalidade Jesus constituiu os doze?",
+      "explanation": "Ele constituiu doze para que estivessem com ele e para enviá-los a pregar.",
+      "bibleReference": "Marcos 3:14",
+      "answers": [
+        {
+          "text": "Para que estivessem com ele e fossem enviados a pregar",
+          "isCorrect": true
+        },
+        {
+          "text": "Para que julgassem as tribos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que cobrassem impostos do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que construíssem uma sinagoga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que significa o nome Boanerges, que Jesus deu a Tiago e a João?",
+      "explanation": "O texto diz que Boanerges significa filhos do trovão.",
+      "bibleReference": "Marcos 3:17",
+      "answers": [
+        {
+          "text": "Filhos da luz",
+          "isCorrect": false
+        },
+        {
+          "text": "Filhos da paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Filhos do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Filhos do trovão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual dos doze é descrito como aquele que traiu Jesus?",
+      "explanation": "Marcos 3:19 chama Judas Iscariotes de o que o traiu.",
+      "bibleReference": "Marcos 3:19",
+      "answers": [
+        {
+          "text": "Simão o zelote",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiago filho de Alfeu",
+          "isCorrect": false
+        },
+        {
+          "text": "Judas Iscariotes",
+          "isCorrect": true
+        },
+        {
+          "text": "André, irmão de Simão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os escribas que desceram de Jerusalém diziam sobre Jesus?",
+      "explanation": "Eles diziam que ele tinha Belzebu e que expulsava demônios pelo chefe dos demônios.",
+      "bibleReference": "Marcos 3:22",
+      "answers": [
+        {
+          "text": "Que ele expulsava demônios pelo poder de Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele tinha Belzebu e expulsava demônios pelo chefe dos demônios",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele era João Batista ressuscitado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele era um falso profeta enviado por Herodes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse sobre quem blasfemar contra o Espírito Santo?",
+      "explanation": "Quem blasfemar contra o Espírito Santo ficará sem perdão para sempre e é culpado do juízo eterno.",
+      "bibleReference": "Marcos 3:29",
+      "answers": [
+        {
+          "text": "Será perdoado como todos os outros pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "Será perdoado se oferecer um sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficará sem perdão para sempre",
+          "isCorrect": true
+        },
+        {
+          "text": "Será perdoado depois de um ano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Jesus disse ser seu irmão, sua irmã e sua mãe?",
+      "explanation": "Jesus disse que quem fizer a vontade de Deus, esse é seu irmão, sua irmã e sua mãe.",
+      "bibleReference": "Marcos 3:35",
+      "answers": [
+        {
+          "text": "Quem guardar o sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem tiver nascido em Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem seguir os doze",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem fizer a vontade de Deus",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 10",
+  "description": "Dez perguntas sobre Marcos 10: o casamento e o divórcio, as crianças, o homem rico, o pedido de Tiago e João e o cego Bartimeu.",
+  "slug": "mark-quiz-part-10",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que, segundo Jesus, Moisés escreveu o mandamento sobre a carta de divórcio?",
+      "explanation": "Jesus disse que foi pela dureza dos corações deles que Moisés escreveu esse mandamento.",
+      "bibleReference": "Marcos 10:4-5",
+      "answers": [
+        {
+          "text": "Por causa da pobreza do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da tradição dos antigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela dureza dos corações deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque as mulheres pediram",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que o homem não deve separar?",
+      "explanation": "Jesus disse: o que Deus juntou, não separe o homem.",
+      "bibleReference": "Marcos 10:9",
+      "answers": [
+        {
+          "text": "O que Deus juntou",
+          "isCorrect": true
+        },
+        {
+          "text": "O que o rei decretou",
+          "isCorrect": false
+        },
+        {
+          "text": "O que Moisés escreveu",
+          "isCorrect": false
+        },
+        {
+          "text": "O que os anciãos ordenaram",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus reagiu quando os discípulos repreendiam os que traziam crianças?",
+      "explanation": "Jesus se indignou e disse: Deixai vir as crianças a mim, e não as impeçais.",
+      "bibleReference": "Marcos 10:13-14",
+      "answers": [
+        {
+          "text": "Concordou e mandou as crianças embora",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou em silêncio e continuou ensinando",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediu que os pais as trouxessem depois",
+          "isCorrect": false
+        },
+        {
+          "text": "Indignou-se e mandou deixá-las vir",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem Jesus disse ser o único bom?",
+      "explanation": "Jesus disse: Ninguém é bom, a não ser um: Deus.",
+      "bibleReference": "Marcos 10:18",
+      "answers": [
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anjos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que faltava ao homem que guardava os mandamentos?",
+      "explanation": "Jesus lhe disse: vai, vende tudo quanto tens, e dá aos pobres; e terás um tesouro no céu.",
+      "bibleReference": "Marcos 10:20-21",
+      "answers": [
+        {
+          "text": "Oferecer um cordeiro no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuar durante quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedir perdão aos irmãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Vender tudo o que tinha e dar aos pobres",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com que Jesus comparou a dificuldade de um rico entrar no Reino de Deus?",
+      "explanation": "Jesus disse que é mais fácil passar um camelo pelo olho de uma agulha do que entrar um rico no Reino de Deus.",
+      "bibleReference": "Marcos 10:25",
+      "answers": [
+        {
+          "text": "Um jumento atravessando o Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Um barco passando por uma tempestade",
+          "isCorrect": false
+        },
+        {
+          "text": "Um camelo passando pelo olho de uma agulha",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma pedra no meio do caminho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Tiago e João pediram a Jesus?",
+      "explanation": "Eles pediram que na glória de Jesus um se sentasse à sua direita e outro à sua esquerda.",
+      "bibleReference": "Marcos 10:35-37",
+      "answers": [
+        {
+          "text": "Receber poder sobre os espíritos imundos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sentar-se um à direita e outro à esquerda dele, na glória",
+          "isCorrect": true
+        },
+        {
+          "text": "Ser os primeiros a entrar em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Ganhar casas, campos e irmãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que o Filho do homem veio fazer?",
+      "explanation": "Jesus disse que o Filho do homem veio para servir e dar sua vida em resgate por muitos.",
+      "bibleReference": "Marcos 10:45",
+      "answers": [
+        {
+          "text": "Servir e dar sua vida em resgate por muitos",
+          "isCorrect": true
+        },
+        {
+          "text": "Ser servido e honrado pelos grandes",
+          "isCorrect": false
+        },
+        {
+          "text": "Julgar as nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobrar tributos dos gentios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se chamava o cego que estava sentado junto ao caminho em Jericó?",
+      "explanation": "Marcos 10:46 diz que Bartimeu, um cego, filho de Timeu, estava sentado junto ao caminho.",
+      "bibleReference": "Marcos 10:46",
+      "answers": [
+        {
+          "text": "Jairo",
+          "isCorrect": false
+        },
+        {
+          "text": "Bartimeu",
+          "isCorrect": true
+        },
+        {
+          "text": "Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "Simão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o cego pediu quando Jesus perguntou o que queria que lhe fizesse?",
+      "explanation": "O cego disse: Mestre, que eu veja.",
+      "bibleReference": "Marcos 10:51",
+      "answers": [
+        {
+          "text": "Que lhe desse dinheiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o levasse à cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Que pudesse ver",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o curasse da lepra",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

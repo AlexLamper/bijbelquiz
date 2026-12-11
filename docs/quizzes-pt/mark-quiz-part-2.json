@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Marcos 2: o paralítico baixado pelo telhado, o chamado de Levi, as perguntas sobre o jejum e o sábado, e o Filho do homem como Senhor do sábado.",
+  "slug": "mark-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que fizeram os homens que levavam o paralítico quando não conseguiram se aproximar de Jesus por causa da multidão?",
+      "explanation": "Eles descobriram o telhado, fizeram um buraco e baixaram o leito em que o paralítico jazia.",
+      "bibleReference": "Marcos 2:4",
+      "answers": [
+        {
+          "text": "Esperaram do lado de fora até a multidão sair",
+          "isCorrect": false
+        },
+        {
+          "text": "Derrubaram a porta da casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Abriram um buraco no telhado e baixaram o leito",
+          "isCorrect": true
+        },
+        {
+          "text": "Levantaram o paralítico por cima da multidão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse ao paralítico ao ver a fé deles?",
+      "explanation": "Jesus disse: Filho, os teus pecados te são perdoados.",
+      "bibleReference": "Marcos 2:5",
+      "answers": [
+        {
+          "text": "Filho, os teus pecados te são perdoados",
+          "isCorrect": true
+        },
+        {
+          "text": "Filho, vai em paz e fica curado",
+          "isCorrect": false
+        },
+        {
+          "text": "Filho, a tua fé te salvou",
+          "isCorrect": false
+        },
+        {
+          "text": "Filho, vai mostrar-te ao Sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os escribas pensaram que Jesus falava blasfêmias?",
+      "explanation": "Eles pensaram: Quem pode perdoar pecados, a não ser somente Deus?",
+      "bibleReference": "Marcos 2:6-7",
+      "answers": [
+        {
+          "text": "Porque ele curava no dia de sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele comia com publicanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele dizia ser filho de Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque só Deus pode perdoar pecados",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Levi, filho de Alfeu, estava fazendo quando Jesus o chamou?",
+      "explanation": "Jesus viu Levi sentado no posto de coleta de impostos e lhe disse: Segue-me.",
+      "bibleReference": "Marcos 2:14",
+      "answers": [
+        {
+          "text": "Estava pescando no mar da Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Estava sentado no posto de coleta de impostos",
+          "isCorrect": true
+        },
+        {
+          "text": "Estava consertando redes no barco",
+          "isCorrect": false
+        },
+        {
+          "text": "Estava ensinando na sinagoga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Jesus disse que veio chamar ao arrependimento?",
+      "explanation": "Jesus disse que não veio chamar os justos, mas os pecadores, ao arrependimento.",
+      "bibleReference": "Marcos 2:17",
+      "answers": [
+        {
+          "text": "Os justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pecadores",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quando Jesus disse que os seus discípulos jejuariam?",
+      "explanation": "Ele disse que, quando o noivo lhes fosse tirado, então naqueles dias jejuariam.",
+      "bibleReference": "Marcos 2:19-20",
+      "answers": [
+        {
+          "text": "Enquanto o noivo estivesse com eles",
+          "isCorrect": false
+        },
+        {
+          "text": "No dia de sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Quando o noivo lhes fosse tirado",
+          "isCorrect": true
+        },
+        {
+          "text": "Quando chegasse o entardecer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Jesus disse que se deve pôr o vinho novo?",
+      "explanation": "Ninguém põe vinho novo em odres velhos; o vinho novo deve ser posto em odres novos.",
+      "bibleReference": "Marcos 2:22",
+      "answers": [
+        {
+          "text": "Em odres velhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Em odres novos",
+          "isCorrect": true
+        },
+        {
+          "text": "Em copos de metal",
+          "isCorrect": false
+        },
+        {
+          "text": "Em jarros de barro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os discípulos começaram a fazer ao passar pelas plantações no sábado?",
+      "explanation": "Marcos 2:23 diz que os discípulos, andando, começaram a arrancar espigas.",
+      "bibleReference": "Marcos 2:23",
+      "answers": [
+        {
+          "text": "Arrancar espigas",
+          "isCorrect": true
+        },
+        {
+          "text": "Colher uvas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pescar no mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Acender fogo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que pães Davi comeu na Casa de Deus, segundo Jesus?",
+      "explanation": "Jesus disse que Davi entrou na Casa de Deus e comeu os pães da proposição, que só os sacerdotes podiam comer.",
+      "bibleReference": "Marcos 2:25-26",
+      "answers": [
+        {
+          "text": "Pães sem fermento",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pães da proposição",
+          "isCorrect": true
+        },
+        {
+          "text": "Pães de cevada",
+          "isCorrect": false
+        },
+        {
+          "text": "O maná",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse sobre o sábado?",
+      "explanation": "Jesus disse que o sábado foi feito por causa do ser humano, e não o ser humano por causa do sábado.",
+      "bibleReference": "Marcos 2:27",
+      "answers": [
+        {
+          "text": "Foi feito somente para os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi feito para o povo jejuar",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi feito por causa do ser humano",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi feito para ser guardado em silêncio",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

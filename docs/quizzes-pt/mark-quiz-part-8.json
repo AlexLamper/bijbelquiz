@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Marcos 8: os sete pães e quatro mil pessoas, o fermento dos fariseus, o cego de Betsaida e a confissão de Pedro.",
+  "slug": "mark-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus disse ter pela multidão que estava com ele havia três dias?",
+      "explanation": "Jesus disse: Tenho compaixão da multidão, porque já há três dias que estão comigo, e não têm o que comer.",
+      "bibleReference": "Marcos 8:2",
+      "answers": [
+        {
+          "text": "Compaixão",
+          "isCorrect": true
+        },
+        {
+          "text": "Ira",
+          "isCorrect": false
+        },
+        {
+          "text": "Tristeza",
+          "isCorrect": false
+        },
+        {
+          "text": "Alegria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Aproximadamente quantos eram os que comeram os sete pães?",
+      "explanation": "Marcos 8:9 diz que os que comeram eram quase quatro mil.",
+      "bibleReference": "Marcos 8:6-9",
+      "answers": [
+        {
+          "text": "Quase cinco mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quase dois mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quase quatro mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Quase três mil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os fariseus pediam a Jesus quando começaram a disputar com ele?",
+      "explanation": "Eles pediam um sinal do céu, para o testar.",
+      "bibleReference": "Marcos 8:11",
+      "answers": [
+        {
+          "text": "Que expulsasse um demônio",
+          "isCorrect": false
+        },
+        {
+          "text": "Um sinal do céu",
+          "isCorrect": true
+        },
+        {
+          "text": "Que curasse um cego",
+          "isCorrect": false
+        },
+        {
+          "text": "Que dissesse quem ele era",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que Jesus mandou os discípulos terem cuidado?",
+      "explanation": "Jesus disse: Prestai atenção: tende cuidado com o fermento dos fariseus e o fermento de Herodes.",
+      "bibleReference": "Marcos 8:15",
+      "answers": [
+        {
+          "text": "Do fermento dos escribas e dos anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Do pão que sobrou nos cestos",
+          "isCorrect": false
+        },
+        {
+          "text": "Do vinho novo nos odres velhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Do fermento dos fariseus e de Herodes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos cestos cheios de pedaços os discípulos levantaram dos cinco pães repartidos entre os cinco mil?",
+      "explanation": "Jesus lhes perguntou quantos cestos levantaram quando partiu os cinco pães, e eles responderam: Doze.",
+      "bibleReference": "Marcos 8:19",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": true
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o cego de Betsaida disse quando Jesus lhe perguntou se via alguma coisa?",
+      "explanation": "Ele disse: Vejo as pessoas; pois vejo como árvores que andam.",
+      "bibleReference": "Marcos 8:23-24",
+      "answers": [
+        {
+          "text": "Vejo as pessoas, como árvores que andam",
+          "isCorrect": true
+        },
+        {
+          "text": "Não vejo nada, está tudo escuro",
+          "isCorrect": false
+        },
+        {
+          "text": "Vejo só uma luz bem distante",
+          "isCorrect": false
+        },
+        {
+          "text": "Vejo tudo muito claramente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro respondeu quando Jesus perguntou: E vós, quem dizeis que eu sou?",
+      "explanation": "Pedro respondeu: Tu és o Cristo.",
+      "bibleReference": "Marcos 8:29",
+      "answers": [
+        {
+          "text": "Tu és João Batista",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu és Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu és um dos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu és o Cristo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por quem Jesus disse que o Filho do homem seria rejeitado?",
+      "explanation": "Jesus ensinou que o Filho do homem seria rejeitado pelos anciãos, pelos chefes dos sacerdotes e pelos escribas.",
+      "bibleReference": "Marcos 8:31",
+      "answers": [
+        {
+          "text": "Pelos fariseus e pelos herodianos",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelos gentios e pelos soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Por anciãos, chefes dos sacerdotes e escribas",
+          "isCorrect": true
+        },
+        {
+          "text": "Pelos doze e pelo povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus repreendeu Pedro, dizendo: Sai de diante de mim, satanás?",
+      "explanation": "Jesus disse a Pedro que ele não compreendia as coisas de Deus, mas sim as humanas.",
+      "bibleReference": "Marcos 8:33",
+      "answers": [
+        {
+          "text": "Porque duvidou de que Jesus era o Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque pediu um sinal do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque adormeceu enquanto Jesus ensinava",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não compreendia as coisas de Deus, mas as humanas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que deve fazer quem quiser vir após ele?",
+      "explanation": "Quem quiser vir após Jesus deve negar a si mesmo, tomar a sua cruz e segui-lo.",
+      "bibleReference": "Marcos 8:34",
+      "answers": [
+        {
+          "text": "Negar a si mesmo, tomar a sua cruz e segui-lo",
+          "isCorrect": true
+        },
+        {
+          "text": "Vender tudo o que tem e dar aos pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuar e orar durante quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar o sábado com todo o rigor",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

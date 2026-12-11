@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 11",
+  "description": "Dez perguntas sobre Marcos 11: a entrada em Jerusalém, a figueira, a purificação do Templo, o ensino sobre a fé e a oração, e a pergunta sobre a autoridade de Jesus.",
+  "slug": "mark-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus mandou dois discípulos buscarem no vilarejo?",
+      "explanation": "Ele mandou que achassem um jumentinho amarrado, sobre o qual ninguém se sentou, para soltá-lo e trazê-lo.",
+      "bibleReference": "Marcos 11:1-2",
+      "answers": [
+        {
+          "text": "Um cavalo branco do exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Um barco para atravessar o mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma ovelha sem mancha",
+          "isCorrect": false
+        },
+        {
+          "text": "Um jumentinho amarrado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os discípulos deviam dizer se alguém lhes perguntasse por que faziam isso?",
+      "explanation": "Jesus mandou dizer: O Senhor precisa dele, e logo o devolverá para cá.",
+      "bibleReference": "Marcos 11:3",
+      "answers": [
+        {
+          "text": "Ele pertence ao Mestre e não o venderemos",
+          "isCorrect": false
+        },
+        {
+          "text": "O Senhor precisa dele, e logo o devolverá",
+          "isCorrect": true
+        },
+        {
+          "text": "Estamos levando-o ao Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele foi emprestado por Pedro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que muitos faziam pelo caminho quando Jesus passava?",
+      "explanation": "Muitos estendiam suas roupas pelo caminho, e outros cortavam ramos das árvores e os espalhavam.",
+      "bibleReference": "Marcos 11:8",
+      "answers": [
+        {
+          "text": "Estendiam roupas e espalhavam ramos",
+          "isCorrect": true
+        },
+        {
+          "text": "Acendiam tochas ao longo da estrada",
+          "isCorrect": false
+        },
+        {
+          "text": "Espalhavam moedas pelo chão",
+          "isCorrect": false
+        },
+        {
+          "text": "Tocavam trombetas na entrada da cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que clamavam os que iam adiante e os que seguiam Jesus?",
+      "explanation": "Eles clamavam: Hosana, bendito o que vem no Nome do Senhor!",
+      "bibleReference": "Marcos 11:9",
+      "answers": [
+        {
+          "text": "Salve, rei dos judeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Santo, santo, santo é o Senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Hosana, bendito o que vem no Nome do Senhor",
+          "isCorrect": true
+        },
+        {
+          "text": "Louvai ao Senhor, todas as nações",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus achou na figueira quando chegou perto dela?",
+      "explanation": "Ele nada achou nela, a não ser folhas, pois não era o tempo de figos.",
+      "bibleReference": "Marcos 11:13",
+      "answers": [
+        {
+          "text": "Somente folhas",
+          "isCorrect": true
+        },
+        {
+          "text": "Figos maduros",
+          "isCorrect": false
+        },
+        {
+          "text": "Ramos secos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um ninho de pássaros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus revirou no Templo?",
+      "explanation": "Ele revirou as mesas dos cambiadores e as cadeiras dos que vendiam pombas.",
+      "bibleReference": "Marcos 11:15",
+      "answers": [
+        {
+          "text": "O altar dos sacrifícios",
+          "isCorrect": false
+        },
+        {
+          "text": "As portas do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "As mesas dos pães da proposição",
+          "isCorrect": false
+        },
+        {
+          "text": "As mesas dos cambiadores",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "No que, segundo Jesus, transformaram a casa de oração?",
+      "explanation": "Jesus disse: Minha casa será chamada casa de oração de todas as nações, mas vós fizestes dela esconderijo de ladrões.",
+      "bibleReference": "Marcos 11:17",
+      "answers": [
+        {
+          "text": "Num mercado de pombas",
+          "isCorrect": false
+        },
+        {
+          "text": "Numa sinagoga de escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Num esconderijo de ladrões",
+          "isCorrect": true
+        },
+        {
+          "text": "Numa casa de banquetes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os discípulos viram na manhã seguinte na figueira?",
+      "explanation": "Eles viram que a figueira estava seca desde as raízes.",
+      "bibleReference": "Marcos 11:20",
+      "answers": [
+        {
+          "text": "Estava cheia de figos",
+          "isCorrect": false
+        },
+        {
+          "text": "Estava seca desde as raízes",
+          "isCorrect": true
+        },
+        {
+          "text": "Estava cheia de folhas novas",
+          "isCorrect": false
+        },
+        {
+          "text": "Tinha sido cortada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que se deve fazer quando se está orando e se tem algo contra alguém?",
+      "explanation": "Jesus disse: perdoai, se tendes algo contra alguém, para que o vosso Pai que está nos céus vos perdoe vossas ofensas.",
+      "bibleReference": "Marcos 11:25",
+      "answers": [
+        {
+          "text": "Oferecer um sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuar por três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Perdoar",
+          "isCorrect": true
+        },
+        {
+          "text": "Procurar testemunhas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que responderam a Jesus quando ele perguntou se o batismo de João era do céu ou dos homens?",
+      "explanation": "Eles responderam a Jesus: Não sabemos.",
+      "bibleReference": "Marcos 11:30-33",
+      "answers": [
+        {
+          "text": "Era do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Era dos homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Era de Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Não sabemos",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

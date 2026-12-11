@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Marcos 1: João Batista no deserto, o batismo e a tentação de Jesus, o chamado dos primeiros discípulos e as primeiras curas.",
+  "slug": "mark-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que diz a voz que clama no deserto, segundo o texto citado no início do capítulo?",
+      "explanation": "A voz clama: Preparai o caminho do Senhor, endireitai suas veredas.",
+      "bibleReference": "Marcos 1:3",
+      "answers": [
+        {
+          "text": "Construí um templo para o Senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Preparai o caminho do Senhor",
+          "isCorrect": true
+        },
+        {
+          "text": "Guardai o dia de sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Alegrai-vos, pois o Senhor vem em glória",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que tipo de batismo João pregava no deserto?",
+      "explanation": "João veio batizar no deserto e pregar o batismo de arrependimento para perdão dos pecados.",
+      "bibleReference": "Marcos 1:4",
+      "answers": [
+        {
+          "text": "Batismo de obediência à lei de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Batismo de fé para a cura dos enfermos",
+          "isCorrect": false
+        },
+        {
+          "text": "Batismo de jejum para a purificação do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Batismo de arrependimento para perdão dos pecados",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que João comia?",
+      "explanation": "Marcos 1:6 diz que João comia gafanhotos e mel do campo.",
+      "bibleReference": "Marcos 1:6",
+      "answers": [
+        {
+          "text": "Pão de cevada e peixes secos",
+          "isCorrect": false
+        },
+        {
+          "text": "Figos, tâmaras e uvas",
+          "isCorrect": false
+        },
+        {
+          "text": "Gafanhotos e mel do campo",
+          "isCorrect": true
+        },
+        {
+          "text": "Pão sem fermento e azeitonas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que o Espírito desceu sobre Jesus quando ele saiu da água?",
+      "explanation": "Jesus viu os céus se abrirem e o Espírito descer sobre ele como pomba.",
+      "bibleReference": "Marcos 1:10",
+      "answers": [
+        {
+          "text": "Como pomba",
+          "isCorrect": true
+        },
+        {
+          "text": "Como um relâmpago",
+          "isCorrect": false
+        },
+        {
+          "text": "Como uma nuvem",
+          "isCorrect": false
+        },
+        {
+          "text": "Como uma chama de fogo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem tentou Jesus durante os quarenta dias no deserto?",
+      "explanation": "Jesus esteve no deserto quarenta dias, tentado por Satanás, com os animais selvagens, e os anjos o serviam.",
+      "bibleReference": "Marcos 1:13",
+      "answers": [
+        {
+          "text": "Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Um fariseu",
+          "isCorrect": false
+        },
+        {
+          "text": "Satanás",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sumo sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Jesus disse a Simão e André que faria deles pescadores de quê?",
+      "explanation": "Jesus lhes disse: Vinde após mim, e farei serdes pescadores de gente.",
+      "bibleReference": "Marcos 1:16-17",
+      "answers": [
+        {
+          "text": "De peixes grandes",
+          "isCorrect": false
+        },
+        {
+          "text": "De gente",
+          "isCorrect": true
+        },
+        {
+          "text": "De ovelhas perdidas",
+          "isCorrect": false
+        },
+        {
+          "text": "De barcos e redes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Tiago e João estavam fazendo quando Jesus os chamou?",
+      "explanation": "Eles estavam no barco, consertando as redes, e deixaram o pai Zebedeu no barco com os empregados.",
+      "bibleReference": "Marcos 1:19-20",
+      "answers": [
+        {
+          "text": "Consertando as redes no barco",
+          "isCorrect": true
+        },
+        {
+          "text": "Lançando a rede ao mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendendo peixe na praia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ensinando na sinagoga",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o espírito imundo chamou Jesus na sinagoga de Cafarnaum?",
+      "explanation": "O homem com o espírito imundo disse: Bem sei quem és: o Santo de Deus.",
+      "bibleReference": "Marcos 1:23-24",
+      "answers": [
+        {
+          "text": "O Filho de Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "O Rei dos judeus",
+          "isCorrect": false
+        },
+        {
+          "text": "O Messias de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "O Santo de Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a sogra de Simão fez depois que a febre a deixou?",
+      "explanation": "Jesus a tomou pela mão e a levantou; a febre a deixou e ela começou a servi-los.",
+      "bibleReference": "Marcos 1:30-31",
+      "answers": [
+        {
+          "text": "Começou a servi-los",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi à sinagoga orar",
+          "isCorrect": false
+        },
+        {
+          "text": "Saiu para anunciar o que aconteceu",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou deitada para descansar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus mandou o leproso curado fazer?",
+      "explanation": "Jesus mandou que ele não dissesse nada a ninguém, mas fosse mostrar-se ao Sacerdote e oferecesse o que Moisés mandou.",
+      "bibleReference": "Marcos 1:43-44",
+      "answers": [
+        {
+          "text": "Contar a todos na cidade o que tinha acontecido",
+          "isCorrect": false
+        },
+        {
+          "text": "Mostrar-se ao Sacerdote",
+          "isCorrect": true
+        },
+        {
+          "text": "Seguir Jesus como discípulo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lavar-se sete vezes no Jordão",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
