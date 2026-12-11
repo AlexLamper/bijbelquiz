@@ -1,0 +1,242 @@
+{
+  "title": "Jonas Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Jonas 1: a fuga de Jonas para Társis, a grande tempestade no mar e o grande peixe preparado pelo SENHOR.",
+  "slug": "jonah-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De quem Jonas era filho?",
+      "explanation": "Jonas 1:1 diz que a palavra do SENHOR veio a Jonas, filho de Amitai.",
+      "bibleReference": "Jonas 1:1",
+      "answers": [
+        {
+          "text": "De Jotão",
+          "isCorrect": false
+        },
+        {
+          "text": "De Amitai",
+          "isCorrect": true
+        },
+        {
+          "text": "De Hilquias",
+          "isCorrect": false
+        },
+        {
+          "text": "De Zacarias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para qual cidade o SENHOR mandou Jonas pregar?",
+      "explanation": "Jonas 1:2 diz: \"vai à grande cidade de Nínive, e prega contra ela\".",
+      "bibleReference": "Jonas 1:2",
+      "answers": [
+        {
+          "text": "Társis",
+          "isCorrect": false
+        },
+        {
+          "text": "Jope",
+          "isCorrect": false
+        },
+        {
+          "text": "Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Nínive",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A que lugar Jonas desceu para achar um navio?",
+      "explanation": "Jonas 1:3 diz que Jonas desceu a Jope e achou ali um navio que partia para Társis.",
+      "bibleReference": "Jonas 1:3",
+      "answers": [
+        {
+          "text": "A Jope",
+          "isCorrect": true
+        },
+        {
+          "text": "A Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "A Sidom",
+          "isCorrect": false
+        },
+        {
+          "text": "A Cesareia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jonas fazia enquanto a tempestade ameaçava quebrar o navio?",
+      "explanation": "Jonas 1:5 diz que Jonas havia descido ao interior do navio e se pôs a dormir profundamente.",
+      "bibleReference": "Jonas 1:5",
+      "answers": [
+        {
+          "text": "Remava junto com os marinheiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Clamava a seu deus no convés",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormia profundamente no interior do navio",
+          "isCorrect": true
+        },
+        {
+          "text": "Jogava a carga no mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como os homens do navio descobriram por causa de quem vinha aquele mal?",
+      "explanation": "Jonas 1:7 diz que eles lançaram sortes, e a sorte caiu sobre Jonas.",
+      "bibleReference": "Jonas 1:7",
+      "answers": [
+        {
+          "text": "Perguntando ao capitão",
+          "isCorrect": false
+        },
+        {
+          "text": "Consultando um vidente",
+          "isCorrect": false
+        },
+        {
+          "text": "Pesando a carga do navio",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançando sortes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Jonas descreveu o Deus a quem temia?",
+      "explanation": "Em Jonas 1:9 ele diz que é hebreu e teme ao SENHOR, que fez o mar e a terra.",
+      "bibleReference": "Jonas 1:9",
+      "answers": [
+        {
+          "text": "O deus que governa os ventos de Társis",
+          "isCorrect": false
+        },
+        {
+          "text": "O Deus que fez o mar e a terra",
+          "isCorrect": true
+        },
+        {
+          "text": "O Deus que só habita em Nínive",
+          "isCorrect": false
+        },
+        {
+          "text": "O deus protetor dos marinheiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jonas disse que os homens deviam fazer para o mar se aquietar?",
+      "explanation": "Em Jonas 1:12 ele diz: \"Tomai-me, e lançai-me ao mar, e o mar se vos aquietará\".",
+      "bibleReference": "Jonas 1:12",
+      "answers": [
+        {
+          "text": "Lançá-lo ao mar",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltar para Jope",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferecer sacrifícios a seus deuses",
+          "isCorrect": false
+        },
+        {
+          "text": "Jogar o resto da carga fora",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os homens tentaram fazer antes de lançar Jonas ao mar?",
+      "explanation": "Jonas 1:13 diz que eles se esforçavam para remar, tentando voltar à terra firme, mas não conseguiam.",
+      "bibleReference": "Jonas 1:13",
+      "answers": [
+        {
+          "text": "Baixar as velas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedir ajuda a outro navio",
+          "isCorrect": false
+        },
+        {
+          "text": "Remar para voltar à terra firme",
+          "isCorrect": true
+        },
+        {
+          "text": "Esperar até o amanhecer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os homens fizeram depois que o mar se aquietou?",
+      "explanation": "Jonas 1:16 diz que eles temeram ao SENHOR com grande temor, ofereceram sacrifício ao SENHOR e prometeram votos.",
+      "bibleReference": "Jonas 1:16",
+      "answers": [
+        {
+          "text": "Voltaram a clamar cada um a seu deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofereceram sacrifício ao SENHOR e prometeram votos",
+          "isCorrect": true
+        },
+        {
+          "text": "Seguiram viagem sem dizer nada a ninguém",
+          "isCorrect": false
+        },
+        {
+          "text": "Construíram um altar quando chegaram a Társis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo Jonas esteve no ventre do peixe?",
+      "explanation": "Jonas 1:17 diz que Jonas esteve três dias e três noites no ventre do peixe.",
+      "bibleReference": "Jonas 1:17",
+      "answers": [
+        {
+          "text": "Três dias e três noites",
+          "isCorrect": true
+        },
+        {
+          "text": "Um dia e uma noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias e sete noites",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Amós Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Amós 7: as visões dos gafanhotos, do fogo e do prumo, e o confronto entre Amós e o sacerdote Amazias.",
+  "slug": "amos-quiz-part-7",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o Senhor DEUS formava na primeira visão de Amós?",
+      "explanation": "Amós 7:1 diz que, na primeira visão, o Senhor DEUS formava gafanhotos no começo do crescimento da plantação tardia.",
+      "bibleReference": "Amós 7:1",
+      "answers": [
+        {
+          "text": "Nuvens de granizo",
+          "isCorrect": false
+        },
+        {
+          "text": "Gafanhotos",
+          "isCorrect": true
+        },
+        {
+          "text": "Serpentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ratos do campo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Amós pediu que o Senhor DEUS perdoasse?",
+      "explanation": "Em Amós 7:2 Amós pergunta como Jacó poderá sobreviver, pois é pequeno.",
+      "bibleReference": "Amós 7:2",
+      "answers": [
+        {
+          "text": "Porque o povo já havia se arrependido",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque a colheita do rei estava perdida",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Jacó era inocente",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Jacó é pequeno",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR respondeu depois da primeira oração de Amós?",
+      "explanation": "Amós 7:3 diz que o SENHOR se arrependeu disso e declarou que isso não aconteceria.",
+      "bibleReference": "Amós 7:3",
+      "answers": [
+        {
+          "text": "Arrependeu-se e disse que isso não aconteceria",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandou Amós se calar e voltar para casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Disse que o juízo seria ainda maior que antes",
+          "isCorrect": false
+        },
+        {
+          "text": "Não deu nenhuma resposta ao profeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o Senhor DEUS pretendeu executar juízo na segunda visão?",
+      "explanation": "Amós 7:4 diz que o Senhor DEUS pretendeu executar juízo com fogo.",
+      "bibleReference": "Amós 7:4",
+      "answers": [
+        {
+          "text": "Com água",
+          "isCorrect": false
+        },
+        {
+          "text": "Com espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Com fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Com peste",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que havia na mão do Senhor, que estava sobre um muro?",
+      "explanation": "Amós 7:7-8 diz que havia um prumo na mão do Senhor, e Amós respondeu que via um prumo.",
+      "bibleReference": "Amós 7:7-8",
+      "answers": [
+        {
+          "text": "Uma espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma balança",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma vara",
+          "isCorrect": false
+        },
+        {
+          "text": "Um prumo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Contra quem o SENHOR disse que se levantaria com espada?",
+      "explanation": "Amós 7:9 diz: \"me levantarei com espada contra a casa de Jeroboão\".",
+      "bibleReference": "Amós 7:9",
+      "answers": [
+        {
+          "text": "Contra a casa de Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra a casa de Jeroboão",
+          "isCorrect": true
+        },
+        {
+          "text": "Contra a casa de Amazias",
+          "isCorrect": false
+        },
+        {
+          "text": "Contra a casa de Acabe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era Amazias, que mandou mensagem ao rei Jeroboão acusando Amós?",
+      "explanation": "Amós 7:10 diz que Amazias era o sacerdote de Betel e mandou mensagem a Jeroboão, rei de Israel.",
+      "bibleReference": "Amós 7:10",
+      "answers": [
+        {
+          "text": "O sacerdote de Betel",
+          "isCorrect": true
+        },
+        {
+          "text": "O capitão do exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Um profeta de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Um conselheiro do palácio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde Amazias disse a Amós que fugisse?",
+      "explanation": "Amós 7:12 registra Amazias dizendo: \"foge para a terra de Judá, e ali come o teu pão, e ali profetiza\".",
+      "bibleReference": "Amós 7:12",
+      "answers": [
+        {
+          "text": "Para a terra do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a cidade de Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a terra de Judá",
+          "isCorrect": true
+        },
+        {
+          "text": "Para a cidade de Damasco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que ocupação Amós disse ter, ao responder a Amazias?",
+      "explanation": "Amós 7:14 diz que ele era criador de gado e colhedor de frutos de sicômoros.",
+      "bibleReference": "Amós 7:14",
+      "answers": [
+        {
+          "text": "Era sacerdote no santuário do rei, em Betel",
+          "isCorrect": false
+        },
+        {
+          "text": "Criava gado e colhia frutos de sicômoros",
+          "isCorrect": true
+        },
+        {
+          "text": "Era soldado a serviço do rei Jeroboão, em Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Era ferreiro e trabalhava na cidade de Samaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o SENHOR disse que Amazias morreria?",
+      "explanation": "Amós 7:17 diz a Amazias: \"tu morrerás em uma terra impura\".",
+      "bibleReference": "Amós 7:17",
+      "answers": [
+        {
+          "text": "Em uma terra impura",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Betel, no santuário do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "No palácio real, em Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de Jeroboão, o rei",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

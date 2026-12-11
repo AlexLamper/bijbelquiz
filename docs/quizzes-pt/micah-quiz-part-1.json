@@ -1,0 +1,242 @@
+{
+  "title": "Miqueias Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Miqueias 1: o juízo do SENHOR sobre Samaria e Jerusalém, o lamento do profeta e as cidades de Judá.",
+  "slug": "micah-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Em dias de quais reis veio a palavra do SENHOR a Miqueias?",
+      "explanation": "Miqueias 1:1 diz que a palavra veio nos dias de Jotão, Acaz e Ezequias, reis de Judá.",
+      "bibleReference": "Miqueias 1:1",
+      "answers": [
+        {
+          "text": "Davi, Salomão e Roboão",
+          "isCorrect": false
+        },
+        {
+          "text": "Jotão, Acaz e Ezequias",
+          "isCorrect": true
+        },
+        {
+          "text": "Jeroboão, Acabe e Jeú",
+          "isCorrect": false
+        },
+        {
+          "text": "Josias, Jeoaquim e Zedequias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fará quando sair de seu lugar?",
+      "explanation": "Miqueias 1:3 diz que o SENHOR descerá e pisará os lugares altos da terra.",
+      "bibleReference": "Miqueias 1:3",
+      "answers": [
+        {
+          "text": "Subirá e se assentará sobre o monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficará calado diante dos povos",
+          "isCorrect": false
+        },
+        {
+          "text": "Chamará os povos a um banquete",
+          "isCorrect": false
+        },
+        {
+          "text": "Descerá e pisará os lugares altos da terra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que o texto compara os montes que se derretem e os vales que se fendem?",
+      "explanation": "Miqueias 1:4 diz que os montes se derreterão e os vales se fenderão como a cera diante do fogo.",
+      "bibleReference": "Miqueias 1:4",
+      "answers": [
+        {
+          "text": "Com a cera diante do fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Com a neve ao sol",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a palha ao vento",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o barro seco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual cidade o texto chama de transgressão de Jacó?",
+      "explanation": "Miqueias 1:5 pergunta: \"Qual é a transgressão de Jacó? Não é Samaria?\".",
+      "bibleReference": "Miqueias 1:5",
+      "answers": [
+        {
+          "text": "Betel",
+          "isCorrect": false
+        },
+        {
+          "text": "Hebrom",
+          "isCorrect": false
+        },
+        {
+          "text": "Samaria",
+          "isCorrect": true
+        },
+        {
+          "text": "Siquém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que o SENHOR tornaria Samaria?",
+      "explanation": "Miqueias 1:6 diz que ele tornará Samaria em amontoado de pedras no campo, em plantação de vinhas.",
+      "bibleReference": "Miqueias 1:6",
+      "answers": [
+        {
+          "text": "Em uma cidade fortificada",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um jardim de oliveiras",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um lago grande",
+          "isCorrect": false
+        },
+        {
+          "text": "Em amontoado de pedras no campo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que será esmigalhado, segundo Miqueias 1:7?",
+      "explanation": "Miqueias 1:7 diz que todas as imagens de escultura de Samaria serão esmigalhadas.",
+      "bibleReference": "Miqueias 1:7",
+      "answers": [
+        {
+          "text": "Todos os muros da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Todas as imagens de escultura",
+          "isCorrect": true
+        },
+        {
+          "text": "Todas as carruagens do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Todas as armas dos soldados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Miqueias diz que fará em sinal de lamento?",
+      "explanation": "Miqueias 1:8 diz que ele lamentará e uivará, andará descalço e nu, e fará uivos como de chacais.",
+      "bibleReference": "Miqueias 1:8",
+      "answers": [
+        {
+          "text": "Andar descalço e nu",
+          "isCorrect": true
+        },
+        {
+          "text": "Vestir-se de púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugir para o deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Calar-se diante do rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até onde chegaram as feridas incuráveis mencionadas em Miqueias 1:9?",
+      "explanation": "Miqueias 1:9 diz que as feridas já chegaram até Judá, até a porta do povo do SENHOR, até Jerusalém.",
+      "bibleReference": "Miqueias 1:9",
+      "answers": [
+        {
+          "text": "Até o mar Grande, no oeste",
+          "isCorrect": false
+        },
+        {
+          "text": "Até o Egito e além dele",
+          "isCorrect": false
+        },
+        {
+          "text": "Até Judá e Jerusalém",
+          "isCorrect": true
+        },
+        {
+          "text": "Até a grande cidade de Nínive",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz sobre Laquis?",
+      "explanation": "Miqueias 1:13 diz que Laquis é o princípio do pecado à filha de Sião, pois nela foram achadas as transgressões de Israel.",
+      "bibleReference": "Miqueias 1:13",
+      "answers": [
+        {
+          "text": "É a cidade escolhida pelo SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "É o princípio do pecado à filha de Sião",
+          "isCorrect": true
+        },
+        {
+          "text": "É um refúgio seguro para o povo",
+          "isCorrect": false
+        },
+        {
+          "text": "É o lugar onde fica o templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que é mandado fazer por causa dos filhos levados em cativeiro?",
+      "explanation": "Miqueias 1:16 diz: \"Faz em ti calva, e rapa-te por causa dos filhos a quem gostavas\".",
+      "bibleReference": "Miqueias 1:16",
+      "answers": [
+        {
+          "text": "Fazer calva e raspar a cabeça",
+          "isCorrect": true
+        },
+        {
+          "text": "Cantar um hino de vitória",
+          "isCorrect": false
+        },
+        {
+          "text": "Preparar um banquete",
+          "isCorrect": false
+        },
+        {
+          "text": "Reconstruir suas casas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
