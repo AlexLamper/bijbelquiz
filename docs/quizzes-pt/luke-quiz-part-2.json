@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Lucas 2: o nascimento de Jesus em Belém, os pastores, Simeão e Ana e Jesus aos doze anos no templo.",
+  "slug": "luke-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que César Augusto decretou?",
+      "explanation": "Saiu um decreto de César Augusto para que toda a terra se registrasse.",
+      "bibleReference": "Lucas 2:1",
+      "answers": [
+        {
+          "text": "Que toda a terra se registrasse",
+          "isCorrect": true
+        },
+        {
+          "text": "Que todos pagassem tributo em prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Que todos os meninos fossem circuncidados",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o templo fosse reconstruído",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que cidade José subiu da Galileia para se registrar?",
+      "explanation": "José subiu de Nazaré, na Galileia, à cidade de Davi, que se chama Belém.",
+      "bibleReference": "Lucas 2:4",
+      "answers": [
+        {
+          "text": "Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Belém",
+          "isCorrect": true
+        },
+        {
+          "text": "Nazaré",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Maria deitou o seu filho primogênito depois de o envolver em panos?",
+      "explanation": "Maria o deitou numa manjedoura, porque não havia lugar para eles na hospedaria.",
+      "bibleReference": "Lucas 2:7",
+      "answers": [
+        {
+          "text": "Num berço de madeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Numa manjedoura",
+          "isCorrect": true
+        },
+        {
+          "text": "Numa cama da hospedaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Numa tenda de pastores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os pastores estavam fazendo no campo quando o anjo lhes apareceu?",
+      "explanation": "Havia pastores no campo que vigiavam o seu rebanho durante as vigílias da noite.",
+      "bibleReference": "Lucas 2:8-9",
+      "answers": [
+        {
+          "text": "Dormindo ao redor de uma fogueira",
+          "isCorrect": false
+        },
+        {
+          "text": "Levando os cordeiros ao templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltando para Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Vigiando o seu rebanho durante a noite",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que dizia a multidão de exércitos celestiais que apareceu com o anjo?",
+      "explanation": "A multidão louvava a Deus e dizia: \"Glória nas alturas a Deus, paz na terra, e aos seres humanos boa vontade\".",
+      "bibleReference": "Lucas 2:13-14",
+      "answers": [
+        {
+          "text": "\"Hosana ao Filho de Davi\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Santo, santo, santo\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Glória nas alturas a Deus\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Bendito o que vem em nome do Senhor\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Maria fazia com todas as palavras que os pastores contaram?",
+      "explanation": "Maria guardava todas essas palavras, considerando-as no seu coração.",
+      "bibleReference": "Lucas 2:19",
+      "answers": [
+        {
+          "text": "Guardava-as no seu coração",
+          "isCorrect": true
+        },
+        {
+          "text": "Contava-as aos vizinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Escrevia-as numa tábua",
+          "isCorrect": false
+        },
+        {
+          "text": "Esquecia-as depressa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que nome foi dado ao menino quando se completaram os oito dias?",
+      "explanation": "Quando se completaram os oito dias para circuncidar o menino, foi chamado o seu nome Jesus, o nome posto pelo anjo.",
+      "bibleReference": "Lucas 2:21",
+      "answers": [
+        {
+          "text": "João",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesus",
+          "isCorrect": true
+        },
+        {
+          "text": "Zacarias",
+          "isCorrect": false
+        },
+        {
+          "text": "Simeão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Espírito Santo havia revelado a Simeão?",
+      "explanation": "Havia sido revelado a Simeão que ele não veria a morte antes de ter visto o Cristo do Senhor.",
+      "bibleReference": "Lucas 2:25-26",
+      "answers": [
+        {
+          "text": "Que seria sumo sacerdote em Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que viveria até ver o templo reconstruído",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ensinaria Jesus no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que veria o Cristo do Senhor antes de morrer",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De qual tribo era a profetiza Ana, filha de Fanuel?",
+      "explanation": "A profetiza Ana, filha de Fanuel, era da tribo de Aser.",
+      "bibleReference": "Lucas 2:36",
+      "answers": [
+        {
+          "text": "Aser",
+          "isCorrect": true
+        },
+        {
+          "text": "Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "Benjamim",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde os pais acharam Jesus, depois de três dias de procura em Jerusalém?",
+      "explanation": "Três dias depois, acharam Jesus no templo, sentado no meio dos mestres, ouvindo-os e perguntando-lhes.",
+      "bibleReference": "Lucas 2:46",
+      "answers": [
+        {
+          "text": "Entre os companheiros de viagem",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de parentes",
+          "isCorrect": false
+        },
+        {
+          "text": "No templo, no meio dos mestres",
+          "isCorrect": true
+        },
+        {
+          "text": "Na sinagoga de Nazaré",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

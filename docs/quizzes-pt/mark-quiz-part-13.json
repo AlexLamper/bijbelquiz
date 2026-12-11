@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre Marcos 13: a destruição do templo, os sinais do fim, a vinda do Filho do homem e a ordem de vigiar.",
+  "slug": "mark-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus disse sobre os grandes edifícios do templo?",
+      "explanation": "Jesus disse que não seria deixada pedra sobre pedra que não fosse derrubada.",
+      "bibleReference": "Marcos 13:1-2",
+      "answers": [
+        {
+          "text": "Que seriam reconstruídos em três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ficariam de pé para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seriam dados a outras nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não ficaria pedra sobre pedra",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quais discípulos perguntaram a Jesus à parte, no monte das Oliveiras?",
+      "explanation": "Pedro, Tiago, João e André perguntaram a Jesus à parte quando seria isso.",
+      "bibleReference": "Marcos 13:3-4",
+      "answers": [
+        {
+          "text": "Pedro, Filipe, Tomé e André",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro, Tiago, João e André",
+          "isCorrect": true
+        },
+        {
+          "text": "Tiago, João, Mateus e Tomé",
+          "isCorrect": false
+        },
+        {
+          "text": "Simão, Judas, Filipe e Bartolomeu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que muitos fariam em seu nome?",
+      "explanation": "Jesus disse que muitos viriam em seu nome, dizendo \"Sou eu\", e enganariam a muitos.",
+      "bibleReference": "Marcos 13:6",
+      "answers": [
+        {
+          "text": "Viriam dizendo \"Sou eu\" e enganariam a muitos",
+          "isCorrect": true
+        },
+        {
+          "text": "Curariam os enfermos sem engano",
+          "isCorrect": false
+        },
+        {
+          "text": "Trariam paz a todas as nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Reconstruiriam o templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Antes do fim, o que Jesus disse que deve acontecer entre todas as nações?",
+      "explanation": "Jesus disse que antes o Evangelho deve ser pregado entre todas as nações.",
+      "bibleReference": "Marcos 13:10",
+      "answers": [
+        {
+          "text": "Todos devem ser batizados",
+          "isCorrect": false
+        },
+        {
+          "text": "O templo deve ser reedificado",
+          "isCorrect": false
+        },
+        {
+          "text": "O Evangelho deve ser pregado",
+          "isCorrect": true
+        },
+        {
+          "text": "Os reis devem se converter",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, quem fala quando os discípulos forem entregues às autoridades?",
+      "explanation": "Jesus disse que quem fala não são eles, mas o Espírito Santo.",
+      "bibleReference": "Marcos 13:11",
+      "answers": [
+        {
+          "text": "Os anciãos do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "O Espírito Santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Os anjos do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Os profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que lugar Jesus disse que os que estiverem na Judeia devem fugir quando virem a abominação da desolação?",
+      "explanation": "Jesus disse que os que estiverem na Judeia fujam para os montes.",
+      "bibleReference": "Marcos 13:14",
+      "answers": [
+        {
+          "text": "Para o templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o deserto do Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os montes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus disse que será visto o Filho do homem?",
+      "explanation": "Jesus disse que verão o Filho do homem vir nas nuvens, com grande poder e glória.",
+      "bibleReference": "Marcos 13:26",
+      "answers": [
+        {
+          "text": "Vindo nas nuvens, com grande poder e glória",
+          "isCorrect": true
+        },
+        {
+          "text": "Entrando em Jerusalém num jumento",
+          "isCorrect": false
+        },
+        {
+          "text": "Sentado no templo, ensinando",
+          "isCorrect": false
+        },
+        {
+          "text": "Descendo do monte das Oliveiras a pé",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De qual árvore Jesus tirou uma parábola para ensinar que o fim está perto?",
+      "explanation": "Jesus mandou aprender a parábola da figueira: quando o ramo fica tenro e brota folhas, o verão está perto.",
+      "bibleReference": "Marcos 13:28",
+      "answers": [
+        {
+          "text": "Da oliveira",
+          "isCorrect": false
+        },
+        {
+          "text": "Da videira",
+          "isCorrect": false
+        },
+        {
+          "text": "Da figueira",
+          "isCorrect": true
+        },
+        {
+          "text": "Do cedro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, quem sabe aquele dia e hora?",
+      "explanation": "Jesus disse que daquele dia e hora ninguém sabe, nem os anjos nem o Filho, somente o Pai.",
+      "bibleReference": "Marcos 13:32",
+      "answers": [
+        {
+          "text": "Os anjos do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "O Filho do homem",
+          "isCorrect": false
+        },
+        {
+          "text": "Os escolhidos",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente o Pai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual ordem Jesus deu a todos no final do capítulo?",
+      "explanation": "Jesus terminou dizendo: \"as coisas que vos digo, digo a todos: Vigiai\".",
+      "bibleReference": "Marcos 13:37",
+      "answers": [
+        {
+          "text": "Jejuai",
+          "isCorrect": false
+        },
+        {
+          "text": "Vigiai",
+          "isCorrect": true
+        },
+        {
+          "text": "Edificai",
+          "isCorrect": false
+        },
+        {
+          "text": "Calai",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

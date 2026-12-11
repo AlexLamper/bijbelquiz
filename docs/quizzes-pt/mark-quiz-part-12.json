@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 12",
+  "description": "Dez perguntas sobre Marcos 12: a parábola dos lavradores, o tributo a César, a ressurreição, o maior mandamento e a oferta da viúva.",
+  "slug": "mark-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Na parábola que Jesus contou, o que o homem plantou?",
+      "explanation": "Na parábola, um homem plantou uma vinha, cercou-a e a arrendou a uns lavradores.",
+      "bibleReference": "Marcos 12:1",
+      "answers": [
+        {
+          "text": "Um campo de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pomar de figueiras",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma vinha",
+          "isCorrect": true
+        },
+        {
+          "text": "Um jardim de oliveiras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os lavradores disseram entre si ao ver o filho do dono da vinha?",
+      "explanation": "Eles disseram: \"Este é o herdeiro; vinde, e o matemos; então a herança será nossa.\"",
+      "bibleReference": "Marcos 12:7",
+      "answers": [
+        {
+          "text": "Que o matassem, para que a herança fosse deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o respeitassem como senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o levassem preso à cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o mandassem de volta vazio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo a escritura que Jesus citou, no que se tornou a pedra que os edificadores rejeitaram?",
+      "explanation": "A pedra que os edificadores rejeitaram foi feita cabeça de esquina.",
+      "bibleReference": "Marcos 12:10",
+      "answers": [
+        {
+          "text": "A porta da vinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Um muro de proteção",
+          "isCorrect": false
+        },
+        {
+          "text": "A torre da prensa",
+          "isCorrect": false
+        },
+        {
+          "text": "Cabeça de esquina",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De quem era a imagem e a inscrição na moeda que lhe trouxeram?",
+      "explanation": "Os que lhe trouxeram a moeda responderam que a imagem e a inscrição eram de César.",
+      "bibleReference": "Marcos 12:16",
+      "answers": [
+        {
+          "text": "De Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "De César",
+          "isCorrect": true
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Abraão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os saduceus dizem a respeito da ressurreição?",
+      "explanation": "O texto diz que os saduceus dizem não haver ressurreição.",
+      "bibleReference": "Marcos 12:18",
+      "answers": [
+        {
+          "text": "Que não há ressurreição",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ela acontecerá no sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que somente os justos ressuscitam",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ela já aconteceu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Na pergunta dos saduceus, quantos irmãos se casaram com a mesma mulher?",
+      "explanation": "Os saduceus falaram de sete irmãos, e os sete se casaram com ela.",
+      "bibleReference": "Marcos 12:20-22",
+      "answers": [
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete",
+          "isCorrect": true
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, como serão os que ressuscitarem dos mortos?",
+      "explanation": "Jesus disse que, quando ressuscitarem, nem se casarão nem se darão em casamento, mas serão como os anjos nos céus.",
+      "bibleReference": "Marcos 12:25",
+      "answers": [
+        {
+          "text": "Como os sacerdotes do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Casados, como antes na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Como os escribas e fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Como os anjos nos céus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, qual é o segundo mandamento?",
+      "explanation": "Jesus disse que o segundo é semelhante ao primeiro: \"Amarás ao teu próximo como a ti mesmo\".",
+      "bibleReference": "Marcos 12:31",
+      "answers": [
+        {
+          "text": "Guardar o sábado como santo",
+          "isCorrect": false
+        },
+        {
+          "text": "Amar o próximo como a si",
+          "isCorrect": true
+        },
+        {
+          "text": "Honrar o pai e a mãe",
+          "isCorrect": false
+        },
+        {
+          "text": "Não matar nem furtar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse dos escribas, a respeito das viúvas?",
+      "explanation": "Jesus disse que os escribas devoram as casas das viúvas, com pretexto de longas orações.",
+      "bibleReference": "Marcos 12:40",
+      "answers": [
+        {
+          "text": "Que as sustentam com seus bens",
+          "isCorrect": false
+        },
+        {
+          "text": "Que as ouvem com paciência",
+          "isCorrect": false
+        },
+        {
+          "text": "Que devoram as casas das viúvas",
+          "isCorrect": true
+        },
+        {
+          "text": "Que as defendem nos tribunais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a pobre viúva lançou na arca do tesouro?",
+      "explanation": "A pobre viúva veio e lançou duas pequenas moedas, de pouco valor.",
+      "bibleReference": "Marcos 12:42",
+      "answers": [
+        {
+          "text": "Duas pequenas moedas",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma moeda de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco pães",
+          "isCorrect": false
+        },
+        {
+          "text": "Um vaso de óleo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

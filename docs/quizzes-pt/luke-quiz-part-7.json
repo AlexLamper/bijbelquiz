@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Lucas 7: o servo do centurião, o filho da viúva de Naim, a pergunta de João e a mulher pecadora na casa do fariseu.",
+  "slug": "luke-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o centurião pediu a Jesus por meio dos anciãos dos judeus?",
+      "explanation": "O centurião lhe enviou anciãos, pedindo que viesse curar o seu servo.",
+      "bibleReference": "Lucas 7:3",
+      "answers": [
+        {
+          "text": "Que ensinasse na sua sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Que viesse curar o seu servo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que curasse o seu filho",
+          "isCorrect": false
+        },
+        {
+          "text": "Que viesse jantar em sua casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse sobre a fé do centurião?",
+      "explanation": "Jesus disse que nem mesmo em Israel achou tanta fé.",
+      "bibleReference": "Lucas 7:9",
+      "answers": [
+        {
+          "text": "Que sua fé era menor que a dos fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era a mesma fé dos discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele ainda não tinha fé",
+          "isCorrect": false
+        },
+        {
+          "text": "Que nem em Israel achou tanta fé",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em qual cidade Jesus se aproximou da porta e encontrou um defunto, filho único de uma viúva?",
+      "explanation": "Jesus ia a uma cidade chamada Naim, e perto da porta levavam um defunto, filho único de sua mãe, que era viúva.",
+      "bibleReference": "Lucas 7:11-12",
+      "answers": [
+        {
+          "text": "Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Naim",
+          "isCorrect": true
+        },
+        {
+          "text": "Belém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu depois que Jesus disse ao jovem morto: \"levanta-te\"?",
+      "explanation": "O defunto se sentou e começou a falar, e Jesus o entregou à sua mãe.",
+      "bibleReference": "Lucas 7:14-15",
+      "answers": [
+        {
+          "text": "Sentou-se e começou a falar",
+          "isCorrect": true
+        },
+        {
+          "text": "Levantou-se e saiu correndo",
+          "isCorrect": false
+        },
+        {
+          "text": "Abriu os olhos mas ficou mudo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou deitado em silêncio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que João perguntou a Jesus por meio de dois discípulos?",
+      "explanation": "João enviou dois discípulos para perguntar: \"És tu aquele que havia de vir, ou esperamos outro?\"",
+      "bibleReference": "Lucas 7:19",
+      "answers": [
+        {
+          "text": "Se ele batizaria com fogo e Espírito",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ele voltaria logo à Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ele aceitaria comer com fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ele era aquele que havia de vir",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que é anunciado aos pobres?",
+      "explanation": "Jesus disse que aos pobres é anunciado o Evangelho.",
+      "bibleReference": "Lucas 7:22",
+      "answers": [
+        {
+          "text": "A Lei de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "O Evangelho",
+          "isCorrect": true
+        },
+        {
+          "text": "O perdão das dívidas",
+          "isCorrect": false
+        },
+        {
+          "text": "O dia do jejum",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Jesus disse que é o maior profeta entre os nascidos de mulheres?",
+      "explanation": "Jesus disse que, entre os nascidos de mulheres, não há profeta maior que João, o Batista.",
+      "bibleReference": "Lucas 7:28",
+      "answers": [
+        {
+          "text": "Elias, o profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaías, o profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "João, o Batista",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés, o profeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que a mulher pecadora enxugava os pés de Jesus?",
+      "explanation": "Ela molhava os pés de Jesus com lágrimas e os enxugava com os cabelos da sua cabeça.",
+      "bibleReference": "Lucas 7:38",
+      "answers": [
+        {
+          "text": "Com os cabelos da sua cabeça",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma toalha de linho",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o seu manto",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a barra do vestido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Na parábola de Jesus, quanto devia ao credor o devedor que devia mais?",
+      "explanation": "Um devia quinhentas moedas de prata ao credor, e o outro, cinquenta; o que devia mais devia quinhentas.",
+      "bibleReference": "Lucas 7:41",
+      "answers": [
+        {
+          "text": "Cinquenta moedas de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinhentas moedas de prata",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem moedas de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil moedas de prata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse à mulher no final do capítulo?",
+      "explanation": "Jesus disse à mulher: \"A tua fé te salvou; vai em paz\".",
+      "bibleReference": "Lucas 7:50",
+      "answers": [
+        {
+          "text": "\"Volta e conta a todos\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Segue-me\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Vai e mostra-te ao sacerdote\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"A tua fé te salvou; vai em paz\"",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

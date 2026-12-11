@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Lucas 1: Zacarias e o anjo Gabriel, o anúncio a Maria, o cântico de Maria e o nascimento de João.",
+  "slug": "luke-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quem o autor escreve o seu relato em ordem?",
+      "explanation": "O autor escreve \"a ti, caríssimo Teófilo\", para que conheça a certeza das coisas que lhe foram ensinadas.",
+      "bibleReference": "Lucas 1:3-4",
+      "answers": [
+        {
+          "text": "A Zacarias",
+          "isCorrect": false
+        },
+        {
+          "text": "A Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "A Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "A Teófilo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que nome o anjo disse a Zacarias que ele daria ao filho que Isabel teria?",
+      "explanation": "O anjo disse que Isabel daria à luz um filho e que Zacarias lhe poria o nome de João.",
+      "bibleReference": "Lucas 1:13",
+      "answers": [
+        {
+          "text": "Zacarias",
+          "isCorrect": false
+        },
+        {
+          "text": "João",
+          "isCorrect": true
+        },
+        {
+          "text": "Gabriel",
+          "isCorrect": false
+        },
+        {
+          "text": "Elias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo disse sobre João em relação ao vinho e ao Espírito Santo?",
+      "explanation": "O anjo disse que João não beberia vinho nem bebida alcoólica e seria cheio do Espírito Santo desde o ventre da mãe.",
+      "bibleReference": "Lucas 1:15",
+      "answers": [
+        {
+          "text": "Não beberia vinho e seria cheio do Espírito Santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Beberia só vinho novo e viveria no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria rei sobre a casa de Jacó",
+          "isCorrect": false
+        },
+        {
+          "text": "Não seria cheio do Espírito até crescer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Zacarias ficou mudo?",
+      "explanation": "O anjo disse que ele ficaria mudo porque não creu nas suas palavras.",
+      "bibleReference": "Lucas 1:20",
+      "answers": [
+        {
+          "text": "Porque entrou no santuário sem permissão",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque esqueceu de oferecer o incenso",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não creu nas palavras do anjo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque recusou entrar no santuário",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que cidade da Galileia o anjo Gabriel foi enviado por Deus?",
+      "explanation": "O anjo Gabriel foi enviado a uma cidade da Galileia chamada Nazaré, a uma virgem chamada Maria.",
+      "bibleReference": "Lucas 1:26-27",
+      "answers": [
+        {
+          "text": "Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Nazaré",
+          "isCorrect": true
+        },
+        {
+          "text": "Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Cafarnaum",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que nome o anjo disse a Maria que ela daria ao filho?",
+      "explanation": "O anjo disse a Maria que ela conceberia, daria à luz um filho e chamaria o seu nome de Jesus.",
+      "bibleReference": "Lucas 1:31",
+      "answers": [
+        {
+          "text": "João",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "José",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo disse a Maria sobre Deus no fim da sua mensagem?",
+      "explanation": "O anjo disse: \"Pois para Deus nada será impossível\".",
+      "bibleReference": "Lucas 1:37",
+      "answers": [
+        {
+          "text": "Que para Deus nada será impossível",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Deus a abandonaria no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Deus a faria rica entre os povos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Deus a deixaria sem filho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com a criança no ventre de Isabel quando ela ouviu o cumprimento de Maria?",
+      "explanation": "Quando Isabel ouviu o cumprimento de Maria, a criança saltou no seu ventre, e Isabel foi cheia do Espírito Santo.",
+      "bibleReference": "Lucas 1:41",
+      "answers": [
+        {
+          "text": "A criança virou-se para o altar",
+          "isCorrect": false
+        },
+        {
+          "text": "A criança ficou quieta",
+          "isCorrect": false
+        },
+        {
+          "text": "A criança saltou no seu ventre",
+          "isCorrect": true
+        },
+        {
+          "text": "A criança nasceu na hora",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o cântico de Maria, o que o Senhor fez com os famintos e com os ricos?",
+      "explanation": "Maria disse que ele encheu de bens aos famintos e despediu vazios os ricos.",
+      "bibleReference": "Lucas 1:53",
+      "answers": [
+        {
+          "text": "Deu aos ricos os tronos dos poderosos",
+          "isCorrect": false
+        },
+        {
+          "text": "Despediu vazios os famintos e os pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Encheu de bens tanto ricos como famintos",
+          "isCorrect": false
+        },
+        {
+          "text": "Encheu os famintos e despediu vazios os ricos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Zacarias pediu para escrever o nome do menino?",
+      "explanation": "Zacarias pediu uma tábua e escreveu: \"O seu nome é João\".",
+      "bibleReference": "Lucas 1:62-63",
+      "answers": [
+        {
+          "text": "Um rolo",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma tábua",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Um livro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 15",
+  "description": "Dez perguntas sobre Marcos 15: o julgamento diante de Pilatos, a crucificação, a morte de Jesus e o sepultamento.",
+  "slug": "mark-quiz-part-15",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quem os chefes dos sacerdotes entregaram Jesus, depois de o amarrarem?",
+      "explanation": "Eles amarraram Jesus, levaram-no e o entregaram a Pilatos.",
+      "bibleReference": "Marcos 15:1",
+      "answers": [
+        {
+          "text": "A Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pilatos",
+          "isCorrect": true
+        },
+        {
+          "text": "A César",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao sumo sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus respondeu quando Pilatos perguntou se ele era o Rei dos Judeus?",
+      "explanation": "Pilatos perguntou: \"És tu o Rei dos Judeus?\" E Jesus respondeu: \"Tu o dizes\".",
+      "bibleReference": "Marcos 15:2",
+      "answers": [
+        {
+          "text": "\"Não sou\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Pergunta a César\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Sou o rei de Israel\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Tu o dizes\"",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual preso Pilatos soltou para satisfazer a multidão?",
+      "explanation": "Pilatos, querendo satisfazer a multidão, soltou Barrabás e entregou Jesus açoitado para ser crucificado.",
+      "bibleReference": "Marcos 15:15",
+      "answers": [
+        {
+          "text": "Alexandre, filho de Simão",
+          "isCorrect": false
+        },
+        {
+          "text": "Rufo, filho de Simão",
+          "isCorrect": false
+        },
+        {
+          "text": "Barrabás, o revoltoso",
+          "isCorrect": true
+        },
+        {
+          "text": "José de Arimateia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem os soldados forçaram a levar a cruz de Jesus?",
+      "explanation": "Eles forçaram um Simão cireneu, que passava vindo do campo, a levar a cruz.",
+      "bibleReference": "Marcos 15:21",
+      "answers": [
+        {
+          "text": "Simão, o cireneu",
+          "isCorrect": true
+        },
+        {
+          "text": "Rufo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos ladrões",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos soldados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que significa Gólgota, segundo o texto?",
+      "explanation": "O texto diz que Gólgota, traduzido, é \"o lugar da caveira\".",
+      "bibleReference": "Marcos 15:22",
+      "answers": [
+        {
+          "text": "O lugar da pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "O monte das Oliveiras",
+          "isCorrect": false
+        },
+        {
+          "text": "O lugar do tesouro",
+          "isCorrect": false
+        },
+        {
+          "text": "O lugar da caveira",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem foi crucificado com Jesus, um à sua direita e outro à esquerda?",
+      "explanation": "Crucificaram com ele dois ladrões, um à sua direita e outro à esquerda.",
+      "bibleReference": "Marcos 15:27",
+      "answers": [
+        {
+          "text": "Dois soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois ladrões",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Barrabás e Simão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que veio sobre toda a terra a partir da hora sexta, até a hora nona?",
+      "explanation": "Vinda a hora sexta, vieram trevas sobre toda a terra até a hora nona.",
+      "bibleReference": "Marcos 15:33",
+      "answers": [
+        {
+          "text": "Uma grande tempestade",
+          "isCorrect": false
+        },
+        {
+          "text": "Um terremoto",
+          "isCorrect": false
+        },
+        {
+          "text": "Trevas",
+          "isCorrect": true
+        },
+        {
+          "text": "Chuva de pedras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus exclamou em alta voz na hora nona?",
+      "explanation": "Jesus exclamou: \"Deus meu, Deus meu, por que me desamparaste?\"",
+      "bibleReference": "Marcos 15:34",
+      "answers": [
+        {
+          "text": "\"Deus meu, Deus meu, por que me desamparaste?\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Está consumado, entrego o meu espírito ao Pai\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Pai, perdoa-lhes, porque não sabem o que fazem\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Tenho sede, dai-me de beber\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que disse o centurião que estava diante de Jesus quando ele expirou?",
+      "explanation": "O centurião, vendo que Jesus havia expirado assim, disse: \"Verdadeiramente este homem era Filho de Deus\".",
+      "bibleReference": "Marcos 15:39",
+      "answers": [
+        {
+          "text": "Que ele era Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Que este homem era Filho de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele era um profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele era o Rei de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem foi a Pilatos pedir o corpo de Jesus?",
+      "explanation": "José de Arimateia, honrado membro do conselho, foi com ousadia a Pilatos e pediu o corpo de Jesus.",
+      "bibleReference": "Marcos 15:43",
+      "answers": [
+        {
+          "text": "Simão cireneu",
+          "isCorrect": false
+        },
+        {
+          "text": "O centurião",
+          "isCorrect": false
+        },
+        {
+          "text": "Barrabás",
+          "isCorrect": false
+        },
+        {
+          "text": "José de Arimateia",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

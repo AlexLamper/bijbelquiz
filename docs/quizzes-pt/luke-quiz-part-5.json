@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Lucas 5: a pesca maravilhosa, a cura do leproso e do paralítico, o chamado de Levi e as parábolas do vinho novo.",
+  "slug": "luke-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde Jesus estava quando as multidões o comprimiam para ouvir a palavra de Deus?",
+      "explanation": "Jesus estava junto ao lago de Genesaré.",
+      "bibleReference": "Lucas 5:1",
+      "answers": [
+        {
+          "text": "Junto ao rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte das Oliveiras",
+          "isCorrect": false
+        },
+        {
+          "text": "No templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto ao lago de Genesaré",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu quando Simão lançou a rede, como Jesus mandou?",
+      "explanation": "Eles recolheram grande quantidade de peixes, e a rede estava se rompendo.",
+      "bibleReference": "Lucas 5:5-6",
+      "answers": [
+        {
+          "text": "Não pegaram nada, como na noite anterior",
+          "isCorrect": false
+        },
+        {
+          "text": "Pegaram muitos peixes, e a rede se rompia",
+          "isCorrect": true
+        },
+        {
+          "text": "A rede ficou presa no fundo do lago",
+          "isCorrect": false
+        },
+        {
+          "text": "Pegaram só um peixe grande, e nada mais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse a Simão depois da pesca?",
+      "explanation": "Jesus disse a Simão: \"Não temas, de agora em diante pescarás gente\".",
+      "bibleReference": "Lucas 5:10",
+      "answers": [
+        {
+          "text": "\"Não temas, de agora em diante pescarás gente\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Volta para casa e descansa um pouco\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Vende os barcos e dá aos pobres\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Lança a rede do outro lado do barco\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus respondeu ao leproso que disse \"se quiseres, podes me tornar limpo\"?",
+      "explanation": "Jesus estendeu a mão, tocou nele e disse: \"Quero; sê limpo\".",
+      "bibleReference": "Lucas 5:12-13",
+      "answers": [
+        {
+          "text": "\"Vai e lava-te no Jordão\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Espera a minha volta\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Quero; sê limpo\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Não posso te tocar\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como os homens levaram o paralítico diante de Jesus, por causa da multidão?",
+      "explanation": "Eles subiram ao telhado e baixaram o homem com o leito pelas telhas, para o meio do povo, diante de Jesus.",
+      "bibleReference": "Lucas 5:18-19",
+      "answers": [
+        {
+          "text": "Abriram uma passagem na multidão",
+          "isCorrect": false
+        },
+        {
+          "text": "Subiram ao telhado e o baixaram pelas telhas",
+          "isCorrect": true
+        },
+        {
+          "text": "Esperaram até a multidão ir embora",
+          "isCorrect": false
+        },
+        {
+          "text": "Levaram-no por uma porta lateral",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse ao paralítico ao ver a fé deles?",
+      "explanation": "Jesus disse ao homem: \"teus pecados são perdoados\".",
+      "bibleReference": "Lucas 5:20",
+      "answers": [
+        {
+          "text": "\"Vai e mostra-te ao sacerdote\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Tua fé é pequena\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Anda e não peques mais\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Teus pecados são perdoados\"",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que os escribas e os fariseus disseram que Jesus falava blasfêmias?",
+      "explanation": "Eles perguntaram quem pode perdoar pecados, senão só Deus.",
+      "bibleReference": "Lucas 5:21",
+      "answers": [
+        {
+          "text": "Porque só Deus pode perdoar pecados",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ele chamou Deus de Pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele tocou num morto",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele entrou no templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Levi estava sentado quando Jesus lhe disse \"Segue-me\"?",
+      "explanation": "Jesus viu um publicano chamado Levi sentado na coletoria de tributos e lhe disse: \"Segue-me\".",
+      "bibleReference": "Lucas 5:27",
+      "answers": [
+        {
+          "text": "Num barco junto ao lago",
+          "isCorrect": false
+        },
+        {
+          "text": "No templo de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Na coletoria de tributos",
+          "isCorrect": true
+        },
+        {
+          "text": "Na sinagoga da cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, quem precisa de médico?",
+      "explanation": "Jesus disse que os que estão sãos não precisam de médico, mas sim os que estão doentes.",
+      "bibleReference": "Lucas 5:31",
+      "answers": [
+        {
+          "text": "Os que estão sãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os justos de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Os escribas e fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que estão doentes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que acontece, segundo Jesus, se vinho novo for posto em odres velhos?",
+      "explanation": "Jesus disse que o vinho novo romperá os odres, e se derramará, e os odres serão destruídos.",
+      "bibleReference": "Lucas 5:37",
+      "answers": [
+        {
+          "text": "O vinho ficará ainda melhor",
+          "isCorrect": false
+        },
+        {
+          "text": "O vinho rompe os odres e se derrama",
+          "isCorrect": true
+        },
+        {
+          "text": "Os odres velhos ficarão novos",
+          "isCorrect": false
+        },
+        {
+          "text": "O vinho será guardado por mais tempo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

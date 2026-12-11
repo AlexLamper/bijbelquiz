@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Lucas 4: a tentação no deserto, o ensino em Nazaré, o homem com espírito imundo e as curas em Cafarnaum.",
+  "slug": "luke-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por quantos dias Jesus foi tentado pelo diabo no deserto?",
+      "explanation": "Jesus foi tentado pelo diabo por quarenta dias, e terminados eles, teve fome.",
+      "bibleReference": "Lucas 4:2",
+      "answers": [
+        {
+          "text": "Sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Doze dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o diabo disse a Jesus para fazer com a pedra?",
+      "explanation": "O diabo disse: \"diz a esta pedra que se transforme em pão\".",
+      "bibleReference": "Lucas 4:3",
+      "answers": [
+        {
+          "text": "Transformá-la em pão",
+          "isCorrect": true
+        },
+        {
+          "text": "Lançá-la ao Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Levá-la a Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Dividi-la entre os pobres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o diabo pôs Jesus para dizer \"lança-te daqui abaixo\"?",
+      "explanation": "O diabo o levou a Jerusalém e o pôs sobre a parte mais alta do templo.",
+      "bibleReference": "Lucas 4:9",
+      "answers": [
+        {
+          "text": "No alto de um monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Na torre da vinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Na beira do Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Na parte mais alta do templo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual livro foi dado a Jesus para ler na sinagoga de Nazaré?",
+      "explanation": "Foi-lhe dado o livro do profeta Isaías.",
+      "bibleReference": "Lucas 4:16-17",
+      "answers": [
+        {
+          "text": "O livro de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "O livro do profeta Isaías",
+          "isCorrect": true
+        },
+        {
+          "text": "O livro de Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "O livro dos Salmos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus leu que o Senhor o enviou a proclamar aos cativos?",
+      "explanation": "Jesus leu que o Senhor o enviou para proclamar liberdade aos cativos.",
+      "bibleReference": "Lucas 4:18-19",
+      "answers": [
+        {
+          "text": "Liberdade",
+          "isCorrect": true
+        },
+        {
+          "text": "Perdão de dívidas",
+          "isCorrect": false
+        },
+        {
+          "text": "Vingança",
+          "isCorrect": false
+        },
+        {
+          "text": "Paz com os inimigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse sobre o profeta na sua terra natal?",
+      "explanation": "Jesus disse que nenhum profeta é bem recebido na sua terra natal.",
+      "bibleReference": "Lucas 4:24",
+      "answers": [
+        {
+          "text": "Que ele é sempre ouvido pelos reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele fica rico com o seu dom",
+          "isCorrect": false
+        },
+        {
+          "text": "Que nenhum profeta é bem recebido lá",
+          "isCorrect": true
+        },
+        {
+          "text": "Que é honrado em todas as sinagogas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual leproso, no tempo de Eliseu, foi limpo?",
+      "explanation": "Jesus disse que, entre os muitos leprosos em Israel no tempo de Eliseu, nenhum foi limpo, a não ser Naamã, o sírio.",
+      "bibleReference": "Lucas 4:27",
+      "answers": [
+        {
+          "text": "Simão, o fariseu",
+          "isCorrect": false
+        },
+        {
+          "text": "Zacarias, o sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Levi, o publicano",
+          "isCorrect": false
+        },
+        {
+          "text": "Naamã, o sírio",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que fizeram os que estavam na sinagoga, cheios de ira, ao ouvir Jesus?",
+      "explanation": "Eles o expulsaram da cidade e o levaram ao topo do monte para dali o lançarem abaixo.",
+      "bibleReference": "Lucas 4:28-29",
+      "answers": [
+        {
+          "text": "Prenderam-no e o entregaram a Pilatos",
+          "isCorrect": false
+        },
+        {
+          "text": "Expulsaram-no da cidade para o lançar do monte",
+          "isCorrect": true
+        },
+        {
+          "text": "Pediram-lhe que ficasse em Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Fecharam o livro e saíram em silêncio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o espírito imundo chamou Jesus na sinagoga de Cafarnaum?",
+      "explanation": "O homem disse: \"Sei quem és: o Santo de Deus\".",
+      "bibleReference": "Lucas 4:33-34",
+      "answers": [
+        {
+          "text": "O Filho de Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "O profeta Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "O Santo de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "O Rei de Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a sogra de Simão fez depois que Jesus repreendeu a febre?",
+      "explanation": "A febre a deixou, e ela imediatamente se levantou e começou a servi-los.",
+      "bibleReference": "Lucas 4:38-39",
+      "answers": [
+        {
+          "text": "Levantou-se e começou a servi-los",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltou para a cama, ainda com febre",
+          "isCorrect": false
+        },
+        {
+          "text": "Saiu para a sinagoga com Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi contar aos vizinhos o que viu",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

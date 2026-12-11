@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Lucas 3: a pregação de João Batista, o batismo de Jesus e a genealogia de Jesus.",
+  "slug": "luke-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quem veio a palavra de Deus no deserto?",
+      "explanation": "A palavra de Deus veio a João, filho de Zacarias, no deserto.",
+      "bibleReference": "Lucas 3:2",
+      "answers": [
+        {
+          "text": "A Anás, o sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "A João, filho de Zacarias",
+          "isCorrect": true
+        },
+        {
+          "text": "A Caifás, o sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "A Tibério César, o imperador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era o governador da Judeia, segundo o começo do capítulo?",
+      "explanation": "O capítulo diz que Pôncio Pilatos era o governador da Judeia.",
+      "bibleReference": "Lucas 3:1",
+      "answers": [
+        {
+          "text": "Herodes, o tetrarca",
+          "isCorrect": false
+        },
+        {
+          "text": "Filipe, o tetrarca",
+          "isCorrect": false
+        },
+        {
+          "text": "Lisânias, o tetrarca",
+          "isCorrect": false
+        },
+        {
+          "text": "Pôncio Pilatos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual profeta é citado como o que escreveu \"Voz do que clama no deserto\"?",
+      "explanation": "O texto diz que isso está escrito no livro das palavras do profeta Isaías.",
+      "bibleReference": "Lucas 3:4",
+      "answers": [
+        {
+          "text": "Daniel",
+          "isCorrect": false
+        },
+        {
+          "text": "Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaías",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De onde João disse que Deus pode produzir filhos a Abraão?",
+      "explanation": "João disse que até destas pedras Deus pode produzir filhos a Abraão.",
+      "bibleReference": "Lucas 3:8",
+      "answers": [
+        {
+          "text": "Destas pedras",
+          "isCorrect": true
+        },
+        {
+          "text": "Da água do Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Do pó do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Das árvores à margem do rio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que João disse que deve fazer quem tem duas túnicas?",
+      "explanation": "João respondeu que quem tiver duas túnicas reparta com quem não tem.",
+      "bibleReference": "Lucas 3:10-11",
+      "answers": [
+        {
+          "text": "Guardá-las para o inverno",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferecê-las no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendê-las aos publicanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Repartir com quem não tem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que João disse aos soldados que perguntaram o que deviam fazer?",
+      "explanation": "João disse aos soldados: não maltratem nem defraudem a ninguém e contentem-se com os seus salários.",
+      "bibleReference": "Lucas 3:14",
+      "answers": [
+        {
+          "text": "Deixar as armas e sair do exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Não maltratar ninguém e viver do salário",
+          "isCorrect": true
+        },
+        {
+          "text": "Cobrar mais do que lhes era ordenado",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedir dinheiro ao povo em troca de paz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que João disse que aquele que vem mais poderoso batizará?",
+      "explanation": "João disse que aquele que vem depois dele batizará com o Espírito Santo e com fogo.",
+      "bibleReference": "Lucas 3:16",
+      "answers": [
+        {
+          "text": "Somente com a água do Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Com óleo e vinho do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o Espírito Santo e com fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Com o sangue dos sacrifícios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que maldade Herodes acrescentou a todas as outras que havia feito?",
+      "explanation": "Herodes acrescentou a todas as maldades esta: encarcerou João na prisão.",
+      "bibleReference": "Lucas 3:19-20",
+      "answers": [
+        {
+          "text": "Encarcerou João na prisão",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandou matar os meninos de Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Destruiu o templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Expulsou os fariseus da Galileia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que forma o Espírito Santo desceu sobre Jesus quando ele foi batizado?",
+      "explanation": "O Espírito Santo desceu sobre ele em forma corpórea, como pomba.",
+      "bibleReference": "Lucas 3:22",
+      "answers": [
+        {
+          "text": "Como fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como pomba",
+          "isCorrect": true
+        },
+        {
+          "text": "Como vento forte",
+          "isCorrect": false
+        },
+        {
+          "text": "Como uma nuvem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Nesta genealogia, de quem Davi aparece como filho?",
+      "explanation": "Na genealogia, Davi aparece como filho de Jessé.",
+      "bibleReference": "Lucas 3:31-32",
+      "answers": [
+        {
+          "text": "De Jacó",
+          "isCorrect": false
+        },
+        {
+          "text": "De Isaque",
+          "isCorrect": false
+        },
+        {
+          "text": "De Noé",
+          "isCorrect": false
+        },
+        {
+          "text": "De Jessé",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

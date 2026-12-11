@@ -1,0 +1,242 @@
+{
+  "title": "Marcos Quiz bíblico - Capítulo 16",
+  "description": "Dez perguntas sobre Marcos 16: as mulheres no sepulcro, a ressurreição de Jesus, as aparições e a ordem de pregar o Evangelho.",
+  "slug": "mark-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Maria Madalena, Maria mãe de Tiago e Salomé compraram depois do sábado?",
+      "explanation": "Elas compraram especiarias para ir ungir Jesus.",
+      "bibleReference": "Marcos 16:1",
+      "answers": [
+        {
+          "text": "Panos de linho",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinho com mirra",
+          "isCorrect": false
+        },
+        {
+          "text": "Especiarias",
+          "isCorrect": true
+        },
+        {
+          "text": "Pão e peixes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que as mulheres diziam umas às outras a caminho do sepulcro?",
+      "explanation": "Elas diziam: \"Quem rolará para nós a pedra da porta do sepulcro?\"",
+      "bibleReference": "Marcos 16:3",
+      "answers": [
+        {
+          "text": "Quem rolaria a pedra da porta do sepulcro",
+          "isCorrect": true
+        },
+        {
+          "text": "Quem guardaria o sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem avisaria os discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem as acompanharia à Galileia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que elas viram ao entrar no sepulcro?",
+      "explanation": "Elas viram um rapaz sentado à direita, vestido com uma roupa comprida branca.",
+      "bibleReference": "Marcos 16:5",
+      "answers": [
+        {
+          "text": "Dois soldados dormindo ali",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro sentado, chorando",
+          "isCorrect": false
+        },
+        {
+          "text": "Um sacerdote com incenso",
+          "isCorrect": false
+        },
+        {
+          "text": "Um rapaz vestido de branco",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o rapaz disse sobre Jesus?",
+      "explanation": "O rapaz disse que Jesus Nazareno, o crucificado, já ressuscitou e não está ali.",
+      "bibleReference": "Marcos 16:6",
+      "answers": [
+        {
+          "text": "Que ele estava dormindo no sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele ressuscitou e não estava ali",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele havia sido levado pelos discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele voltaria em três dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde o rapaz disse que Jesus iria adiante dos discípulos?",
+      "explanation": "O rapaz disse que Jesus vai adiante deles para a Galileia, onde o veriam.",
+      "bibleReference": "Marcos 16:7",
+      "answers": [
+        {
+          "text": "Para a Galileia",
+          "isCorrect": true
+        },
+        {
+          "text": "Para Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Betânia",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o monte das Oliveiras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que as mulheres fizeram depois de ouvir o rapaz?",
+      "explanation": "Elas saíram apressadamente e fugiram do sepulcro, e não disseram nada a ninguém, porque tinham medo.",
+      "bibleReference": "Marcos 16:8",
+      "answers": [
+        {
+          "text": "Contaram tudo aos onze imediatamente",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficaram esperando no sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugiram e não disseram nada a ninguém",
+          "isCorrect": true
+        },
+        {
+          "text": "Foram procurar Pilatos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Jesus apareceu primeiro depois de ressuscitar?",
+      "explanation": "Jesus apareceu primeiramente a Maria Madalena, da qual havia expulsado sete demônios.",
+      "bibleReference": "Marcos 16:9",
+      "answers": [
+        {
+          "text": "A Pedro e aos onze",
+          "isCorrect": false
+        },
+        {
+          "text": "A Maria, mãe de Tiago",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos onze, sentados juntos",
+          "isCorrect": false
+        },
+        {
+          "text": "A Maria Madalena",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus repreendeu os onze quando lhes apareceu?",
+      "explanation": "Jesus repreendeu a incredulidade e a dureza de coração deles, por não terem crido nos que já o haviam visto ressuscitado.",
+      "bibleReference": "Marcos 16:14",
+      "answers": [
+        {
+          "text": "Por terem deixado Maria Madalena sozinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Por não terem crido em quem o viu",
+          "isCorrect": true
+        },
+        {
+          "text": "Por terem voltado para a Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Por não terem rolado a pedra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual ordem Jesus deu aos onze?",
+      "explanation": "Jesus disse: \"Ide por todo o mundo, pregai o Evangelho a toda criatura\".",
+      "bibleReference": "Marcos 16:15",
+      "answers": [
+        {
+          "text": "Ficar em Jerusalém e esperar",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltar para a Galileia e pescar",
+          "isCorrect": false
+        },
+        {
+          "text": "Pregar o Evangelho a toda criatura",
+          "isCorrect": true
+        },
+        {
+          "text": "Reconstruir o templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com o Senhor depois de falar com os discípulos?",
+      "explanation": "O Senhor foi recebido acima no céu e sentou-se à direita de Deus.",
+      "bibleReference": "Marcos 16:19",
+      "answers": [
+        {
+          "text": "Foi recebido no céu, à direita de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltou para a Galileia com os discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou no monte das Oliveiras com eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi levado de volta ao sepulcro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

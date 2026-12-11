@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre Lucas 6: o sábado, a escolha dos doze apóstolos, as bem-aventuranças, o amor aos inimigos e as duas casas.",
+  "slug": "luke-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que os discípulos faziam quando passaram pelas plantações?",
+      "explanation": "Os discípulos iam arrancando espigas e comiam, debulhando-as com as mãos.",
+      "bibleReference": "Lucas 6:1",
+      "answers": [
+        {
+          "text": "Arrancavam espigas e as comiam",
+          "isCorrect": true
+        },
+        {
+          "text": "Colhiam uvas na vinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Apanhavam peixes no lago",
+          "isCorrect": false
+        },
+        {
+          "text": "Colhiam figos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que pães Jesus disse que Davi comeu na casa de Deus?",
+      "explanation": "Jesus disse que Davi tomou e comeu os pães da apresentação.",
+      "bibleReference": "Lucas 6:3-4",
+      "answers": [
+        {
+          "text": "Os pães sem fermento",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pães de cevada",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pães da apresentação",
+          "isCorrect": true
+        },
+        {
+          "text": "Os pães da Páscoa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual mão estava definhada no homem que estava na sinagoga?",
+      "explanation": "Havia ali um homem que tinha a mão direita definhada.",
+      "bibleReference": "Lucas 6:6",
+      "answers": [
+        {
+          "text": "A mão esquerda",
+          "isCorrect": false
+        },
+        {
+          "text": "A mão direita",
+          "isCorrect": true
+        },
+        {
+          "text": "O pé direito",
+          "isCorrect": false
+        },
+        {
+          "text": "O braço esquerdo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus fez durante a noite antes de escolher os doze?",
+      "explanation": "Jesus foi ao monte para orar e passou a noite orando a Deus.",
+      "bibleReference": "Lucas 6:12",
+      "answers": [
+        {
+          "text": "Ensinou as multidões",
+          "isCorrect": false
+        },
+        {
+          "text": "Curou os enfermos",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuou na sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Passou a noite orando a Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que nome Jesus deu a Simão ao escolher os apóstolos?",
+      "explanation": "O texto diz: \"Simão, a quem também chamou de Pedro\".",
+      "bibleReference": "Lucas 6:14",
+      "answers": [
+        {
+          "text": "Tomé",
+          "isCorrect": false
+        },
+        {
+          "text": "Filipe",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro",
+          "isCorrect": true
+        },
+        {
+          "text": "Mateus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, de quem é o Reino de Deus?",
+      "explanation": "Jesus disse: \"Benditos sois vós, os pobres, porque o Reino de Deus é vosso\".",
+      "bibleReference": "Lucas 6:20",
+      "answers": [
+        {
+          "text": "Dos pobres",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos escribas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus mandou fazer aos que o ouviam, a respeito dos inimigos?",
+      "explanation": "Jesus disse: \"amai os vossos inimigos; fazei bem aos que vos odeiam\".",
+      "bibleReference": "Lucas 6:27",
+      "answers": [
+        {
+          "text": "Evitá-los e não lhes falar",
+          "isCorrect": false
+        },
+        {
+          "text": "Amá-los e fazer bem aos que os odeiam",
+          "isCorrect": true
+        },
+        {
+          "text": "Reuni-los diante dos juízes",
+          "isCorrect": false
+        },
+        {
+          "text": "Tratá-los como eles nos tratam",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que acontece a quem não julga?",
+      "explanation": "Jesus disse: \"Não julgueis, e não sereis julgados\".",
+      "bibleReference": "Lucas 6:37",
+      "answers": [
+        {
+          "text": "Será elogiado por todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Será chamado de justo",
+          "isCorrect": false
+        },
+        {
+          "text": "Será dado como exemplo",
+          "isCorrect": false
+        },
+        {
+          "text": "Não será julgado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que há no olho do hipócrita, enquanto ele repara no cisco do irmão?",
+      "explanation": "Jesus perguntou por que ele não enxerga a trave que está no seu próprio olho.",
+      "bibleReference": "Lucas 6:41-42",
+      "answers": [
+        {
+          "text": "Uma trave",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma lasca de ferro",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma folha seca",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Sobre o que o homem construiu a casa que a enchente não pôde abalar?",
+      "explanation": "O homem cavou fundo e pôs o fundamento sobre a rocha, e por isso a corrente não pôde abalar a casa.",
+      "bibleReference": "Lucas 6:48",
+      "answers": [
+        {
+          "text": "Sobre a areia",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre um monte alto",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre a rocha",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre troncos de árvores",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
