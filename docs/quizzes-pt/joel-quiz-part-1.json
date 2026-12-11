@@ -1,0 +1,242 @@
+{
+  "title": "Joel Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Joel 1: a praga de gafanhotos, a terra devastada e o chamado ao jejum e ao clamor.",
+  "slug": "joel-quiz-part-1",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem era o pai de Joel, segundo o versículo 1?",
+      "explanation": "O versículo diz que a palavra do SENHOR veio a Joel, filho de Petuel.",
+      "bibleReference": "Joel 1:1",
+      "answers": [
+        {
+          "text": "Zacarias",
+          "isCorrect": false
+        },
+        {
+          "text": "Hilquias",
+          "isCorrect": false
+        },
+        {
+          "text": "Petuel",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedaías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual gafanhoto comeu o que restou do gafanhoto cortador, segundo o versículo 4?",
+      "explanation": "O versículo diz que o que restou do cortador o gafanhoto comedor comeu.",
+      "bibleReference": "Joel 1:4",
+      "answers": [
+        {
+          "text": "O gafanhoto comedor",
+          "isCorrect": true
+        },
+        {
+          "text": "O gafanhoto devorador",
+          "isCorrect": false
+        },
+        {
+          "text": "O gafanhoto destruidor",
+          "isCorrect": false
+        },
+        {
+          "text": "O gafanhoto voador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os que bebem vinho devem chorar, segundo o versículo 5?",
+      "explanation": "O versículo manda chorar por causa do suco de uva, que foi tirado de sua boca.",
+      "bibleReference": "Joel 1:5",
+      "answers": [
+        {
+          "text": "Porque a casa do SENHOR foi queimada",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o gado morreu",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o rei foi levado cativo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o suco de uva foi tirado de sua boca",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Os dentes da nação que subiu sobre a terra são como os dentes de qual animal?",
+      "explanation": "O versículo diz que seus dentes são dentes de leão e que têm presas de leoa.",
+      "bibleReference": "Joel 1:6",
+      "answers": [
+        {
+          "text": "De urso",
+          "isCorrect": false
+        },
+        {
+          "text": "De leão",
+          "isCorrect": true
+        },
+        {
+          "text": "De lobo",
+          "isCorrect": false
+        },
+        {
+          "text": "De leopardo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a nação devastou, segundo o versículo 7?",
+      "explanation": "O versículo diz que ela assolou a videira e devastou a figueira.",
+      "bibleReference": "Joel 1:7",
+      "answers": [
+        {
+          "text": "Os cedros e os carvalhos",
+          "isCorrect": false
+        },
+        {
+          "text": "A videira e a figueira",
+          "isCorrect": true
+        },
+        {
+          "text": "Os muros e as torres",
+          "isCorrect": false
+        },
+        {
+          "text": "Os campos de linho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que está vestida a virgem que chora pelo marido de sua juventude, no versículo 8?",
+      "explanation": "O versículo manda chorar como a virgem vestida de saco.",
+      "bibleReference": "Joel 1:8",
+      "answers": [
+        {
+          "text": "De linho fino",
+          "isCorrect": false
+        },
+        {
+          "text": "De púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "De branco",
+          "isCorrect": false
+        },
+        {
+          "text": "De saco",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que se acabou da casa do SENHOR, segundo o versículo 9?",
+      "explanation": "O versículo diz que as ofertas de cereais e de bebidas se acabaram da casa do SENHOR.",
+      "bibleReference": "Joel 1:9",
+      "answers": [
+        {
+          "text": "As ofertas de cereais e de bebidas",
+          "isCorrect": true
+        },
+        {
+          "text": "Os cânticos e os louvores",
+          "isCorrect": false
+        },
+        {
+          "text": "As festas do ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Os serviços dos porteiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o versículo 14 manda santificar?",
+      "explanation": "O versículo manda santificar um jejum e convocar uma reunião solene.",
+      "bibleReference": "Joel 1:14",
+      "answers": [
+        {
+          "text": "Um sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma colheita",
+          "isCorrect": false
+        },
+        {
+          "text": "Um jejum",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o versículo 15 diz que está perto?",
+      "explanation": "O versículo diz que perto está o dia do SENHOR.",
+      "bibleReference": "Joel 1:15",
+      "answers": [
+        {
+          "text": "A volta da chuva",
+          "isCorrect": false
+        },
+        {
+          "text": "O fim da praga",
+          "isCorrect": false
+        },
+        {
+          "text": "A festa da colheita",
+          "isCorrect": false
+        },
+        {
+          "text": "O dia do SENHOR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que o gado geme, segundo o versículo 18?",
+      "explanation": "O versículo diz que as manadas estão confusas porque não têm pasto.",
+      "bibleReference": "Joel 1:18",
+      "answers": [
+        {
+          "text": "Porque não tem pasto",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque foi levado ao cativeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os lobos os atacaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o pastor morreu",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Joel Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Joel 2: o dia do SENHOR, o chamado à conversão, a restauração e o derramar do Espírito.",
+  "slug": "joel-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde se deve tocar a trombeta, segundo o versículo 1?",
+      "explanation": "O versículo manda tocar a trombeta em Sião e alertar em alta voz no santo monte.",
+      "bibleReference": "Joel 2:1",
+      "answers": [
+        {
+          "text": "Em Betel",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "No Carmelo",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Sião",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como é a terra adiante do povo grande e poderoso, segundo o versículo 3?",
+      "explanation": "O versículo diz que a terra adiante dele é como o jardim do Éden, mas atrás dele como deserto devastado.",
+      "bibleReference": "Joel 2:3",
+      "answers": [
+        {
+          "text": "Como um campo de trigo maduro",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o jardim do Éden",
+          "isCorrect": true
+        },
+        {
+          "text": "Como um vale de águas",
+          "isCorrect": false
+        },
+        {
+          "text": "Como uma floresta densa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem deve sair de seu cômodo, segundo o versículo 16?",
+      "explanation": "O versículo diz que o noivo deve sair de seu cômodo e a noiva de seu quarto.",
+      "bibleReference": "Joel 2:16",
+      "answers": [
+        {
+          "text": "O noivo",
+          "isCorrect": true
+        },
+        {
+          "text": "O rei",
+          "isCorrect": false
+        },
+        {
+          "text": "O sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "O lavrador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o versículo 13 manda rasgar?",
+      "explanation": "O versículo manda rasgar o coração, e não as vestes.",
+      "bibleReference": "Joel 2:13",
+      "answers": [
+        {
+          "text": "As vestes, e não o coração",
+          "isCorrect": false
+        },
+        {
+          "text": "O saco de luto",
+          "isCorrect": false
+        },
+        {
+          "text": "O coração, e não as vestes",
+          "isCorrect": true
+        },
+        {
+          "text": "As cortinas do templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde os sacerdotes devem chorar, segundo o versículo 17?",
+      "explanation": "O versículo diz que os sacerdotes chorem entre o pórtico e o altar.",
+      "bibleReference": "Joel 2:17",
+      "answers": [
+        {
+          "text": "Diante da arca no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas portas de toda a cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre o pórtico e o altar",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre os montes ao redor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR diz que envia ao povo, no versículo 19?",
+      "explanation": "O SENHOR diz: Eis que eu vos envio pão, suco de uva e azeite.",
+      "bibleReference": "Joel 2:19",
+      "answers": [
+        {
+          "text": "Pão, suco de uva e azeite",
+          "isCorrect": true
+        },
+        {
+          "text": "Carne, peixe e sal",
+          "isCorrect": false
+        },
+        {
+          "text": "Leite, mel e figos",
+          "isCorrect": false
+        },
+        {
+          "text": "Maná, água e mel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR fará descer sobre os filhos de Sião, segundo o versículo 23?",
+      "explanation": "O versículo diz que ele fará descer as primeiras e últimas chuvas do ano.",
+      "bibleReference": "Joel 2:23",
+      "answers": [
+        {
+          "text": "Fogo do céu sobre seus inimigos",
+          "isCorrect": false
+        },
+        {
+          "text": "As primeiras e as últimas chuvas",
+          "isCorrect": true
+        },
+        {
+          "text": "Granizo sobre os campos",
+          "isCorrect": false
+        },
+        {
+          "text": "Orvalho e geada de manhã",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quais anos o SENHOR promete restituir, segundo o versículo 25?",
+      "explanation": "O SENHOR promete restituir os anos em que comeram o cortador, o comedor, o devorador e o destruidor.",
+      "bibleReference": "Joel 2:25",
+      "answers": [
+        {
+          "text": "Os anos de cativeiro no Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anos de paz do reinado do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anos de peregrinação no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anos comidos pelo cortador e pelos outros",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR diz que derramará sobre toda carne, no versículo 28?",
+      "explanation": "O SENHOR diz que derramará seu Espírito sobre toda carne.",
+      "bibleReference": "Joel 2:28",
+      "answers": [
+        {
+          "text": "Seu Espírito",
+          "isCorrect": true
+        },
+        {
+          "text": "Sua ira",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua glória",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu orvalho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem será salvo, segundo o versículo 32?",
+      "explanation": "O versículo diz que todo aquele que invocar o nome do SENHOR será salvo.",
+      "bibleReference": "Joel 2:32",
+      "answers": [
+        {
+          "text": "Todo aquele que oferecer holocaustos",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo aquele que invocar o nome do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "Todo aquele que habitar em Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo aquele que guardar o jejum",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
