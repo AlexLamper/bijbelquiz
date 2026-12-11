@@ -1,0 +1,242 @@
+{
+  "title": "Ezequiel Quiz bíblico - Capítulo 40",
+  "description": "Dez perguntas sobre Ezequiel 40: a visão do novo templo: o homem com a cana de medir, as portas, os átrios e as câmaras dos sacerdotes.",
+  "slug": "ezekiel-quiz-part-40",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Em que ano do cativeiro a mão do SENHOR veio sobre Ezequiel e o levou à terra de Israel?",
+      "explanation": "O texto diz que foi no vigésimo quinto ano do cativeiro que a mão do SENHOR veio sobre ele e o levou.",
+      "bibleReference": "Ezequiel 40:1",
+      "answers": [
+        {
+          "text": "No sétimo ano",
+          "isCorrect": false
+        },
+        {
+          "text": "No décimo segundo ano",
+          "isCorrect": false
+        },
+        {
+          "text": "No quadragésimo ano",
+          "isCorrect": false
+        },
+        {
+          "text": "No vigésimo quinto ano",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual era a aparência do homem que estava em pé à porta, com um cordel de linho e uma cana de medir?",
+      "explanation": "Ezequiel viu um homem cuja aparência era como a aparência de bronze, com um cordel de linho e uma cana de medir na mão.",
+      "bibleReference": "Ezequiel 40:3",
+      "answers": [
+        {
+          "text": "Como a aparência de bronze",
+          "isCorrect": true
+        },
+        {
+          "text": "Como a aparência de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a aparência de fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a aparência de neve",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos côvados tinha a cana de medir na mão do homem?",
+      "explanation": "O texto diz que a cana de medir tinha seis côvados, cada um de um côvado e um palmo.",
+      "bibleReference": "Ezequiel 40:5",
+      "answers": [
+        {
+          "text": "Três côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis côvados",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez côvados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quantos degraus se subia à porta do norte do átrio exterior?",
+      "explanation": "O texto diz que subiam à porta do norte por sete degraus, e seus alpendres ficavam diante deles.",
+      "bibleReference": "Ezequiel 40:22",
+      "answers": [
+        {
+          "text": "Por três degraus",
+          "isCorrect": false
+        },
+        {
+          "text": "Por sete degraus",
+          "isCorrect": true
+        },
+        {
+          "text": "Por doze degraus",
+          "isCorrect": false
+        },
+        {
+          "text": "Por vinte degraus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que havia nos pilares ao redor da porta, além das janelas estreitas?",
+      "explanation": "O texto diz que havia janelas estreitas ao redor e que em cada poste havia palmeiras.",
+      "bibleReference": "Ezequiel 40:16",
+      "answers": [
+        {
+          "text": "Leões de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Palmeiras",
+          "isCorrect": true
+        },
+        {
+          "text": "Querubins de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Romãs entalhadas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas câmaras havia no pavimento do átrio exterior?",
+      "explanation": "Ezequiel viu câmaras e um pavimento feito no pátio ao redor, e trinta câmaras havia naquele pavimento.",
+      "bibleReference": "Ezequiel 40:17",
+      "answers": [
+        {
+          "text": "Doze",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para que serviam as mesas no pórtico da porta do norte?",
+      "explanation": "O texto diz que, no pórtico da porta, as mesas serviam para degolar o holocausto, o sacrifício pelo pecado e o sacrifício pela culpa.",
+      "bibleReference": "Ezequiel 40:39",
+      "answers": [
+        {
+          "text": "Para degolar o holocausto e os sacrifícios pelo pecado e pela culpa",
+          "isCorrect": true
+        },
+        {
+          "text": "Para guardar os utensílios de prata e de ouro do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para as refeições dos cantores e dos porteiros do átrio",
+          "isCorrect": false
+        },
+        {
+          "text": "Para expor pães aos visitantes que chegavam de longe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem tem a guarda do altar, segundo a câmara que estava voltada para o norte?",
+      "explanation": "O texto diz que a câmara voltada para o norte é para os sacerdotes que têm a guarda do altar, os filhos de Zadoque.",
+      "bibleReference": "Ezequiel 40:46",
+      "answers": [
+        {
+          "text": "Os cantores do pátio de dentro",
+          "isCorrect": false
+        },
+        {
+          "text": "Os príncipes de Israel e seus filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes, filhos de Zadoque",
+          "isCorrect": true
+        },
+        {
+          "text": "Os homens da tribo de Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que medida tinha o pátio, com o altar diante do templo?",
+      "explanation": "O homem mediu o pátio: cem côvados de comprimento e cem de largura, quadrado, e o altar estava diante do templo.",
+      "bibleReference": "Ezequiel 40:47",
+      "answers": [
+        {
+          "text": "Cinquenta côvados de comprimento e cinquenta de largura",
+          "isCorrect": false
+        },
+        {
+          "text": "Duzentos côvados de comprimento e duzentos de largura",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e cinco côvados de comprimento e vinte e cinco de largura",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem côvados de comprimento e cem de largura, quadrado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual era a largura do pórtico do templo?",
+      "explanation": "O homem disse que o comprimento do pórtico era de vinte côvados e a largura de onze côvados.",
+      "bibleReference": "Ezequiel 40:49",
+      "answers": [
+        {
+          "text": "Onze côvados",
+          "isCorrect": true
+        },
+        {
+          "text": "Oito côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinze côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta côvados",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
