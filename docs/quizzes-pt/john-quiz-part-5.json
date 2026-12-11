@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre João 5: o tanque de Betesda, o homem enfermo há trinta e oito anos e o testemunho sobre o Filho.",
+  "slug": "john-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Como se chamava em hebraico o tanque junto à porta das ovelhas?",
+      "explanation": "O texto diz que em Jerusalém, junto à porta das ovelhas, há um tanque que em hebraico se chama Betesda.",
+      "bibleReference": "João 5:2",
+      "answers": [
+        {
+          "text": "Siloé",
+          "isCorrect": false
+        },
+        {
+          "text": "Betábara",
+          "isCorrect": false
+        },
+        {
+          "text": "Enom",
+          "isCorrect": false
+        },
+        {
+          "text": "Betesda",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Há quantos anos aquele homem estava enfermo?",
+      "explanation": "O texto diz que ali estava um homem que havia trinta e oito anos estava enfermo.",
+      "bibleReference": "João 5:5",
+      "answers": [
+        {
+          "text": "Trinta e três",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta e oito",
+          "isCorrect": true
+        },
+        {
+          "text": "Vinte e oito",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta e oito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o homem enfermo não conseguia entrar no tanque quando a água se agitava?",
+      "explanation": "Ele disse que não tinha ninguém que o pusesse no tanque, e que outro descia antes dele.",
+      "bibleReference": "João 5:7",
+      "answers": [
+        {
+          "text": "Ninguém o punha no tanque, e outro descia antes dele",
+          "isCorrect": true
+        },
+        {
+          "text": "O tanque estava vazio naquele dia",
+          "isCorrect": false
+        },
+        {
+          "text": "As portas do tanque estavam fechadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele tinha medo da água do tanque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse ao homem enfermo para ele fazer?",
+      "explanation": "Jesus disse: Levanta-te, toma teu leito, e anda.",
+      "bibleReference": "João 5:8",
+      "answers": [
+        {
+          "text": "Lava-te no tanque",
+          "isCorrect": false
+        },
+        {
+          "text": "Vai mostrar-te ao sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Levanta-te, toma teu leito, e anda",
+          "isCorrect": true
+        },
+        {
+          "text": "Teus pecados te são perdoados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Jesus achou aquele homem depois da cura?",
+      "explanation": "O texto diz que depois Jesus o achou no Templo e lhe disse para não pecar mais.",
+      "bibleReference": "João 5:14",
+      "answers": [
+        {
+          "text": "No tanque",
+          "isCorrect": false
+        },
+        {
+          "text": "Na sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Em sua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "No Templo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Além de ele fazer essas coisas no sábado, por que os judeus procuravam ainda mais matar Jesus?",
+      "explanation": "O texto diz que ele dizia que Deus era seu próprio Pai, fazendo-se igual a Deus.",
+      "bibleReference": "João 5:16-18",
+      "answers": [
+        {
+          "text": "Porque dizia que destruiria o Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque dizia que Deus era seu próprio Pai",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque se recusava a pagar tributo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque se chamava rei dos judeus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o Pai deu todo o juízo?",
+      "explanation": "Jesus disse que o Pai a ninguém julga, mas deu todo o juízo ao Filho.",
+      "bibleReference": "João 5:22",
+      "answers": [
+        {
+          "text": "Ao Filho",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos escribas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que tem aquele que ouve a palavra de Jesus e crê em quem o enviou?",
+      "explanation": "Jesus disse que quem ouve sua palavra e crê naquele que o enviou tem vida eterna e passou da morte para a vida.",
+      "bibleReference": "João 5:24",
+      "answers": [
+        {
+          "text": "Poder para fazer juízo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um lugar no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Vida eterna",
+          "isCorrect": true
+        },
+        {
+          "text": "A honra dos homens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus descreveu João?",
+      "explanation": "Jesus disse que João era uma lâmpada ardente e brilhante.",
+      "bibleReference": "João 5:33-35",
+      "answers": [
+        {
+          "text": "Uma estrela brilhante da manhã",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pastor fiel de ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma porta aberta no muro",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma lâmpada ardente e brilhante",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem Jesus disse que acusava os judeus diante do Pai?",
+      "explanation": "Jesus disse que quem os acusava era Moisés, em quem eles esperavam.",
+      "bibleReference": "João 5:45",
+      "answers": [
+        {
+          "text": "João",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Os escribas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

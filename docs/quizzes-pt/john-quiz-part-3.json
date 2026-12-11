@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre João 3: Nicodemos, o novo nascimento, João 3:16 e o testemunho de João sobre Jesus.",
+  "slug": "john-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quando Nicodemos foi até Jesus?",
+      "explanation": "O texto diz que Nicodemos, homem dos fariseus e chefe dos judeus, veio a Jesus de noite.",
+      "bibleReference": "João 3:1-2",
+      "answers": [
+        {
+          "text": "Ao meio-dia",
+          "isCorrect": false
+        },
+        {
+          "text": "De noite",
+          "isCorrect": true
+        },
+        {
+          "text": "De madrugada",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao entardecer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que é preciso para ver o Reino de Deus?",
+      "explanation": "Jesus disse que aquele que não voltar a nascer não pode ver o Reino de Deus.",
+      "bibleReference": "João 3:3",
+      "answers": [
+        {
+          "text": "Guardar toda a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser batizado por João",
+          "isCorrect": false
+        },
+        {
+          "text": "Vender tudo o que se tem",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltar a nascer",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que Jesus comparou todo aquele que é nascido do Espírito?",
+      "explanation": "Jesus disse que o vento sopra onde quer, e que assim é todo aquele que é nascido do Espírito.",
+      "bibleReference": "João 3:8",
+      "answers": [
+        {
+          "text": "Com o vento",
+          "isCorrect": true
+        },
+        {
+          "text": "Com a água",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a luz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés levantou no deserto, segundo Jesus?",
+      "explanation": "Jesus disse que, como Moisés levantou a serpente no deserto, assim deve o Filho do homem ser levantado.",
+      "bibleReference": "João 3:14",
+      "answers": [
+        {
+          "text": "Um cajado",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma bandeira",
+          "isCorrect": false
+        },
+        {
+          "text": "A serpente",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma pedra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deus fez porque amou o mundo de tal maneira?",
+      "explanation": "O texto diz que Deus amou o mundo de tal maneira que deu o seu Filho unigênito.",
+      "bibleReference": "João 3:16",
+      "answers": [
+        {
+          "text": "Mandou anjos ao mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Deu a Lei por meio de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviou profetas a Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Deu o seu Filho unigênito",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que, segundo Jesus, as pessoas amaram mais as trevas que a luz?",
+      "explanation": "O texto diz que a luz veio ao mundo, e as pessoas amaram mais as trevas porque suas obras eram más.",
+      "bibleReference": "João 3:19",
+      "answers": [
+        {
+          "text": "Porque não conheciam a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque suas obras eram más",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque a luz era fraca",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque seguiam falsos profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que João batizava em Enom, junto a Salim?",
+      "explanation": "O texto diz que João batizava ali porque havia muitas águas.",
+      "bibleReference": "João 3:23",
+      "answers": [
+        {
+          "text": "Porque havia ali muitas águas",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque era perto de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque fugia dos fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Jesus tinha mandado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que João disse sobre Jesus e sobre si mesmo?",
+      "explanation": "João disse: A ele convém crescer, porém a mim diminuir.",
+      "bibleReference": "João 3:30",
+      "answers": [
+        {
+          "text": "Ele é maior do que Moisés e Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Eu sou a luz que veio ao mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "A ele convém crescer, porém a mim diminuir",
+          "isCorrect": true
+        },
+        {
+          "text": "Eu devo reinar sobre todo Israel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Pai deu em sua mão ao Filho, a quem ama?",
+      "explanation": "O texto diz que o Pai ama o Filho e deu em sua mão todas as coisas.",
+      "bibleReference": "João 3:35",
+      "answers": [
+        {
+          "text": "Apenas a terra da Judeia",
+          "isCorrect": false
+        },
+        {
+          "text": "As chaves do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "O reino de Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Todas as coisas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que continua sobre aquele que é desobediente ao Filho?",
+      "explanation": "O texto diz que quem é desobediente ao Filho não verá a vida, mas a ira de Deus continua sobre ele.",
+      "bibleReference": "João 3:36",
+      "answers": [
+        {
+          "text": "A vida eterna",
+          "isCorrect": false
+        },
+        {
+          "text": "A ira de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "O Espírito sem medida",
+          "isCorrect": false
+        },
+        {
+          "text": "A honra dos fariseus",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

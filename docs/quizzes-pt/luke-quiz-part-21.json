@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 21",
+  "description": "Dez perguntas sobre Lucas 21: a oferta da viúva pobre, o fim do templo, os sinais dos tempos e a parábola da figueira.",
+  "slug": "luke-quiz-part-21",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que a pobre viúva lançou na arca do tesouro do templo?",
+      "explanation": "Jesus viu uma pobre viúva lançar ali duas pequenas moedas.",
+      "bibleReference": "Lucas 21:1-2",
+      "answers": [
+        {
+          "text": "Cinco moedas de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma moeda de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Duas pequenas moedas",
+          "isCorrect": true
+        },
+        {
+          "text": "Um cordeiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus disse que a viúva lançou mais do que todos?",
+      "explanation": "Todos os outros lançaram do que lhes sobrava, mas ela, de sua pobreza, lançou todo o sustento que tinha.",
+      "bibleReference": "Lucas 21:3-4",
+      "answers": [
+        {
+          "text": "Porque, de sua pobreza, lançou todo o sustento que tinha",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque lançou a oferta em segredo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque foi a primeira a chegar ao templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque sua moeda valia mais do que as dos ricos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que aconteceria com as pedras do templo?",
+      "explanation": "Jesus disse que viriam dias em que não se deixaria pedra sobre pedra que não fosse derrubada.",
+      "bibleReference": "Lucas 21:5-6",
+      "answers": [
+        {
+          "text": "Seriam adornadas com ainda mais ofertas do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Seriam levadas para outro lugar da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Seriam reerguidas em apenas três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Não ficaria pedra sobre pedra sem ser derrubada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus mandou os discípulos fazerem com os que viessem em seu nome dizendo: Eu sou o Cristo?",
+      "explanation": "Jesus disse que muitos viriam em seu nome dizendo: Eu sou o Cristo, e mandou que os discípulos não os seguissem.",
+      "bibleReference": "Lucas 21:8",
+      "answers": [
+        {
+          "text": "Recebê-los com alegria",
+          "isCorrect": false
+        },
+        {
+          "text": "Não os seguir",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedir-lhes um sinal do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Levá-los ao Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que haverá em vários lugares?",
+      "explanation": "Jesus disse que haverá em vários lugares grandes terremotos e fomes, e pragas.",
+      "bibleReference": "Lucas 21:11",
+      "answers": [
+        {
+          "text": "Grandes terremotos, fomes e pragas",
+          "isCorrect": true
+        },
+        {
+          "text": "Inundações e chuvas de granizo",
+          "isCorrect": false
+        },
+        {
+          "text": "Incêndios e secas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ventos fortes e ondas gigantes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus prometeu dar aos discípulos quando tivessem de se defender?",
+      "explanation": "Jesus disse que daria a eles boca e sabedoria, para que nenhum adversário pudesse contradizer ou resistir.",
+      "bibleReference": "Lucas 21:14-15",
+      "answers": [
+        {
+          "text": "Um advogado",
+          "isCorrect": false
+        },
+        {
+          "text": "Anjos que os acompanhassem",
+          "isCorrect": false
+        },
+        {
+          "text": "Boca e sabedoria",
+          "isCorrect": true
+        },
+        {
+          "text": "Cartas dos profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem pisará Jerusalém até que os tempos deles se cumpram?",
+      "explanation": "Jesus disse que Jerusalém será pisada pelos gentios, até que os tempos dos gentios se cumpram.",
+      "bibleReference": "Lucas 21:24",
+      "answers": [
+        {
+          "text": "Os fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os samaritanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os gentios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como disse Jesus que as pessoas verão o Filho do homem vir?",
+      "explanation": "Jesus disse que verão o Filho do homem vir em uma nuvem com grande poder e glória.",
+      "bibleReference": "Lucas 21:27",
+      "answers": [
+        {
+          "text": "Num carro de fogo vindo do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Em uma nuvem, com grande poder e glória",
+          "isCorrect": true
+        },
+        {
+          "text": "Montado num cavalo branco com um exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Caminhando sobre as ondas do mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Na parábola da figueira, o que os discípulos devem saber quando virem acontecer estas coisas?",
+      "explanation": "Jesus disse que, assim como o brotar das árvores mostra que o verão está perto, ao verem estas coisas devem saber que o Reino de Deus já está perto.",
+      "bibleReference": "Lucas 21:29-31",
+      "answers": [
+        {
+          "text": "Que o inverno chegou",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o templo foi reconstruído",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o Reino de Deus já está perto",
+          "isCorrect": true
+        },
+        {
+          "text": "Que a colheita acabou",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Jesus passava as noites, enquanto ensinava durante o dia no Templo?",
+      "explanation": "Jesus ensinava durante os dias no Templo, mas às noites saía e as passava no monte chamado as Oliveiras.",
+      "bibleReference": "Lucas 21:37",
+      "answers": [
+        {
+          "text": "No monte chamado as Oliveiras",
+          "isCorrect": true
+        },
+        {
+          "text": "Na aldeia de Betânia",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de um fariseu da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Em uma sinagoga de Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

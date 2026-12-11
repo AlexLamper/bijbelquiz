@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre João 4: a mulher samaritana junto ao poço, a água viva e a cura do filho de um nobre.",
+  "slug": "john-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Em que cidade de Samaria Jesus se sentou, cansado, junto à fonte de Jacó?",
+      "explanation": "O texto diz que ele veio a uma cidade de Samaria chamada Sicar, onde estava a fonte de Jacó.",
+      "bibleReference": "João 4:5-6",
+      "answers": [
+        {
+          "text": "Sicar",
+          "isCorrect": true
+        },
+        {
+          "text": "Caná",
+          "isCorrect": false
+        },
+        {
+          "text": "Betsaida",
+          "isCorrect": false
+        },
+        {
+          "text": "Jericó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus pediu à mulher samaritana que veio tirar água?",
+      "explanation": "Jesus lhe disse: Dá-me de beber.",
+      "bibleReference": "João 4:7",
+      "answers": [
+        {
+          "text": "Que lhe vendesse o vaso",
+          "isCorrect": false
+        },
+        {
+          "text": "Que chamasse os discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhe desse de beber",
+          "isCorrect": true
+        },
+        {
+          "text": "Que lhe mostrasse o caminho de Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que a água que ele der se fará naquele que beber dela?",
+      "explanation": "Jesus disse que a água que ele der se fará nele fonte de água que salte para vida eterna.",
+      "bibleReference": "João 4:14",
+      "answers": [
+        {
+          "text": "Um rio que corra para o mar da Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Um poço fundo como o de Jacó",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma água que mate a sede por um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Fonte de água que salte para vida eterna",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos maridos Jesus disse que a mulher tinha tido?",
+      "explanation": "Jesus disse que ela tivera cinco maridos e que o que tinha agora não era seu marido.",
+      "bibleReference": "João 4:17-18",
+      "answers": [
+        {
+          "text": "Dois",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": true
+        },
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus disse que devem adorar a Deus os que o adoram?",
+      "explanation": "Jesus disse que Deus é Espírito, e os que o adoram devem adorá-lo em espírito e em verdade.",
+      "bibleReference": "João 4:24",
+      "answers": [
+        {
+          "text": "Em espírito e em verdade",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente neste monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Com sacrifícios no Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a mulher deixou ao ir à cidade falar ao povo?",
+      "explanation": "O texto diz que a mulher deixou seu vaso de água e foi à cidade.",
+      "bibleReference": "João 4:28",
+      "answers": [
+        {
+          "text": "Seu manto de viagem",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu jumento no caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu vaso de água",
+          "isCorrect": true
+        },
+        {
+          "text": "Seu filho pequeno",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual disse Jesus que era a sua comida?",
+      "explanation": "Jesus disse que sua comida é fazer a vontade daquele que o enviou e cumprir sua obra.",
+      "bibleReference": "João 4:34",
+      "answers": [
+        {
+          "text": "O pão que os discípulos compraram",
+          "isCorrect": false
+        },
+        {
+          "text": "Os frutos da ceifa",
+          "isCorrect": false
+        },
+        {
+          "text": "O peixe do mar da Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Fazer a vontade daquele que o enviou",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como os samaritanos disseram que Jesus é?",
+      "explanation": "Os samaritanos disseram que sabiam que este é verdadeiramente o Cristo, o Salvador do mundo.",
+      "bibleReference": "João 4:42",
+      "answers": [
+        {
+          "text": "O Rei de Israel e de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "O Cristo, o Salvador do mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "O filho de Davi, nosso rei",
+          "isCorrect": false
+        },
+        {
+          "text": "O sucessor de nosso pai Jacó",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde estava enfermo o filho do nobre que procurou Jesus?",
+      "explanation": "O texto diz que o filho do nobre estava enfermo em Cafarnaum.",
+      "bibleReference": "João 4:46",
+      "answers": [
+        {
+          "text": "Em Cafarnaum",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Sicar",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Betânia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse ao nobre que lhe suplicou que descesse e curasse seu filho?",
+      "explanation": "Jesus lhe disse: Vai, teu filho vive, e o homem creu na palavra e se foi.",
+      "bibleReference": "João 4:47-50",
+      "answers": [
+        {
+          "text": "Levanta-te e anda",
+          "isCorrect": false
+        },
+        {
+          "text": "Eu irei contigo à tua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Vai, teu filho vive",
+          "isCorrect": true
+        },
+        {
+          "text": "A tua fé te salvou",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

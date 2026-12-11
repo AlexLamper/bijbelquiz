@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 22",
+  "description": "Dez perguntas sobre Lucas 22: a última ceia, a negação de Pedro, a oração de Jesus e sua prisão.",
+  "slug": "luke-quiz-part-22",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem entrou em Judas, chamado Iscariotes, um dos doze?",
+      "explanation": "O texto diz que Satanás entrou em Judas, que era chamado Iscariotes e era um dos doze.",
+      "bibleReference": "Lucas 22:3",
+      "answers": [
+        {
+          "text": "Um espírito imundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Satanás",
+          "isCorrect": true
+        },
+        {
+          "text": "O medo da multidão",
+          "isCorrect": false
+        },
+        {
+          "text": "A ira dos escribas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Jesus disse que Pedro e João encontrariam ao entrar na cidade para preparar a páscoa?",
+      "explanation": "Jesus disse que, ao entrarem na cidade, um homem com um vaso de água os encontraria, e que deveriam segui-lo até a casa onde ele entrasse.",
+      "bibleReference": "Lucas 22:8-10",
+      "answers": [
+        {
+          "text": "Uma mulher com um cesto de pães",
+          "isCorrect": false
+        },
+        {
+          "text": "Um servo com um jumento",
+          "isCorrect": false
+        },
+        {
+          "text": "Um soldado com uma tocha",
+          "isCorrect": false
+        },
+        {
+          "text": "Um homem com um vaso de água",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse ao dar o pão aos discípulos?",
+      "explanation": "Jesus tomou o pão, agradeceu, partiu-o e disse: Isto é o meu corpo, que é dado por vós.",
+      "bibleReference": "Lucas 22:19",
+      "answers": [
+        {
+          "text": "Isto é o meu corpo, que é dado por vós",
+          "isCorrect": true
+        },
+        {
+          "text": "Isto é o pão da vida que desceu do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Isto é o fruto da terra, dado a vós",
+          "isCorrect": false
+        },
+        {
+          "text": "Isto é a promessa do Reino para vós",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando os discípulos brigaram sobre qual deles era o maior, o que Jesus disse que deve ser aquele que lidera?",
+      "explanation": "Jesus disse que o maior deve ser como o menor, e o que lidera, como o que serve.",
+      "bibleReference": "Lucas 22:24-26",
+      "answers": [
+        {
+          "text": "Como o que domina",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o que recebe as primeiras honras",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o que serve",
+          "isCorrect": true
+        },
+        {
+          "text": "Como um benfeitor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus disse a Simão que tinha rogado por ele?",
+      "explanation": "Jesus disse que Satanás tinha pedido para peneirar os discípulos como trigo, mas que ele rogara por Simão para que sua fé não se acabasse.",
+      "bibleReference": "Lucas 22:31-32",
+      "answers": [
+        {
+          "text": "Para que ele nunca fosse preso",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que ele recebesse um Reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que ele ficasse em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que sua fé não se acabasse",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com o suor de Jesus enquanto ele orava em angústia?",
+      "explanation": "O texto diz que, em angústia, ele orava mais intensamente e seu suor se fez como gotas de sangue, que desciam até o chão.",
+      "bibleReference": "Lucas 22:44",
+      "answers": [
+        {
+          "text": "Secou-se por causa do frio da noite",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez-se como gotas de sangue que desciam até o chão",
+          "isCorrect": true
+        },
+        {
+          "text": "Molhou as roupas dos discípulos que dormiam",
+          "isCorrect": false
+        },
+        {
+          "text": "Tornou-se como orvalho sobre as Oliveiras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual parte do corpo do servo do chefe dos sacerdotes foi cortada por um dos que estavam com Jesus?",
+      "explanation": "Um deles feriu o servo do chefe dos sacerdotes e cortou-lhe a orelha direita; Jesus a tocou e o curou.",
+      "bibleReference": "Lucas 22:50-51",
+      "answers": [
+        {
+          "text": "A orelha direita",
+          "isCorrect": true
+        },
+        {
+          "text": "A orelha esquerda",
+          "isCorrect": false
+        },
+        {
+          "text": "A mão direita",
+          "isCorrect": false
+        },
+        {
+          "text": "O nariz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro fez depois que o galo cantou e o Senhor olhou para ele?",
+      "explanation": "Pedro se lembrou da palavra do Senhor, saiu e chorou amargamente.",
+      "bibleReference": "Lucas 22:60-62",
+      "answers": [
+        {
+          "text": "Fugiu para o monte das Oliveiras",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltou ao fogo no pátio",
+          "isCorrect": false
+        },
+        {
+          "text": "Saiu e chorou amargamente",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi anunciar aos discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que motivo um homem deu para afirmar que Pedro estava com Jesus?",
+      "explanation": "Esse homem afirmava que Pedro estava com Jesus porque também era galileu.",
+      "bibleReference": "Lucas 22:59",
+      "answers": [
+        {
+          "text": "Que Pedro tinha uma espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o tinha visto no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Pedro falava como um escriba",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Pedro também era galileu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quando lhe perguntaram: Então tu és o Filho de Deus?, o que Jesus respondeu?",
+      "explanation": "Jesus respondeu: Vós dizeis que eu sou.",
+      "bibleReference": "Lucas 22:70",
+      "answers": [
+        {
+          "text": "Calou-se e nada respondeu",
+          "isCorrect": false
+        },
+        {
+          "text": "Vós dizeis que eu sou",
+          "isCorrect": true
+        },
+        {
+          "text": "Disse que não era",
+          "isCorrect": false
+        },
+        {
+          "text": "Disse que Moisés é quem responderia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

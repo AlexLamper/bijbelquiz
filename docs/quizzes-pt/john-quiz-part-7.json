@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre João 7: Jesus e seus irmãos, a festa dos tabernáculos e as opiniões da multidão sobre ele.",
+  "slug": "john-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que Jesus não queria andar na Judeia?",
+      "explanation": "O texto diz que Jesus andava na Galileia e não queria andar na Judeia porque os judeus procuravam matá-lo.",
+      "bibleReference": "João 7:1",
+      "answers": [
+        {
+          "text": "Porque seus irmãos o proibiram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os judeus procuravam matá-lo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque as festas já tinham acabado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o Templo estava fechado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual festa dos judeus estava perto?",
+      "explanation": "O texto diz que já estava perto a festa dos tabernáculos dos judeus.",
+      "bibleReference": "João 7:2",
+      "answers": [
+        {
+          "text": "A Páscoa",
+          "isCorrect": false
+        },
+        {
+          "text": "A festa da dedicação",
+          "isCorrect": false
+        },
+        {
+          "text": "A festa dos pães sem fermento",
+          "isCorrect": false
+        },
+        {
+          "text": "A festa dos tabernáculos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual era a atitude dos irmãos de Jesus em relação a ele?",
+      "explanation": "O texto diz que nem mesmo os seus irmãos criam nele.",
+      "bibleReference": "João 7:5",
+      "answers": [
+        {
+          "text": "Não criam nele",
+          "isCorrect": true
+        },
+        {
+          "text": "Adoravam-no",
+          "isCorrect": false
+        },
+        {
+          "text": "Seguiam-no como discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Defendiam-no diante dos fariseus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus respondeu a seus irmãos sobre subir à festa?",
+      "explanation": "Jesus disse que seu tempo ainda não era chegado, mas que o tempo deles sempre estava pronto.",
+      "bibleReference": "João 7:6-8",
+      "answers": [
+        {
+          "text": "Que subiria com eles no mesmo dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a festa não era para ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Que seu tempo ainda não era chegado",
+          "isCorrect": true
+        },
+        {
+          "text": "Que iria à festa montado num jumento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus subiu à festa depois que seus irmãos já tinham subido?",
+      "explanation": "O texto diz que Jesus subiu também à festa, não abertamente, mas como em oculto.",
+      "bibleReference": "João 7:10",
+      "answers": [
+        {
+          "text": "Com uma grande multidão",
+          "isCorrect": false
+        },
+        {
+          "text": "Não abertamente, mas como em oculto",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto com seus irmãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um barco, pelo mar da Galileia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os judeus se maravilhavam quando Jesus ensinava no Templo?",
+      "explanation": "Eles diziam: Como este sabe as Escrituras, não as havendo aprendido?",
+      "bibleReference": "João 7:14-15",
+      "answers": [
+        {
+          "text": "Porque ele curava no sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele tinha muitos discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele tinha vindo da Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele sabia as Escrituras sem as ter aprendido",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que correrá do interior de quem crê nele?",
+      "explanation": "Jesus disse que, como diz a Escritura, rios de água viva correrão do interior de seu corpo.",
+      "bibleReference": "João 7:37-38",
+      "answers": [
+        {
+          "text": "Rios de água viva",
+          "isCorrect": true
+        },
+        {
+          "text": "Rios de leite e mel",
+          "isCorrect": false
+        },
+        {
+          "text": "Fontes de vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Torrentes de fogo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os oficiais responderam quando lhes perguntaram por que não tinham trazido Jesus?",
+      "explanation": "Os oficiais responderam: Ninguém jamais falou assim como este homem.",
+      "bibleReference": "João 7:45-46",
+      "answers": [
+        {
+          "text": "Ele fugiu da cidade antes de chegarmos",
+          "isCorrect": false
+        },
+        {
+          "text": "Não o encontramos em nenhum lugar do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ninguém jamais falou assim como este homem",
+          "isCorrect": true
+        },
+        {
+          "text": "A multidão não nos deixou passar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem perguntou aos fariseus se a Lei julga um homem sem primeiro o ouvir?",
+      "explanation": "O texto diz que foi Nicodemos, o que tinha vindo a Jesus de noite, que era um deles.",
+      "bibleReference": "João 7:50-51",
+      "answers": [
+        {
+          "text": "Um dos oficiais",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos irmãos de Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos chefes dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Nicodemos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De qual aldeia alguns da multidão disseram que, segundo a Escritura, o Cristo viria?",
+      "explanation": "Alguns disseram que a Escritura diz que o Cristo virá da semente de Davi e da aldeia de Belém, de onde era Davi.",
+      "bibleReference": "João 7:42",
+      "answers": [
+        {
+          "text": "Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Belém",
+          "isCorrect": true
+        },
+        {
+          "text": "Caná",
+          "isCorrect": false
+        },
+        {
+          "text": "Betânia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

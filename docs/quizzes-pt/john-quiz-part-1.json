@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre João 1: a Palavra que se fez carne, o testemunho de João e os primeiros discípulos de Jesus.",
+  "slug": "john-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Segundo o início do evangelho, junto de quem estava a Palavra no princípio?",
+      "explanation": "O texto diz que no princípio era a Palavra, e a Palavra estava junto de Deus.",
+      "bibleReference": "João 1:1",
+      "answers": [
+        {
+          "text": "Junto dos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto dos anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "Junto de João",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a vida que estava na Palavra era para os seres humanos?",
+      "explanation": "O texto diz que nela estava a vida, e a vida era a luz dos seres humanos.",
+      "bibleReference": "João 1:4",
+      "answers": [
+        {
+          "text": "O pão dos seres humanos",
+          "isCorrect": false
+        },
+        {
+          "text": "O caminho dos seres humanos",
+          "isCorrect": false
+        },
+        {
+          "text": "A Lei dos seres humanos",
+          "isCorrect": false
+        },
+        {
+          "text": "A luz dos seres humanos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para que o homem chamado João foi enviado por Deus?",
+      "explanation": "João veio por testemunho, para que testemunhasse da Luz.",
+      "bibleReference": "João 1:6-8",
+      "answers": [
+        {
+          "text": "Para testemunhar da Luz",
+          "isCorrect": true
+        },
+        {
+          "text": "Para ser a Luz",
+          "isCorrect": false
+        },
+        {
+          "text": "Para entregar a Lei ao povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para fundar um novo templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a Palavra deu aos que a receberam e creram em seu nome?",
+      "explanation": "A todos quantos o receberam, deu poder de serem feitos filhos de Deus.",
+      "bibleReference": "João 1:12",
+      "answers": [
+        {
+          "text": "Riquezas e honra diante do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "O reino de Davi sobre Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Poder de serem feitos filhos de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Sabedoria para ensinar como os escribas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com a Palavra, segundo o versículo 14?",
+      "explanation": "O texto diz que a Palavra se fez carne e habitou entre nós.",
+      "bibleReference": "João 1:14",
+      "answers": [
+        {
+          "text": "Voltou ao céu e se calou",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi escrita em tábuas de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Tornou-se uma luz no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez-se carne e habitou entre nós",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por meio de quem foi dada a Lei, segundo o texto?",
+      "explanation": "O texto diz que a Lei foi dada por Moisés, e a graça e a verdade foram feitas por Jesus Cristo.",
+      "bibleReference": "João 1:17",
+      "answers": [
+        {
+          "text": "Por Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Por Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Abraão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como João se descreveu aos enviados que lhe perguntaram quem ele era?",
+      "explanation": "João disse: Eu sou a voz do que clama no deserto: Endireitai o caminho do Senhor.",
+      "bibleReference": "João 1:19-23",
+      "answers": [
+        {
+          "text": "A voz do que clama no deserto",
+          "isCorrect": true
+        },
+        {
+          "text": "Elias, o profeta de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "O Profeta esperado pelo povo",
+          "isCorrect": false
+        },
+        {
+          "text": "O Cristo, o Messias prometido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como João chamou Jesus quando o viu vir até ele?",
+      "explanation": "João disse: Eis o Cordeiro de Deus, que tira o pecado do mundo.",
+      "bibleReference": "João 1:29",
+      "answers": [
+        {
+          "text": "O Leão de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "O Bom Pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "O Cordeiro de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "O Pão da vida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus disse que Simão seria chamado?",
+      "explanation": "Jesus disse a Simão, filho de Jonas: Tu serás chamado Cefas, que se traduz Pedro.",
+      "bibleReference": "João 1:42",
+      "answers": [
+        {
+          "text": "Jonas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cefas",
+          "isCorrect": true
+        },
+        {
+          "text": "Natanael",
+          "isCorrect": false
+        },
+        {
+          "text": "Filipe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Jesus disse que viu Natanael antes de Filipe o chamar?",
+      "explanation": "Jesus disse a Natanael: Antes que Filipe te chamasse, estando tu debaixo da figueira, eu te vi.",
+      "bibleReference": "João 1:48",
+      "answers": [
+        {
+          "text": "Junto ao rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Dentro do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Betsaida",
+          "isCorrect": false
+        },
+        {
+          "text": "Debaixo da figueira",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

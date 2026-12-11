@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 23",
+  "description": "Dez perguntas sobre Lucas 23: Jesus diante de Pilatos e Herodes, a crucificação, a morte e o sepultamento.",
+  "slug": "luke-quiz-part-23",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Pilatos perguntou a Jesus quando o levaram até ele?",
+      "explanation": "Pilatos lhe perguntou: Tu és o Rei dos judeus?, e Jesus respondeu: Tu o dizes.",
+      "bibleReference": "Lucas 23:3",
+      "answers": [
+        {
+          "text": "Tu és o Rei dos judeus?",
+          "isCorrect": true
+        },
+        {
+          "text": "Tu és o Filho de Deus?",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu és o Profeta?",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem é o teu pai?",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para quem Pilatos enviou Jesus ao saber que ele era da jurisdição dessa pessoa?",
+      "explanation": "Quando Pilatos soube que Jesus era da jurisdição de Herodes, ele o entregou a Herodes.",
+      "bibleReference": "Lucas 23:7",
+      "answers": [
+        {
+          "text": "Caifás",
+          "isCorrect": false
+        },
+        {
+          "text": "Barrabás",
+          "isCorrect": false
+        },
+        {
+          "text": "Herodes",
+          "isCorrect": true
+        },
+        {
+          "text": "Simão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem a multidão gritou para que fosse solto no lugar de Jesus?",
+      "explanation": "Todos clamaram: Tirai-o daqui! E soltai Barrabás para nós!",
+      "bibleReference": "Lucas 23:18",
+      "answers": [
+        {
+          "text": "Simão Cireneu",
+          "isCorrect": false
+        },
+        {
+          "text": "José de Arimateia",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos malfeitores",
+          "isCorrect": false
+        },
+        {
+          "text": "Barrabás",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem foi obrigado a levar a cruz atrás de Jesus?",
+      "explanation": "Tomaram um Simão Cireneu, que vinha do campo, e puseram-lhe a cruz às costas para que a levasse atrás de Jesus.",
+      "bibleReference": "Lucas 23:26",
+      "answers": [
+        {
+          "text": "Simão Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Simão Cireneu",
+          "isCorrect": true
+        },
+        {
+          "text": "José de Arimateia",
+          "isCorrect": false
+        },
+        {
+          "text": "Judas Iscariotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus dizia na cruz a respeito dos que o crucificavam?",
+      "explanation": "Jesus dizia: Pai, perdoa-lhes, porque não sabem o que fazem.",
+      "bibleReference": "Lucas 23:33-34",
+      "answers": [
+        {
+          "text": "Pai, perdoa-lhes, porque não sabem o que fazem",
+          "isCorrect": true
+        },
+        {
+          "text": "Pai, afasta-os de mim para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Pai, que a tua ira caia sobre eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Pai, por que me abandonaste neste lugar?",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse ao malfeitor que lhe pediu: Senhor, lembra-te de mim, quando chegares em teu Reino?",
+      "explanation": "Jesus lhe disse: Em verdade te digo, hoje estarás comigo no paraíso.",
+      "bibleReference": "Lucas 23:42-43",
+      "answers": [
+        {
+          "text": "Hoje mesmo serás libertado",
+          "isCorrect": false
+        },
+        {
+          "text": "Tua fé te salvou",
+          "isCorrect": false
+        },
+        {
+          "text": "Hoje estarás comigo no paraíso",
+          "isCorrect": true
+        },
+        {
+          "text": "Em três dias te levantarás",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com o véu do templo?",
+      "explanation": "O texto diz que o sol se escureceu e o véu do templo se rasgou ao meio.",
+      "bibleReference": "Lucas 23:44-45",
+      "answers": [
+        {
+          "text": "Foi queimado",
+          "isCorrect": false
+        },
+        {
+          "text": "Caiu no chão do pátio",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi retirado pelos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Rasgou-se ao meio",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o centurião disse ao ver o que tinha acontecido?",
+      "explanation": "O centurião deu glória a Deus, dizendo: Verdadeiramente este homem era justo.",
+      "bibleReference": "Lucas 23:47",
+      "answers": [
+        {
+          "text": "Verdadeiramente este era o Filho de Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Verdadeiramente este homem era justo",
+          "isCorrect": true
+        },
+        {
+          "text": "Verdadeiramente este homem era um profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Verdadeiramente ele salvou a outros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem José, de Arimateia, foi pedir o corpo de Jesus?",
+      "explanation": "José chegou a Pilatos e pediu o corpo de Jesus.",
+      "bibleReference": "Lucas 23:50-52",
+      "answers": [
+        {
+          "text": "Ao centurião",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "A Pilatos",
+          "isCorrect": true
+        },
+        {
+          "text": "Ao chefe dos sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que as mulheres que vieram da Galileia prepararam ao voltar do sepulcro?",
+      "explanation": "As mulheres, ao voltarem, prepararam materiais aromáticos e óleos perfumados, e descansaram o sábado conforme o mandamento.",
+      "bibleReference": "Lucas 23:55-56",
+      "answers": [
+        {
+          "text": "Materiais aromáticos e óleos perfumados",
+          "isCorrect": true
+        },
+        {
+          "text": "Roupas de luto para o sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Pães sem fermento para a ceia",
+          "isCorrect": false
+        },
+        {
+          "text": "Tecidos de linho novos e limpos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

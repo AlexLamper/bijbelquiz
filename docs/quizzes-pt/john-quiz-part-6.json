@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre João 6: os cinco pães e dois peixes, Jesus andando sobre o mar e o pão da vida.",
+  "slug": "john-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quanto Filipe disse que não bastaria para dar um pouco de pão a cada um da multidão?",
+      "explanation": "Filipe respondeu que duzentos dinheiros de pão não bastariam para que cada um tomasse um pouco.",
+      "bibleReference": "João 6:5-7",
+      "answers": [
+        {
+          "text": "Cem dinheiros de pão",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco mil dinheiros de pão",
+          "isCorrect": false
+        },
+        {
+          "text": "Duzentos dinheiros de pão",
+          "isCorrect": true
+        },
+        {
+          "text": "Doze dinheiros de pão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o menino que estava ali tinha?",
+      "explanation": "André disse que um menino tinha cinco pães de cevada e dois peixinhos.",
+      "bibleReference": "João 6:8-9",
+      "answers": [
+        {
+          "text": "Cinco pães de cevada e dois peixinhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois pães de cevada e cinco peixinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete pães e alguns peixes secos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze pães e um cesto de peixes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos homens se sentaram na erva naquele lugar?",
+      "explanation": "O texto diz que os homens se sentaram em número de cinco mil.",
+      "bibleReference": "João 6:10",
+      "answers": [
+        {
+          "text": "Quatro mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco mil",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos cestos eles encheram com os pedaços que sobraram dos cinco pães de cevada?",
+      "explanation": "O texto diz que encheram doze cestos de pedaços.",
+      "bibleReference": "João 6:13",
+      "answers": [
+        {
+          "text": "Sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois",
+          "isCorrect": false
+        },
+        {
+          "text": "Cem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus voltou a se retirar sozinho ao monte?",
+      "explanation": "Jesus sabia que viriam tomá-lo para fazê-lo rei, por isso se retirou sozinho ao monte.",
+      "bibleReference": "João 6:15",
+      "answers": [
+        {
+          "text": "Porque queria orar antes da Páscoa",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os discípulos tinham ido embora",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque sabia que viriam tomá-lo para fazê-lo rei",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque queria encontrar seus irmãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse aos discípulos quando o viram andando sobre o mar?",
+      "explanation": "Jesus lhes disse: Sou eu, não temais.",
+      "bibleReference": "João 6:19-20",
+      "answers": [
+        {
+          "text": "Sou eu, não temais",
+          "isCorrect": true
+        },
+        {
+          "text": "Paz seja convosco",
+          "isCorrect": false
+        },
+        {
+          "text": "Acalmai-vos, o vento vai cessar",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltai para a margem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse ser, ao falar do pão do céu?",
+      "explanation": "Jesus disse: Eu sou o pão da vida.",
+      "bibleReference": "João 6:35",
+      "answers": [
+        {
+          "text": "A porta das ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "A luz do mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "O bom pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "O pão da vida",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com os pais que comeram o maná no deserto, segundo Jesus?",
+      "explanation": "Jesus disse que os pais comeram o maná no deserto e morreram.",
+      "bibleReference": "João 6:49",
+      "answers": [
+        {
+          "text": "Viveram para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Morreram",
+          "isCorrect": true
+        },
+        {
+          "text": "Foram curados de suas doenças",
+          "isCorrect": false
+        },
+        {
+          "text": "Chegaram ao monte do Senhor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Simão Pedro disse que Jesus tem?",
+      "explanation": "Pedro disse: Senhor, a quem iremos? Tu tens as palavras da vida eterna.",
+      "bibleReference": "João 6:68",
+      "answers": [
+        {
+          "text": "As chaves do Reino",
+          "isCorrect": false
+        },
+        {
+          "text": "O poder sobre o mar",
+          "isCorrect": false
+        },
+        {
+          "text": "As palavras da vida eterna",
+          "isCorrect": true
+        },
+        {
+          "text": "A herança de Davi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem Jesus falava quando disse que um dos doze era um diabo?",
+      "explanation": "O texto diz que ele dizia isso de Judas de Simão Iscariotes, que o entregaria e era um dos doze.",
+      "bibleReference": "João 6:70-71",
+      "answers": [
+        {
+          "text": "De Judas de Simão Iscariotes",
+          "isCorrect": true
+        },
+        {
+          "text": "De André, irmão de Simão Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "De Filipe, que falou com ele",
+          "isCorrect": false
+        },
+        {
+          "text": "De Simão Pedro, que respondeu",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

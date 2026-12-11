@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre João 2: o casamento em Caná, a água feita vinho e Jesus no Templo.",
+  "slug": "john-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde houve o casamento a que Jesus foi convidado com seus discípulos?",
+      "explanation": "O texto diz que houve um casamento em Caná da Galileia, e Jesus foi convidado com seus discípulos.",
+      "bibleReference": "João 2:1-2",
+      "answers": [
+        {
+          "text": "Em Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Caná da Galileia",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Betsaida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a mãe de Jesus disse aos serventes?",
+      "explanation": "Sua mãe disse aos serventes: Fazei tudo quanto ele vos disser.",
+      "bibleReference": "João 2:5",
+      "answers": [
+        {
+          "text": "Fazei tudo quanto ele vos disser",
+          "isCorrect": true
+        },
+        {
+          "text": "Esperai aqui até que ele volte",
+          "isCorrect": false
+        },
+        {
+          "text": "Levai o vinho ao noivo",
+          "isCorrect": false
+        },
+        {
+          "text": "Servi primeiro o vinho bom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos vasos de pedra estavam postos ali, conforme a purificação dos judeus?",
+      "explanation": "O texto diz que estavam ali postos seis vasos de pedra.",
+      "bibleReference": "João 2:6",
+      "answers": [
+        {
+          "text": "Dois",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o mestre de cerimônia disse ao noivo depois de experimentar o vinho?",
+      "explanation": "Ele disse que todos põem primeiro o vinho bom, mas o noivo guardou o bom vinho até agora.",
+      "bibleReference": "João 2:9-10",
+      "answers": [
+        {
+          "text": "O vinho acabou e já não há mais",
+          "isCorrect": false
+        },
+        {
+          "text": "Tu guardaste o bom vinho até agora",
+          "isCorrect": true
+        },
+        {
+          "text": "Esta água não serve para a purificação",
+          "isCorrect": false
+        },
+        {
+          "text": "Os serventes serviram o pior vinho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com os discípulos de Jesus depois do primeiro sinal em Caná?",
+      "explanation": "O texto diz que Jesus manifestou sua glória e seus discípulos creram nele.",
+      "bibleReference": "João 2:11",
+      "answers": [
+        {
+          "text": "O deixaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficaram com medo",
+          "isCorrect": false
+        },
+        {
+          "text": "Creram nele",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltaram para casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus fez com cordas ao encontrar no Templo os que vendiam bois, ovelhas e pombas?",
+      "explanation": "Jesus fez um açoite com cordas e lançou todos para fora do Templo, com as ovelhas e os bois.",
+      "bibleReference": "João 2:14-15",
+      "answers": [
+        {
+          "text": "Fez um açoite e lançou todos para fora do Templo",
+          "isCorrect": true
+        },
+        {
+          "text": "Amarrou os cambistas com as cordas",
+          "isCorrect": false
+        },
+        {
+          "text": "Fechou as portas do Templo com as cordas",
+          "isCorrect": false
+        },
+        {
+          "text": "Derrubou o muro do pátio do Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os discípulos lembraram que está escrito, depois do que Jesus fez no Templo?",
+      "explanation": "Os discípulos se lembraram que está escrito: O zelo de tua casa me tem devorado.",
+      "bibleReference": "João 2:17",
+      "answers": [
+        {
+          "text": "A minha casa será chamada casa de oração",
+          "isCorrect": false
+        },
+        {
+          "text": "Destruirás este templo",
+          "isCorrect": false
+        },
+        {
+          "text": "O Senhor é o meu pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "O zelo de tua casa me tem devorado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantos anos os judeus disseram que o Templo levou para ser edificado?",
+      "explanation": "Os judeus disseram que durante quarenta e seis anos aquele Templo foi edificado.",
+      "bibleReference": "João 2:20",
+      "answers": [
+        {
+          "text": "Trinta e seis anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta e seis anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Quarenta e dois anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta e seis anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que Templo Jesus falava quando disse que o levantaria em três dias?",
+      "explanation": "O texto diz que ele falava do Templo de seu corpo.",
+      "bibleReference": "João 2:19-21",
+      "answers": [
+        {
+          "text": "Do Templo de pedra de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Da sinagoga de Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Do Templo de seu corpo",
+          "isCorrect": true
+        },
+        {
+          "text": "Do monte em que se adora",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus não confiava naqueles que creram em seu nome durante a festa?",
+      "explanation": "O texto diz que ele não confiava neles porque conhecia a todos.",
+      "bibleReference": "João 2:23-25",
+      "answers": [
+        {
+          "text": "Porque conhecia a todos",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque eram samaritanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não tinham visto sinais",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque eles o tinham traído",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

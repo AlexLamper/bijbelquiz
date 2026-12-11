@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 20",
+  "description": "Dez perguntas sobre Lucas 20: a autoridade de Jesus, a parábola da vinha, o tributo a César e a pergunta dos saduceus.",
+  "slug": "luke-quiz-part-20",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem foi até Jesus, enquanto ele ensinava no Templo, para perguntar com que autoridade ele fazia aquelas coisas?",
+      "explanation": "Os chefes dos sacerdotes, os escribas e os anciãos vieram até ele e lhe perguntaram com que autoridade fazia estas coisas.",
+      "bibleReference": "Lucas 20:1-2",
+      "answers": [
+        {
+          "text": "Os fariseus e os doutores da lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Os chefes dos sacerdotes, os escribas e os anciãos",
+          "isCorrect": true
+        },
+        {
+          "text": "Os discípulos de João e alguns do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os soldados do governador e os oficiais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que pergunta Jesus fez de volta a eles?",
+      "explanation": "Jesus perguntou se o batismo de João era do céu ou dos homens.",
+      "bibleReference": "Lucas 20:3-4",
+      "answers": [
+        {
+          "text": "Se João era o profeta Elias que voltara",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem os tinha enviado para ouvi-lo no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Se eles criam nos profetas e na Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Se o batismo de João era do céu ou dos homens",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que os líderes não quiseram responder que o batismo de João era dos homens?",
+      "explanation": "Eles disseram que, se respondessem que era dos homens, todo o povo os apedrejaria, pois estava convencido de que João era profeta.",
+      "bibleReference": "Lucas 20:5-6",
+      "answers": [
+        {
+          "text": "Porque o povo os apedrejaria, convencido de que João era profeta",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque temiam a reação do governador romano",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Jesus já tinha respondido a essa pergunta antes",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque João era parente de alguns deles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Na parábola, o que o homem fez depois de plantar a vinha?",
+      "explanation": "O homem plantou uma vinha, a arrendou a uns lavradores e viajou para outro país por muito tempo.",
+      "bibleReference": "Lucas 20:9",
+      "answers": [
+        {
+          "text": "Vendeu-a a um estrangeiro e foi embora de vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Entregou-a ao seu filho amado e ficou ali",
+          "isCorrect": false
+        },
+        {
+          "text": "Arrendou-a a lavradores e viajou para outro país",
+          "isCorrect": true
+        },
+        {
+          "text": "Deixou-a abandonada e voltou no dia seguinte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os lavradores fizeram com o filho amado do senhor da vinha?",
+      "explanation": "Eles o expulsaram da vinha e o mataram.",
+      "bibleReference": "Lucas 20:13-15",
+      "answers": [
+        {
+          "text": "Respeitaram-no e lhe deram o fruto",
+          "isCorrect": false
+        },
+        {
+          "text": "Expulsaram-no da vinha e o mataram",
+          "isCorrect": true
+        },
+        {
+          "text": "Mandaram-no de volta sem nada",
+          "isCorrect": false
+        },
+        {
+          "text": "Prenderam-no e o entregaram ao governador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Jesus citou o que está escrito sobre a pedra que os construtores rejeitaram. O que aconteceu com essa pedra?",
+      "explanation": "Jesus perguntou por que está escrito que a pedra que os construtores rejeitaram foi posta como a principal da esquina.",
+      "bibleReference": "Lucas 20:17",
+      "answers": [
+        {
+          "text": "Foi lançada no fundo do mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi deixada no meio do caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi colocada como pedra do altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi posta como a principal da esquina",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De quem era a imagem e a inscrição na moeda que Jesus pediu para ver?",
+      "explanation": "Ao mostrarem a moeda, responderam que a imagem e a inscrição eram de César.",
+      "bibleReference": "Lucas 20:24",
+      "answers": [
+        {
+          "text": "De César",
+          "isCorrect": true
+        },
+        {
+          "text": "De Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "De Pilatos",
+          "isCorrect": false
+        },
+        {
+          "text": "De Davi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Na pergunta dos saduceus, quantos irmãos tomaram a mesma mulher e morreram sem deixar filhos?",
+      "explanation": "Os saduceus contaram que houve sete irmãos e que todos os sete tomaram a mulher e morreram sem deixar filhos.",
+      "bibleReference": "Lucas 20:29-31",
+      "answers": [
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete",
+          "isCorrect": true
+        },
+        {
+          "text": "Dez",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que Deus é, ao falar de Abraão, Isaque e Jacó?",
+      "explanation": "Jesus disse que Deus não é Deus de mortos, mas de vivos, pois todos vivem por causa dele.",
+      "bibleReference": "Lucas 20:37-38",
+      "answers": [
+        {
+          "text": "Deus apenas dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus somente de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus dos que já morreram",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus de vivos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que os escribas fazem com as casas das viúvas?",
+      "explanation": "Jesus disse que os escribas devoram as casas das viúvas e fingem fazer longas orações.",
+      "bibleReference": "Lucas 20:46-47",
+      "answers": [
+        {
+          "text": "Reconstroem-nas",
+          "isCorrect": false
+        },
+        {
+          "text": "Devoram-nas",
+          "isCorrect": true
+        },
+        {
+          "text": "Protegem-nas",
+          "isCorrect": false
+        },
+        {
+          "text": "Compram-nas por um bom preço",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

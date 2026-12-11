@@ -1,0 +1,242 @@
+{
+  "title": "Lucas Quiz bíblico - Capítulo 24",
+  "description": "Dez perguntas sobre Lucas 24: o sepulcro vazio, os discípulos a caminho de Emaús, Jesus ressuscitado e sua subida ao céu.",
+  "slug": "luke-quiz-part-24",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que as mulheres perceberam quando entraram no sepulcro?",
+      "explanation": "Elas entraram e não acharam o corpo do Senhor Jesus.",
+      "bibleReference": "Lucas 24:2-3",
+      "answers": [
+        {
+          "text": "Que os soldados o guardavam",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os discípulos dormiam ali",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não estava ali o corpo do Senhor Jesus",
+          "isCorrect": true
+        },
+        {
+          "text": "Que a pedra ainda o fechava",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os dois homens com roupas luminosas disseram sobre Jesus?",
+      "explanation": "Eles disseram: Ele não está aqui, mas já ressuscitou.",
+      "bibleReference": "Lucas 24:4-6",
+      "answers": [
+        {
+          "text": "Que ele não estava ali, mas ressuscitara",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele tinha sido levado pelos discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele voltaria em sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele esperava na Galileia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas mulheres estava entre as que anunciaram aos apóstolos o que tinham visto?",
+      "explanation": "O texto cita Maria Madalena, Joana e Maria, mãe de Tiago, entre as que diziam essas coisas aos apóstolos.",
+      "bibleReference": "Lucas 24:10",
+      "answers": [
+        {
+          "text": "Marta",
+          "isCorrect": false
+        },
+        {
+          "text": "Isabel",
+          "isCorrect": false
+        },
+        {
+          "text": "Ana",
+          "isCorrect": false
+        },
+        {
+          "text": "Joana",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro viu quando correu ao sepulcro e se abaixou?",
+      "explanation": "Pedro viu os tecidos postos separadamente e saiu maravilhado com o que tinha acontecido.",
+      "bibleReference": "Lucas 24:12",
+      "answers": [
+        {
+          "text": "Dois anjos com roupas luminosas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os tecidos postos separadamente",
+          "isCorrect": true
+        },
+        {
+          "text": "O corpo coberto por um tecido",
+          "isCorrect": false
+        },
+        {
+          "text": "Os soldados dormindo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se chamava a aldeia para onde dois deles iam naquele mesmo dia?",
+      "explanation": "Dois deles iam a uma aldeia chamada Emaús, a sessenta estádios de Jerusalém.",
+      "bibleReference": "Lucas 24:13",
+      "answers": [
+        {
+          "text": "Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Emaús",
+          "isCorrect": true
+        },
+        {
+          "text": "Cafarnaum",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se chamava um dos dois que iam conversando pelo caminho?",
+      "explanation": "Um deles, cujo nome era Cleofas, respondeu a Jesus.",
+      "bibleReference": "Lucas 24:18",
+      "answers": [
+        {
+          "text": "Cleofas",
+          "isCorrect": true
+        },
+        {
+          "text": "Natanael",
+          "isCorrect": false
+        },
+        {
+          "text": "Filipe",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiago",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu quando Jesus, sentado à mesa com eles, tomou o pão, o benzeu, partiu e deu a eles?",
+      "explanation": "Os olhos deles se abriram, o reconheceram, e ele desapareceu.",
+      "bibleReference": "Lucas 24:30-31",
+      "answers": [
+        {
+          "text": "O sol se escureceu sobre a aldeia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ouviram uma voz que vinha do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficaram cegos por um instante",
+          "isCorrect": false
+        },
+        {
+          "text": "Seus olhos se abriram e o reconheceram",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os discípulos apresentaram a Jesus quando ele pediu algo para comer?",
+      "explanation": "Eles lhe apresentaram parte de um peixe assado e de um favo de mel, e ele comeu diante deles.",
+      "bibleReference": "Lucas 24:41-43",
+      "answers": [
+        {
+          "text": "Pão, vinho e um cordeiro assado",
+          "isCorrect": false
+        },
+        {
+          "text": "Um pedaço de peixe assado e um favo de mel",
+          "isCorrect": true
+        },
+        {
+          "text": "Figos, uvas e um pouco de pão",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco pães de cevada e vinho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que deveria ser pregado em seu nome a todas as nações, começando por Jerusalém?",
+      "explanation": "Jesus disse que em seu nome fosse pregado arrependimento e perdão de pecados em todas as nações, começando de Jerusalém.",
+      "bibleReference": "Lucas 24:46-47",
+      "answers": [
+        {
+          "text": "A obediência aos sacrifícios do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A libertação de Israel do jugo estrangeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Arrependimento e perdão de pecados",
+          "isCorrect": true
+        },
+        {
+          "text": "A destruição de Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até onde Jesus levou os discípulos, antes de os abençoar e ser conduzido ao céu?",
+      "explanation": "Jesus os levou para fora até Betânia, e ali, levantando as mãos, os abençoou.",
+      "bibleReference": "Lucas 24:50-51",
+      "answers": [
+        {
+          "text": "Até Betânia",
+          "isCorrect": true
+        },
+        {
+          "text": "Até Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Até Betsaida",
+          "isCorrect": false
+        },
+        {
+          "text": "Até Caná",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
