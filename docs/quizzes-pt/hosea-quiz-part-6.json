@@ -1,0 +1,242 @@
+{
+  "title": "Oseias Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre Oseias 6: o chamado a voltar ao SENHOR, a bondade como a neblina da manhã e a misericórdia que ele prefere ao sacrifício.",
+  "slug": "hosea-quiz-part-6",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que dizem que devem se voltar ao SENHOR?",
+      "explanation": "O versículo 1 diz que o SENHOR despedaçou, mas os curará, e feriu, mas lhes porá curativo.",
+      "bibleReference": "Oseias 6:1",
+      "answers": [
+        {
+          "text": "Porque ele despedaçou, mas os curará, e feriu, mas porá curativo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque ele prometeu enviar um novo rei sobre eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele já destruiu todos os inimigos deles",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os sacerdotes assim mandaram a todo o povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando o SENHOR os ressuscitará, segundo o versículo 2?",
+      "explanation": "O versículo 2 diz que depois de dois dias ele lhes dará vida, e ao terceiro dia os ressuscitará.",
+      "bibleReference": "Oseias 6:2",
+      "answers": [
+        {
+          "text": "Ao sétimo dia",
+          "isCorrect": false
+        },
+        {
+          "text": "No primeiro dia da semana",
+          "isCorrect": false
+        },
+        {
+          "text": "Depois de quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao terceiro dia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que a vinda do SENHOR é comparada, além da chuva da primavera?",
+      "explanation": "O versículo 3 diz que a vinda do SENHOR está preparada como o nascer do sol.",
+      "bibleReference": "Oseias 6:3",
+      "answers": [
+        {
+          "text": "Com o relâmpago da tempestade",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o nascer do sol",
+          "isCorrect": true
+        },
+        {
+          "text": "Com o brilho das estrelas",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o vento do deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o SENHOR compara a bondade de Efraim e de Judá?",
+      "explanation": "O versículo 4 diz que a bondade deles é como a neblina da manhã e como o orvalho da madrugada, que logo desaparece.",
+      "bibleReference": "Oseias 6:4",
+      "answers": [
+        {
+          "text": "Com a chuva da primavera que rega a terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma vinha fértil que dá frutos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a neblina da manhã e o orvalho da madrugada",
+          "isCorrect": true
+        },
+        {
+          "text": "Com a luz do meio-dia sobre os campos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR quer, e não sacrifício?",
+      "explanation": "O versículo 6 diz que o SENHOR quer misericórdia, e não sacrifício.",
+      "bibleReference": "Oseias 6:6",
+      "answers": [
+        {
+          "text": "Misericórdia",
+          "isCorrect": true
+        },
+        {
+          "text": "Incenso",
+          "isCorrect": false
+        },
+        {
+          "text": "Prata e ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Festas e novas luas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com quem eles são comparados quando transgridem o pacto?",
+      "explanation": "O versículo 7 diz que, assim como Adão, eles transgrediram o pacto.",
+      "bibleReference": "Oseias 6:7",
+      "answers": [
+        {
+          "text": "Com Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Com Jacó",
+          "isCorrect": false
+        },
+        {
+          "text": "Com Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Com Adão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que cidade é descrita como manchada de sangue?",
+      "explanation": "O versículo 8 diz que Gileade é a cidade dos que praticam a injustiça, manchada de sangue.",
+      "bibleReference": "Oseias 6:8",
+      "answers": [
+        {
+          "text": "Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Gileade",
+          "isCorrect": true
+        },
+        {
+          "text": "Tiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Betel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o grupo de sacerdotes é comparado?",
+      "explanation": "O versículo 9 diz que o grupo de sacerdotes é como um bando de assaltantes à espera de um homem.",
+      "bibleReference": "Oseias 6:9",
+      "answers": [
+        {
+          "text": "Com um rebanho sem pastor nos montes",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma rede estendida por pescadores",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um bando de assaltantes à espera de um homem",
+          "isCorrect": true
+        },
+        {
+          "text": "Com leões escondidos na floresta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR viu na casa de Israel?",
+      "explanation": "O versículo 10 diz que o SENHOR viu na casa de Israel uma coisa detestável.",
+      "bibleReference": "Oseias 6:10",
+      "answers": [
+        {
+          "text": "Um povo temente",
+          "isCorrect": false
+        },
+        {
+          "text": "Um altar abandonado",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma coisa detestável",
+          "isCorrect": true
+        },
+        {
+          "text": "Um rei justo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para quem há uma ceifa, quando o SENHOR restaurar o seu povo?",
+      "explanation": "O versículo 11 diz: Também para ti, ó Judá, há uma ceifa.",
+      "bibleReference": "Oseias 6:11",
+      "answers": [
+        {
+          "text": "Para Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Adão",
+          "isCorrect": false
+        },
+        {
+          "text": "Para Judá",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
