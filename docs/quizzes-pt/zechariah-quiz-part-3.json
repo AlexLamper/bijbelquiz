@@ -1,0 +1,242 @@
+{
+  "title": "Zacarias Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Zacarias 3: o sumo sacerdote Josué diante do anjo, Satanás e as roupas trocadas.",
+  "slug": "zechariah-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem estava à direita de Josué para acusá-lo?",
+      "explanation": "O versículo diz que Satanás estava à direita de Josué para o acusar.",
+      "bibleReference": "Zacarias 3:1",
+      "answers": [
+        {
+          "text": "Um dos colegas de Josué",
+          "isCorrect": false
+        },
+        {
+          "text": "Zorobabel",
+          "isCorrect": false
+        },
+        {
+          "text": "Satanás",
+          "isCorrect": true
+        },
+        {
+          "text": "Um juiz da cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR descreve Josué ao repreender Satanás?",
+      "explanation": "O SENHOR pergunta se este homem não é um tição tirado do fogo.",
+      "bibleReference": "Zacarias 3:2",
+      "answers": [
+        {
+          "text": "Como um tição tirado do fogo",
+          "isCorrect": true
+        },
+        {
+          "text": "Como um cordeiro sem defeito",
+          "isCorrect": false
+        },
+        {
+          "text": "Como uma videira plantada",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um cedro forte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Josué estava vestido diante do anjo?",
+      "explanation": "O versículo diz que Josué estava vestido com roupas impuras.",
+      "bibleReference": "Zacarias 3:3",
+      "answers": [
+        {
+          "text": "Com roupas de púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "Com roupas de linho branco",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma armadura",
+          "isCorrect": false
+        },
+        {
+          "text": "Com roupas impuras",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo diz que tirou de Josué?",
+      "explanation": "O anjo diz: Eis que tirei de ti tua perversidade.",
+      "bibleReference": "Zacarias 3:4",
+      "answers": [
+        {
+          "text": "Sua tristeza",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua perversidade",
+          "isCorrect": true
+        },
+        {
+          "text": "Sua doença",
+          "isCorrect": false
+        },
+        {
+          "text": "Sua dívida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que puseram sobre a cabeça de Josué?",
+      "explanation": "O versículo diz que puseram um turbante limpo sobre a cabeça dele.",
+      "bibleReference": "Zacarias 3:5",
+      "answers": [
+        {
+          "text": "Um turbante limpo",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma coroa de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um capacete",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma grinalda de louro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR promete a Josué se ele andar em seus caminhos e guardar sua ordenança?",
+      "explanation": "O SENHOR diz que, se Josué andar em seus caminhos e guardar sua ordenança, ele julgará a casa do SENHOR e guardará seus pátios.",
+      "bibleReference": "Zacarias 3:7",
+      "answers": [
+        {
+          "text": "Reinará sobre todas as nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Receberá muito ouro e muita prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Julgará a casa e guardará os pátios",
+          "isCorrect": true
+        },
+        {
+          "text": "Viverá cem anos na terra de Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o SENHOR diz que trará, no versículo 8?",
+      "explanation": "O SENHOR diz que trará seu servo, o Renovo.",
+      "bibleReference": "Zacarias 3:8",
+      "answers": [
+        {
+          "text": "Um novo profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Seu servo, o Renovo",
+          "isCorrect": true
+        },
+        {
+          "text": "Um novo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Um rei estrangeiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos olhos há sobre a pedra que o SENHOR pôs diante de Josué?",
+      "explanation": "O versículo diz que sobre esta pedra há sete olhos.",
+      "bibleReference": "Zacarias 3:9",
+      "answers": [
+        {
+          "text": "Três",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em quanto tempo o SENHOR diz que tirará a injustiça daquela terra?",
+      "explanation": "O SENHOR diz que tirará a injustiça desta terra em um dia.",
+      "bibleReference": "Zacarias 3:9",
+      "answers": [
+        {
+          "text": "Em três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Em um dia",
+          "isCorrect": true
+        },
+        {
+          "text": "Em setenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Debaixo de que plantas cada um convidará seu próximo, naquele dia?",
+      "explanation": "O SENHOR diz que cada um convidará seu próximo para debaixo da videira e para debaixo da figueira.",
+      "bibleReference": "Zacarias 3:10",
+      "answers": [
+        {
+          "text": "Debaixo da videira e da figueira",
+          "isCorrect": true
+        },
+        {
+          "text": "Debaixo da oliveira e da palmeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Debaixo do cedro e do cipreste",
+          "isCorrect": false
+        },
+        {
+          "text": "Debaixo da romeira e da amendoeira",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

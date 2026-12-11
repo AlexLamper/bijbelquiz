@@ -1,0 +1,242 @@
+{
+  "title": "Ageu Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Ageu 2: a glória da nova casa, a pergunta aos sacerdotes e a promessa a Zorobabel.",
+  "slug": "haggai-quiz-part-2",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Com que o SENHOR feriu o povo em toda a obra de suas mãos?",
+      "explanation": "O SENHOR diz que os feriu com ferrugem, mofo e granizo.",
+      "bibleReference": "Ageu 2:17",
+      "answers": [
+        {
+          "text": "Com gafanhotos e peste",
+          "isCorrect": false
+        },
+        {
+          "text": "Com fome e espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Com fogo e terremoto",
+          "isCorrect": false
+        },
+        {
+          "text": "Com ferrugem, mofo e granizo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 3, a casa atual é como o quê diante dos olhos do povo?",
+      "explanation": "O SENHOR pergunta se esta casa não é como nada diante dos olhos deles.",
+      "bibleReference": "Ageu 2:3",
+      "answers": [
+        {
+          "text": "Como um palácio",
+          "isCorrect": false
+        },
+        {
+          "text": "Como nada",
+          "isCorrect": true
+        },
+        {
+          "text": "Como uma fortaleza",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um monte de ouro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o SENHOR manda Zorobabel, Josué e todo o povo se esforçarem e trabalharem?",
+      "explanation": "O SENHOR diz que devem trabalhar porque ele está com eles.",
+      "bibleReference": "Ageu 2:4",
+      "answers": [
+        {
+          "text": "Porque o rei exigiu a obra",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque faltava pouco tempo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o SENHOR está com eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque o inimigo se aproximava",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o pacto feito quando saíram do Egito, o que está em meio ao povo?",
+      "explanation": "O SENHOR diz que, conforme o pacto, seu Espírito está em meio deles.",
+      "bibleReference": "Ageu 2:5",
+      "answers": [
+        {
+          "text": "O Espírito do SENHOR",
+          "isCorrect": true
+        },
+        {
+          "text": "A arca do pacto",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma coluna de nuvem",
+          "isCorrect": false
+        },
+        {
+          "text": "Um exército de anjos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR diz que é dele, no versículo 8?",
+      "explanation": "O SENHOR diz: Minha é a prata, e meu é o ouro.",
+      "bibleReference": "Ageu 2:8",
+      "answers": [
+        {
+          "text": "As montanhas e os rios",
+          "isCorrect": false
+        },
+        {
+          "text": "Os rebanhos e os campos",
+          "isCorrect": false
+        },
+        {
+          "text": "A prata e o ouro",
+          "isCorrect": true
+        },
+        {
+          "text": "As cidades e os reinos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR diz sobre a glória desta última casa?",
+      "explanation": "O SENHOR diz que a glória desta última casa será maior que a da primeira.",
+      "bibleReference": "Ageu 2:9",
+      "answers": [
+        {
+          "text": "Será igual à da primeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Será menor que a da primeira",
+          "isCorrect": false
+        },
+        {
+          "text": "Desaparecerá por completo",
+          "isCorrect": false
+        },
+        {
+          "text": "Será maior que a da primeira",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os sacerdotes responderam quando Ageu perguntou se o pão tocado pela veste com carne santa seria santificado?",
+      "explanation": "Os sacerdotes responderam: Não.",
+      "bibleReference": "Ageu 2:12",
+      "answers": [
+        {
+          "text": "Não",
+          "isCorrect": true
+        },
+        {
+          "text": "Sim, ficará santo",
+          "isCorrect": false
+        },
+        {
+          "text": "Só se for oferecido no altar",
+          "isCorrect": false
+        },
+        {
+          "text": "Depende do sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando o povo vinha ao amontoado de grãos buscar vinte medidas, quantas conseguia?",
+      "explanation": "O versículo diz que vinham buscar vinte, mas conseguiam apenas dez.",
+      "bibleReference": "Ageu 2:16",
+      "answers": [
+        {
+          "text": "Quinze",
+          "isCorrect": false
+        },
+        {
+          "text": "Dez",
+          "isCorrect": true
+        },
+        {
+          "text": "Cinco",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte e cinco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o SENHOR promete fazer a partir daquele dia, no versículo 19?",
+      "explanation": "O SENHOR diz que, a partir de hoje, ele abençoará o povo.",
+      "bibleReference": "Ageu 2:19",
+      "answers": [
+        {
+          "text": "Castigar o povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Esquecer o povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Chamar a seca",
+          "isCorrect": false
+        },
+        {
+          "text": "Abençoar o povo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o SENHOR promete pôr Zorobabel naquele dia?",
+      "explanation": "O SENHOR diz que o porá como anel de selar, porque o escolheu.",
+      "bibleReference": "Ageu 2:23",
+      "answers": [
+        {
+          "text": "Como coroa de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Como anel de selar",
+          "isCorrect": true
+        },
+        {
+          "text": "Como cajado de pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "Como guarda da cidade",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

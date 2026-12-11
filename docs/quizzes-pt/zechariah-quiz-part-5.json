@@ -1,0 +1,242 @@
+{
+  "title": "Zacarias Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Zacarias 5: o rolo que voava, a maldição e o cesto levado para Sinar.",
+  "slug": "zechariah-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Zacarias viu voando quando levantou os olhos?",
+      "explanation": "Zacarias diz que viu um rolo que voava.",
+      "bibleReference": "Zacarias 5:1",
+      "answers": [
+        {
+          "text": "Um rolo",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma águia",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma carruagem",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cesto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o comprimento do rolo que voava?",
+      "explanation": "Zacarias diz que o comprimento era de vinte e a largura de dez côvados.",
+      "bibleReference": "Zacarias 5:2",
+      "answers": [
+        {
+          "text": "Quinze côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinta côvados",
+          "isCorrect": false
+        },
+        {
+          "text": "Vinte côvados",
+          "isCorrect": true
+        },
+        {
+          "text": "Cinquenta côvados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo diz que é o rolo?",
+      "explanation": "O anjo diz que é a maldição que sairá por toda a face da terra.",
+      "bibleReference": "Zacarias 5:3",
+      "answers": [
+        {
+          "text": "A lei do templo de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "A maldição que sairá pela terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma carta enviada ao rei",
+          "isCorrect": false
+        },
+        {
+          "text": "A lista dos cativos da Babilônia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A casa de quem o SENHOR manda a maldição visitar?",
+      "explanation": "O SENHOR diz que a maldição virá à casa do ladrão e à casa do que jura falsamente pelo seu nome.",
+      "bibleReference": "Zacarias 5:4",
+      "answers": [
+        {
+          "text": "A do rei e a dos príncipes",
+          "isCorrect": false
+        },
+        {
+          "text": "A dos sacerdotes e a dos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "A do rico e a do preguiçoso",
+          "isCorrect": false
+        },
+        {
+          "text": "A do ladrão e a de quem jura falsamente",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a maldição fará à casa onde ficar?",
+      "explanation": "O SENHOR diz que a maldição ficará no meio da casa e a destruirá com suas colunas e suas pedras.",
+      "bibleReference": "Zacarias 5:4",
+      "answers": [
+        {
+          "text": "A deixará vazia por sete anos",
+          "isCorrect": false
+        },
+        {
+          "text": "A destruirá com suas colunas e pedras",
+          "isCorrect": true
+        },
+        {
+          "text": "A cobrirá de pó e a deixará abandonada",
+          "isCorrect": false
+        },
+        {
+          "text": "A mudará de lugar para outra terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo diz que estava saindo, no versículo 6?",
+      "explanation": "O anjo diz que era um cesto de medir que estava saindo.",
+      "bibleReference": "Zacarias 5:6",
+      "answers": [
+        {
+          "text": "Um cesto de medir",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma carruagem de guerra",
+          "isCorrect": false
+        },
+        {
+          "text": "Um jumento carregado",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma tenda de pastores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o anjo chamou a mulher que estava sentada no cesto?",
+      "explanation": "O anjo disse: Esta é a Perversidade.",
+      "bibleReference": "Zacarias 5:7-8",
+      "answers": [
+        {
+          "text": "A Mentira",
+          "isCorrect": false
+        },
+        {
+          "text": "A Violência",
+          "isCorrect": false
+        },
+        {
+          "text": "A Idolatria",
+          "isCorrect": false
+        },
+        {
+          "text": "A Perversidade",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como eram as asas das duas mulheres que saíram?",
+      "explanation": "O versículo diz que elas tinham asas como de cegonha.",
+      "bibleReference": "Zacarias 5:9",
+      "answers": [
+        {
+          "text": "Como de águia",
+          "isCorrect": false
+        },
+        {
+          "text": "Como de pomba",
+          "isCorrect": false
+        },
+        {
+          "text": "Como de cegonha",
+          "isCorrect": true
+        },
+        {
+          "text": "Como de corvo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde as duas mulheres levantaram o cesto?",
+      "explanation": "O versículo diz que elas levantaram o cesto entre a terra e o céu.",
+      "bibleReference": "Zacarias 5:9",
+      "answers": [
+        {
+          "text": "Sobre o mar",
+          "isCorrect": false
+        },
+        {
+          "text": "No alto de um monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Dentro do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre a terra e o céu",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para onde o cesto estava sendo levado?",
+      "explanation": "O anjo responde que o cesto era levado para a terra de Sinar, para lhe edificarem uma casa.",
+      "bibleReference": "Zacarias 5:11",
+      "answers": [
+        {
+          "text": "Para a terra do Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a terra de Sinar",
+          "isCorrect": true
+        },
+        {
+          "text": "Para a terra de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a cidade de Tiro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

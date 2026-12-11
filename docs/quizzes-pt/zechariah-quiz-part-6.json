@@ -1,0 +1,242 @@
+{
+  "title": "Zacarias Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre Zacarias 6: as quatro carruagens, as coroas para Josué e o homem chamado Renovo.",
+  "slug": "zechariah-quiz-part-6",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Entre que montes saíram as quatro carruagens?",
+      "explanation": "O versículo diz que saíram de entre dois montes, e que eram montes de bronze.",
+      "bibleReference": "Zacarias 6:1",
+      "answers": [
+        {
+          "text": "Entre montes de ferro",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre montes de bronze",
+          "isCorrect": true
+        },
+        {
+          "text": "Entre montes de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Entre montes de ouro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que cor tinham os cavalos da segunda carruagem?",
+      "explanation": "O versículo diz que na segunda carruagem havia cavalos pretos.",
+      "bibleReference": "Zacarias 6:2",
+      "answers": [
+        {
+          "text": "Vermelhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Brancos",
+          "isCorrect": false
+        },
+        {
+          "text": "Malhados",
+          "isCorrect": false
+        },
+        {
+          "text": "Pretos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem são as quatro carruagens, segundo o anjo?",
+      "explanation": "O anjo diz que são os quatro espíritos dos céus, que saem de onde estavam diante do Senhor de toda a terra.",
+      "bibleReference": "Zacarias 6:5",
+      "answers": [
+        {
+          "text": "Os quatro espíritos dos céus",
+          "isCorrect": true
+        },
+        {
+          "text": "Quatro profetas de Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro exércitos de homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro reis das nações",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde vão os cavalos malhados?",
+      "explanation": "O versículo diz que os malhados vão para a terra do sul.",
+      "bibleReference": "Zacarias 6:6",
+      "answers": [
+        {
+          "text": "Para a terra do norte",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a terra do oriente",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a terra do sul",
+          "isCorrect": true
+        },
+        {
+          "text": "Para o mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo mandou os cavalos fortes fazerem?",
+      "explanation": "O anjo disse: Ide, andai pela terra. E eles andaram pela terra.",
+      "bibleReference": "Zacarias 6:7",
+      "answers": [
+        {
+          "text": "Ficar parados diante do SENHOR",
+          "isCorrect": false
+        },
+        {
+          "text": "Andar pela terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Descer ao mar",
+          "isCorrect": false
+        },
+        {
+          "text": "Destruir as cidades",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quais cativos que voltaram da Babilônia o SENHOR mandou Zacarias tomar prata e ouro?",
+      "explanation": "O SENHOR manda tomar dos cativos Heldai, Tobias e Jedaías, que voltaram da Babilônia.",
+      "bibleReference": "Zacarias 6:10",
+      "answers": [
+        {
+          "text": "Heldai, Tobias e Jedaías",
+          "isCorrect": true
+        },
+        {
+          "text": "Esdras, Neemias e Mardoqueu",
+          "isCorrect": false
+        },
+        {
+          "text": "Zorobabel, Sealtiel e Ageu",
+          "isCorrect": false
+        },
+        {
+          "text": "Ido, Berequias e Zorobabel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Sobre a cabeça de quem o SENHOR mandou pôr as coroas de prata e ouro?",
+      "explanation": "O SENHOR mandou pôr as coroas sobre a cabeça do sumo sacerdote Josué, filho de Jeozadaque.",
+      "bibleReference": "Zacarias 6:11",
+      "answers": [
+        {
+          "text": "De Zorobabel, o governador",
+          "isCorrect": false
+        },
+        {
+          "text": "Do rei Dario, o soberano",
+          "isCorrect": false
+        },
+        {
+          "text": "Do anjo que falava com Zacarias",
+          "isCorrect": false
+        },
+        {
+          "text": "Do sumo sacerdote Josué",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual é o nome do homem que brotará de seu lugar e edificará o templo do SENHOR?",
+      "explanation": "O SENHOR diz: Eis aqui o homem cujo nome é Renovo.",
+      "bibleReference": "Zacarias 6:12",
+      "answers": [
+        {
+          "text": "Zorobabel",
+          "isCorrect": false
+        },
+        {
+          "text": "Dario",
+          "isCorrect": false
+        },
+        {
+          "text": "Renovo",
+          "isCorrect": true
+        },
+        {
+          "text": "Ageu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Renovo será em seu trono, além de dominar?",
+      "explanation": "O versículo diz que ele se sentará e dominará em seu trono e será sacerdote em seu trono.",
+      "bibleReference": "Zacarias 6:13",
+      "answers": [
+        {
+          "text": "Sacerdote",
+          "isCorrect": true
+        },
+        {
+          "text": "Profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Escriba",
+          "isCorrect": false
+        },
+        {
+          "text": "Soldado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que farão os que estão longe, segundo o versículo 15?",
+      "explanation": "O versículo diz que os que estão longe virão e participarão da construção do templo do SENHOR.",
+      "bibleReference": "Zacarias 6:15",
+      "answers": [
+        {
+          "text": "Destruirão o templo que foi construído",
+          "isCorrect": false
+        },
+        {
+          "text": "Levarão embora o ouro e a prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficarão longe do templo para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Virão e participarão da construção",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
