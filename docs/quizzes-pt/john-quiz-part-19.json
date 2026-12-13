@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 19",
+  "description": "Dez perguntas sobre João 19: a coroa de espinhos, a sentença de Pilatos, a crucificação no Gólgota, \"Está consumado\" e o sepultamento de Jesus.",
+  "slug": "john-quiz-part-19",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que os soldados puseram sobre a cabeça de Jesus?",
+      "explanation": "O texto diz que os soldados trançaram uma coroa de espinhos e a puseram sobre a cabeça dele.",
+      "bibleReference": "João 19:2",
+      "answers": [
+        {
+          "text": "Uma coroa de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um manto de púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma coroa de espinhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma guirlanda de ramos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Pilatos disse quando Jesus foi trazido para fora, com a coroa de espinhos e a roupa vermelha-roxa?",
+      "explanation": "Pilatos disse: \"Eis aqui o homem.\"",
+      "bibleReference": "João 19:5",
+      "answers": [
+        {
+          "text": "Eis aqui o Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "Eis aqui o profeta de Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Eis aqui o filho do carpinteiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Eis aqui o homem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que os judeus disseram que, segundo a Lei deles, Jesus devia morrer?",
+      "explanation": "Eles disseram que ele devia morrer porque se fez Filho de Deus.",
+      "bibleReference": "João 19:7",
+      "answers": [
+        {
+          "text": "Porque desobedeceu a César",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque se fez Filho de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque curou no sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque enganou os sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus respondeu quando Pilatos disse que tinha poder para o crucificar e para o soltar?",
+      "explanation": "Jesus disse que Pilatos não teria nenhum poder contra ele se não lhe fosse dado de cima.",
+      "bibleReference": "João 19:11",
+      "answers": [
+        {
+          "text": "Que não teria poder se não lhe fosse dado de cima",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Pilatos tinha poder só sobre os soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o poder de Pilatos vinha do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Pilatos o soltaria se o povo pedisse",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem os chefes dos sacerdotes disseram ser o único rei que tinham?",
+      "explanation": "Eles responderam: \"Não temos outro rei, a não ser César.\"",
+      "bibleReference": "João 19:15",
+      "answers": [
+        {
+          "text": "César",
+          "isCorrect": true
+        },
+        {
+          "text": "Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Barrabás",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se chama em hebraico o lugar chamado a Caveira, onde Jesus foi crucificado?",
+      "explanation": "O texto diz que o lugar chamado a Caveira se chama em hebraico Gólgota.",
+      "bibleReference": "João 19:17",
+      "answers": [
+        {
+          "text": "Gabatá",
+          "isCorrect": false
+        },
+        {
+          "text": "Siloé",
+          "isCorrect": false
+        },
+        {
+          "text": "Litóstrotos",
+          "isCorrect": false
+        },
+        {
+          "text": "Gólgota",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os soldados decidiram fazer com a túnica de Jesus, que era sem costura?",
+      "explanation": "Disseram: \"Não a partamos, mas lancemos sortes sobre ela, de quem será.\"",
+      "bibleReference": "João 19:23-24",
+      "answers": [
+        {
+          "text": "Rasgá-la em quatro partes",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendê-la aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançar sortes sobre ela",
+          "isCorrect": true
+        },
+        {
+          "text": "Devolvê-la à mãe de Jesus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o discípulo a quem Jesus amava fez desde aquela hora em que Jesus lhe disse: \"Eis aí tua mãe\"?",
+      "explanation": "O texto diz que, desde aquela hora, o discípulo a recebeu em sua casa.",
+      "bibleReference": "João 19:27",
+      "answers": [
+        {
+          "text": "Voltou para a Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Recebeu a mãe de Jesus em sua casa",
+          "isCorrect": true
+        },
+        {
+          "text": "Foi com ela ao sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficou com os soldados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse depois de tomar o vinagre?",
+      "explanation": "Jesus disse: \"Está consumado\"; abaixando a cabeça, deu o Espírito.",
+      "bibleReference": "João 19:30",
+      "answers": [
+        {
+          "text": "Pai, perdoa-lhes",
+          "isCorrect": false
+        },
+        {
+          "text": "Pai, nas tuas mãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Eis aí tua mãe",
+          "isCorrect": false
+        },
+        {
+          "text": "Está consumado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como era o sepulcro onde puseram Jesus?",
+      "explanation": "O texto diz que era um sepulcro novo, em um jardim, em que ainda nunca alguém havia sido posto.",
+      "bibleReference": "João 19:41-42",
+      "answers": [
+        {
+          "text": "Novo, em que ninguém ainda havia sido posto",
+          "isCorrect": true
+        },
+        {
+          "text": "Dentro da cidade, junto ao tribunal",
+          "isCorrect": false
+        },
+        {
+          "text": "Usado antes por Nicodemos",
+          "isCorrect": false
+        },
+        {
+          "text": "Longe da cidade, no deserto",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

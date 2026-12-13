@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre João 13: Jesus lava os pés dos discípulos, anuncia a traição de Judas, dá o novo mandamento e prevê a negação de Pedro.",
+  "slug": "john-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus começou a fazer depois de pôr água em uma bacia?",
+      "explanation": "O texto diz que ele começou a lavar os pés dos discípulos e a limpá-los com a toalha com que estava envolto.",
+      "bibleReference": "João 13:5",
+      "answers": [
+        {
+          "text": "Lavar as mãos dos discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Lavar os pés dos discípulos",
+          "isCorrect": true
+        },
+        {
+          "text": "Servir o pão aos discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ungir a cabeça dos discípulos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus respondeu quando Pedro disse: \"Nunca lavarás meus pés\"?",
+      "explanation": "Jesus respondeu: \"Se eu não te lavar, não tens parte comigo.\"",
+      "bibleReference": "João 13:8",
+      "answers": [
+        {
+          "text": "Que sem ser lavado Pedro não teria parte com ele",
+          "isCorrect": true
+        },
+        {
+          "text": "Que então ele lavaria só os pés de Judas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Pedro devia lavar os pés dos outros primeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Pedro não devia falar assim diante dos outros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus disse que os discípulos também deviam lavar os pés uns dos outros?",
+      "explanation": "Jesus disse que, se ele, o Senhor e o Mestre, lavou os pés deles, eles também deviam fazê-lo, pois lhes deu o exemplo.",
+      "bibleReference": "João 13:14-15",
+      "answers": [
+        {
+          "text": "Porque era um costume antigo do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os pés deles estavam sujos da estrada",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele, o Senhor e o Mestre, lhes deu o exemplo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque a Lei mandava fazer isso na páscoa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus declarou, perturbado em espírito, a respeito de um dos discípulos?",
+      "explanation": "Jesus disse: \"um de vós me trairá\".",
+      "bibleReference": "João 13:21",
+      "answers": [
+        {
+          "text": "Que um deles voltaria para a Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que um deles morreria antes da páscoa",
+          "isCorrect": false
+        },
+        {
+          "text": "Que um deles lhe daria dinheiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que um deles o trairia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem fez sinal ao discípulo a quem Jesus amava, para que perguntasse de quem Jesus falava?",
+      "explanation": "Simão Pedro fez sinal a esse discípulo, que estava sentado à mesa ao lado de Jesus.",
+      "bibleReference": "João 13:23-24",
+      "answers": [
+        {
+          "text": "Simão Pedro",
+          "isCorrect": true
+        },
+        {
+          "text": "O discípulo Tomé",
+          "isCorrect": false
+        },
+        {
+          "text": "O discípulo Filipe",
+          "isCorrect": false
+        },
+        {
+          "text": "O discípulo Tiago",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Jesus deu o pedaço molhado de pão?",
+      "explanation": "Jesus molhou o pedaço de pão e o deu a Judas de Simão Iscariotes.",
+      "bibleReference": "João 13:26",
+      "answers": [
+        {
+          "text": "A Simão Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao discípulo a quem amava",
+          "isCorrect": false
+        },
+        {
+          "text": "A todos os discípulos, um por um",
+          "isCorrect": false
+        },
+        {
+          "text": "A Judas de Simão Iscariotes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu a Judas depois que ele tomou o pedaço de pão?",
+      "explanation": "O texto diz que, após o pedaço de pão, Satanás entrou nele.",
+      "bibleReference": "João 13:27",
+      "answers": [
+        {
+          "text": "Ele deixou o pedaço cair",
+          "isCorrect": false
+        },
+        {
+          "text": "Satanás entrou nele",
+          "isCorrect": true
+        },
+        {
+          "text": "Ele devolveu a bolsa a Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele pediu perdão a Jesus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz sobre o horário, quando Judas saiu logo depois de tomar o pedaço de pão?",
+      "explanation": "O texto diz: \"E já era noite.\"",
+      "bibleReference": "João 13:30",
+      "answers": [
+        {
+          "text": "Já era madrugada",
+          "isCorrect": false
+        },
+        {
+          "text": "Era quase meio-dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Já era noite",
+          "isCorrect": true
+        },
+        {
+          "text": "Era a hora da festa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual mandamento novo Jesus deu aos discípulos?",
+      "explanation": "Jesus disse: \"Um novo mandamento vos dou: que vos ameis uns aos outros; tal como eu vos amei.\"",
+      "bibleReference": "João 13:34",
+      "answers": [
+        {
+          "text": "Que guardassem o sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se amassem uns aos outros",
+          "isCorrect": true
+        },
+        {
+          "text": "Que não julgassem ninguém",
+          "isCorrect": false
+        },
+        {
+          "text": "Que orassem sem cessar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse a Pedro que aconteceria antes de o galo cantar?",
+      "explanation": "Jesus disse que o galo não cantaria até que Pedro o negasse três vezes.",
+      "bibleReference": "João 13:38",
+      "answers": [
+        {
+          "text": "Pedro fugiria da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro o entregaria aos soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro o abandonaria no jardim",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro o negaria três vezes",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 10",
+  "description": "Dez perguntas sobre João 10: o bom Pastor e a porta das ovelhas, a festa da renovação e a acusação de blasfêmia diante de Jesus.",
+  "slug": "john-quiz-part-10",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Como Jesus chama quem não entra pela porta no curral das ovelhas, mas sobe por outra parte?",
+      "explanation": "Jesus disse que esse é ladrão e assaltante.",
+      "bibleReference": "João 10:1",
+      "answers": [
+        {
+          "text": "Pastor de ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ladrão e assaltante",
+          "isCorrect": true
+        },
+        {
+          "text": "Porteiro do curral",
+          "isCorrect": false
+        },
+        {
+          "text": "Contratado a dinheiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o pastor chama as suas ovelhas, segundo Jesus?",
+      "explanation": "Jesus disse que o pastor chama as suas ovelhas nome por nome e as leva para fora.",
+      "bibleReference": "João 10:3",
+      "answers": [
+        {
+          "text": "Com um assobio forte",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um cajado erguido",
+          "isCorrect": false
+        },
+        {
+          "text": "Com o toque de uma trombeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Nome por nome",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse a respeito de si mesmo ao voltar a falar às ovelhas?",
+      "explanation": "Jesus disse: \"sou a porta das ovelhas\".",
+      "bibleReference": "João 10:7",
+      "answers": [
+        {
+          "text": "Que ele é a porta das ovelhas",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele é o dono do curral",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é o porteiro do curral",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é o caminho do pasto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que Jesus disse que veio?",
+      "explanation": "Jesus disse que veio para que as ovelhas tenham vida e a tenham em abundância.",
+      "bibleReference": "João 10:10",
+      "answers": [
+        {
+          "text": "Para roubar, matar e destruir",
+          "isCorrect": false
+        },
+        {
+          "text": "Para separar as ovelhas dos pastores",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que tenham vida e a tenham em abundância",
+          "isCorrect": true
+        },
+        {
+          "text": "Para guardar o curral à noite",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que faz o contratado a dinheiro quando vê o lobo vir?",
+      "explanation": "O contratado deixa as ovelhas e foge, e o lobo as captura e as dispersa.",
+      "bibleReference": "João 10:12",
+      "answers": [
+        {
+          "text": "Deixa as ovelhas e foge",
+          "isCorrect": true
+        },
+        {
+          "text": "Enfrenta o lobo com seu cajado",
+          "isCorrect": false
+        },
+        {
+          "text": "Chama o pastor em voz alta",
+          "isCorrect": false
+        },
+        {
+          "text": "Leva as ovelhas para o curral",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que haverá, segundo Jesus, quando ele trouxer também as outras ovelhas que não são deste curral?",
+      "explanation": "Jesus disse que elas ouvirão a sua voz e que haverá um rebanho e um pastor.",
+      "bibleReference": "João 10:16",
+      "answers": [
+        {
+          "text": "Dois rebanhos e dois pastores",
+          "isCorrect": false
+        },
+        {
+          "text": "Um rebanho e um pastor",
+          "isCorrect": true
+        },
+        {
+          "text": "Um rebanho e vários pastores",
+          "isCorrect": false
+        },
+        {
+          "text": "Um curral para cada povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem tira a vida de Jesus, segundo ele mesmo?",
+      "explanation": "Jesus disse que ninguém a tira dele, mas que ele a dá de si mesmo, pois tem poder para dá-la e para tomá-la de volta.",
+      "bibleReference": "João 10:18",
+      "answers": [
+        {
+          "text": "Os chefes dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Os ladrões e assaltantes",
+          "isCorrect": false
+        },
+        {
+          "text": "O lobo que dispersa as ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Ninguém; ele mesmo a dá",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que os judeus disseram que iam apedrejar Jesus?",
+      "explanation": "Eles disseram que era pela blasfêmia, porque Jesus, sendo homem, se fazia Deus.",
+      "bibleReference": "João 10:33",
+      "answers": [
+        {
+          "text": "Por uma boa obra que ele tinha feito",
+          "isCorrect": false
+        },
+        {
+          "text": "Por curar alguém no dia de sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Por blasfêmia: sendo homem, ele se fazia Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Por entrar no Templo sem permissão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse sobre ele e o Pai?",
+      "explanation": "Jesus disse: \"Eu e o Pai somos um.\"",
+      "bibleReference": "João 10:30",
+      "answers": [
+        {
+          "text": "Que ele e o Pai são um",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o Pai o enviaria de novo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o Pai estava longe dele",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele era maior que o Pai",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que muitos diziam sobre João, quando vinham a Jesus do outro lado do Jordão?",
+      "explanation": "Diziam que João não fez nenhum sinal, mas que tudo quanto João disse de Jesus era verdade.",
+      "bibleReference": "João 10:40-41",
+      "answers": [
+        {
+          "text": "Que o próprio João era o Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que João fez muitos sinais no deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ninguém devia ouvir o que João dizia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tudo o que João disse de Jesus era verdade",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

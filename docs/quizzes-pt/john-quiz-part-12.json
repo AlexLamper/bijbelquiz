@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 12",
+  "description": "Dez perguntas sobre João 12: a ceia em Betânia, a entrada em Jerusalém, os gregos que queriam ver Jesus e a incredulidade de muitos.",
+  "slug": "john-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por quanto Judas disse que o óleo perfumado poderia ter sido vendido?",
+      "explanation": "Judas perguntou por que o óleo não se vendeu por trezentos dinheiros para dar aos pobres.",
+      "bibleReference": "João 12:5",
+      "answers": [
+        {
+          "text": "Trezentos dinheiros",
+          "isCorrect": true
+        },
+        {
+          "text": "Cem dinheiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Duzentos dinheiros",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinhentos dinheiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que, segundo o texto, Judas falou dos pobres?",
+      "explanation": "O texto diz que ele não falou pelo cuidado que tivesse dos pobres, mas porque era ladrão e tinha a bolsa.",
+      "bibleReference": "João 12:6",
+      "answers": [
+        {
+          "text": "Porque cuidava dos pobres da aldeia",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Marta lhe pedira isso",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque era ladrão e tinha a bolsa",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque queria comprar um presente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para quando Jesus disse que Maria guardou aquele óleo?",
+      "explanation": "Jesus disse: \"para o dia de meu sepultamento guardou isto\".",
+      "bibleReference": "João 12:7",
+      "answers": [
+        {
+          "text": "Para o dia da páscoa",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o dia de seu sepultamento",
+          "isCorrect": true
+        },
+        {
+          "text": "Para a festa da renovação",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a hora de sua glória",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os chefes dos sacerdotes resolveram fazer também com Lázaro?",
+      "explanation": "Eles se aconselharam para também matarem a Lázaro, porque muitos judeus iam por causa dele e criam em Jesus.",
+      "bibleReference": "João 12:10-11",
+      "answers": [
+        {
+          "text": "Prendê-lo",
+          "isCorrect": false
+        },
+        {
+          "text": "Expulsá-lo da sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Levá-lo ao tribunal",
+          "isCorrect": false
+        },
+        {
+          "text": "Matá-lo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Sobre qual animal Jesus se sentou ao vir para Jerusalém?",
+      "explanation": "O texto diz que Jesus achou um jumentinho e sentou-se sobre ele.",
+      "bibleReference": "João 12:14",
+      "answers": [
+        {
+          "text": "Um cavalo branco",
+          "isCorrect": false
+        },
+        {
+          "text": "Um camelo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um jumentinho",
+          "isCorrect": true
+        },
+        {
+          "text": "Um boi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem os gregos se dirigiram quando disseram: \"Senhor, queríamos ver a Jesus\"?",
+      "explanation": "Eles vieram a Filipe, que era de Betsaida de Galileia.",
+      "bibleReference": "João 12:20-21",
+      "answers": [
+        {
+          "text": "A Filipe",
+          "isCorrect": true
+        },
+        {
+          "text": "A Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "A Tomé",
+          "isCorrect": false
+        },
+        {
+          "text": "A Lázaro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece com o grão de trigo que cai na terra, se morrer, segundo Jesus?",
+      "explanation": "Jesus disse que, se o grão morrer, dá muito fruto; se não morrer, fica só.",
+      "bibleReference": "João 12:24",
+      "answers": [
+        {
+          "text": "Fica só, sem dar fruto",
+          "isCorrect": false
+        },
+        {
+          "text": "Seca-se logo na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Torna-se pó e desaparece",
+          "isCorrect": false
+        },
+        {
+          "text": "Dá muito fruto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que disse a voz que veio do céu?",
+      "explanation": "A voz disse: \"E já o tenho glorificado, e outra vez o glorificarei.\"",
+      "bibleReference": "João 12:28",
+      "answers": [
+        {
+          "text": "Que ele deveria ser salvo daquela hora",
+          "isCorrect": false
+        },
+        {
+          "text": "Que já o glorificara e o glorificaria de novo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele era o Filho amado do Pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Que todos deviam ouvi-lo com atenção",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que muitos chefes que creram em Jesus não o confessavam?",
+      "explanation": "O texto diz que não o confessavam por causa dos fariseus, para não serem expulsos da sinagoga.",
+      "bibleReference": "João 12:42",
+      "answers": [
+        {
+          "text": "Para não serem expulsos da sinagoga",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Jesus lhes pedira segredo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os romanos os proibiram",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ainda não entendiam a Lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Jesus disse que não veio para fazer o quê ao mundo, mas sim para salvá-lo?",
+      "explanation": "Jesus disse que não veio para julgar o mundo, mas sim para salvar o mundo.",
+      "bibleReference": "João 12:47",
+      "answers": [
+        {
+          "text": "Governar o mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Expulsar os gregos",
+          "isCorrect": false
+        },
+        {
+          "text": "Destruir o Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Julgar o mundo",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

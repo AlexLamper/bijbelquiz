@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre João 8: a mulher apanhada em adultério, a luz do mundo, a verdade que liberta e o \"Eu sou\" de Jesus diante de Abraão.",
+  "slug": "john-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem os escribas e fariseus trouxeram a Jesus?",
+      "explanation": "Eles trouxeram uma mulher tomada em adultério e a puseram no meio.",
+      "bibleReference": "João 8:3-4",
+      "answers": [
+        {
+          "text": "Uma mulher tomada em adultério",
+          "isCorrect": true
+        },
+        {
+          "text": "Um homem possuído por um demônio",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma mulher acusada de roubo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um soldado que fugira do exército",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus fazia quando se inclinou, enquanto lhe faziam a pergunta?",
+      "explanation": "O texto diz que Jesus, inclinando-se, escrevia com o dedo na terra.",
+      "bibleReference": "João 8:6",
+      "answers": [
+        {
+          "text": "Cantava um salmo em voz baixa",
+          "isCorrect": false
+        },
+        {
+          "text": "Escrevia com o dedo na terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Contava as pedras do chão",
+          "isCorrect": false
+        },
+        {
+          "text": "Chamava os discípulos pelo nome",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse a quem quisesse atirar pedra contra a mulher?",
+      "explanation": "Jesus disse que aquele que estivesse sem pecado fosse o primeiro a atirar pedra contra ela.",
+      "bibleReference": "João 8:7",
+      "answers": [
+        {
+          "text": "Que atirasse primeiro o sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Que atirassem todos juntos, de uma vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ninguém atirasse antes do sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que atirasse primeiro quem estivesse sem pecado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como os acusadores saíram dali, depois de ouvirem Jesus?",
+      "explanation": "Acusados pela própria consciência, eles saíram um a um, começando dos mais velhos até os últimos.",
+      "bibleReference": "João 8:9",
+      "answers": [
+        {
+          "text": "Um a um, começando pelos mais jovens",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos juntos, correndo, sem olhar para trás",
+          "isCorrect": false
+        },
+        {
+          "text": "Um a um, começando pelos mais velhos",
+          "isCorrect": true
+        },
+        {
+          "text": "Só os fariseus saíram; os escribas ficaram",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse à mulher, depois de perguntar onde estavam os acusadores dela?",
+      "explanation": "Jesus lhe disse: \"Nem eu também te condeno; vai, e não peques mais.\"",
+      "bibleReference": "João 8:11",
+      "answers": [
+        {
+          "text": "Que ela voltasse ao Templo no dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que também não a condenava e que não pecasse mais",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ela pagasse uma oferta pelo seu pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ela o seguisse como discípula",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus se apresentou quando falou outra vez ao povo?",
+      "explanation": "Jesus disse: \"Eu sou a luz do mundo; quem me seguir não andará em trevas, mas terá luz de vida.\"",
+      "bibleReference": "João 8:12",
+      "answers": [
+        {
+          "text": "Como a luz do mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "Como o pão do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Como a porta das ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o caminho para o monte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que ninguém prendeu Jesus enquanto ele ensinava junto à arca do tesouro?",
+      "explanation": "O texto diz que ninguém o prendeu porque a hora dele ainda não era chegada.",
+      "bibleReference": "João 8:20",
+      "answers": [
+        {
+          "text": "Porque os guardas estavam ausentes",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o povo o protegia dentro do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Jesus se escondia entre a multidão",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque sua hora ainda não era chegada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, o que é todo aquele que comete pecado?",
+      "explanation": "Jesus disse que todo aquele que comete pecado é servo do pecado.",
+      "bibleReference": "João 8:34",
+      "answers": [
+        {
+          "text": "Filho de Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Inimigo da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Servo do pecado",
+          "isCorrect": true
+        },
+        {
+          "text": "Estranho ao Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que o Diabo foi desde o princípio?",
+      "explanation": "Jesus disse que o Diabo foi homicida desde o princípio e que não permaneceu na verdade.",
+      "bibleReference": "João 8:44",
+      "answers": [
+        {
+          "text": "Homicida",
+          "isCorrect": true
+        },
+        {
+          "text": "Ladrão",
+          "isCorrect": false
+        },
+        {
+          "text": "Idólatra",
+          "isCorrect": false
+        },
+        {
+          "text": "Traidor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que fizeram os judeus depois de Jesus dizer: \"antes que Abraão fosse, eu sou\"?",
+      "explanation": "Eles tomaram pedras para atirarem nele, mas Jesus se escondeu e saiu do Templo.",
+      "bibleReference": "João 8:58-59",
+      "answers": [
+        {
+          "text": "Pediram que ele provasse o que dizia",
+          "isCorrect": false
+        },
+        {
+          "text": "Tomaram pedras para atirar nele",
+          "isCorrect": true
+        },
+        {
+          "text": "Levaram-no aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltaram para suas casas em silêncio",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

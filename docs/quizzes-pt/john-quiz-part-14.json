@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 14",
+  "description": "Dez perguntas sobre João 14: as muitas moradas, Jesus como o caminho ao Pai, a promessa do Consolador e a paz que ele deixa.",
+  "slug": "john-quiz-part-14",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Jesus disse aos discípulos para fazerem, além de crer em Deus?",
+      "explanation": "Jesus disse: \"credes em Deus, crede também em mim\".",
+      "bibleReference": "João 14:1",
+      "answers": [
+        {
+          "text": "Orar também no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar também o sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuar também por três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Crer também nele",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que ia fazer na casa de seu Pai, onde há muitas moradas?",
+      "explanation": "Jesus disse que ia para preparar lugar para os discípulos.",
+      "bibleReference": "João 14:2",
+      "answers": [
+        {
+          "text": "Escolher os que entrariam",
+          "isCorrect": false
+        },
+        {
+          "text": "Fechar a porta da casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Preparar lugar para eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Esperar sozinho a volta deles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem disse a Jesus: \"Senhor, não sabemos para onde vais; e como podemos saber o caminho?\"",
+      "explanation": "Foi Tomé que fez essa pergunta.",
+      "bibleReference": "João 14:5",
+      "answers": [
+        {
+          "text": "Tomé",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "André",
+          "isCorrect": false
+        },
+        {
+          "text": "Mateus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus respondeu a Tomé sobre o caminho?",
+      "explanation": "Jesus disse: \"Eu sou o caminho, e a verdade, e a vida. Ninguém vem ao Pai, a não ser por mim.\"",
+      "bibleReference": "João 14:6",
+      "answers": [
+        {
+          "text": "Que o caminho está na Lei de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é o caminho, a verdade e a vida",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o caminho é longo, mas seguro",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o caminho se aprende com os profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Filipe pediu a Jesus?",
+      "explanation": "Filipe disse: \"Senhor, mostra-nos ao Pai, e basta-nos.\"",
+      "bibleReference": "João 14:8",
+      "answers": [
+        {
+          "text": "Que lhes desse um sinal do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os levasse para a casa do Pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes ensinasse a orar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes mostrasse o Pai",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que faria com tudo o que pedissem em seu nome?",
+      "explanation": "Jesus disse: \"tudo quanto pedirdes em meu nome, eu o farei\", para que o Pai seja glorificado no Filho.",
+      "bibleReference": "João 14:13",
+      "answers": [
+        {
+          "text": "Ele o guardaria para outro dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele o faria",
+          "isCorrect": true
+        },
+        {
+          "text": "Ele o enviaria ao Pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele o negaria aos que duvidam",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse aos que o amam?",
+      "explanation": "Jesus disse: \"Se me amais, guardai meus mandamentos.\"",
+      "bibleReference": "João 14:15",
+      "answers": [
+        {
+          "text": "Que guardassem os mandamentos dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o seguissem até Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Que entregassem tudo aos pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Que construíssem uma casa para ele",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Espírito Santo, enviado pelo Pai em nome de Jesus, fará?",
+      "explanation": "Jesus disse que o Espírito Santo ensinará tudo e fará os discípulos lembrarem de tudo o que Jesus disse.",
+      "bibleReference": "João 14:26",
+      "answers": [
+        {
+          "text": "Condenará os discípulos pelos pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "Levará os discípulos ao céu de imediato",
+          "isCorrect": false
+        },
+        {
+          "text": "Ensinará tudo e fará lembrar o que Jesus disse",
+          "isCorrect": true
+        },
+        {
+          "text": "Dará aos discípulos ouro e prata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que deixava e dava aos discípulos?",
+      "explanation": "Jesus disse: \"A paz vos deixo, minha paz vos dou; não como o mundo a dá.\"",
+      "bibleReference": "João 14:27",
+      "answers": [
+        {
+          "text": "A sua paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Os seus bens",
+          "isCorrect": false
+        },
+        {
+          "text": "O seu manto",
+          "isCorrect": false
+        },
+        {
+          "text": "A sua casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse no final do capítulo?",
+      "explanation": "Jesus disse: \"levantai-vos, vamos embora daqui\".",
+      "bibleReference": "João 14:31",
+      "answers": [
+        {
+          "text": "Que ficassem ali e vigiassem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que voltassem ao Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se sentassem e comessem",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se levantassem e fossem embora dali",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 11",
+  "description": "Dez perguntas sobre João 11: a morte e a ressurreição de Lázaro, as palavras de Marta e Maria, as lágrimas de Jesus e o plano do conselho contra ele.",
+  "slug": "john-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que aldeia era o doente Lázaro?",
+      "explanation": "O texto diz que Lázaro era de Betânia, a aldeia de Maria e de sua irmã Marta.",
+      "bibleReference": "João 11:1",
+      "answers": [
+        {
+          "text": "Betsaida",
+          "isCorrect": false
+        },
+        {
+          "text": "Cafarnaum",
+          "isCorrect": false
+        },
+        {
+          "text": "Jericó",
+          "isCorrect": false
+        },
+        {
+          "text": "Betânia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quanto tempo Jesus ficou onde estava depois de ouvir que Lázaro estava doente?",
+      "explanation": "O texto diz que, ao ouvir isso, Jesus ficou ainda dois dias no lugar onde estava.",
+      "bibleReference": "João 11:6",
+      "answers": [
+        {
+          "text": "Um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual discípulo disse aos colegas: \"Vamos nós também, para que com ele morramos\"?",
+      "explanation": "Foi Tomé, chamado o Dídimo.",
+      "bibleReference": "João 11:16",
+      "answers": [
+        {
+          "text": "Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Filipe",
+          "isCorrect": false
+        },
+        {
+          "text": "Tomé",
+          "isCorrect": true
+        },
+        {
+          "text": "André",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos dias já havia que Lázaro estava na sepultura quando Jesus chegou?",
+      "explanation": "O texto diz que, quando Jesus chegou, já havia quatro dias que Lázaro estava na sepultura.",
+      "bibleReference": "João 11:17",
+      "answers": [
+        {
+          "text": "Quatro dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Dois dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse a Marta sobre si mesmo?",
+      "explanation": "Jesus disse: \"Eu sou a ressurreição, e a vida; quem crê em mim, ainda que esteja morto, viverá.\"",
+      "bibleReference": "João 11:25",
+      "answers": [
+        {
+          "text": "Que ele é o pão da vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é o caminho para a sepultura",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é a porta do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele é a ressurreição e a vida",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Marta respondeu quando Jesus lhe perguntou se ela cria nisso?",
+      "explanation": "Marta disse que já cria que Jesus era o Cristo, o Filho de Deus, que viria ao mundo.",
+      "bibleReference": "João 11:27",
+      "answers": [
+        {
+          "text": "Que ele era Elias, que viria",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele era o Cristo, o Filho de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele era um profeta de Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele era o sumo sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz que Jesus fez depois de perguntar onde haviam posto Lázaro?",
+      "explanation": "O texto diz, em duas palavras: \"Jesus chorou.\"",
+      "bibleReference": "João 11:34-35",
+      "answers": [
+        {
+          "text": "Jesus chorou",
+          "isCorrect": true
+        },
+        {
+          "text": "Jesus orou em silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesus se retirou para orar",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesus se afastou da multidão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus clamou com grande voz diante da sepultura?",
+      "explanation": "Jesus clamou: \"Lázaro, sai fora.\"",
+      "bibleReference": "João 11:43",
+      "answers": [
+        {
+          "text": "Lázaro, acorda do sono",
+          "isCorrect": false
+        },
+        {
+          "text": "Lázaro, vem a mim, Mestre",
+          "isCorrect": false
+        },
+        {
+          "text": "Lázaro, sai fora",
+          "isCorrect": true
+        },
+        {
+          "text": "Lázaro, levanta e come",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem era o sumo sacerdote daquele ano que disse ser conveniente que um homem morresse pelo povo?",
+      "explanation": "O texto diz que foi Caifás, sumo sacerdote daquele ano, que falou isso ao conselho.",
+      "bibleReference": "João 11:49-50",
+      "answers": [
+        {
+          "text": "Anás",
+          "isCorrect": false
+        },
+        {
+          "text": "Nicodemos",
+          "isCorrect": false
+        },
+        {
+          "text": "Malco",
+          "isCorrect": false
+        },
+        {
+          "text": "Caifás",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para qual cidade Jesus foi com seus discípulos, perto do deserto, para não andar abertamente entre os judeus?",
+      "explanation": "O texto diz que ele foi para uma cidade chamada Efraim e ali andava com seus discípulos.",
+      "bibleReference": "João 11:54",
+      "answers": [
+        {
+          "text": "Efraim",
+          "isCorrect": true
+        },
+        {
+          "text": "Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Cesareia",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiberíades",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

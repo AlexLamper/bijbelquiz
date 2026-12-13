@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 15",
+  "description": "Dez perguntas sobre João 15: a videira e os ramos, o amor que dá a vida pelos amigos e o ódio do mundo contra Jesus e os discípulos.",
+  "slug": "john-quiz-part-15",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem é o lavrador, na imagem da videira verdadeira?",
+      "explanation": "Jesus disse: \"Eu sou a videira verdadeira, e meu Pai é o lavrador.\"",
+      "bibleReference": "João 15:1",
+      "answers": [
+        {
+          "text": "O Filho do homem",
+          "isCorrect": false
+        },
+        {
+          "text": "O Espírito de verdade",
+          "isCorrect": false
+        },
+        {
+          "text": "O Pai",
+          "isCorrect": true
+        },
+        {
+          "text": "O próprio mundo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o lavrador faz com todo ramo que não dá fruto em Jesus?",
+      "explanation": "Jesus disse que o lavrador tira todo ramo que não dá fruto.",
+      "bibleReference": "João 15:2",
+      "answers": [
+        {
+          "text": "Ele o rega todos os dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele o tira",
+          "isCorrect": true
+        },
+        {
+          "text": "Ele o planta de novo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele o guarda para a colheita",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que os discípulos podem fazer sem ele?",
+      "explanation": "Jesus disse: \"sem mim nada podeis fazer\".",
+      "bibleReference": "João 15:5",
+      "answers": [
+        {
+          "text": "Quase tudo",
+          "isCorrect": false
+        },
+        {
+          "text": "Só obras pequenas",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente orar",
+          "isCorrect": false
+        },
+        {
+          "text": "Nada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para que Jesus disse estas coisas aos discípulos?",
+      "explanation": "Jesus disse isso para que a alegria dele esteja neles e a alegria deles seja completa.",
+      "bibleReference": "João 15:11",
+      "answers": [
+        {
+          "text": "Para que a alegria deles seja completa",
+          "isCorrect": true
+        },
+        {
+          "text": "Para que o mundo os ame",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que eles fiquem ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que eles sejam poupados de toda perseguição",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual é o mandamento de Jesus, segundo este capítulo?",
+      "explanation": "Jesus disse: \"que vos ameis uns aos outros, assim como eu vos amei\".",
+      "bibleReference": "João 15:12",
+      "answers": [
+        {
+          "text": "Que jejuem uns pelos outros",
+          "isCorrect": false
+        },
+        {
+          "text": "Que sirvam apenas aos mestres",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se amem uns aos outros como ele os amou",
+          "isCorrect": true
+        },
+        {
+          "text": "Que se afastem do mundo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, qual é o maior amor?",
+      "explanation": "Jesus disse que ninguém tem maior amor do que este: que alguém ponha sua vida por seus amigos.",
+      "bibleReference": "João 15:13",
+      "answers": [
+        {
+          "text": "Pôr a vida pelos amigos",
+          "isCorrect": true
+        },
+        {
+          "text": "Dar tudo o que se tem aos pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar a Lei por toda a vida",
+          "isCorrect": false
+        },
+        {
+          "text": "Servir a um senhor por muitos anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus disse que já não chamava os discípulos de servos, mas de amigos?",
+      "explanation": "Porque tudo quanto ouviu de seu Pai, ele lhes fez conhecer.",
+      "bibleReference": "João 15:15",
+      "answers": [
+        {
+          "text": "Porque eles tinham guardado a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque lhes fez conhecer tudo o que ouviu do Pai",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque eles já eram mestres",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o mundo os havia escolhido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, quem escolheu quem entre ele e os discípulos?",
+      "explanation": "Jesus disse: \"Não fostes vós que me escolhestes, porém eu vos escolhi.\"",
+      "bibleReference": "João 15:16",
+      "answers": [
+        {
+          "text": "Os discípulos escolheram Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os discípulos escolheram uns aos outros",
+          "isCorrect": false
+        },
+        {
+          "text": "O mundo escolheu os discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesus escolheu os discípulos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem o mundo odiou antes de odiar os discípulos?",
+      "explanation": "Jesus disse: \"Se o mundo vos odeia, sabei que odiou a mim antes que a vós.\"",
+      "bibleReference": "João 15:18",
+      "answers": [
+        {
+          "text": "Jesus",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Os profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "O Consolador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os discípulos também testemunharão de Jesus?",
+      "explanation": "Jesus disse que eles também testemunhariam, pois estiveram com ele desde o princípio.",
+      "bibleReference": "João 15:27",
+      "answers": [
+        {
+          "text": "Porque o mundo lhes pedirá",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estiveram com ele desde o princípio",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque são amigos dos fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque a Lei exige testemunhas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

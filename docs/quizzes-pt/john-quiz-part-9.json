@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre João 9: o cego de nascença curado com lama e o tanque de Siloé, o interrogatório dos fariseus e a cegueira de quem diz \"Vemos\".",
+  "slug": "john-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem Jesus viu quando ia passando?",
+      "explanation": "O texto diz que Jesus viu um homem cego desde o nascimento.",
+      "bibleReference": "João 9:1",
+      "answers": [
+        {
+          "text": "Um leproso à beira do caminho",
+          "isCorrect": false
+        },
+        {
+          "text": "Um homem coxo à porta do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um homem cego desde o nascimento",
+          "isCorrect": true
+        },
+        {
+          "text": "Um homem mudo entre a multidão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Jesus, por que aquele homem nasceu cego?",
+      "explanation": "Jesus respondeu que nem ele nem seus pais pecaram, mas que isso aconteceu para que as obras de Deus se manifestassem nele.",
+      "bibleReference": "João 9:3",
+      "answers": [
+        {
+          "text": "Para que as obras de Deus se manifestassem nele",
+          "isCorrect": true
+        },
+        {
+          "text": "Por causa do pecado de seus pais",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa do pecado dele mesmo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele não guardava o sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus fez com o cuspe dele, depois de cuspir em terra?",
+      "explanation": "Jesus fez lama do cuspe e untou com ela os olhos do cego.",
+      "bibleReference": "João 9:6",
+      "answers": [
+        {
+          "text": "Esfregou-o nos ouvidos do cego",
+          "isCorrect": false
+        },
+        {
+          "text": "Misturou-o com óleo e ungiu a cabeça dele",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardou-o num pano e o entregou ao cego",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez lama e untou os olhos do cego",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde Jesus mandou o cego se lavar?",
+      "explanation": "Jesus lhe disse: \"Vai, lava-te no tanque de Siloé\", e o homem voltou vendo.",
+      "bibleReference": "João 9:7",
+      "answers": [
+        {
+          "text": "No tanque de Betesda",
+          "isCorrect": false
+        },
+        {
+          "text": "No tanque de Siloé",
+          "isCorrect": true
+        },
+        {
+          "text": "No rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas águas do Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que dia era quando Jesus fez a lama e abriu os olhos do cego?",
+      "explanation": "O texto diz que era sábado quando Jesus fez a lama e abriu os olhos dele.",
+      "bibleReference": "João 9:14",
+      "answers": [
+        {
+          "text": "Era o dia da páscoa",
+          "isCorrect": false
+        },
+        {
+          "text": "Era o primeiro dia da semana",
+          "isCorrect": false
+        },
+        {
+          "text": "Era a festa da renovação",
+          "isCorrect": false
+        },
+        {
+          "text": "Era sábado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o homem respondeu quando os fariseus perguntaram o que ele dizia de Jesus?",
+      "explanation": "O homem respondeu que Jesus é profeta.",
+      "bibleReference": "João 9:17",
+      "answers": [
+        {
+          "text": "Que Jesus é profeta",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Jesus é um rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jesus é um sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jesus é um pecador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os pais do homem temiam os judeus?",
+      "explanation": "Os judeus já tinham combinado que quem confessasse que Jesus era o Cristo seria expulso da sinagoga.",
+      "bibleReference": "João 9:22",
+      "answers": [
+        {
+          "text": "Quem falasse com Jesus teria de pagar uma multa ao Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem tocasse num cego ficaria impuro por sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem confessasse que Jesus era o Cristo seria expulso da sinagoga",
+          "isCorrect": true
+        },
+        {
+          "text": "Quem trabalhasse no sábado seria preso pelos soldados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o homem disse saber, quando lhe disseram que Jesus era pecador?",
+      "explanation": "Ele respondeu que não sabia se Jesus era pecador, mas sabia uma coisa: que tinha sido cego e agora via.",
+      "bibleReference": "João 9:25",
+      "answers": [
+        {
+          "text": "Que Jesus viera de Nazaré",
+          "isCorrect": false
+        },
+        {
+          "text": "Que havia sido cego e agora via",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Jesus era discípulo de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jesus lavara as mãos dele",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem os que insultaram o homem disseram ser discípulos?",
+      "explanation": "Eles disseram: \"nós somos discípulos de Moisés\".",
+      "bibleReference": "João 9:28",
+      "answers": [
+        {
+          "text": "De Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "De Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "De Elias",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que pergunta Jesus fez ao homem quando o encontrou depois de o lançarem fora?",
+      "explanation": "Jesus lhe perguntou: \"Crês tu no Filho de Deus?\"",
+      "bibleReference": "João 9:34-35",
+      "answers": [
+        {
+          "text": "Se ele cria no Filho de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Se ele queria voltar à sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ele sabia onde estavam seus pais",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ele queria ser discípulo de Moisés",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

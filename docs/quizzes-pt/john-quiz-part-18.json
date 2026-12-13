@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 18",
+  "description": "Dez perguntas sobre João 18: a prisão de Jesus no jardim, a negação de Pedro e o julgamento diante de Pilatos.",
+  "slug": "john-quiz-part-18",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que havia além do ribeiro de Cedrom, onde Jesus entrou com seus discípulos?",
+      "explanation": "O texto diz que havia um jardim, onde Jesus entrou com seus discípulos.",
+      "bibleReference": "João 18:1",
+      "answers": [
+        {
+          "text": "Uma sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Um tribunal",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma cidade murada",
+          "isCorrect": false
+        },
+        {
+          "text": "Um jardim",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que Judas veio ao jardim, junto com a tropa e os oficiais?",
+      "explanation": "O texto diz que Judas veio com lanternas, tochas e armas.",
+      "bibleReference": "João 18:3",
+      "answers": [
+        {
+          "text": "Com lanternas, tochas e armas",
+          "isCorrect": true
+        },
+        {
+          "text": "Com cordas e correntes de ferro",
+          "isCorrect": false
+        },
+        {
+          "text": "Com ouro e prata do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com pães e vinho para a ceia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu aos que buscavam Jesus quando ele disse: \"Eu sou\"?",
+      "explanation": "O texto diz que eles voltaram para trás e caíram em terra.",
+      "bibleReference": "João 18:6",
+      "answers": [
+        {
+          "text": "Fugiram para a cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Recuaram e caíram em terra",
+          "isCorrect": true
+        },
+        {
+          "text": "Ajoelharam-se e oraram",
+          "isCorrect": false
+        },
+        {
+          "text": "Amarraram Jesus na hora",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o nome do servo do sacerdote a quem Pedro cortou a orelha direita?",
+      "explanation": "O texto diz que o nome do servo era Malco.",
+      "bibleReference": "João 18:10",
+      "answers": [
+        {
+          "text": "Anás",
+          "isCorrect": false
+        },
+        {
+          "text": "Caifás",
+          "isCorrect": false
+        },
+        {
+          "text": "Malco",
+          "isCorrect": true
+        },
+        {
+          "text": "Barrabás",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem levaram Jesus primeiro, depois de amarrá-lo?",
+      "explanation": "Levaram-no primeiro a Anás, que era sogro de Caifás.",
+      "bibleReference": "João 18:13",
+      "answers": [
+        {
+          "text": "A Pilatos",
+          "isCorrect": false
+        },
+        {
+          "text": "A Caifás",
+          "isCorrect": false
+        },
+        {
+          "text": "A Anás",
+          "isCorrect": true
+        },
+        {
+          "text": "A Herodes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro respondeu à serva porteira quando ela perguntou se ele também era dos discípulos de Jesus?",
+      "explanation": "Pedro respondeu: \"Não sou.\"",
+      "bibleReference": "João 18:17",
+      "answers": [
+        {
+          "text": "Não sou",
+          "isCorrect": true
+        },
+        {
+          "text": "Sim, sou",
+          "isCorrect": false
+        },
+        {
+          "text": "Nunca o vi",
+          "isCorrect": false
+        },
+        {
+          "text": "Sou apenas um pescador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu logo depois que Pedro negou outra vez?",
+      "explanation": "O texto diz que, logo depois, o galo cantou.",
+      "bibleReference": "João 18:27",
+      "answers": [
+        {
+          "text": "A serva foi embora",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesus olhou para ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Os guardas o prenderam",
+          "isCorrect": false
+        },
+        {
+          "text": "O galo cantou",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que os acusadores não entraram no tribunal?",
+      "explanation": "O texto diz que não entraram para não se contaminarem e poderem comer a Páscoa.",
+      "bibleReference": "João 18:28",
+      "answers": [
+        {
+          "text": "Porque Pilatos os proibiu de entrar",
+          "isCorrect": false
+        },
+        {
+          "text": "Para poderem comer a Páscoa sem contaminação",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque era noite e as portas estavam fechadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tinham medo de Jesus e dos soldados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus respondeu a Pilatos sobre o seu Reino?",
+      "explanation": "Jesus disse: \"Meu Reino não é deste mundo.\"",
+      "bibleReference": "João 18:36",
+      "answers": [
+        {
+          "text": "Que o Reino dele não é deste mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que o Reino dele é daqui",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o Reino dele virá com armas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o Reino dele é de César",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o povo pediu que Pilatos soltasse, em vez de Jesus?",
+      "explanation": "Todos clamaram: \"Não a este, mas a Barrabás!\" E Barrabás era um ladrão.",
+      "bibleReference": "João 18:40",
+      "answers": [
+        {
+          "text": "Malco",
+          "isCorrect": false
+        },
+        {
+          "text": "Barrabás",
+          "isCorrect": true
+        },
+        {
+          "text": "Caifás",
+          "isCorrect": false
+        },
+        {
+          "text": "Anás",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
