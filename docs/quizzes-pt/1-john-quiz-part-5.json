@@ -1,0 +1,242 @@
+{
+  "title": "1 João Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre 1 João 5: a fé que vence o mundo, o testemunho de Deus sobre o Filho, a vida eterna e a oração conforme a vontade de Deus.",
+  "slug": "1-john-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem é nascido de Deus, segundo o versículo 1?",
+      "explanation": "Todo aquele que crê que Jesus é o Cristo é nascido de Deus.",
+      "bibleReference": "1 João 5:1",
+      "answers": [
+        {
+          "text": "Todo aquele que crê que Jesus é o Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Todo aquele que possui bens do mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo aquele que nunca foi tentado",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo aquele que vive em Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o texto descreve os mandamentos de Deus?",
+      "explanation": "O texto diz que os mandamentos de Deus não são pesados.",
+      "bibleReference": "1 João 5:3",
+      "answers": [
+        {
+          "text": "São pesados",
+          "isCorrect": false
+        },
+        {
+          "text": "Só servem para os anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Não são pesados",
+          "isCorrect": true
+        },
+        {
+          "text": "São difíceis de entender",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual é a vitória que vence o mundo?",
+      "explanation": "O texto diz que a vitória que vence o mundo é a nossa fé.",
+      "bibleReference": "1 João 5:4",
+      "answers": [
+        {
+          "text": "As nossas obras",
+          "isCorrect": false
+        },
+        {
+          "text": "A nossa riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "A nossa força",
+          "isCorrect": false
+        },
+        {
+          "text": "A nossa fé",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus, o Cristo, veio, segundo o versículo 6?",
+      "explanation": "O texto diz que ele veio por água e sangue, não só pela água, mas pela água e pelo sangue.",
+      "bibleReference": "1 João 5:6",
+      "answers": [
+        {
+          "text": "Só pela água",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela água e pelo sangue",
+          "isCorrect": true
+        },
+        {
+          "text": "Por fogo e vento",
+          "isCorrect": false
+        },
+        {
+          "text": "Por nuvem e trovão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde está a vida eterna que Deus nos deu?",
+      "explanation": "O texto diz que Deus nos deu a vida eterna e que essa vida está no seu Filho.",
+      "bibleReference": "1 João 5:11",
+      "answers": [
+        {
+          "text": "Na lei",
+          "isCorrect": false
+        },
+        {
+          "text": "No seu Filho",
+          "isCorrect": true
+        },
+        {
+          "text": "No templo",
+          "isCorrect": false
+        },
+        {
+          "text": "No mundo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que o autor escreveu estas coisas aos que creem no nome do Filho de Deus?",
+      "explanation": "O autor escreveu para que saibam que têm a vida eterna.",
+      "bibleReference": "1 João 5:13",
+      "answers": [
+        {
+          "text": "Para que conheçam a lei de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que construam um templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que fujam do mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que saibam que têm a vida eterna",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual é a confiança que temos diante dele, segundo o versículo 14?",
+      "explanation": "Se pedirmos alguma coisa conforme a sua vontade, ele nos ouve.",
+      "bibleReference": "1 João 5:14",
+      "answers": [
+        {
+          "text": "Se pedirmos em voz alta, ele nos ouve",
+          "isCorrect": false
+        },
+        {
+          "text": "Se pedirmos de manhã, ele nos ouve",
+          "isCorrect": false
+        },
+        {
+          "text": "Se pedirmos conforme a sua vontade, ele nos ouve",
+          "isCorrect": true
+        },
+        {
+          "text": "Se jejuarmos, ele nos ouve",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que deve fazer quem vê o seu irmão cometer um pecado que não é para a morte?",
+      "explanation": "O texto diz que essa pessoa orará, e lhe dará vida.",
+      "bibleReference": "1 João 5:16",
+      "answers": [
+        {
+          "text": "Orar",
+          "isCorrect": true
+        },
+        {
+          "text": "Expulsá-lo",
+          "isCorrect": false
+        },
+        {
+          "text": "Calar-se",
+          "isCorrect": false
+        },
+        {
+          "text": "Afastar-se dele",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o texto diz que o mundo todo jaz?",
+      "explanation": "O texto diz que o mundo todo jaz no maligno.",
+      "bibleReference": "1 João 5:19",
+      "answers": [
+        {
+          "text": "Na luz",
+          "isCorrect": false
+        },
+        {
+          "text": "Na verdade",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas mãos dos justos",
+          "isCorrect": false
+        },
+        {
+          "text": "No maligno",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Do que o autor manda se guardarem, no último versículo?",
+      "explanation": "O último versículo diz: \"Filhinhos, guardai-vos dos ídolos\".",
+      "bibleReference": "1 João 5:21",
+      "answers": [
+        {
+          "text": "Da riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos ídolos",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos gentios",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

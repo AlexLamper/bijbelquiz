@@ -1,0 +1,242 @@
+{
+  "title": "3 João Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre 3 João 1: o amado Gaio, os irmãos acolhidos, Diótrefes que busca ser o comandante e o bom testemunho de Demétrio.",
+  "slug": "3-john-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quem o ancião escreve a carta?",
+      "explanation": "A carta é dirigida ao amado Gaio, a quem o ancião ama em verdade.",
+      "bibleReference": "3 João 1:1",
+      "answers": [
+        {
+          "text": "A Diótrefes",
+          "isCorrect": false
+        },
+        {
+          "text": "A Demétrio",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao amado Gaio",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos gentios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o ancião deseja a Gaio?",
+      "explanation": "Ele deseja que Gaio esteja bem em todas as coisas e tenha saúde, assim como bem está a sua alma.",
+      "bibleReference": "3 João 1:2",
+      "answers": [
+        {
+          "text": "Que esteja bem em todas as coisas e tenha saúde",
+          "isCorrect": true
+        },
+        {
+          "text": "Que seja rico e tenha muitos filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tenha poder sobre as nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Que faça uma longa viagem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual é a maior alegria do autor, segundo o versículo 4?",
+      "explanation": "Ele diz que não tem maior alegria do que ouvir que seus filhos andam na verdade.",
+      "bibleReference": "3 João 1:4",
+      "answers": [
+        {
+          "text": "Ver a igreja crescer muito",
+          "isCorrect": false
+        },
+        {
+          "text": "Ouvir que seus filhos andam na verdade",
+          "isCorrect": true
+        },
+        {
+          "text": "Receber presentes dos irmãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Escrever muitas cartas aos amigos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com quem mais, além dos irmãos, Gaio age fielmente?",
+      "explanation": "O texto diz que Gaio age fielmente em tudo o que faz aos irmãos, inclusive aos forasteiros.",
+      "bibleReference": "3 João 1:5",
+      "answers": [
+        {
+          "text": "Com os soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Com os inimigos da igreja",
+          "isCorrect": false
+        },
+        {
+          "text": "Com os anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com os forasteiros",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De quem esses irmãos, que partiram em jornada por causa do Nome, não aceitaram nada?",
+      "explanation": "O texto diz que eles partiram por causa do Nome, sem nada aceitar dos gentios.",
+      "bibleReference": "3 João 1:7",
+      "answers": [
+        {
+          "text": "Dos fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos gentios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Diótrefes busca ser?",
+      "explanation": "O texto diz que Diótrefes busca ser o comandante deles.",
+      "bibleReference": "3 João 1:9",
+      "answers": [
+        {
+          "text": "O servo de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "O comandante deles",
+          "isCorrect": true
+        },
+        {
+          "text": "O cooperador da verdade",
+          "isCorrect": false
+        },
+        {
+          "text": "O guarda das portas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Diótrefes faz com os que se dispõem a receber os irmãos?",
+      "explanation": "O texto diz que ele os proíbe e os expulsa da igreja.",
+      "bibleReference": "3 João 1:10",
+      "answers": [
+        {
+          "text": "Proíbe-os e os expulsa da igreja",
+          "isCorrect": true
+        },
+        {
+          "text": "Dá-lhes presentes e honras",
+          "isCorrect": false
+        },
+        {
+          "text": "Ajuda-os e os acolhe",
+          "isCorrect": false
+        },
+        {
+          "text": "Escreve em favor deles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem é de Deus, segundo o versículo 11?",
+      "explanation": "O texto diz que quem faz o bem é de Deus, mas quem faz o mal nunca viu Deus.",
+      "bibleReference": "3 João 1:11",
+      "answers": [
+        {
+          "text": "Quem faz o mal",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem busca ser comandante",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem faz o bem",
+          "isCorrect": true
+        },
+        {
+          "text": "Quem recebe presentes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem tem bom testemunho de todos?",
+      "explanation": "O texto diz que Demétrio tem alcançado bom testemunho de todos, inclusive da própria verdade.",
+      "bibleReference": "3 João 1:12",
+      "answers": [
+        {
+          "text": "Diótrefes",
+          "isCorrect": false
+        },
+        {
+          "text": "Demétrio",
+          "isCorrect": true
+        },
+        {
+          "text": "Os gentios",
+          "isCorrect": false
+        },
+        {
+          "text": "Os forasteiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o ancião pede a Gaio que faça aos amigos daí?",
+      "explanation": "O ancião pede que Gaio saúde os amigos, cada um por nome.",
+      "bibleReference": "3 João 1:14",
+      "answers": [
+        {
+          "text": "Enviar-lhes dinheiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Escrever-lhes cartas",
+          "isCorrect": false
+        },
+        {
+          "text": "Recebê-los em sua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Saudá-los, cada um por nome",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

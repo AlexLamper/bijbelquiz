@@ -1,0 +1,242 @@
+{
+  "title": "1 João Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre 1 João 2: o advogado junto ao Pai, os mandamentos, o amor ao irmão, os que se desviaram e a promessa da vida eterna.",
+  "slug": "1-john-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem o autor diz que temos junto ao Pai se alguém pecar?",
+      "explanation": "Se alguém pecar, temos um advogado com o Pai: Jesus Cristo, o justo.",
+      "bibleReference": "1 João 2:1",
+      "answers": [
+        {
+          "text": "Um sacerdote levita",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesus Cristo, o justo",
+          "isCorrect": true
+        },
+        {
+          "text": "Um anjo da guarda",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés, o legislador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quais pecados, além dos nossos, Jesus é o sacrifício para perdão?",
+      "explanation": "O texto diz que ele é o sacrifício pelos nossos pecados e também pelos de todo o mundo.",
+      "bibleReference": "1 João 2:2",
+      "answers": [
+        {
+          "text": "Somente os dos anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os dos anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os dos que já morreram",
+          "isCorrect": false
+        },
+        {
+          "text": "Os de todo o mundo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o texto chama quem diz \"Eu o conheço\", mas não guarda os mandamentos dele?",
+      "explanation": "Quem diz conhecê-lo e não guarda os seus mandamentos é mentiroso, e nele não está a verdade.",
+      "bibleReference": "1 João 2:4",
+      "answers": [
+        {
+          "text": "Mentiroso",
+          "isCorrect": true
+        },
+        {
+          "text": "Fraco na fé",
+          "isCorrect": false
+        },
+        {
+          "text": "Aprendiz",
+          "isCorrect": false
+        },
+        {
+          "text": "Servo fiel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde está até agora quem diz que está na luz, mas odeia seu irmão?",
+      "explanation": "O texto diz que quem afirma estar na luz e odeia seu irmão ainda está nas trevas.",
+      "bibleReference": "1 João 2:9",
+      "answers": [
+        {
+          "text": "Na luz",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa do Pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas trevas",
+          "isCorrect": true
+        },
+        {
+          "text": "No deserto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o autor escreve aos jovens, segundo o versículo 13?",
+      "explanation": "O autor escreve aos jovens porque eles venceram o maligno.",
+      "bibleReference": "1 João 2:13",
+      "answers": [
+        {
+          "text": "Porque ainda não conhecem o Pai",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque possuem bens do mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque venceram o maligno",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque foram escolhidos como anciãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas coisas o texto cita como parte de tudo o que há no mundo e não é do Pai?",
+      "explanation": "Tudo o que há no mundo - a cobiça da carne, a cobiça dos olhos e a ostentação da vida - não é do Pai, mas do mundo.",
+      "bibleReference": "1 João 2:16",
+      "answers": [
+        {
+          "text": "A cobiça dos olhos",
+          "isCorrect": true
+        },
+        {
+          "text": "A sabedoria da lei",
+          "isCorrect": false
+        },
+        {
+          "text": "A alegria da família",
+          "isCorrect": false
+        },
+        {
+          "text": "O descanso do sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece com quem faz a vontade de Deus?",
+      "explanation": "O mundo passa, mas quem faz a vontade de Deus permanece para sempre.",
+      "bibleReference": "1 João 2:17",
+      "answers": [
+        {
+          "text": "Passa junto com o mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "É provado pelo fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Recebe riquezas na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Permanece para sempre",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o autor diz sobre os que saíram do meio deles?",
+      "explanation": "O autor diz que eles saíram de nós, mas não eram dos nossos; se fossem, teriam continuado conosco.",
+      "bibleReference": "1 João 2:19",
+      "answers": [
+        {
+          "text": "Eram os mais fiéis",
+          "isCorrect": false
+        },
+        {
+          "text": "Não eram dos nossos",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltariam em breve",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram enviados por Deus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o autor, quem é o mentiroso?",
+      "explanation": "O mentiroso é aquele que nega que Jesus é o Cristo; esse é o anticristo.",
+      "bibleReference": "1 João 2:22",
+      "answers": [
+        {
+          "text": "Aquele que nega que Jesus é o Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Aquele que nunca foi batizado",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquele que ora em voz baixa",
+          "isCorrect": false
+        },
+        {
+          "text": "Aquele que não guarda o sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual é a promessa que ele nos prometeu?",
+      "explanation": "O texto diz: \"esta é a promessa que ele nos prometeu: a vida eterna\".",
+      "bibleReference": "1 João 2:25",
+      "answers": [
+        {
+          "text": "Riquezas na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Um reino na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "A vida eterna",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma vida sem aflições",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

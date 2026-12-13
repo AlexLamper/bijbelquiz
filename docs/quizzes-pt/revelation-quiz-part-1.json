@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipse Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Apocalipse 1: a revelação de Jesus Cristo, as sete igrejas, Patmos e a visão do Filho do homem no meio dos castiçais.",
+  "slug": "revelation-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por meio de quem a revelação foi enviada ao servo João?",
+      "explanation": "O texto diz que Deus enviou a revelação por meio de seu anjo ao seu servo João.",
+      "bibleReference": "Apocalipse 1:1",
+      "answers": [
+        {
+          "text": "Por meio de seu anjo",
+          "isCorrect": true
+        },
+        {
+          "text": "Por meio de um profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Por meio de um ancião",
+          "isCorrect": false
+        },
+        {
+          "text": "Por meio de um sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem João escreve no início do livro?",
+      "explanation": "João escreve às sete igrejas que estão na Ásia.",
+      "bibleReference": "Apocalipse 1:4",
+      "answers": [
+        {
+          "text": "Às doze tribos dispersas",
+          "isCorrect": false
+        },
+        {
+          "text": "Às igrejas de Roma e Corinto",
+          "isCorrect": false
+        },
+        {
+          "text": "Às sete igrejas que estão na Ásia",
+          "isCorrect": true
+        },
+        {
+          "text": "Às sete cidades de Judá",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus Cristo é chamado no versículo 5?",
+      "explanation": "O texto o chama de fiel testemunha, primogênito dos mortos e Chefe dos reis da terra.",
+      "bibleReference": "Apocalipse 1:5",
+      "answers": [
+        {
+          "text": "O primeiro dos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "O pai dos reis da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "O sumo sacerdote de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "O primogênito dos mortos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que o texto diz que ele vem?",
+      "explanation": "O versículo 7 diz: \"Eis que ele vem com as nuvens\".",
+      "bibleReference": "Apocalipse 1:7",
+      "answers": [
+        {
+          "text": "Com fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com as nuvens",
+          "isCorrect": true
+        },
+        {
+          "text": "Com anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "Com trombetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que título o Senhor dá a si mesmo no versículo 8?",
+      "explanation": "O Senhor diz: \"Eu sou o Alfa e o Ômega, o princípio e o fim\".",
+      "bibleReference": "Apocalipse 1:8",
+      "answers": [
+        {
+          "text": "O Pão da vida",
+          "isCorrect": false
+        },
+        {
+          "text": "O Alfa e o Ômega",
+          "isCorrect": true
+        },
+        {
+          "text": "O bom pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "A porta das ovelhas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que ilha João estava?",
+      "explanation": "João diz que estava na ilha chamada Patmos.",
+      "bibleReference": "Apocalipse 1:9",
+      "answers": [
+        {
+          "text": "Chipre",
+          "isCorrect": false
+        },
+        {
+          "text": "Creta",
+          "isCorrect": false
+        },
+        {
+          "text": "Malta",
+          "isCorrect": false
+        },
+        {
+          "text": "Patmos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como era a voz que João ouviu atrás de si?",
+      "explanation": "João ouviu atrás de si uma grande voz, como de trombeta.",
+      "bibleReference": "Apocalipse 1:10",
+      "answers": [
+        {
+          "text": "Uma voz como de flauta",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma voz como de trovão",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma grande voz, como de trombeta",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sussurro suave",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas igrejas está entre as sete a quem João deveria enviar o livro?",
+      "explanation": "A lista inclui Éfeso, Esmirna, Pérgamo, Tiatira, Sardes, Filadélfia e Laodiceia.",
+      "bibleReference": "Apocalipse 1:11",
+      "answers": [
+        {
+          "text": "Filadélfia",
+          "isCorrect": true
+        },
+        {
+          "text": "Corinto",
+          "isCorrect": false
+        },
+        {
+          "text": "Antioquia",
+          "isCorrect": false
+        },
+        {
+          "text": "Roma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como eram a cabeça e os cabelos do Filho do homem?",
+      "explanation": "A cabeça e os cabelos dele eram brancos como a lã, brancos como a neve.",
+      "bibleReference": "Apocalipse 1:14",
+      "answers": [
+        {
+          "text": "Pretos como o carvão aceso",
+          "isCorrect": false
+        },
+        {
+          "text": "Vermelhos como o sangue",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinzentos como cinzas",
+          "isCorrect": false
+        },
+        {
+          "text": "Brancos como a lã e a neve",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que chaves o Filho do homem diz ter?",
+      "explanation": "Ele diz que tem as chaves do Xeol e da morte.",
+      "bibleReference": "Apocalipse 1:18",
+      "answers": [
+        {
+          "text": "As chaves do templo e da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "As chaves do Xeol e da morte",
+          "isCorrect": true
+        },
+        {
+          "text": "As chaves do paraíso e do mar",
+          "isCorrect": false
+        },
+        {
+          "text": "As chaves do trono e do livro",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

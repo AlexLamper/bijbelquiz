@@ -1,0 +1,242 @@
+{
+  "title": "Judas Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Judas 1: a luta pela fé, os exemplos de juízo, o caminho de Caim, a profecia de Enoque e o louvor final a Deus.",
+  "slug": "jude-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De quem Judas diz ser irmão?",
+      "explanation": "Judas se apresenta como servo de Jesus Cristo e irmão de Tiago.",
+      "bibleReference": "Judas 1:1",
+      "answers": [
+        {
+          "text": "De João",
+          "isCorrect": false
+        },
+        {
+          "text": "De Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Tiago",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Pelo que Judas exorta os amados a batalharem?",
+      "explanation": "Ele os exorta a batalhar pela fé que de uma vez foi entregue aos santos.",
+      "bibleReference": "Judas 1:3",
+      "answers": [
+        {
+          "text": "Pela terra prometida a Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela fé que foi entregue aos santos",
+          "isCorrect": true
+        },
+        {
+          "text": "Pelo templo em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela lei dada a Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Senhor fez depois de libertar o povo da terra do Egito?",
+      "explanation": "O texto diz que, depois de libertar o povo da terra do Egito, o Senhor destruiu os que não creram.",
+      "bibleReference": "Judas 1:5",
+      "answers": [
+        {
+          "text": "Fez deles reis sobre a terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviou-lhes um profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Destruiu os que não creram",
+          "isCorrect": true
+        },
+        {
+          "text": "Deu-lhes um longo descanso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Senhor fez com os anjos que deixaram sua própria habitação?",
+      "explanation": "Ele os reservou debaixo de grande escuridão, em prisões eternas, até o julgamento do grande dia.",
+      "bibleReference": "Judas 1:6",
+      "answers": [
+        {
+          "text": "Reservou-os em prisões eternas",
+          "isCorrect": true
+        },
+        {
+          "text": "Deixou-os livres no céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Fez deles reis sobre a terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviou-os como mensageiros",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que punição receberam Sodoma e Gomorra e as cidades vizinhas?",
+      "explanation": "O texto diz que elas receberam a punição do fogo eterno.",
+      "bibleReference": "Judas 1:7",
+      "answers": [
+        {
+          "text": "O fogo eterno",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma grande água",
+          "isCorrect": false
+        },
+        {
+          "text": "Fome e peste",
+          "isCorrect": false
+        },
+        {
+          "text": "A dispersão entre as nações",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por causa do corpo de quem Miguel, o arcanjo, disputava com o diabo?",
+      "explanation": "O texto diz que Miguel disputava com o diabo por causa do corpo de Moisés.",
+      "bibleReference": "Judas 1:9",
+      "answers": [
+        {
+          "text": "Enoque",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Aarão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Pela rebelião de quem o texto diz que eles pereceram?",
+      "explanation": "O texto diz que eles pereceram pela rebelião de Coré.",
+      "bibleReference": "Judas 1:11",
+      "answers": [
+        {
+          "text": "Caim",
+          "isCorrect": false
+        },
+        {
+          "text": "Coré",
+          "isCorrect": true
+        },
+        {
+          "text": "Balaão",
+          "isCorrect": false
+        },
+        {
+          "text": "Enoque",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que o texto compara essas pessoas, que são levadas pelos ventos sem direção?",
+      "explanation": "O texto diz que eles são nuvens sem água, levadas pelos ventos sem direção.",
+      "bibleReference": "Judas 1:12",
+      "answers": [
+        {
+          "text": "Rios que nunca secam",
+          "isCorrect": false
+        },
+        {
+          "text": "Montes firmes",
+          "isCorrect": false
+        },
+        {
+          "text": "Árvores plantadas junto à água",
+          "isCorrect": false
+        },
+        {
+          "text": "Nuvens sem água",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O sétimo depois de quem foi Enoque, que também profetizou?",
+      "explanation": "O texto diz que Enoque foi o sétimo depois de Adão.",
+      "bibleReference": "Judas 1:14",
+      "answers": [
+        {
+          "text": "Caim",
+          "isCorrect": false
+        },
+        {
+          "text": "Noé",
+          "isCorrect": false
+        },
+        {
+          "text": "Adão",
+          "isCorrect": true
+        },
+        {
+          "text": "Abraão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o texto atribui a glória, majestade, poder e autoridade, agora e para sempre?",
+      "explanation": "A glória e a majestade, o poder e a autoridade são atribuídas ao único sábio Deus, nosso Salvador.",
+      "bibleReference": "Judas 1:25",
+      "answers": [
+        {
+          "text": "Ao único sábio Deus, nosso Salvador",
+          "isCorrect": true
+        },
+        {
+          "text": "A Miguel, o arcanjo de Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "A Tiago, irmão de Judas",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos santos que foram chamados",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
