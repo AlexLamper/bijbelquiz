@@ -1,0 +1,242 @@
+{
+  "title": "Filipenses Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Filipenses 1: a oração e a gratidão de Paulo, suas prisões e o viver que é Cristo.",
+  "slug": "philippians-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem escreve a carta aos santos em Filipos?",
+      "explanation": "O versículo 1 diz que Paulo e Timóteo escrevem aos santos em Cristo Jesus que estão em Filipos.",
+      "bibleReference": "Filipenses 1:1",
+      "answers": [
+        {
+          "text": "Paulo e Timóteo",
+          "isCorrect": true
+        },
+        {
+          "text": "Paulo e Silas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro e João",
+          "isCorrect": false
+        },
+        {
+          "text": "Paulo e Tito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que sentimento Paulo faz oração por todos eles?",
+      "explanation": "O versículo 4 diz que Paulo ora por todos eles sempre, com alegria.",
+      "bibleReference": "Filipenses 1:4",
+      "answers": [
+        {
+          "text": "Com tristeza",
+          "isCorrect": false
+        },
+        {
+          "text": "Com temor",
+          "isCorrect": false
+        },
+        {
+          "text": "Com alegria",
+          "isCorrect": true
+        },
+        {
+          "text": "Com impaciência",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Do que Paulo tem certeza, segundo o versículo 6?",
+      "explanation": "O versículo 6 diz que ele tem certeza de que aquele que começou a boa obra irá completá-la até o dia de Jesus Cristo.",
+      "bibleReference": "Filipenses 1:6",
+      "answers": [
+        {
+          "text": "Que será libertado da prisão em breve",
+          "isCorrect": false
+        },
+        {
+          "text": "Que quem começou a boa obra irá completá-la",
+          "isCorrect": true
+        },
+        {
+          "text": "Que todos os irmãos o visitarão em breve",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a igreja nunca passará por aflições",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem, segundo o versículo 13, ficou sabendo que as prisões de Paulo são em Cristo?",
+      "explanation": "O versículo 13 diz que se tornou evidente a toda a guarda pretoriana e a todos os demais que as prisões dele são em Cristo.",
+      "bibleReference": "Filipenses 1:13",
+      "answers": [
+        {
+          "text": "Os sacerdotes e os anciãos de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os irmãos da igreja de Filipos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os mestres da lei e os escribas do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Toda a guarda pretoriana e todos os demais",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que motivo, segundo o versículo 15, alguns pregam a Cristo, além dos que o fazem de boa vontade?",
+      "explanation": "O versículo 15 diz que alguns pregam a Cristo por inveja e rivalidade, porém outros de boa vontade.",
+      "bibleReference": "Filipenses 1:15",
+      "answers": [
+        {
+          "text": "Por medo das autoridades",
+          "isCorrect": false
+        },
+        {
+          "text": "Por inveja e rivalidade",
+          "isCorrect": true
+        },
+        {
+          "text": "Por dinheiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Por obediência à lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que faz Paulo se alegrar, segundo o versículo 18?",
+      "explanation": "O versículo 18 diz que, de qualquer maneira, com fingimento ou em verdade, Cristo é anunciado, e nisso ele se alegra.",
+      "bibleReference": "Filipenses 1:18",
+      "answers": [
+        {
+          "text": "Que Cristo seja anunciado, de qualquer maneira",
+          "isCorrect": true
+        },
+        {
+          "text": "Que sua prisão termine logo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que todos pregadores sejam sinceros",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os adversários sejam envergonhados",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 21, o que é para Paulo o viver e o morrer?",
+      "explanation": "O versículo 21 diz que, para ele, o viver é Cristo e o morrer é lucro.",
+      "bibleReference": "Filipenses 1:21",
+      "answers": [
+        {
+          "text": "O viver é lucro, e o morrer é Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "O viver é trabalho, e o morrer é descanso",
+          "isCorrect": false
+        },
+        {
+          "text": "O viver é graça, e o morrer é perda",
+          "isCorrect": false
+        },
+        {
+          "text": "O viver é Cristo, e o morrer é lucro",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo deseja, estando pressionado por ambos os lados?",
+      "explanation": "O versículo 23 diz que ele deseja ser desligado e estar com Cristo, o que é muito melhor.",
+      "bibleReference": "Filipenses 1:23",
+      "answers": [
+        {
+          "text": "Voltar logo a Filipos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser solto e pregar em Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "Ser desligado e estar com Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficar na prisão com os irmãos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Paulo quer ouvir que os filipenses estão, ausente ou presente?",
+      "explanation": "O versículo 27 diz que ele quer ouvir que estão num mesmo espírito, com um mesmo ânimo, combatendo juntos pela fé do Evangelho.",
+      "bibleReference": "Filipenses 1:27",
+      "answers": [
+        {
+          "text": "Num mesmo espírito, combatendo juntos pela fé do Evangelho",
+          "isCorrect": true
+        },
+        {
+          "text": "Cada um em sua casa, orando em silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Separados dos adversários, sem contato",
+          "isCorrect": false
+        },
+        {
+          "text": "Descansando das aflições, sem combate",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que lhes foi dado, quanto a Cristo, além de crer nele?",
+      "explanation": "O versículo 29 diz que lhes foi dado não somente crer em Cristo, mas também sofrer por ele.",
+      "bibleReference": "Filipenses 1:29",
+      "answers": [
+        {
+          "text": "Pregar por ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Sofrer por ele",
+          "isCorrect": true
+        },
+        {
+          "text": "Orar por ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperar por ele",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Efésios Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Efésios 4: a unidade do corpo, os dons de Cristo e a nova vida do novo ser humano.",
+  "slug": "ephesians-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Como o autor se apresenta ao rogar que andem de maneira digna do chamado que receberam?",
+      "explanation": "No versículo 1, o autor se apresenta como o prisioneiro no Senhor, que roga que andem como é digno do chamado.",
+      "bibleReference": "Efésios 4:1",
+      "answers": [
+        {
+          "text": "Como o menor dos apóstolos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o prisioneiro no Senhor",
+          "isCorrect": true
+        },
+        {
+          "text": "Como o servo dos gentios",
+          "isCorrect": false
+        },
+        {
+          "text": "Como o pastor da igreja",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que devemos procurar guardar pelo vínculo da paz?",
+      "explanation": "O versículo 3 diz para procurar guardar a unidade do Espírito pelo vínculo da paz.",
+      "bibleReference": "Efésios 4:3",
+      "answers": [
+        {
+          "text": "A pureza da doutrina",
+          "isCorrect": false
+        },
+        {
+          "text": "A alegria no Senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "A herança dos santos",
+          "isCorrect": false
+        },
+        {
+          "text": "A unidade do Espírito",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual destas coisas o texto diz que é uma só?",
+      "explanation": "O versículo 5 fala de um só Senhor, uma só fé e um só batismo.",
+      "bibleReference": "Efésios 4:5",
+      "answers": [
+        {
+          "text": "O batismo",
+          "isCorrect": true
+        },
+        {
+          "text": "A lei",
+          "isCorrect": false
+        },
+        {
+          "text": "O templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A circuncisão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo a citação do versículo 8, o que ele fez quando subiu ao alto?",
+      "explanation": "O versículo 8 cita que, quando subiu ao alto, ele levou cativo o cativeiro e deu dons às pessoas.",
+      "bibleReference": "Efésios 4:8",
+      "answers": [
+        {
+          "text": "Abriu as portas da prisão e deu liberdade aos cativos",
+          "isCorrect": false
+        },
+        {
+          "text": "Destruiu os inimigos e repartiu terras entre os santos",
+          "isCorrect": false
+        },
+        {
+          "text": "Levou cativo o cativeiro e deu dons às pessoas",
+          "isCorrect": true
+        },
+        {
+          "text": "Desceu à terra e curou os enfermos de todos os povos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas funções o texto diz que ele mesmo deu?",
+      "explanation": "O versículo 11 diz que ele deu uns como apóstolos, outros como profetas, outros como evangelistas e outros como pastores e instrutores.",
+      "bibleReference": "Efésios 4:11",
+      "answers": [
+        {
+          "text": "Juízes de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Evangelistas",
+          "isCorrect": true
+        },
+        {
+          "text": "Sacerdotes do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Levitas do santuário",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o versículo 14 descreve as crianças inconstantes?",
+      "explanation": "O versículo 14 diz que elas são levadas de um lado para outro por todo vento de doutrina.",
+      "bibleReference": "Efésios 4:14",
+      "answers": [
+        {
+          "text": "Levadas por todo vento de doutrina",
+          "isCorrect": true
+        },
+        {
+          "text": "Surdas à palavra do Senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Presas às tradições dos antigos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cheias de ira e de gritaria",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 15, quem é a cabeça em quem devemos crescer em tudo?",
+      "explanation": "O versículo 15 diz que devemos crescer em tudo naquele que é a cabeça: Cristo.",
+      "bibleReference": "Efésios 4:15",
+      "answers": [
+        {
+          "text": "A Igreja",
+          "isCorrect": false
+        },
+        {
+          "text": "Os apóstolos",
+          "isCorrect": false
+        },
+        {
+          "text": "O Espírito",
+          "isCorrect": false
+        },
+        {
+          "text": "Cristo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz que aquele que furtava deve fazer?",
+      "explanation": "O versículo 28 diz que quem furtava não deve furtar mais, mas trabalhar, operando o bem com as mãos, para ter o que repartir com quem tem necessidade.",
+      "bibleReference": "Efésios 4:28",
+      "answers": [
+        {
+          "text": "Devolver em dobro o que tomou",
+          "isCorrect": false
+        },
+        {
+          "text": "Jejuar até ser perdoado",
+          "isCorrect": false
+        },
+        {
+          "text": "Trabalhar para ter o que repartir",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedir esmolas no lugar do furto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que dia os crentes foram selados no Espírito Santo de Deus?",
+      "explanation": "O versículo 30 diz que no Espírito Santo de Deus os crentes foram selados para o dia da libertação.",
+      "bibleReference": "Efésios 4:30",
+      "answers": [
+        {
+          "text": "O dia da libertação",
+          "isCorrect": true
+        },
+        {
+          "text": "O dia do juízo",
+          "isCorrect": false
+        },
+        {
+          "text": "O dia da colheita",
+          "isCorrect": false
+        },
+        {
+          "text": "O dia do descanso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o versículo 32, como devemos perdoar uns aos outros?",
+      "explanation": "O versículo 32 manda perdoar uns aos outros como Deus também perdoou em Cristo.",
+      "bibleReference": "Efésios 4:32",
+      "answers": [
+        {
+          "text": "Até sete vezes por dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Só depois de um pedido de desculpas",
+          "isCorrect": false
+        },
+        {
+          "text": "Como Deus nos perdoou em Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Antes que o sol se ponha",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
