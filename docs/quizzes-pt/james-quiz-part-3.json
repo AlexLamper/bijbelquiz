@@ -1,0 +1,242 @@
+{
+  "title": "Tiago Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Tiago 3: o perigo de ensinar, o poder da língua e a diferença entre a sabedoria terrena e a do alto.",
+  "slug": "james-quiz-part-3",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que o texto diz que não sejam muitos os que se tornem mestres?",
+      "explanation": "O versículo 1 diz que não sejam muitos mestres, porque os mestres receberão um julgamento mais rigoroso.",
+      "bibleReference": "Tiago 3:1",
+      "answers": [
+        {
+          "text": "Porque os mestres não podem ter família",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque receberemos um julgamento mais rigoroso",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque só os anciãos têm permissão para ensinar",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os mestres recebem pouco pelo trabalho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que se põe na boca dos cavalos para que nos obedeçam?",
+      "explanation": "O versículo 3 diz que pomos freios nas bocas dos cavalos para nos obedecerem, manobrando assim todo o corpo deles.",
+      "bibleReference": "Tiago 3:3",
+      "answers": [
+        {
+          "text": "Selas pesadas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cordas finas",
+          "isCorrect": false
+        },
+        {
+          "text": "Cabrestos de couro",
+          "isCorrect": false
+        },
+        {
+          "text": "Freios",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Com o que os grandes navios, levados por ventos impetuosos, são manobrados?",
+      "explanation": "O versículo 4 diz que os navios são manobrados com um pequeníssimo leme para onde quer o impulso de quem os dirige.",
+      "bibleReference": "Tiago 3:4",
+      "answers": [
+        {
+          "text": "Com um pequeníssimo leme",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma grande âncora",
+          "isCorrect": false
+        },
+        {
+          "text": "Com velas muito largas",
+          "isCorrect": false
+        },
+        {
+          "text": "Com remos compridos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que um pequeno fogo consegue incendiar, segundo o texto?",
+      "explanation": "O versículo 5 diz que um pequeno fogo incendeia um grande bosque, como a língua é um pequeno membro que se orgulha de grandes coisas.",
+      "bibleReference": "Tiago 3:5",
+      "answers": [
+        {
+          "text": "Uma casa de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Um campo de trigo",
+          "isCorrect": false
+        },
+        {
+          "text": "Um grande bosque",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma cidade inteira",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que o versículo 8 diz que a língua está cheia?",
+      "explanation": "O versículo 8 diz que a língua é um mal difícil de controlar, cheia de veneno mortal.",
+      "bibleReference": "Tiago 3:8",
+      "answers": [
+        {
+          "text": "De cinzas quentes",
+          "isCorrect": false
+        },
+        {
+          "text": "De veneno mortal",
+          "isCorrect": true
+        },
+        {
+          "text": "De espinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "De ferrugem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que fazemos com a língua em relação aos seres humanos, que são feitos à semelhança de Deus?",
+      "explanation": "O versículo 9 diz que com a língua bendizemos o Deus e Pai e com ela amaldiçoamos os seres humanos, feitos à semelhança de Deus.",
+      "bibleReference": "Tiago 3:9",
+      "answers": [
+        {
+          "text": "Nós os amaldiçoamos",
+          "isCorrect": true
+        },
+        {
+          "text": "Nós os coroamos",
+          "isCorrect": false
+        },
+        {
+          "text": "Nós os servimos",
+          "isCorrect": false
+        },
+        {
+          "text": "Nós os purificamos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o versículo 12 diz que nenhuma fonte dá, junto com água doce?",
+      "explanation": "O versículo 12 diz que nenhuma fonte dá tanto água salgada como doce.",
+      "bibleReference": "Tiago 3:12",
+      "answers": [
+        {
+          "text": "Água turva",
+          "isCorrect": false
+        },
+        {
+          "text": "Água gelada",
+          "isCorrect": false
+        },
+        {
+          "text": "Água da chuva",
+          "isCorrect": false
+        },
+        {
+          "text": "Água salgada",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o versículo 15 descreve a sabedoria que não vem do alto?",
+      "explanation": "O versículo 15 diz que essa sabedoria não vem do alto, mas é terrena, animal e demoníaca.",
+      "bibleReference": "Tiago 3:15",
+      "answers": [
+        {
+          "text": "Pura, pacífica e moderada",
+          "isCorrect": false
+        },
+        {
+          "text": "Humilde, serena e paciente",
+          "isCorrect": false
+        },
+        {
+          "text": "Terrena, animal e demoníaca",
+          "isCorrect": true
+        },
+        {
+          "text": "Antiga, escondida e lenta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Do que o versículo 17 diz que a sabedoria do alto é cheia?",
+      "explanation": "O versículo 17 diz que a sabedoria do alto é cheia de misericórdia e de bons frutos, imparcial e sem hipocrisia.",
+      "bibleReference": "Tiago 3:17",
+      "answers": [
+        {
+          "text": "De misericórdia e de bons frutos",
+          "isCorrect": true
+        },
+        {
+          "text": "De zelo amargo e de inveja",
+          "isCorrect": false
+        },
+        {
+          "text": "De orgulho e de vaidade",
+          "isCorrect": false
+        },
+        {
+          "text": "De cobiça e de confusão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o fruto da justiça é semeado, segundo o último versículo do capítulo?",
+      "explanation": "O versículo 18 diz que o fruto da justiça é semeado na paz para os que praticam a paz.",
+      "bibleReference": "Tiago 3:18",
+      "answers": [
+        {
+          "text": "Na riqueza",
+          "isCorrect": false
+        },
+        {
+          "text": "No silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Na aflição",
+          "isCorrect": false
+        },
+        {
+          "text": "Na paz",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

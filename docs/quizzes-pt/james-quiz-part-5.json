@@ -1,0 +1,242 @@
+{
+  "title": "Tiago Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Tiago 5: o aviso aos ricos, a paciência até a vinda do Senhor, a oração pelos doentes e a oração de Elias.",
+  "slug": "james-quiz-part-5",
+  "categorySlug": "old-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o versículo 2 diz que está comido pela traça?",
+      "explanation": "O versículo 2 diz que as riquezas dos ricos estão podres e as suas roupas estão comidas pela traça.",
+      "bibleReference": "Tiago 5:2",
+      "answers": [
+        {
+          "text": "Os campos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os cereais",
+          "isCorrect": false
+        },
+        {
+          "text": "As casas",
+          "isCorrect": false
+        },
+        {
+          "text": "As roupas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o versículo 3 diz que estão o ouro e a prata dos ricos?",
+      "explanation": "O versículo 3 diz que o ouro e a prata estão enferrujados.",
+      "bibleReference": "Tiago 5:3",
+      "answers": [
+        {
+          "text": "Roubados",
+          "isCorrect": false
+        },
+        {
+          "text": "Escondidos",
+          "isCorrect": false
+        },
+        {
+          "text": "Enferrujados",
+          "isCorrect": true
+        },
+        {
+          "text": "Repartidos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que está clamando, segundo o versículo 4?",
+      "explanation": "O versículo 4 diz que o salário dos trabalhadores que colheram nos campos, retido fraudulentamente, está clamando.",
+      "bibleReference": "Tiago 5:4",
+      "answers": [
+        {
+          "text": "O sangue dos profetas mortos",
+          "isCorrect": false
+        },
+        {
+          "text": "O salário retido dos trabalhadores",
+          "isCorrect": true
+        },
+        {
+          "text": "As dívidas dos pobres da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "O dinheiro emprestado aos ricos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem espera com paciência a primeira chuva e a chuva tardia?",
+      "explanation": "O versículo 7 diz que o lavrador espera o precioso fruto da terra, aguardando com paciência a primeira chuva e a chuva tardia.",
+      "bibleReference": "Tiago 5:7",
+      "answers": [
+        {
+          "text": "O lavrador",
+          "isCorrect": true
+        },
+        {
+          "text": "O pastor",
+          "isCorrect": false
+        },
+        {
+          "text": "O pescador",
+          "isCorrect": false
+        },
+        {
+          "text": "O mercador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o versículo 9 diz que está o Juiz?",
+      "explanation": "O versículo 9 diz: eis que o Juiz está à porta.",
+      "bibleReference": "Tiago 5:9",
+      "answers": [
+        {
+          "text": "No templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas nuvens",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte",
+          "isCorrect": false
+        },
+        {
+          "text": "À porta",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De quem o versículo 11 diz que ouviram a paciência?",
+      "explanation": "O versículo 11 diz: ouvistes da paciência de Jó, e vistes o resultado da parte do Senhor.",
+      "bibleReference": "Tiago 5:11",
+      "answers": [
+        {
+          "text": "De Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "De Jó",
+          "isCorrect": true
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Davi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como deve ser o falar de quem não jura, segundo o versículo 12?",
+      "explanation": "O versículo 12 diz que o sim seja sim, e o não, não, para que não caiam em condenação.",
+      "bibleReference": "Tiago 5:12",
+      "answers": [
+        {
+          "text": "O sim seja sim, e o não, não",
+          "isCorrect": true
+        },
+        {
+          "text": "Jurar apenas pelo céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Responder sempre em silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Dizer sempre amém a tudo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o doente deve chamar, segundo o versículo 14?",
+      "explanation": "O versículo 14 diz que o doente chame os anciãos da igreja, para que orem sobre ele, ungindo-o com azeite no nome do Senhor.",
+      "bibleReference": "Tiago 5:14",
+      "answers": [
+        {
+          "text": "Os profetas da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os anciãos da igreja",
+          "isCorrect": true
+        },
+        {
+          "text": "Os mestres da lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo não choveu sobre a terra depois da oração de Elias?",
+      "explanation": "O versículo 17 diz que Elias orou para não chover, e não choveu sobre a terra por três anos e seis meses.",
+      "bibleReference": "Tiago 5:17",
+      "answers": [
+        {
+          "text": "Três anos e seis meses",
+          "isCorrect": true
+        },
+        {
+          "text": "Um ano e seis meses",
+          "isCorrect": false
+        },
+        {
+          "text": "Sete anos e três meses",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias e noites",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece com quem converter um pecador do erro de seu caminho?",
+      "explanation": "O versículo 20 diz que quem converter um pecador do erro de seu caminho salvará uma alma da morte e cobrirá uma multidão de pecados.",
+      "bibleReference": "Tiago 5:20",
+      "answers": [
+        {
+          "text": "Receberá grandes riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Salvará uma alma da morte",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficará livre de toda aflição",
+          "isCorrect": false
+        },
+        {
+          "text": "Será chamado de mestre",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
