@@ -1,0 +1,242 @@
+{
+  "title": "Gálatas Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Gálatas 5: a liberdade em Cristo, as obras da carne e o fruto do Espírito.",
+  "slug": "galatians-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Em que Paulo manda os gálatas ficarem firmes, e a que não devem voltar?",
+      "explanation": "Paulo manda ficarem firmes na liberdade com que Cristo os libertou e não voltarem a se prender ao jugo da escravidão.",
+      "bibleReference": "Gálatas 5:1",
+      "answers": [
+        {
+          "text": "Firmes na circuncisão, sem voltar à liberdade",
+          "isCorrect": false
+        },
+        {
+          "text": "Firmes nas tradições, sem voltar ao Evangelho",
+          "isCorrect": false
+        },
+        {
+          "text": "Firmes na liberdade, sem voltar ao jugo da escravidão",
+          "isCorrect": true
+        },
+        {
+          "text": "Firmes no jejum, sem voltar à oração",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo diz que acontece com Cristo para quem se deixar circuncidar?",
+      "explanation": "Paulo diz que, se se deixarem circuncidar, Cristo não lhes será útil em nada.",
+      "bibleReference": "Gálatas 5:2",
+      "answers": [
+        {
+          "text": "Cristo não lhes será útil em nada",
+          "isCorrect": true
+        },
+        {
+          "text": "Cristo os abençoará em dobro",
+          "isCorrect": false
+        },
+        {
+          "text": "Cristo os visitará em breve",
+          "isCorrect": false
+        },
+        {
+          "text": "Cristo será o seu juiz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que tem valor em Cristo Jesus, segundo Paulo?",
+      "explanation": "Paulo diz que nem a circuncisão nem a incircuncisão têm valor, mas sim a fé que opera por meio do amor.",
+      "bibleReference": "Gálatas 5:6",
+      "answers": [
+        {
+          "text": "A circuncisão feita com cuidado",
+          "isCorrect": false
+        },
+        {
+          "text": "O conhecimento da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "A fama entre as igrejas",
+          "isCorrect": false
+        },
+        {
+          "text": "A fé que opera por meio do amor",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que um pouco de fermento faz, segundo Paulo?",
+      "explanation": "Paulo diz que um pouco de fermento leveda toda a massa.",
+      "bibleReference": "Gálatas 5:9",
+      "answers": [
+        {
+          "text": "Estraga o pão da casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Leveda toda a massa",
+          "isCorrect": true
+        },
+        {
+          "text": "Alimenta o povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Some na água",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Paulo diz para usar a liberdade a que os irmãos foram chamados?",
+      "explanation": "Paulo diz para não usar a liberdade como oportunidade para a carne, mas servir uns aos outros pelo amor.",
+      "bibleReference": "Gálatas 5:13",
+      "answers": [
+        {
+          "text": "Servindo uns aos outros pelo amor",
+          "isCorrect": true
+        },
+        {
+          "text": "Fazendo o que a carne deseja",
+          "isCorrect": false
+        },
+        {
+          "text": "Afastando-se dos outros irmãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Criando novas regras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que única regra toda a Lei se cumpre, segundo Paulo?",
+      "explanation": "Paulo diz que toda a Lei se cumpre em uma só regra: \"Amarás ao teu próximo como a ti mesmo\".",
+      "bibleReference": "Gálatas 5:14",
+      "answers": [
+        {
+          "text": "Descansar no sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferecer sacrifícios",
+          "isCorrect": false
+        },
+        {
+          "text": "Honrar pai e mãe",
+          "isCorrect": false
+        },
+        {
+          "text": "Amar o próximo como a si mesmo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que alerta Paulo faz aos que mordem e devoram uns aos outros?",
+      "explanation": "Paulo avisa: \"cuidado para não vos destruirdes mutuamente\".",
+      "bibleReference": "Gálatas 5:15",
+      "answers": [
+        {
+          "text": "Que serão expulsos da igreja",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não se destruam mutuamente",
+          "isCorrect": true
+        },
+        {
+          "text": "Que perderão suas terras",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ficarão sem o Espírito para sempre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a carne deseja, segundo Paulo, em relação ao Espírito?",
+      "explanation": "Paulo diz que a carne deseja contra o Espírito, e o Espírito contra a carne, e que se opõem mutuamente.",
+      "bibleReference": "Gálatas 5:17",
+      "answers": [
+        {
+          "text": "Deseja ajudar o Espírito",
+          "isCorrect": false
+        },
+        {
+          "text": "Deseja servir ao Espírito",
+          "isCorrect": false
+        },
+        {
+          "text": "Deseja contra o Espírito",
+          "isCorrect": true
+        },
+        {
+          "text": "Deseja esconder-se do Espírito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas é uma obra da carne, segundo Paulo?",
+      "explanation": "Entre as obras da carne Paulo lista idolatria, feitiçaria, inimizades, brigas, ciúmes e outras.",
+      "bibleReference": "Gálatas 5:19-21",
+      "answers": [
+        {
+          "text": "Fidelidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Alegria",
+          "isCorrect": false
+        },
+        {
+          "text": "Benignidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Idolatria",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quais destes são frutos do Espírito, segundo Paulo?",
+      "explanation": "O fruto do Espírito é amor, alegria, paz, paciência, benignidade, bondade, fidelidade, mansidão e domínio próprio.",
+      "bibleReference": "Gálatas 5:22-23",
+      "answers": [
+        {
+          "text": "Paciência e bondade",
+          "isCorrect": true
+        },
+        {
+          "text": "Rivalidades egoístas",
+          "isCorrect": false
+        },
+        {
+          "text": "Bebedices e orgias",
+          "isCorrect": false
+        },
+        {
+          "text": "Desavenças e facções",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

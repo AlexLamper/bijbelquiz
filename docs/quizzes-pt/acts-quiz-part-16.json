@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 16",
+  "description": "Dez perguntas sobre Atos 16: Timóteo, a visão do macedônio, Lídia em Filipos, a prisão de Paulo e Silas e a conversão do carcereiro.",
+  "slug": "acts-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem era o discípulo de Listra, filho de uma mulher judia crente e de pai grego?",
+      "explanation": "O texto diz que havia ali um discípulo de nome Timóteo, filho de uma mulher judia crente, mas de pai grego.",
+      "bibleReference": "Atos 16:1",
+      "answers": [
+        {
+          "text": "Timóteo",
+          "isCorrect": true
+        },
+        {
+          "text": "Silas",
+          "isCorrect": false
+        },
+        {
+          "text": "Jasão",
+          "isCorrect": false
+        },
+        {
+          "text": "Áquila",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Paulo circuncidou Timóteo?",
+      "explanation": "Paulo o circuncidou por causa dos judeus que estavam naqueles lugares, porque todos conheciam o pai dele, que era grego.",
+      "bibleReference": "Atos 16:3",
+      "answers": [
+        {
+          "text": "Porque a mãe dele, que era judia, pediu a Paulo que o fizesse",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os apóstolos de Jerusalém mandaram",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa dos judeus daqueles lugares, que sabiam que o pai dele era grego",
+          "isCorrect": true
+        },
+        {
+          "text": "Para poder ser aceito pelos gregos na Macedônia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o homem macedônio pediu a Paulo na visão?",
+      "explanation": "Na visão, um homem macedônio rogava: \"Passa à Macedônia, e ajuda-nos!\"",
+      "bibleReference": "Atos 16:9",
+      "answers": [
+        {
+          "text": "Que voltasse a Trôade e esperasse ali",
+          "isCorrect": false
+        },
+        {
+          "text": "Que passasse à Macedônia para ajudá-los",
+          "isCorrect": true
+        },
+        {
+          "text": "Que fosse à Bitínia pregar",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ficasse em Filipos por alguns dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o ofício de Lídia, da cidade de Tiatira?",
+      "explanation": "Lídia era vendedora de púrpura, da cidade de Tiatira, e servia a Deus.",
+      "bibleReference": "Atos 16:14",
+      "answers": [
+        {
+          "text": "Fazedora de tendas",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendedora de perfumes",
+          "isCorrect": false
+        },
+        {
+          "text": "Dona de uma hospedaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendedora de púrpura",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em nome de quem Paulo mandou o espírito sair da moça?",
+      "explanation": "Paulo disse ao espírito: \"Em nome de Jesus Cristo eu te mando que saias dela.\"",
+      "bibleReference": "Atos 16:18",
+      "answers": [
+        {
+          "text": "Em nome do Deus Altíssimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Em nome do Espírito Santo",
+          "isCorrect": false
+        },
+        {
+          "text": "Em nome de Jesus Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Em nome de Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os senhores da moça levaram Paulo e Silas à praça, diante dos governantes?",
+      "explanation": "Os senhores dela viram que a esperança de lucro deles tinha ido embora e pegaram Paulo e Silas.",
+      "bibleReference": "Atos 16:19",
+      "answers": [
+        {
+          "text": "Porque viram que a esperança de lucro deles tinha ido embora",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque Paulo tinha insultado os governantes da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque a moça tinha fugido de casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque Silas tinha tomado dinheiro dos senhores da moça",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo e Silas faziam perto da meia-noite na prisão?",
+      "explanation": "Perto da meia-noite, Paulo e Silas estavam orando e cantando hinos a Deus, e os outros presos os escutavam.",
+      "bibleReference": "Atos 16:25",
+      "answers": [
+        {
+          "text": "Dormiam acorrentados",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediam ao carcereiro que os soltasse",
+          "isCorrect": false
+        },
+        {
+          "text": "Conversavam com os outros presos sobre a fuga",
+          "isCorrect": false
+        },
+        {
+          "text": "Oravam e cantavam hinos a Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o carcereiro estava a ponto de fazer ao ver abertas todas as portas da prisão?",
+      "explanation": "O carcereiro puxou a espada e estava a ponto de se matar, pensando que os presos tinham fugido.",
+      "bibleReference": "Atos 16:27",
+      "answers": [
+        {
+          "text": "Fugir da cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Matar-se com a espada",
+          "isCorrect": true
+        },
+        {
+          "text": "Chamar os soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Trancar de novo as portas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo e Silas responderam ao carcereiro, que perguntou o que era necessário fazer para se salvar?",
+      "explanation": "Eles disseram: \"Crê no Senhor Jesus Cristo, e serás salvo, tu e a tua casa.\"",
+      "bibleReference": "Atos 16:30-31",
+      "answers": [
+        {
+          "text": "\"Paga o preço da nossa fiança e deixa-nos sair\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Liberta todos os presos e abre as portas\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Crê no Senhor Jesus Cristo, e serás salvo\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Sobe a Jerusalém e oferece um sacrifício\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que fez os magistrados temerem?",
+      "explanation": "Os magistrados temeram ao ouvir que Paulo e Silas eram romanos.",
+      "bibleReference": "Atos 16:37-38",
+      "answers": [
+        {
+          "text": "Ouvir que eram romanos",
+          "isCorrect": true
+        },
+        {
+          "text": "Um novo terremoto na cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Ouvir que os presos tinham fugido",
+          "isCorrect": false
+        },
+        {
+          "text": "O tumulto da multidão na praça",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre Atos 13: o envio de Barnabé e Saulo, a viagem por Chipre e o discurso de Paulo em Antioquia da Pisídia.",
+  "slug": "acts-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual dos profetas e mestres da igreja de Antioquia tinha sido criado junto com Herodes, o Tetrarca?",
+      "explanation": "O texto diz que Manaem tinha sido criado na infância junto com Herodes, o Tetrarca.",
+      "bibleReference": "Atos 13:1",
+      "answers": [
+        {
+          "text": "Simeão, chamado Níger",
+          "isCorrect": false
+        },
+        {
+          "text": "Manaem",
+          "isCorrect": true
+        },
+        {
+          "text": "Lúcio, o cireneu",
+          "isCorrect": false
+        },
+        {
+          "text": "Barnabé",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem o Espírito Santo mandou separar para a obra a que os tinha chamado?",
+      "explanation": "O Espírito Santo disse: \"Separai-me a Barnabé e a Saulo, para a obra para a qual eu os tenho chamado.\"",
+      "bibleReference": "Atos 13:2",
+      "answers": [
+        {
+          "text": "Simeão e Lúcio",
+          "isCorrect": false
+        },
+        {
+          "text": "Manaem e João",
+          "isCorrect": false
+        },
+        {
+          "text": "Barnabé e Níger",
+          "isCorrect": false
+        },
+        {
+          "text": "Barnabé e Saulo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual era o nome do mago, falso profeta judeu, que Barnabé e Saulo acharam em Pafo?",
+      "explanation": "Em Pafo eles acharam um certo mago, falso profeta, judeu, cujo nome era Barjesus.",
+      "bibleReference": "Atos 13:6",
+      "answers": [
+        {
+          "text": "Sérgio Paulo",
+          "isCorrect": false
+        },
+        {
+          "text": "Níger",
+          "isCorrect": false
+        },
+        {
+          "text": "Barjesus",
+          "isCorrect": true
+        },
+        {
+          "text": "Manaem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo disse que aconteceria a Elimas, o mago?",
+      "explanation": "Paulo disse que a mão do Senhor estava contra ele e que ele seria cego, sem ver o sol por algum tempo.",
+      "bibleReference": "Atos 13:8-11",
+      "answers": [
+        {
+          "text": "Ficaria cego por algum tempo",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficaria mudo por algum tempo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficaria paralítico para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Seria expulso da ilha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que João fez quando Paulo e os que estavam com ele partiram de Pafo e chegaram a Perges?",
+      "explanation": "Em Perges, João se separou deles e voltou a Jerusalém.",
+      "bibleReference": "Atos 13:13",
+      "answers": [
+        {
+          "text": "Ficou em Chipre com o procônsul",
+          "isCorrect": false
+        },
+        {
+          "text": "Seguiu com eles até Icônio",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi sozinho para Antioquia da Pisídia",
+          "isCorrect": false
+        },
+        {
+          "text": "Separou-se deles e voltou a Jerusalém",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Que testemunho Deus deu sobre Davi, segundo o discurso de Paulo?",
+      "explanation": "Deus disse: \"Eu achei a Davi, filho de Jessé, um homem conforme o meu coração, que fará toda a minha vontade.\"",
+      "bibleReference": "Atos 13:22",
+      "answers": [
+        {
+          "text": "\"O menor entre os filhos de Jessé\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Um homem conforme o meu coração\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"Um rei maior do que Saul\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Um profeta como Moisés\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo disse que é anunciado por meio de Jesus?",
+      "explanation": "Paulo disse que por meio dele é anunciado o perdão dos pecados.",
+      "bibleReference": "Atos 13:38",
+      "answers": [
+        {
+          "text": "O perdão dos pecados",
+          "isCorrect": true
+        },
+        {
+          "text": "A restauração do templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A destruição de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "O fim do sábado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem se ajuntou no sábado seguinte para ouvir a palavra de Deus?",
+      "explanation": "No sábado seguinte ajuntou-se quase toda a cidade para ouvir a palavra de Deus.",
+      "bibleReference": "Atos 13:44",
+      "answers": [
+        {
+          "text": "Somente os chefes da sinagoga",
+          "isCorrect": false
+        },
+        {
+          "text": "Apenas os prosélitos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quase toda a cidade",
+          "isCorrect": true
+        },
+        {
+          "text": "Um pequeno grupo de mulheres",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que ordem do Senhor Paulo e Barnabé citaram para se voltarem aos gentios?",
+      "explanation": "Eles disseram que o Senhor tinha mandado: \"Eu te pus como luz para os gentios, para que tu sejas como salvação até às extremidades da terra.\"",
+      "bibleReference": "Atos 13:46-47",
+      "answers": [
+        {
+          "text": "\"Eu te pus como pastor sobre Israel\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Eu te pus como juiz sobre as nações\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Eu te pus como sentinela para Jerusalém\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"Eu te pus como luz para os gentios\"",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para onde Paulo e Barnabé foram depois de sacudir o pó dos pés contra os que os expulsaram?",
+      "explanation": "Depois de sacudirem o pó dos pés contra eles, vieram a Icônio.",
+      "bibleReference": "Atos 13:50-51",
+      "answers": [
+        {
+          "text": "Listra",
+          "isCorrect": false
+        },
+        {
+          "text": "Icônio",
+          "isCorrect": true
+        },
+        {
+          "text": "Derbe",
+          "isCorrect": false
+        },
+        {
+          "text": "Perges",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

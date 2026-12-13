@@ -1,0 +1,242 @@
+{
+  "title": "Gálatas Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Gálatas 2: a ida a Jerusalém, a repreensão a Pedro em Antioquia e a justificação pela fé em Cristo.",
+  "slug": "galatians-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Depois de quantos anos Paulo subiu outra vez a Jerusalém?",
+      "explanation": "Paulo diz que, depois de passados catorze anos, subiu outra vez a Jerusalém com Barnabé, levando também Tito.",
+      "bibleReference": "Gálatas 2:1",
+      "answers": [
+        {
+          "text": "Três anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quinze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Catorze anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem, sendo grego, não foi obrigado a se circuncidar?",
+      "explanation": "Paulo diz que nem mesmo Tito, que estava com ele, sendo grego, foi obrigado a se circuncidar.",
+      "bibleReference": "Gálatas 2:3",
+      "answers": [
+        {
+          "text": "Barnabé",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Tito",
+          "isCorrect": true
+        },
+        {
+          "text": "João",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os falsos irmãos tinham se infiltrado, segundo Paulo?",
+      "explanation": "Eles entraram secretamente para espionar a liberdade que temos em Cristo Jesus, a fim de nos tornar escravos.",
+      "bibleReference": "Gálatas 2:4",
+      "answers": [
+        {
+          "text": "Para anunciar o Evangelho aos gregos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para espionar a liberdade em Cristo e escravizar",
+          "isCorrect": true
+        },
+        {
+          "text": "Para recolher ofertas para os pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ajudar Paulo na pregação",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem o Evangelho dos incircuncisos foi confiado, e a quem o dos circuncisos?",
+      "explanation": "Paulo diz que o Evangelho aos incircuncisos foi confiado a ele, assim como a Pedro o dos circuncisos.",
+      "bibleReference": "Gálatas 2:7",
+      "answers": [
+        {
+          "text": "Aos incircuncisos a Paulo; aos circuncisos a Pedro",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos incircuncisos a Pedro; aos circuncisos a Paulo",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos incircuncisos a Tiago; aos circuncisos a Barnabé",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos incircuncisos a Tito; aos circuncisos a João",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Tiago, Cefas e João fizeram ao reconhecer a graça dada a Paulo?",
+      "explanation": "Eles estenderam as mãos direitas de comunhão a Paulo e a Barnabé.",
+      "bibleReference": "Gálatas 2:9",
+      "answers": [
+        {
+          "text": "Mandaram-nos de volta a Antioquia",
+          "isCorrect": false
+        },
+        {
+          "text": "Pediram que fossem circuncidados",
+          "isCorrect": false
+        },
+        {
+          "text": "Estenderam as mãos direitas de comunhão",
+          "isCorrect": true
+        },
+        {
+          "text": "Recusaram a sua mensagem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que Paulo e Barnabé deviam se lembrar, segundo a condição colocada?",
+      "explanation": "A condição era que se lembrassem dos pobres, o que Paulo também procurou fazer com empenho.",
+      "bibleReference": "Gálatas 2:10",
+      "answers": [
+        {
+          "text": "Dos pobres",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos falsos irmãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos templos de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos antigos tutores",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Paulo resistiu a Pedro face a face, porque ele devia ser repreendido?",
+      "explanation": "Paulo diz que, quando Pedro veio a Antioquia, ele esteve contra ele face a face.",
+      "bibleReference": "Gálatas 2:11",
+      "answers": [
+        {
+          "text": "Em Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Antioquia",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Éfeso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem se deixou levar pela hipocrisia dos outros judeus?",
+      "explanation": "Paulo diz que até Barnabé se deixou levar pela hipocrisia deles.",
+      "bibleReference": "Gálatas 2:13",
+      "answers": [
+        {
+          "text": "Lucas",
+          "isCorrect": false
+        },
+        {
+          "text": "Timóteo",
+          "isCorrect": false
+        },
+        {
+          "text": "Silas",
+          "isCorrect": false
+        },
+        {
+          "text": "Barnabé",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo Paulo, pelo que o ser humano é justificado?",
+      "explanation": "Paulo diz que o ser humano não é justificado pelas obras da Lei, mas pela fé em Jesus Cristo.",
+      "bibleReference": "Gálatas 2:16",
+      "answers": [
+        {
+          "text": "Pelas obras da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela fé em Jesus Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Pela circuncisão",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelas tradições dos pais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem vive em Paulo, que já está crucificado com Cristo?",
+      "explanation": "Paulo diz que já está crucificado com Cristo e que não vive mais ele, mas Cristo vive nele.",
+      "bibleReference": "Gálatas 2:20",
+      "answers": [
+        {
+          "text": "A Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Os falsos irmãos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

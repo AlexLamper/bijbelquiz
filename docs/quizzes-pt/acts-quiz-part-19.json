@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 19",
+  "description": "Dez perguntas sobre Atos 19: Paulo em Éfeso: o Espírito Santo, os filhos de Ceva, os livros queimados e o tumulto de Demétrio.",
+  "slug": "acts-quiz-part-19",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Em que batismo os discípulos de Éfeso disseram ter sido batizados?",
+      "explanation": "Eles responderam a Paulo que tinham sido batizados no batismo de João.",
+      "bibleReference": "Atos 19:2-3",
+      "answers": [
+        {
+          "text": "No batismo de Apolo",
+          "isCorrect": false
+        },
+        {
+          "text": "No batismo de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "No batismo de Jesus Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "No batismo de João",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu quando Paulo impôs as mãos sobre eles?",
+      "explanation": "O Espírito Santo veio sobre eles, e eles falavam em línguas e profetizavam.",
+      "bibleReference": "Atos 19:6",
+      "answers": [
+        {
+          "text": "Foram libertados da prisão",
+          "isCorrect": false
+        },
+        {
+          "text": "O Espírito Santo veio sobre eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Ficaram cegos por algum tempo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os enfermos foram curados ao redor deles",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Aproximadamente quantos eram, ao todo, os homens discípulos de Éfeso sobre os quais veio o Espírito Santo?",
+      "explanation": "O texto diz que todos os homens eram cerca de doze.",
+      "bibleReference": "Atos 19:6-7",
+      "answers": [
+        {
+          "text": "Cerca de doze",
+          "isCorrect": true
+        },
+        {
+          "text": "Cerca de sete",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de três",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Paulo disputava a cada dia depois de se afastar dos que se endureceram?",
+      "explanation": "Paulo separou os discípulos e disputava a cada dia na escola de um certo Tirano.",
+      "bibleReference": "Atos 19:9",
+      "answers": [
+        {
+          "text": "Na sinagoga dos judeus",
+          "isCorrect": false
+        },
+        {
+          "text": "No templo de Diana",
+          "isCorrect": false
+        },
+        {
+          "text": "Na escola de um certo Tirano",
+          "isCorrect": true
+        },
+        {
+          "text": "Na casa de Gaio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que era levado aos enfermos, de modo que as doenças os deixavam?",
+      "explanation": "Até os lenços e aventais do corpo de Paulo eram levados aos enfermos, e as doenças os deixavam.",
+      "bibleReference": "Atos 19:11-12",
+      "answers": [
+        {
+          "text": "A capa e as sandálias de Paulo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lenços e aventais do corpo de Paulo",
+          "isCorrect": true
+        },
+        {
+          "text": "As cartas que Paulo escrevia",
+          "isCorrect": false
+        },
+        {
+          "text": "Água do tanque da cidade de Éfeso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como os exorcistas saíram daquela casa depois que o homem com o espírito maligno saltou sobre eles?",
+      "explanation": "O homem foi mais forte do que eles, de tal maneira que fugiram nus e feridos daquela casa.",
+      "bibleReference": "Atos 19:16",
+      "answers": [
+        {
+          "text": "Saíram ilesos e em paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram presos pelo procônsul",
+          "isCorrect": false
+        },
+        {
+          "text": "Ficaram cegos por três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Fugiram nus e feridos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quanto calcularam que custavam os livros queimados na presença de todos?",
+      "explanation": "Calcularam o preço deles e acharam que custavam cinquenta mil moedas de prata.",
+      "bibleReference": "Atos 19:19",
+      "answers": [
+        {
+          "text": "Trinta moedas de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinco mil moedas de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta mil moedas de prata",
+          "isCorrect": true
+        },
+        {
+          "text": "Doze mil moedas de prata",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o ofício de Demétrio?",
+      "explanation": "Demétrio era um artífice de prata que fazia objetos de prata para o templo de Diana.",
+      "bibleReference": "Atos 19:24",
+      "answers": [
+        {
+          "text": "Artífice de prata",
+          "isCorrect": true
+        },
+        {
+          "text": "Fazedor de tendas",
+          "isCorrect": false
+        },
+        {
+          "text": "Vendedor de púrpura",
+          "isCorrect": false
+        },
+        {
+          "text": "Escrivão da cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por cerca de quanto tempo a multidão clamou \"Grande é a Diana dos efésios!\" ao saber que Alexandre era judeu?",
+      "explanation": "Ao saberem que ele era judeu, todos clamaram por cerca de duas horas: \"Grande é a Diana dos efésios!\"",
+      "bibleReference": "Atos 19:34",
+      "answers": [
+        {
+          "text": "Cerca de uma hora",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de duas horas",
+          "isCorrect": true
+        },
+        {
+          "text": "Cerca de três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de dez minutos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o escrivão disse que Demétrio e os artesãos deviam fazer se tivessem algum assunto contra alguém?",
+      "explanation": "O escrivão disse que os tribunais estavam abertos e que havia procônsules, onde eles podiam acusar uns aos outros.",
+      "bibleReference": "Atos 19:38",
+      "answers": [
+        {
+          "text": "Expulsar Paulo da cidade de Éfeso",
+          "isCorrect": false
+        },
+        {
+          "text": "Queimar os livros dos discípulos",
+          "isCorrect": false
+        },
+        {
+          "text": "Reunir-se de novo no teatro",
+          "isCorrect": false
+        },
+        {
+          "text": "Acusar-se nos tribunais",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

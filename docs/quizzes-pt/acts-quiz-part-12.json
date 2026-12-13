@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 12",
+  "description": "Dez perguntas sobre Atos 12: Tiago morto, Pedro libertado da prisão por um anjo e o fim de Herodes.",
+  "slug": "acts-quiz-part-12",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem o rei Herodes matou pela espada?",
+      "explanation": "Herodes matou Tiago, o irmão de João, pela espada.",
+      "bibleReference": "Atos 12:1-2",
+      "answers": [
+        {
+          "text": "Tiago",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Barnabé",
+          "isCorrect": false
+        },
+        {
+          "text": "Saulo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Herodes pretendia fazer com Pedro depois da Páscoa?",
+      "explanation": "Herodes pretendia tirar Pedro da prisão para mostrá-lo ao povo depois da Páscoa.",
+      "bibleReference": "Atos 12:4",
+      "answers": [
+        {
+          "text": "Soltá-lo em silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviá-lo a Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "Mostrá-lo ao povo",
+          "isCorrect": true
+        },
+        {
+          "text": "Expulsá-lo da Judeia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a igreja fazia enquanto Pedro estava na prisão?",
+      "explanation": "Pedro era mantido na prisão, mas a igreja fazia fervorosa oração a Deus por ele.",
+      "bibleReference": "Atos 12:5",
+      "answers": [
+        {
+          "text": "Pagava uma fiança a Herodes",
+          "isCorrect": false
+        },
+        {
+          "text": "Fazia fervorosa oração a Deus por ele",
+          "isCorrect": true
+        },
+        {
+          "text": "Escrevia cartas aos governantes",
+          "isCorrect": false
+        },
+        {
+          "text": "Escondia-se em Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que situação Pedro estava na noite em que Herodes ia tirá-lo da prisão?",
+      "explanation": "Pedro estava dormindo entre dois soldados, acorrentado com duas correntes, e os guardas vigiavam a porta.",
+      "bibleReference": "Atos 12:6",
+      "answers": [
+        {
+          "text": "Orando sozinho, preso com uma corrente",
+          "isCorrect": false
+        },
+        {
+          "text": "Acordado, conversando com os guardas",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormindo sozinho, sem correntes",
+          "isCorrect": false
+        },
+        {
+          "text": "Dormindo entre dois soldados, preso com duas correntes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o anjo mandou Pedro pôr sobre si ao sair da prisão?",
+      "explanation": "O anjo disse a Pedro: \"Põe tua capa sobre ti, e segue-me.\"",
+      "bibleReference": "Atos 12:8",
+      "answers": [
+        {
+          "text": "Um manto de linho",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma faixa na cabeça",
+          "isCorrect": false
+        },
+        {
+          "text": "A sua capa",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma túnica nova",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se abriu a porta de ferro que leva à cidade?",
+      "explanation": "Quando Pedro e o anjo chegaram à porta de ferro, ela foi aberta por si mesma.",
+      "bibleReference": "Atos 12:10",
+      "answers": [
+        {
+          "text": "Abriu-se por si mesma",
+          "isCorrect": true
+        },
+        {
+          "text": "Um soldado a abriu para eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro a forçou com as mãos",
+          "isCorrect": false
+        },
+        {
+          "text": "O anjo a abriu com uma chave",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o nome da moça que foi escutar à porta da casa de Maria?",
+      "explanation": "Veio uma moça de nome Rode para escutar à porta da entrada.",
+      "bibleReference": "Atos 12:12-13",
+      "answers": [
+        {
+          "text": "Lídia",
+          "isCorrect": false
+        },
+        {
+          "text": "Priscila",
+          "isCorrect": false
+        },
+        {
+          "text": "Dâmaris",
+          "isCorrect": false
+        },
+        {
+          "text": "Rode",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que disseram a Rode quando ela insistiu que Pedro estava à porta?",
+      "explanation": "Eles lhe disseram que ela estava delirando e, como ela insistia, diziam: \"É o anjo dele.\"",
+      "bibleReference": "Atos 12:15",
+      "answers": [
+        {
+          "text": "\"É um soldado de Herodes\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"É o anjo dele\"",
+          "isCorrect": true
+        },
+        {
+          "text": "\"É um ladrão\"",
+          "isCorrect": false
+        },
+        {
+          "text": "\"É o Senhor\"",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que um anjo do Senhor feriu Herodes?",
+      "explanation": "O anjo do Senhor feriu Herodes porque ele não deu a glória a Deus.",
+      "bibleReference": "Atos 12:22-23",
+      "answers": [
+        {
+          "text": "Porque tinha deixado Pedro fugir da prisão",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque tinha mandado prender Barnabé",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ele não deu a glória a Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque tinha expulsado os de Tiro e de Sidom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Barnabé e Saulo levaram consigo ao voltarem a Jerusalém?",
+      "explanation": "Barnabé e Saulo voltaram a Jerusalém, tomando consigo João, que tinha por sobrenome Marcos.",
+      "bibleReference": "Atos 12:25",
+      "answers": [
+        {
+          "text": "João Marcos",
+          "isCorrect": true
+        },
+        {
+          "text": "Blasto, o camareiro do rei",
+          "isCorrect": false
+        },
+        {
+          "text": "Silas, o profeta",
+          "isCorrect": false
+        },
+        {
+          "text": "Timóteo, discípulo de Listra",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 11",
+  "description": "Dez perguntas sobre Atos 11: a defesa de Pedro em Jerusalém, a igreja de Antioquia e o socorro enviado à Judeia.",
+  "slug": "acts-quiz-part-11",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que os que eram da circuncisão acusaram Pedro quando ele subiu a Jerusalém?",
+      "explanation": "Eles disseram a Pedro que ele tinha entrado na casa de homens incircuncisos e comido com eles.",
+      "bibleReference": "Atos 11:2-3",
+      "answers": [
+        {
+          "text": "De ter batizado alguém sem a ordem dos apóstolos e anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "De ter pregado em Jope sem permissão",
+          "isCorrect": false
+        },
+        {
+          "text": "De ter se recusado a comer com os gentios de Jope",
+          "isCorrect": false
+        },
+        {
+          "text": "De ter entrado na casa de homens incircuncisos e comido com eles",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Na visão que teve em Jope, o que Pedro viu descer do céu?",
+      "explanation": "Pedro viu um objeto que descia como um grande lençol, abaixado do céu pelas quatro pontas.",
+      "bibleReference": "Atos 11:5",
+      "answers": [
+        {
+          "text": "Uma escada brilhante que chegava até ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Um objeto como um grande lençol, abaixado pelas quatro pontas",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma grande rede cheia de peixes e de aves",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma nuvem brilhante sobre a casa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Pedro respondeu \"De maneira nenhuma, Senhor\" à voz que mandava matar e comer?",
+      "explanation": "Pedro disse que nunca tinha comido coisa alguma ordinária, e que nenhuma coisa imunda tinha entrado em sua boca.",
+      "bibleReference": "Atos 11:7-8",
+      "answers": [
+        {
+          "text": "Porque nunca tinha comido coisa ordinária nem imunda",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque estava jejuando naquele dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não acreditava que a voz vinha do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os animais pertenciam a outro homem",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos irmãos foram com Pedro quando ele seguiu com os homens enviados de Cesareia?",
+      "explanation": "Pedro conta que também estes seis irmãos foram com ele e que entraram na casa daquele homem.",
+      "bibleReference": "Atos 11:11-12",
+      "answers": [
+        {
+          "text": "Dois",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatro",
+          "isCorrect": false
+        },
+        {
+          "text": "Seis",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Pedro, o que caiu sobre aqueles que o ouviam quando ele começou a falar?",
+      "explanation": "Pedro diz que, quando começou a falar, o Espírito Santo caiu sobre eles, assim como no princípio tinha caído sobre os apóstolos.",
+      "bibleReference": "Atos 11:15",
+      "answers": [
+        {
+          "text": "Um fogo do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "O Espírito Santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma nuvem escura",
+          "isCorrect": false
+        },
+        {
+          "text": "Um sono profundo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como reagiram os que ouviram a explicação de Pedro?",
+      "explanation": "Ao ouvirem, eles se acalmaram e glorificaram a Deus, dizendo que Deus também tinha dado aos gentios arrependimento para a vida.",
+      "bibleReference": "Atos 11:18",
+      "answers": [
+        {
+          "text": "Continuaram a discutir contra ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Exigiram que os gentios fossem circuncidados",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandaram Pedro de volta a Jope",
+          "isCorrect": false
+        },
+        {
+          "text": "Acalmaram-se e glorificaram a Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Para onde Barnabé foi a fim de buscar Saulo?",
+      "explanation": "Barnabé foi para Tarso para buscar Saulo e, ao encontrá-lo, trouxe-o a Antioquia.",
+      "bibleReference": "Atos 11:25",
+      "answers": [
+        {
+          "text": "Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Cesareia",
+          "isCorrect": false
+        },
+        {
+          "text": "Tarso",
+          "isCorrect": true
+        },
+        {
+          "text": "Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde os discípulos foram chamados de cristãos pela primeira vez?",
+      "explanation": "O texto diz que em Antioquia os discípulos foram chamados pela primeira vez de cristãos.",
+      "bibleReference": "Atos 11:26",
+      "answers": [
+        {
+          "text": "Em Antioquia",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Jope",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Chipre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o profeta Ágabo declarou pelo Espírito?",
+      "explanation": "Ágabo declarou pelo Espírito que estava para haver uma grande fome em todo o mundo.",
+      "bibleReference": "Atos 11:27-28",
+      "answers": [
+        {
+          "text": "Que Jerusalém seria cercada por exércitos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que haveria uma grande fome em todo o mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Cláudio César perseguiria a igreja",
+          "isCorrect": false
+        },
+        {
+          "text": "Que haveria um grande terremoto em Antioquia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por meio de quem os discípulos enviaram o socorro aos anciãos da Judeia?",
+      "explanation": "Os discípulos determinaram enviar socorro aos irmãos da Judeia e o enviaram aos anciãos pela mão de Barnabé e de Saulo.",
+      "bibleReference": "Atos 11:29-30",
+      "answers": [
+        {
+          "text": "Pedro e João",
+          "isCorrect": false
+        },
+        {
+          "text": "Ágabo e Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Tiago e João",
+          "isCorrect": false
+        },
+        {
+          "text": "Barnabé e Saulo",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
