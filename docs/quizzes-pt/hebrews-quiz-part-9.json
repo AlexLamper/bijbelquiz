@@ -1,0 +1,242 @@
+{
+  "title": "Hebreus Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre Hebreus 9: o tabernáculo e seus utensílios, o sangue de Cristo e a promessa da sua volta.",
+  "slug": "hebrews-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que havia no primeiro tabernáculo, chamado Santo Lugar?",
+      "explanation": "Nele havia o candelabro, a mesa e os pães da proposição.",
+      "bibleReference": "Hebreus 9:2",
+      "answers": [
+        {
+          "text": "A arca do pacto, coberta de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "O incensário de ouro e o vaso de maná",
+          "isCorrect": false
+        },
+        {
+          "text": "Os querubins de glória sobre a arca",
+          "isCorrect": false
+        },
+        {
+          "text": "O candelabro, a mesa e os pães da proposição",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como se chama o tabernáculo que ficava após o segundo véu?",
+      "explanation": "O tabernáculo após o segundo véu se chama Santo dos Santos.",
+      "bibleReference": "Hebreus 9:3",
+      "answers": [
+        {
+          "text": "Santo Lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "Santo dos Santos",
+          "isCorrect": true
+        },
+        {
+          "text": "Átrio do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Casa da proposição",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que estava dentro da arca do pacto, segundo o versículo 4?",
+      "explanation": "Dentro da arca estavam o vaso de ouro com o maná, a vara de Arão que florescera e as tábuas do pacto.",
+      "bibleReference": "Hebreus 9:4",
+      "answers": [
+        {
+          "text": "A vara de Arão que florescera",
+          "isCorrect": true
+        },
+        {
+          "text": "O candelabro",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma trombeta de prata",
+          "isCorrect": false
+        },
+        {
+          "text": "Os pães da proposição",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem entrava no segundo tabernáculo, e com que frequência?",
+      "explanation": "No segundo tabernáculo entrava somente o sumo sacerdote, uma vez por ano, com sangue.",
+      "bibleReference": "Hebreus 9:7",
+      "answers": [
+        {
+          "text": "Todos os sacerdotes, todos os dias",
+          "isCorrect": false
+        },
+        {
+          "text": "O povo todo, uma vez por ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente o sumo sacerdote, uma vez por ano",
+          "isCorrect": true
+        },
+        {
+          "text": "Os sacerdotes, uma vez por mês",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Pelo sangue de quem Cristo obteve uma redenção eterna?",
+      "explanation": "Cristo entrou no Santuário de uma vez por todas e obteve redenção eterna pelo seu próprio sangue, não pelo sangue de bodes e bezerros.",
+      "bibleReference": "Hebreus 9:12",
+      "answers": [
+        {
+          "text": "Pelo seu próprio sangue",
+          "isCorrect": true
+        },
+        {
+          "text": "Pelo sangue de bodes e bezerros",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo sangue de touros",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelas cinzas de uma novilha",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o sangue de Cristo purificará, segundo o versículo 14?",
+      "explanation": "O sangue de Cristo purificará a consciência das obras mortas, para servirmos ao Deus vivo.",
+      "bibleReference": "Hebreus 9:14",
+      "answers": [
+        {
+          "text": "O corpo de todos os imundos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os utensílios do culto antigo",
+          "isCorrect": false
+        },
+        {
+          "text": "O santuário terrestre inteiro",
+          "isCorrect": false
+        },
+        {
+          "text": "A nossa consciência das obras mortas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De que Cristo é Mediador, para que os chamados recebam a promessa da herança eterna?",
+      "explanation": "Cristo é o Mediador de um Novo Testamento, para que os chamados recebam a promessa da herança eterna.",
+      "bibleReference": "Hebreus 9:15",
+      "answers": [
+        {
+          "text": "De um novo templo",
+          "isCorrect": false
+        },
+        {
+          "text": "De um Novo Testamento",
+          "isCorrect": true
+        },
+        {
+          "text": "De uma nova Lei de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De um novo sacerdócio de Levi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que Moisés aspergiu o livro e o povo, junto com o sangue de bezerros e de bodes?",
+      "explanation": "Moisés tomou o sangue de bezerros e de bodes com água, lã purpúrea e hissopo e aspergiu o livro e todo o povo.",
+      "bibleReference": "Hebreus 9:19",
+      "answers": [
+        {
+          "text": "Com azeite, incenso e sal",
+          "isCorrect": false
+        },
+        {
+          "text": "Com vinho, mel e farinha",
+          "isCorrect": false
+        },
+        {
+          "text": "Com água, lã purpúrea e hissopo",
+          "isCorrect": true
+        },
+        {
+          "text": "Com cinzas e pedaços de pão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz que não há sem derramamento de sangue?",
+      "explanation": "Segundo a Lei, sem derramamento de sangue não há perdão de pecados.",
+      "bibleReference": "Hebreus 9:22",
+      "answers": [
+        {
+          "text": "Honra aos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Perdão de pecados",
+          "isCorrect": true
+        },
+        {
+          "text": "Entrada no Santo Lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferta de louvor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para quem Cristo aparecerá pela segunda vez, sem pecado?",
+      "explanation": "Cristo aparecerá pela segunda vez, sem pecado, aos que o esperam, para a salvação.",
+      "bibleReference": "Hebreus 9:28",
+      "answers": [
+        {
+          "text": "Aos que o rejeitaram, para a condenação",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos sacerdotes, para o culto",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos que o esperam, para a salvação",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos anjos, para o serviço",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

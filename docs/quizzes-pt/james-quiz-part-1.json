@@ -1,0 +1,242 @@
+{
+  "title": "Tiago Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Tiago 1: provações, sabedoria, tentação, ouvir e praticar a palavra e a religião pura.",
+  "slug": "james-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quem Tiago dirige a sua carta?",
+      "explanation": "Tiago saúda as doze tribos que estão na dispersão.",
+      "bibleReference": "Tiago 1:1",
+      "answers": [
+        {
+          "text": "Às igrejas que estão na Itália",
+          "isCorrect": false
+        },
+        {
+          "text": "Às doze tribos que estão na dispersão",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos sacerdotes que estão em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos líderes de todos os povos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a prova da fé produz, segundo Tiago?",
+      "explanation": "Tiago diz que a prova da vossa fé produz perseverança.",
+      "bibleReference": "Tiago 1:3",
+      "answers": [
+        {
+          "text": "Riqueza e honra",
+          "isCorrect": false
+        },
+        {
+          "text": "Fama entre os povos",
+          "isCorrect": false
+        },
+        {
+          "text": "Descanso eterno",
+          "isCorrect": false
+        },
+        {
+          "text": "Perseverança",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que deve fazer quem tem falta de sabedoria?",
+      "explanation": "Quem tem falta de sabedoria deve pedir a Deus, que concede generosamente a todos sem repreender.",
+      "bibleReference": "Tiago 1:5",
+      "answers": [
+        {
+          "text": "Buscá-la entre os ricos",
+          "isCorrect": false
+        },
+        {
+          "text": "Esperar em silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedi-la a Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Estudar com os líderes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Tiago compara quem duvida?",
+      "explanation": "Quem duvida é semelhante à onda do mar que é levada pelo vento e lançada.",
+      "bibleReference": "Tiago 1:6",
+      "answers": [
+        {
+          "text": "À onda do mar levada pelo vento",
+          "isCorrect": true
+        },
+        {
+          "text": "À flor da erva do campo",
+          "isCorrect": false
+        },
+        {
+          "text": "A um espelho de metal polido",
+          "isCorrect": false
+        },
+        {
+          "text": "A uma coroa de ouro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que receberá o homem que suporta a provação, quando for aprovado?",
+      "explanation": "Quando for aprovado, receberá a coroa da vida, que o Senhor prometeu aos que o amam.",
+      "bibleReference": "Tiago 1:12",
+      "answers": [
+        {
+          "text": "Uma grande herança",
+          "isCorrect": false
+        },
+        {
+          "text": "O primeiro lugar",
+          "isCorrect": false
+        },
+        {
+          "text": "A coroa da vida",
+          "isCorrect": true
+        },
+        {
+          "text": "Muitos bens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Tiago, o que atrai e seduz cada um quando é tentado?",
+      "explanation": "Cada um é tentado quando é atraído e seduzido pelo seu próprio mau desejo.",
+      "bibleReference": "Tiago 1:14",
+      "answers": [
+        {
+          "text": "O próprio Deus no alto",
+          "isCorrect": false
+        },
+        {
+          "text": "O seu próprio mau desejo",
+          "isCorrect": true
+        },
+        {
+          "text": "Os seus vizinhos mais próximos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os ricos da sua cidade",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De onde vem toda boa dádiva e todo dom perfeito?",
+      "explanation": "Toda boa dádiva e todo dom perfeito vem do alto, e desce do Pai das luzes.",
+      "bibleReference": "Tiago 1:17",
+      "answers": [
+        {
+          "text": "Do alto, do Pai das luzes",
+          "isCorrect": true
+        },
+        {
+          "text": "Do trabalho do homem",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos reis da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Da sabedoria dos homens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Tiago diz que toda pessoa deve ser quanto a ouvir, falar e se irar?",
+      "explanation": "Toda pessoa deve ser pronta para ouvir, tardia para falar e tardia para se irar.",
+      "bibleReference": "Tiago 1:19",
+      "answers": [
+        {
+          "text": "Pronta para falar, tardia para ouvir",
+          "isCorrect": false
+        },
+        {
+          "text": "Pronta para se irar, tardia para perdoar",
+          "isCorrect": false
+        },
+        {
+          "text": "Pronta para julgar, tardia para ajudar",
+          "isCorrect": false
+        },
+        {
+          "text": "Pronta para ouvir, tardia para falar e para se irar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A quem é semelhante quem ouve a palavra e não a pratica?",
+      "explanation": "Esse é semelhante a um homem que observa num espelho o seu rosto natural, sai e logo esquece como era.",
+      "bibleReference": "Tiago 1:23-24",
+      "answers": [
+        {
+          "text": "A quem olha o rosto no espelho e esquece como era",
+          "isCorrect": true
+        },
+        {
+          "text": "A um homem que constrói sobre a rocha firme",
+          "isCorrect": false
+        },
+        {
+          "text": "A um semeador que colhe muito no verão",
+          "isCorrect": false
+        },
+        {
+          "text": "A um pastor que cuida bem das suas ovelhas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo Tiago, qual é a religião pura e não contaminada para com Deus e Pai?",
+      "explanation": "A religião pura é visitar os órfãos e as viúvas nas suas aflições e guardar-se sem a corrupção do mundo.",
+      "bibleReference": "Tiago 1:27",
+      "answers": [
+        {
+          "text": "Oferecer sacrifícios no altar todos os dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardar o sábado com muito rigor",
+          "isCorrect": false
+        },
+        {
+          "text": "Visitar órfãos e viúvas e guardar-se da corrupção do mundo",
+          "isCorrect": true
+        },
+        {
+          "text": "Conhecer muitas doutrinas e discuti-las",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

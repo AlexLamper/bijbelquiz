@@ -1,0 +1,242 @@
+{
+  "title": "Hebreus Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Hebreus 7: Melquisedeque, o sacerdócio levítico e Jesus, o Sumo Sacerdote que vive para sempre.",
+  "slug": "hebrews-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem era Melquisedeque, segundo o versículo 1?",
+      "explanation": "Melquisedeque era rei de Salém e sacerdote do Deus Altíssimo.",
+      "bibleReference": "Hebreus 7:1",
+      "answers": [
+        {
+          "text": "Rei do Egito e juiz do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Profeta de Israel e líder do exército",
+          "isCorrect": false
+        },
+        {
+          "text": "Rei de Salém e sacerdote do Deus Altíssimo",
+          "isCorrect": true
+        },
+        {
+          "text": "Pastor de Judá e escriba do rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Abraão deu a Melquisedeque?",
+      "explanation": "Abraão deu a Melquisedeque o dízimo de tudo.",
+      "bibleReference": "Hebreus 7:2",
+      "answers": [
+        {
+          "text": "O dízimo de tudo",
+          "isCorrect": true
+        },
+        {
+          "text": "O seu melhor cordeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um altar de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "As suas tendas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem Melquisedeque é descrito como semelhante, permanecendo sacerdote para sempre?",
+      "explanation": "Sendo feito semelhante ao Filho de Deus, ele permanece sacerdote para sempre.",
+      "bibleReference": "Hebreus 7:3",
+      "answers": [
+        {
+          "text": "A Abraão, o patriarca",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos anjos do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "A Levi, antepassado dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao Filho de Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os filhos de Levi que recebem o sacerdócio têm ordem, segundo a Lei, de receber do povo?",
+      "explanation": "Eles têm ordem, segundo a Lei, de receber os dízimos do povo, isto é, dos seus irmãos.",
+      "bibleReference": "Hebreus 7:5",
+      "answers": [
+        {
+          "text": "Os primeiros frutos da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Os dízimos",
+          "isCorrect": true
+        },
+        {
+          "text": "As terras de herança",
+          "isCorrect": false
+        },
+        {
+          "text": "Os despojos de guerra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que tribo procede o nosso Senhor, segundo o versículo 14?",
+      "explanation": "O texto diz que é evidente que o nosso Senhor procede de Judá, tribo da qual Moisés nada falou a respeito de sacerdócio.",
+      "bibleReference": "Hebreus 7:14",
+      "answers": [
+        {
+          "text": "Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "Benjamim",
+          "isCorrect": false
+        },
+        {
+          "text": "Rúben",
+          "isCorrect": false
+        },
+        {
+          "text": "Judá",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Conforme qual poder foi constituído o outro sacerdote semelhante a Melquisedeque?",
+      "explanation": "Ele foi constituído conforme o poder de uma vida indestrutível, e não conforme a Lei de um mandamento carnal.",
+      "bibleReference": "Hebreus 7:16",
+      "answers": [
+        {
+          "text": "Conforme a Lei de um mandamento carnal",
+          "isCorrect": false
+        },
+        {
+          "text": "Conforme a escolha do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Conforme o poder de uma vida indestrutível",
+          "isCorrect": true
+        },
+        {
+          "text": "Conforme a herança da família de Arão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que é introduzido, por meio do qual nos aproximamos de Deus?",
+      "explanation": "O texto diz que uma esperança melhor é introduzida, e por meio dela nos aproximamos de Deus.",
+      "bibleReference": "Hebreus 7:19",
+      "answers": [
+        {
+          "text": "Um novo templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma esperança melhor",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sacrifício diário",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma lei mais extensa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que Jesus foi estabelecido sacerdote, diferente dos outros sacerdotes?",
+      "explanation": "Os outros se tornaram sacerdotes sem juramento, mas ele foi estabelecido com um juramento daquele que lhe disse: \"O Senhor jurou, e não se arrependerá\".",
+      "bibleReference": "Hebreus 7:20-21",
+      "answers": [
+        {
+          "text": "Com um juramento",
+          "isCorrect": true
+        },
+        {
+          "text": "Com a imposição das mãos do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a escolha por sorteio",
+          "isCorrect": false
+        },
+        {
+          "text": "Com a herança de seus pais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Jesus pode salvar de maneira completa os que se aproximam de Deus por meio dele?",
+      "explanation": "Ele pode salvar de maneira completa porque vive para sempre para interceder por eles.",
+      "bibleReference": "Hebreus 7:25",
+      "answers": [
+        {
+          "text": "Porque oferece sacrifícios todos os dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque vive para sempre para interceder por eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque governa o templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque foi escolhido pelos sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com que frequência Jesus ofereceu a si mesmo, ao contrário dos sumos sacerdotes, que ofereciam sacrifícios diariamente?",
+      "explanation": "O texto diz que ele fez isto de uma vez por todas quando ofereceu a si mesmo.",
+      "bibleReference": "Hebreus 7:27",
+      "answers": [
+        {
+          "text": "De uma vez por todas",
+          "isCorrect": true
+        },
+        {
+          "text": "A cada ano, uma vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos os dias, sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Muitas vezes seguidas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

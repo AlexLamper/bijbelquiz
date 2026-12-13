@@ -1,0 +1,242 @@
+{
+  "title": "Hebreus Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Hebreus 8: o Sumo Sacerdote nos céus, o modelo mostrado a Moisés e o novo pacto.",
+  "slug": "hebrews-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde está sentado o Sumo Sacerdote de que o autor fala?",
+      "explanation": "Ele está sentado à direita do trono da Majestade nos céus.",
+      "bibleReference": "Hebreus 8:1",
+      "answers": [
+        {
+          "text": "À direita do trono da Majestade",
+          "isCorrect": true
+        },
+        {
+          "text": "No átrio do santuário terrestre",
+          "isCorrect": false
+        },
+        {
+          "text": "No alto do monte Sião",
+          "isCorrect": false
+        },
+        {
+          "text": "Diante da arca do pacto",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem ergueu o verdadeiro Tabernáculo do qual ele é servidor?",
+      "explanation": "O verdadeiro Tabernáculo foi erguido pelo Senhor, e não pelo homem.",
+      "bibleReference": "Hebreus 8:2",
+      "answers": [
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "O Senhor",
+          "isCorrect": true
+        },
+        {
+          "text": "Os sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deus disse a Moisés antes de ele construir o Tabernáculo?",
+      "explanation": "Deus disse: \"Olha, faze tudo conforme o modelo que te foi mostrado no monte\".",
+      "bibleReference": "Hebreus 8:5",
+      "answers": [
+        {
+          "text": "Que o construísse onde o povo desejasse",
+          "isCorrect": false
+        },
+        {
+          "text": "Que fizesse tudo conforme o modelo do monte",
+          "isCorrect": true
+        },
+        {
+          "text": "Que usasse apenas pedras na obra",
+          "isCorrect": false
+        },
+        {
+          "text": "Que esperasse primeiro a ordem do rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que pacto Jesus é Mediador?",
+      "explanation": "Jesus é Mediador de um melhor pacto, firmado em melhores promessas.",
+      "bibleReference": "Hebreus 8:6",
+      "answers": [
+        {
+          "text": "De um pacto igual ao primeiro pacto",
+          "isCorrect": false
+        },
+        {
+          "text": "De um pacto feito apenas para Judá",
+          "isCorrect": false
+        },
+        {
+          "text": "De um pacto firmado sem promessas",
+          "isCorrect": false
+        },
+        {
+          "text": "De um melhor pacto, com melhores promessas",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Sobre quem Deus diz que estabelecerá um novo pacto?",
+      "explanation": "Deus diz que estabelecerá um novo pacto sobre o povo de Israel e sobre o povo de Judá.",
+      "bibleReference": "Hebreus 8:8",
+      "answers": [
+        {
+          "text": "Sobre os sacerdotes de Levi",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre o povo de Israel e o de Judá",
+          "isCorrect": true
+        },
+        {
+          "text": "Sobre os povos do Egito inteiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Sobre os reis de todas as nações",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que ocasião Deus fez o primeiro pacto com os ancestrais do povo?",
+      "explanation": "Foi no dia em que Deus os tomou pelas mãos para os tirar da terra do Egito.",
+      "bibleReference": "Hebreus 8:9",
+      "answers": [
+        {
+          "text": "No dia em que os tomou pelas mãos, tirando-os do Egito",
+          "isCorrect": true
+        },
+        {
+          "text": "No dia em que entraram na cidade de Salém",
+          "isCorrect": false
+        },
+        {
+          "text": "No dia em que construíram o Tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "No dia em que o menino Moisés nasceu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde Deus diz que porá as suas leis no novo pacto?",
+      "explanation": "Deus diz que porá as suas leis nas mentes deles e as escreverá em seus corações.",
+      "bibleReference": "Hebreus 8:10",
+      "answers": [
+        {
+          "text": "Em tábuas de pedra no monte",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos muros do Tabernáculo todo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas mentes, escrevendo-as nos corações",
+          "isCorrect": true
+        },
+        {
+          "text": "Em um livro guardado pelos sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Até onde irá o conhecimento do Senhor no novo pacto?",
+      "explanation": "Todos o conhecerão, desde o menor deles até o maior.",
+      "bibleReference": "Hebreus 8:11",
+      "answers": [
+        {
+          "text": "Só os sacerdotes o conhecerão",
+          "isCorrect": false
+        },
+        {
+          "text": "Só os mais velhos o conhecerão",
+          "isCorrect": false
+        },
+        {
+          "text": "Só os de Judá o conhecerão",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos o conhecerão, do menor ao maior",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Deus diz sobre os pecados e transgressões do povo?",
+      "explanation": "Deus diz que será misericordioso com as injustiças e não mais se lembrará dos pecados e das transgressões deles.",
+      "bibleReference": "Hebreus 8:12",
+      "answers": [
+        {
+          "text": "Que os contará de ano em ano",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os anunciará diante de todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não se lembrará mais deles",
+          "isCorrect": true
+        },
+        {
+          "text": "Que os transferirá para os sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que fez a palavra \"Novo\" ao primeiro pacto?",
+      "explanation": "Quando ele disse \"Novo\", tornou o primeiro ultrapassado.",
+      "bibleReference": "Hebreus 8:13",
+      "answers": [
+        {
+          "text": "Tornou-o mais forte",
+          "isCorrect": false
+        },
+        {
+          "text": "Tornou-o ultrapassado",
+          "isCorrect": true
+        },
+        {
+          "text": "Tornou-o definitivo",
+          "isCorrect": false
+        },
+        {
+          "text": "Tornou-o igual ao segundo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
