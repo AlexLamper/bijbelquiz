@@ -1,0 +1,242 @@
+{
+  "title": "Tito Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Tito 1: Deus que não pode mentir, os presbíteros de Creta, o supervisor irrepreensível e os enganadores.",
+  "slug": "titus-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o texto diz que Deus, que prometeu a vida eterna, não pode fazer?",
+      "explanation": "Paulo diz que Deus não pode mentir e prometeu a vida eterna antes dos princípios dos tempos.",
+      "bibleReference": "Tito 1:2",
+      "answers": [
+        {
+          "text": "Esquecer as suas promessas",
+          "isCorrect": false
+        },
+        {
+          "text": "Mentir",
+          "isCorrect": true
+        },
+        {
+          "text": "Abandonar os cretenses",
+          "isCorrect": false
+        },
+        {
+          "text": "Falar por meio de profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Paulo deixou Tito em Creta?",
+      "explanation": "Paulo o deixou em Creta para que continuasse a pôr em ordem o que estava faltando e constituísse presbíteros de cidade em cidade.",
+      "bibleReference": "Tito 1:5",
+      "answers": [
+        {
+          "text": "Para reunir ofertas em favor dos santos pobres",
+          "isCorrect": false
+        },
+        {
+          "text": "Para pregar somente em Roma, diante do imperador",
+          "isCorrect": false
+        },
+        {
+          "text": "Para cuidar dos livros e dos pergaminhos de Paulo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para pôr em ordem o que faltava e constituir presbíteros",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como deve ser o homem que for constituído presbítero, segundo o versículo 6?",
+      "explanation": "Ele deve ser irrepreensível, marido de uma mulher e ter filhos fiéis, que não possam ser acusados de serem devassos ou desobedientes.",
+      "bibleReference": "Tito 1:6",
+      "answers": [
+        {
+          "text": "Irrepreensível, marido de uma mulher",
+          "isCorrect": true
+        },
+        {
+          "text": "Solteiro, sem filhos e sem família",
+          "isCorrect": false
+        },
+        {
+          "text": "Rico, conhecido e respeitado na cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Recém-chegado à fé, mas muito famoso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas coisas o supervisor não deve ser?",
+      "explanation": "O versículo 7 diz que o supervisor não deve ser arrogante, nem beberrão, nem agressivo, nem ganancioso.",
+      "bibleReference": "Tito 1:7",
+      "answers": [
+        {
+          "text": "Hospitaleiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Moderado",
+          "isCorrect": false
+        },
+        {
+          "text": "Beberrão",
+          "isCorrect": true
+        },
+        {
+          "text": "Justo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que o supervisor deve reter firme a fiel palavra?",
+      "explanation": "Ele deve reter a fiel palavra para ser capaz de exortar na sã doutrina e mostrar os erros dos que falam contra ela.",
+      "bibleReference": "Tito 1:9",
+      "answers": [
+        {
+          "text": "Para ficar em silêncio diante dos opositores",
+          "isCorrect": false
+        },
+        {
+          "text": "Para acumular bens para a sua casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Para ser chamado de mestre na cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Para exortar na sã doutrina e mostrar erros",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quais pessoas Paulo cita especialmente entre os insubordinados e enganadores?",
+      "explanation": "O versículo 10 diz que há muitos insubordinados e enganadores, especialmente aqueles da circuncisão.",
+      "bibleReference": "Tito 1:10",
+      "answers": [
+        {
+          "text": "Os presbíteros de Creta",
+          "isCorrect": false
+        },
+        {
+          "text": "Aqueles da circuncisão",
+          "isCorrect": true
+        },
+        {
+          "text": "Os servos",
+          "isCorrect": false
+        },
+        {
+          "text": "Os governantes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que esses enganadores ensinam o que não se deve?",
+      "explanation": "O texto diz que eles transtornam casas inteiras, ensinando o que não se deve, por causa da ganância.",
+      "bibleReference": "Tito 1:11",
+      "answers": [
+        {
+          "text": "Por causa da ganância",
+          "isCorrect": true
+        },
+        {
+          "text": "Por medo da perseguição",
+          "isCorrect": false
+        },
+        {
+          "text": "Por amor aos irmãos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por ordem de Paulo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como um profeta deles descreveu os cretenses?",
+      "explanation": "O profeta disse que os cretenses sempre são mentirosos, animais malignos e ventres preguiçosos.",
+      "bibleReference": "Tito 1:12",
+      "answers": [
+        {
+          "text": "Sábios, justos e muito hospitaleiros com todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Fiéis, mansos e obedientes às autoridades",
+          "isCorrect": false
+        },
+        {
+          "text": "Mentirosos, animais malignos e ventres preguiçosos",
+          "isCorrect": true
+        },
+        {
+          "text": "Instrutores moderados e puros de coração",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que Tito não deve dar atenção?",
+      "explanation": "Paulo diz que Tito não deve dar atenção a mitos judaicos e a mandamentos de homens, que desviam da verdade.",
+      "bibleReference": "Tito 1:14",
+      "answers": [
+        {
+          "text": "À fiel palavra e à sã doutrina",
+          "isCorrect": false
+        },
+        {
+          "text": "Às orações e aos jejuns",
+          "isCorrect": false
+        },
+        {
+          "text": "Aos presbíteros de cada cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "A mitos judaicos e a mandamentos de homens",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De que maneira esses que declaram conhecer a Deus o negam?",
+      "explanation": "O texto diz que eles declaram que conhecem a Deus, mas com as obras o negam.",
+      "bibleReference": "Tito 1:16",
+      "answers": [
+        {
+          "text": "Com as palavras",
+          "isCorrect": false
+        },
+        {
+          "text": "Com as obras",
+          "isCorrect": true
+        },
+        {
+          "text": "Com o silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Com as orações",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

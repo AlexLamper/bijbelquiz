@@ -1,0 +1,242 @@
+{
+  "title": "Filemom Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Filemom 1: a saudação, o amor de Filemom, o pedido de Paulo por Onésimo e os cumprimentos finais.",
+  "slug": "philemon-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Como Paulo se apresenta no início da carta?",
+      "explanation": "Paulo se apresenta como prisioneiro de Cristo Jesus, junto com o irmão Timóteo.",
+      "bibleReference": "Filemom 1:1",
+      "answers": [
+        {
+          "text": "Como apóstolo dos gentios",
+          "isCorrect": false
+        },
+        {
+          "text": "Como servo de Filemom",
+          "isCorrect": false
+        },
+        {
+          "text": "Como prisioneiro de Cristo Jesus",
+          "isCorrect": true
+        },
+        {
+          "text": "Como presbítero de Creta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem é saudado como nosso companheiro de batalha?",
+      "explanation": "Paulo saúda Arquipo, nosso companheiro de batalha, junto com Ápia e a igreja na casa de Filemom.",
+      "bibleReference": "Filemom 1:2",
+      "answers": [
+        {
+          "text": "Arquipo",
+          "isCorrect": true
+        },
+        {
+          "text": "Epafras",
+          "isCorrect": false
+        },
+        {
+          "text": "Aristarco",
+          "isCorrect": false
+        },
+        {
+          "text": "Demas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo ouviu a respeito de Filemom?",
+      "explanation": "Paulo ouviu do amor e da fé que Filemom tem para com o Senhor Jesus e para com todos os santos.",
+      "bibleReference": "Filemom 1:5",
+      "answers": [
+        {
+          "text": "Que ele ficou rico e dono de muitas casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele teve coragem nas prisões do Evangelho",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele conhece muito bem a Lei e os profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele tem amor e fé para com o Senhor Jesus e os santos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que foi aliviado por meio do amor de Filemom?",
+      "explanation": "Paulo diz que, por meio de Filemom, os sentimentos dos santos foram aliviados.",
+      "bibleReference": "Filemom 1:7",
+      "answers": [
+        {
+          "text": "As cadeias de Paulo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sentimentos dos santos",
+          "isCorrect": true
+        },
+        {
+          "text": "As dívidas dos servos",
+          "isCorrect": false
+        },
+        {
+          "text": "As prisões de Epafras",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem é Onésimo para Paulo, segundo o versículo 10?",
+      "explanation": "Paulo chama Onésimo de seu filho, a quem gerou durante suas prisões.",
+      "bibleReference": "Filemom 1:10",
+      "answers": [
+        {
+          "text": "Um irmão de Filemom, enviado a Roma",
+          "isCorrect": false
+        },
+        {
+          "text": "Um mestre da Lei que ajudou na igreja",
+          "isCorrect": false
+        },
+        {
+          "text": "Um filho gerado por Paulo nas prisões",
+          "isCorrect": true
+        },
+        {
+          "text": "Um antigo cooperador de Marcos e de Lucas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Paulo descreve Onésimo antes e agora?",
+      "explanation": "Paulo diz que Onésimo antes era inútil a Filemom, mas agora é útil para Paulo e para Filemom.",
+      "bibleReference": "Filemom 1:11",
+      "answers": [
+        {
+          "text": "Antes inútil, agora útil para Paulo e para Filemom",
+          "isCorrect": true
+        },
+        {
+          "text": "Antes rico e livre, agora pobre e preso",
+          "isCorrect": false
+        },
+        {
+          "text": "Antes servo de Paulo, agora senhor de Filemom",
+          "isCorrect": false
+        },
+        {
+          "text": "Antes livre, agora prisioneiro com Paulo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Paulo não quis fazer nada sem a opinião de Filemom?",
+      "explanation": "Paulo queria que a bondade de Filemom não fosse como que por obrigação, mas de livre vontade.",
+      "bibleReference": "Filemom 1:14",
+      "answers": [
+        {
+          "text": "Para que Onésimo continuasse na prisão",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que a bondade dele fosse de livre vontade",
+          "isCorrect": true
+        },
+        {
+          "text": "Para que a igreja fosse avisada primeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que Filemom pagasse a dívida de Paulo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Filemom deve receber Onésimo, segundo o versículo 16?",
+      "explanation": "Paulo pede que Filemom o receba não mais como a um servo, mas como a um amado irmão.",
+      "bibleReference": "Filemom 1:16",
+      "answers": [
+        {
+          "text": "Como um hóspede qualquer, por pouco tempo",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um prisioneiro, até pagar a dívida",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um estranho, sem mais vínculos",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um amado irmão, mais que um servo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo diz que fará, caso Onésimo tenha causado algum dano ou deva alguma coisa?",
+      "explanation": "Paulo pede que ponha na sua conta e diz que ele mesmo pagará.",
+      "bibleReference": "Filemom 1:18-19",
+      "answers": [
+        {
+          "text": "Ele mesmo pagará",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedirá à igreja que pague",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandará Timóteo pagar",
+          "isCorrect": false
+        },
+        {
+          "text": "Deixará a dívida sem resposta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo pede a Filemom que prepare para ele?",
+      "explanation": "Paulo pede que Filemom lhe prepare um lugar para ficar, pois espera ser entregue a eles pelas orações deles.",
+      "bibleReference": "Filemom 1:22",
+      "answers": [
+        {
+          "text": "Uma carta para a igreja",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma oferta para os santos",
+          "isCorrect": false
+        },
+        {
+          "text": "Um lugar para ele ficar",
+          "isCorrect": true
+        },
+        {
+          "text": "Um barco para Onésimo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
