@@ -1,0 +1,242 @@
+{
+  "title": "Apocalipse Quiz bíblico - Capítulo 13",
+  "description": "Dez perguntas sobre Apocalipse 13: a besta que sobe do mar, a besta que sobe da terra e o número 666.",
+  "slug": "revelation-quiz-part-13",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De onde subiu a besta que tinha sete cabeças e dez chifres?",
+      "explanation": "O autor ficou parado sobre a areia do mar e viu subir do mar uma besta com sete cabeças e dez chifres.",
+      "bibleReference": "Apocalipse 13:1",
+      "answers": [
+        {
+          "text": "Da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Do céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Do mar",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem deu à besta o seu poder, o seu trono e grande autoridade?",
+      "explanation": "A besta era semelhante a um leopardo, e o dragão lhe deu seu poder, seu trono e grande autoridade.",
+      "bibleReference": "Apocalipse 13:2",
+      "answers": [
+        {
+          "text": "O Cordeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "O dragão",
+          "isCorrect": true
+        },
+        {
+          "text": "A segunda besta",
+          "isCorrect": false
+        },
+        {
+          "text": "O falso profeta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu com a ferida mortal de uma das cabeças da besta?",
+      "explanation": "Uma das cabeças parecia ferida de morte, mas a ferida mortal foi curada, e toda a terra se admirou e seguiu a besta.",
+      "bibleReference": "Apocalipse 13:3",
+      "answers": [
+        {
+          "text": "A ferida foi curada",
+          "isCorrect": true
+        },
+        {
+          "text": "A ferida matou a besta",
+          "isCorrect": false
+        },
+        {
+          "text": "A ferida nunca se fechou",
+          "isCorrect": false
+        },
+        {
+          "text": "O dragão a cobriu com sangue",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo a besta recebeu autoridade para agir?",
+      "explanation": "Foi dada à besta autoridade para agir por quarenta e dois meses.",
+      "bibleReference": "Apocalipse 13:5",
+      "answers": [
+        {
+          "text": "Quarenta e dois dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta e dois anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta e dois meses",
+          "isCorrect": true
+        },
+        {
+          "text": "Quatrocentos e vinte meses",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem adorará a besta, segundo o texto?",
+      "explanation": "Adorarão a besta todos os que habitam sobre a terra cujos nomes não estão escritos no livro da vida do Cordeiro.",
+      "bibleReference": "Apocalipse 13:8",
+      "answers": [
+        {
+          "text": "Somente os reis e os grandes da terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os que têm o selo de Deus nas testas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que não têm o nome no livro da vida do Cordeiro",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente os que habitam no mar e nas ilhas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece, segundo o texto, a quem matar à espada?",
+      "explanation": "O texto diz que, se alguém matar à espada, é necessário que à espada seja morto.",
+      "bibleReference": "Apocalipse 13:10",
+      "answers": [
+        {
+          "text": "É necessário que seja morto à espada",
+          "isCorrect": true
+        },
+        {
+          "text": "Será libertado do cativeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Receberá uma coroa de ouro",
+          "isCorrect": false
+        },
+        {
+          "text": "Será levado vivo ao céu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como falava a segunda besta, que subia da terra com dois chifres semelhantes aos de um cordeiro?",
+      "explanation": "A outra besta tinha dois chifres semelhantes aos de um cordeiro, mas falava como um dragão.",
+      "bibleReference": "Apocalipse 13:11",
+      "answers": [
+        {
+          "text": "Como um cordeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um dragão",
+          "isCorrect": true
+        },
+        {
+          "text": "Como um leão",
+          "isCorrect": false
+        },
+        {
+          "text": "Como um trovão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a segunda besta faz descer do céu à terra diante dos seres humanos?",
+      "explanation": "Ela faz grandes sinais, de maneira que faz até fogo descer do céu à terra diante dos seres humanos.",
+      "bibleReference": "Apocalipse 13:13",
+      "answers": [
+        {
+          "text": "Granizo",
+          "isCorrect": false
+        },
+        {
+          "text": "Fumaça",
+          "isCorrect": false
+        },
+        {
+          "text": "Sangue",
+          "isCorrect": false
+        },
+        {
+          "text": "Fogo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem poderia comprar ou vender, segundo o texto?",
+      "explanation": "Ninguém poderia comprar ou vender, a não ser quem tivesse a marca ou o nome da besta, ou o número do nome dela.",
+      "bibleReference": "Apocalipse 13:16-17",
+      "answers": [
+        {
+          "text": "Somente os ricos e os livres",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente quem tivesse a marca ou o nome da besta",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente quem não adorasse a imagem",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente quem fosse selado por Deus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual é o número da besta?",
+      "explanation": "O texto diz que o número da besta é número humano, e seu número é seiscentos e sessenta e seis.",
+      "bibleReference": "Apocalipse 13:18",
+      "answers": [
+        {
+          "text": "Seiscentos e sessenta e seis",
+          "isCorrect": true
+        },
+        {
+          "text": "Mil duzentos e sessenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e quarenta e quatro mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Setecentos e setenta e sete",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
