@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Romanos 7: a Lei e o casamento, o mandamento que revelou a cobiça e a luta do autor entre o querer e o fazer.",
+  "slug": "romans-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "No exemplo do casamento, o que acontece com a mulher depois que o marido morre?",
+      "explanation": "O texto diz que, depois que o marido morre, ela está livre da Lei do marido e não será adúltera se for de outro homem.",
+      "bibleReference": "Romanos 7:2-3",
+      "answers": [
+        {
+          "text": "Continua ligada à Lei do marido para sempre",
+          "isCorrect": false
+        },
+        {
+          "text": "Fica livre da Lei do marido",
+          "isCorrect": true
+        },
+        {
+          "text": "Fica proibida de se casar de novo",
+          "isCorrect": false
+        },
+        {
+          "text": "Passa a pertencer ao irmão do marido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por meio de que, segundo o versículo 4, estamos mortos para a Lei?",
+      "explanation": "O versículo 4 diz que estamos mortos para a Lei por meio do corpo de Cristo.",
+      "bibleReference": "Romanos 7:4",
+      "answers": [
+        {
+          "text": "Por meio das obras da carne",
+          "isCorrect": false
+        },
+        {
+          "text": "Por meio da norma escrita",
+          "isCorrect": false
+        },
+        {
+          "text": "Por meio das paixões dos pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "Por meio do corpo de Cristo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o versículo 6 diz que devemos servir agora, livres da Lei?",
+      "explanation": "O versículo 6 diz que agora estamos livres da Lei para servirmos em novidade de espírito, e não na velhice da norma escrita.",
+      "bibleReference": "Romanos 7:6",
+      "answers": [
+        {
+          "text": "Em novidade de espírito",
+          "isCorrect": true
+        },
+        {
+          "text": "Na velhice da norma escrita",
+          "isCorrect": false
+        },
+        {
+          "text": "Nas paixões dos pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "Na carne, para frutificar para a morte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que mandamento, citado pelo autor, mostrou a ele o que é a cobiça?",
+      "explanation": "O autor diz que não conheceria a cobiça se a Lei não dissesse: Não cobiçarás.",
+      "bibleReference": "Romanos 7:7",
+      "answers": [
+        {
+          "text": "Não matarás",
+          "isCorrect": false
+        },
+        {
+          "text": "Não roubarás",
+          "isCorrect": false
+        },
+        {
+          "text": "Não cobiçarás",
+          "isCorrect": true
+        },
+        {
+          "text": "Não adulterarás",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu, segundo o versículo 9, quando veio o mandamento?",
+      "explanation": "O autor diz que, quando veio o mandamento, o pecado reviveu e ele morreu.",
+      "bibleReference": "Romanos 7:9",
+      "answers": [
+        {
+          "text": "O pecado reviveu, e ele morreu",
+          "isCorrect": true
+        },
+        {
+          "text": "O pecado morreu, e ele reviveu",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele deixou de conhecer a cobiça",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele passou a viver sem a Lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o autor descreve a Lei e o mandamento no versículo 12?",
+      "explanation": "O versículo 12 diz que a Lei é santa e que o mandamento é santo, justo e bom.",
+      "bibleReference": "Romanos 7:12",
+      "answers": [
+        {
+          "text": "A Lei é fraca, e o mandamento é injusto e pesado",
+          "isCorrect": false
+        },
+        {
+          "text": "A Lei é pecado, e o mandamento é enganador",
+          "isCorrect": false
+        },
+        {
+          "text": "A Lei é carnal, e o mandamento é vendido ao pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "A Lei é santa, e o mandamento é santo, justo e bom",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o autor diz de si mesmo, em contraste com a Lei espiritual?",
+      "explanation": "O versículo 14 diz que a Lei é espiritual, mas que ele é carnal, vendido como servo do pecado.",
+      "bibleReference": "Romanos 7:14",
+      "answers": [
+        {
+          "text": "Que é espiritual e livre do pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que é carnal, vendido como servo do pecado",
+          "isCorrect": true
+        },
+        {
+          "text": "Que é santo, justo e bom",
+          "isCorrect": false
+        },
+        {
+          "text": "Que é inimigo da Lei de Deus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o autor diz sobre o querer e o fazer o bem?",
+      "explanation": "O versículo 18 diz que o querer está nele, mas que o fazer o bem ele não consegue.",
+      "bibleReference": "Romanos 7:18",
+      "answers": [
+        {
+          "text": "Ele faz o bem sempre, sem esforço",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele não tem nem o querer nem o fazer",
+          "isCorrect": false
+        },
+        {
+          "text": "O querer está nele, mas o fazer o bem ele não consegue",
+          "isCorrect": true
+        },
+        {
+          "text": "Ele só faz o bem quando a Lei manda",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que o autor diz ter prazer, quanto ao ser interior?",
+      "explanation": "O versículo 22 diz que, quanto ao ser interior, ele tem prazer na Lei de Deus.",
+      "bibleReference": "Romanos 7:22",
+      "answers": [
+        {
+          "text": "Nas paixões dos pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "Na cobiça que o mandamento revelou",
+          "isCorrect": false
+        },
+        {
+          "text": "Na lei que está nos seus membros",
+          "isCorrect": false
+        },
+        {
+          "text": "Na Lei de Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por meio de quem o autor agradece a Deus, depois de perguntar quem o livrará deste corpo de morte?",
+      "explanation": "Depois de perguntar quem o livrará do corpo de morte, ele agradece a Deus por Jesus Cristo, nosso Senhor.",
+      "bibleReference": "Romanos 7:24-25",
+      "answers": [
+        {
+          "text": "Jesus Cristo, nosso Senhor",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés, que recebeu a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Abraão, pai de muitos povos",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi, rei de Israel",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

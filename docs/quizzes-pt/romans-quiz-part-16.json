@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 16",
+  "description": "Dez perguntas sobre Romanos 16: as recomendações a Febe, as saudações a muitos nomes, o alerta contra as divisões e as despedidas de quem escreveu a carta.",
+  "slug": "romans-quiz-part-16",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "De que igreja Febe é servidora, segundo o versículo 1?",
+      "explanation": "O versículo 1 diz que Febe é servidora da Igreja que está em Cencreia.",
+      "bibleReference": "Romanos 16:1",
+      "answers": [
+        {
+          "text": "A de Filipos",
+          "isCorrect": false
+        },
+        {
+          "text": "A de Éfeso",
+          "isCorrect": false
+        },
+        {
+          "text": "A de Cencreia",
+          "isCorrect": true
+        },
+        {
+          "text": "A de Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Priscila e Áquila arriscaram por causa da vida do autor?",
+      "explanation": "O versículo 4 diz que eles arriscaram seus pescoços pela vida do autor.",
+      "bibleReference": "Romanos 16:3-4",
+      "answers": [
+        {
+          "text": "Os seus pescoços",
+          "isCorrect": true
+        },
+        {
+          "text": "As suas casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Os seus bens",
+          "isCorrect": false
+        },
+        {
+          "text": "Os seus filhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem é o primeiro fruto da Acaia para Cristo?",
+      "explanation": "O versículo 5 chama Epêneto, o amado do autor, de primeiro fruto da Acaia para Cristo.",
+      "bibleReference": "Romanos 16:5",
+      "answers": [
+        {
+          "text": "Amplias",
+          "isCorrect": false
+        },
+        {
+          "text": "Urbano",
+          "isCorrect": false
+        },
+        {
+          "text": "Estáquis",
+          "isCorrect": false
+        },
+        {
+          "text": "Epêneto",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem eram os parentes e companheiros de prisão do autor, notáveis entre os apóstolos?",
+      "explanation": "O versículo 7 diz que Andrônico e Júnia, parentes e companheiros do autor na prisão, são notáveis entre os apóstolos.",
+      "bibleReference": "Romanos 16:7",
+      "answers": [
+        {
+          "text": "Trifena e Trifosa",
+          "isCorrect": false
+        },
+        {
+          "text": "Andrônico e Júnia",
+          "isCorrect": true
+        },
+        {
+          "text": "Priscila e Áquila",
+          "isCorrect": false
+        },
+        {
+          "text": "Filólogo e Júlia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem é chamado de aprovado em Cristo?",
+      "explanation": "O versículo 10 diz: Saudai Apeles, aprovado em Cristo.",
+      "bibleReference": "Romanos 16:10",
+      "answers": [
+        {
+          "text": "Rufo",
+          "isCorrect": false
+        },
+        {
+          "text": "Herodião",
+          "isCorrect": false
+        },
+        {
+          "text": "Asíncrito",
+          "isCorrect": false
+        },
+        {
+          "text": "Apeles",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como o versículo 16 manda que se saúdem uns aos outros?",
+      "explanation": "O versículo 16 diz: saudai-vos uns aos outros com beijo santo.",
+      "bibleReference": "Romanos 16:16",
+      "answers": [
+        {
+          "text": "Com beijo santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Com um abraço de paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um aperto de mão",
+          "isCorrect": false
+        },
+        {
+          "text": "Com uma oração em voz alta",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A quem servem, segundo o versículo 18, os que causam divisões?",
+      "explanation": "O versículo 18 diz que tais pessoas não servem a Cristo, mas ao próprio ventre.",
+      "bibleReference": "Romanos 16:17-18",
+      "answers": [
+        {
+          "text": "Ao nosso Senhor Jesus Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "À igreja de Cencreia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao próprio ventre",
+          "isCorrect": true
+        },
+        {
+          "text": "Aos pobres entre os santos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o autor quer que eles sejam, segundo o versículo 19?",
+      "explanation": "O versículo 19 diz que o autor quer que sejam sábios no bem e inocentes quanto ao mal.",
+      "bibleReference": "Romanos 16:19",
+      "answers": [
+        {
+          "text": "Sábios em si mesmos e fortes contra o mal",
+          "isCorrect": false
+        },
+        {
+          "text": "Sábios no bem e inocentes quanto ao mal",
+          "isCorrect": true
+        },
+        {
+          "text": "Inocentes no bem e sábios quanto ao mal",
+          "isCorrect": false
+        },
+        {
+          "text": "Fortes no bem e severos quanto ao mal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Deus de paz fará a Satanás, segundo o versículo 20?",
+      "explanation": "O versículo 20 diz que o Deus de paz esmagará Satanás em pedaços debaixo dos pés deles.",
+      "bibleReference": "Romanos 16:20",
+      "answers": [
+        {
+          "text": "Esmagá-lo em pedaços debaixo dos pés",
+          "isCorrect": true
+        },
+        {
+          "text": "Amarrá-lo com correntes",
+          "isCorrect": false
+        },
+        {
+          "text": "Expulsá-lo para o deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançá-lo ao mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem é o tesoureiro da cidade que envia saudações?",
+      "explanation": "O versículo 23 diz que Erasto, tesoureiro da cidade, os saúda.",
+      "bibleReference": "Romanos 16:23",
+      "answers": [
+        {
+          "text": "Tércio",
+          "isCorrect": false
+        },
+        {
+          "text": "Gaio",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarto",
+          "isCorrect": false
+        },
+        {
+          "text": "Erasto",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

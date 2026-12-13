@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Romanos 8: a ausência de condenação em Cristo, o Espírito que nos faz filhos de Deus e o amor do qual nada nos separa.",
+  "slug": "romans-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Para quem, segundo o versículo 1, não há nenhuma condenação?",
+      "explanation": "O versículo 1 diz que não há condenação para os que estão em Cristo Jesus e andam segundo o Espírito.",
+      "bibleReference": "Romanos 8:1",
+      "answers": [
+        {
+          "text": "Para os que andam segundo a carne",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os que procuram estabelecer a sua própria justiça",
+          "isCorrect": false
+        },
+        {
+          "text": "Para os que estão em Cristo Jesus, que andam segundo o Espírito",
+          "isCorrect": true
+        },
+        {
+          "text": "Para os que voltam a mentalidade para as coisas da carne",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que é a mentalidade do Espírito, segundo o versículo 6?",
+      "explanation": "O versículo 6 diz que a mentalidade da carne é morte, mas a mentalidade do Espírito é vida e paz.",
+      "bibleReference": "Romanos 8:6",
+      "answers": [
+        {
+          "text": "Vida e paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Morte",
+          "isCorrect": false
+        },
+        {
+          "text": "Inimizade contra Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Escravidão e medo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece com quem não tem o Espírito de Cristo?",
+      "explanation": "O versículo 9 diz que quem não tem o Espírito de Cristo não pertence a ele.",
+      "bibleReference": "Romanos 8:9",
+      "answers": [
+        {
+          "text": "Pertence a Cristo, mas é fraco",
+          "isCorrect": false
+        },
+        {
+          "text": "É guiado pelo Espírito de Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "É herdeiro de Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Não pertence a Cristo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que clamamos pelo Espírito de adoção como filhos?",
+      "explanation": "O versículo 15 diz que, pelo Espírito de adoção, clamamos: Aba, Pai!",
+      "bibleReference": "Romanos 8:15",
+      "answers": [
+        {
+          "text": "Senhor, Senhor!",
+          "isCorrect": false
+        },
+        {
+          "text": "Aba, Pai!",
+          "isCorrect": true
+        },
+        {
+          "text": "Deus de nossos pais!",
+          "isCorrect": false
+        },
+        {
+          "text": "Senhor, tem misericórdia!",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que somos, segundo o versículo 17, se somos filhos?",
+      "explanation": "O versículo 17 diz que, se somos filhos, somos também herdeiros de Deus e coerdeiros de Cristo.",
+      "bibleReference": "Romanos 8:17",
+      "answers": [
+        {
+          "text": "Servos de Deus e devedores à carne",
+          "isCorrect": false
+        },
+        {
+          "text": "Servos que voltam ao medo",
+          "isCorrect": false
+        },
+        {
+          "text": "Santos separados de Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "Herdeiros de Deus e coerdeiros de Cristo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "A que o versículo 22 compara o sofrimento de toda a criação?",
+      "explanation": "O versículo 22 diz que toda a criação geme e sofre dores como as de parto até agora.",
+      "bibleReference": "Romanos 8:22",
+      "answers": [
+        {
+          "text": "A dores de parto",
+          "isCorrect": true
+        },
+        {
+          "text": "A ondas do mar",
+          "isCorrect": false
+        },
+        {
+          "text": "A um incêndio sem fim",
+          "isCorrect": false
+        },
+        {
+          "text": "A um trabalho de escravo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o Espírito intercede por nós, já que não sabemos orar como se deve?",
+      "explanation": "O versículo 26 diz que o próprio Espírito intercede por nós com gemidos inexprimíveis.",
+      "bibleReference": "Romanos 8:26",
+      "answers": [
+        {
+          "text": "Com palavras de profecia",
+          "isCorrect": false
+        },
+        {
+          "text": "Com cânticos de louvor",
+          "isCorrect": false
+        },
+        {
+          "text": "Com gemidos inexprimíveis",
+          "isCorrect": true
+        },
+        {
+          "text": "Com a voz dos anjos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para o bem de quem, segundo o versículo 28, todas as coisas contribuem juntamente?",
+      "explanation": "O versículo 28 diz que todas as coisas contribuem para o bem daqueles que amam a Deus, os chamados segundo o seu propósito.",
+      "bibleReference": "Romanos 8:28",
+      "answers": [
+        {
+          "text": "Dos que vivem segundo a carne",
+          "isCorrect": false
+        },
+        {
+          "text": "Daqueles que amam a Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos que nunca passam por aflição",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos que se esforçam pela própria justiça",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem, segundo o versículo 34, está à direita de Deus?",
+      "explanation": "O versículo 34 diz que Cristo morreu, ressuscitou, está à direita de Deus e intercede por nós.",
+      "bibleReference": "Romanos 8:34",
+      "answers": [
+        {
+          "text": "Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Abraão",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que somos em todas estas coisas, por meio daquele que nos amou?",
+      "explanation": "O versículo 37 diz que em todas estas coisas somos mais que vencedores, por meio daquele que nos amou.",
+      "bibleReference": "Romanos 8:37",
+      "answers": [
+        {
+          "text": "Apenas sobreviventes",
+          "isCorrect": false
+        },
+        {
+          "text": "Escravos do medo",
+          "isCorrect": false
+        },
+        {
+          "text": "Vencidos pela espada",
+          "isCorrect": false
+        },
+        {
+          "text": "Mais que vencedores",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
