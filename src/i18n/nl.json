@@ -121,7 +121,13 @@
     },
     "footer": {
       "tagline": "Test je bijbelkennis met korte quizzen.",
-      "copyright": "© {year} {brand}"
+      "copyright": "© {year} {brand}",
+      "family": {
+        "title": "Meer van AL Design",
+        "studie": "Bijbel lezen en bestuderen met uitleg, commentaren, grondtekst en begeleide studies - online en in de app",
+        "api": "Nederlandse Bijbel API (JSON) voor ontwikkelaars: vertalingen, dagtekst, belijdenissen, psalmen",
+        "madeBy": "Een product van"
+      }
     },
     "header": {
       "daysInARow": "{count} dagen op rij",
@@ -657,7 +663,7 @@
     "readMore": "Lees verder in de Bijbel",
     "whyDifferent": "Waarom was het antwoord anders?",
     "studieText": "Op BijbelStudie lees je het hele hoofdstuk met uitleg.",
-    "toStudie": "Naar BijbelStudie",
+    "toStudie": "Verdiep je in de Bijbel met BijbelStudie",
     "home": "Terug naar home",
     "guest": {
       "noneTitle": "Geen resultaat gevonden",
@@ -1575,6 +1581,7 @@
       "passage": "Het bijbelgedeelte",
       "isAbout": "Deze quiz gaat over",
       "studie": "Met uitleg op BijbelStudie",
+      "studieBook": "Lees en bestudeer {book} op BijbelStudie",
       "moreFrom": "Meer uit {group}",
       "played": "Gespeeld",
       "bestOf": "Beste score {correct} van {total}",

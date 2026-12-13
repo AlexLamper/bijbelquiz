@@ -20,6 +20,8 @@ import { toBookCode } from './book-canon';
 
 export const BIJBEL_STUDIE_BASE_URL = 'https://www.bijbelstudie.io';
 export const BIJBEL_API_BASE_URL = 'https://www.bijbelapi.com';
+/** The publisher of BijbelQuiz, BijbelStudie and BijbelAPI. */
+export const AL_DESIGN_URL = 'https://www.aldesign.nl';
 
 /**
  * The welcome offer for BijbelQuiz players: the first month of BijbelStudie Pro
@@ -452,4 +454,46 @@ export function studieLinkForPassage(
     label: `Lees ${passage.book} ${passage.chapter} op BijbelStudie`,
     passage,
   };
+}
+
+/**
+ * Canonical book code to the slug of BijbelStudie's book page,
+ * `/bijbelboeken/<slug>` (the `slug` fields of `lib/content/bibleBooks/*.ts`
+ * in the BijbelStudie repo; that route is prerendered for exactly these 66 and
+ * 404s on anything else, so keep the two lists equal). `/bijbel/<slug>` has no
+ * book index there, only `/bijbel/<slug>/<chapter>`, so the book page is the
+ * only book-level URL to link to.
+ */
+const STUDIE_BOOK_SLUGS: Record<string, string> = {
+  GEN: 'genesis', EXOD: 'exodus', LEV: 'leviticus', NUM: 'numeri', DEUT: 'deuteronomium',
+  JOSH: 'jozua', JUDG: 'richteren', RUTH: 'ruth', '1SAM': '1-samuel', '2SAM': '2-samuel',
+  '1KGS': '1-koningen', '2KGS': '2-koningen', '1CHR': '1-kronieken', '2CHR': '2-kronieken',
+  EZRA: 'ezra', NEH: 'nehemia', ESTH: 'esther', JOB: 'job', PS: 'psalmen', PROV: 'spreuken',
+  ECCL: 'prediker', SONG: 'hooglied', ISA: 'jesaja', JER: 'jeremia', LAM: 'klaagliederen',
+  EZEK: 'ezechiel', DAN: 'daniel', HOS: 'hosea', JOEL: 'joel', AMOS: 'amos', OBAD: 'obadja',
+  JONAH: 'jona', MIC: 'micha', NAH: 'nahum', HAB: 'habakuk', ZEPH: 'zefanja', HAG: 'haggai',
+  ZECH: 'zacharia', MAL: 'maleachi',
+  MATT: 'mattheus', MARK: 'markus', LUKE: 'lukas', JOHN: 'johannes', ACTS: 'handelingen',
+  ROM: 'romeinen', '1COR': '1-corinthiers', '2COR': '2-corinthiers', GAL: 'galaten',
+  EPH: 'efeziers', PHIL: 'filippenzen', COL: 'colossenzen', '1THESS': '1-thessalonicenzen',
+  '2THESS': '2-thessalonicenzen', '1TIM': '1-timotheus', '2TIM': '2-timotheus', TITUS: 'titus',
+  PHLM: 'filemon', HEB: 'hebreeen', JAS: 'jakobus', '1PET': '1-petrus', '2PET': '2-petrus',
+  '1JOHN': '1-johannes', '2JOHN': '2-johannes', '3JOHN': '3-johannes', JUDE: 'judas',
+  REV: 'openbaring',
+};
+
+/**
+ * BijbelStudie's page about a whole book, for "Lees en bestudeer <boek> op
+ * BijbelStudie". Takes a canonical code or any spelling `book-canon.ts` knows.
+ *
+ * A clean URL on purpose, without the campaign parameters of the reader links:
+ * this is a plain content link between two sites of the same publisher, and
+ * the canonical URL is the one that should collect it. Clicks are still
+ * counted here through the link's `data-analytics-id`.
+ */
+export function studieBookHref(book: string | null | undefined): string | null {
+  if (!book) return null;
+  const code = STUDIE_BOOK_SLUGS[book] ? book : toBookCode(book);
+  const slug = code ? STUDIE_BOOK_SLUGS[code] : undefined;
+  return slug ? `${BIJBEL_STUDIE_BASE_URL}/bijbelboeken/${slug}` : null;
 }

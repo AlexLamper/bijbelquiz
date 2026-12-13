@@ -89,7 +89,13 @@
     },
     "footer": {
       "tagline": "Test your Bible knowledge with short quizzes.",
-      "copyright": "© {year} {brand}"
+      "copyright": "© {year} {brand}",
+      "family": {
+        "title": "More from AL Design",
+        "studie": "Read and study the Bible with explanations, commentaries, original text and guided studies - online and in the app",
+        "api": "Dutch Bible API (JSON) for developers: translations, daily text, confessions, psalms",
+        "madeBy": "A product of"
+      }
     },
     "header": {
       "daysInARow": "{count} day streak",
@@ -1543,6 +1549,7 @@
       "passage": "The Bible passage",
       "isAbout": "This quiz is about",
       "studie": "With explanation on BijbelStudie",
+      "studieBook": "Read and study {book} on BijbelStudie",
       "moreFrom": "More from {group}",
       "played": "Played",
       "bestOf": "Best score {correct} of {total}",
