@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 27",
+  "description": "Dez perguntas sobre Atos 27: a viagem de navio de Paulo para a Itália, a tempestade e o naufrágio.",
+  "slug": "acts-quiz-part-27",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A quem Paulo e alguns outros prisioneiros foram entregues para a viagem à Itália?",
+      "explanation": "Entregaram Paulo e outros prisioneiros a um centurião chamado Júlio, do esquadrão imperial.",
+      "bibleReference": "Atos 27:1",
+      "answers": [
+        {
+          "text": "A um centurião chamado Júlio",
+          "isCorrect": true
+        },
+        {
+          "text": "A um capitão chamado Aristarco",
+          "isCorrect": false
+        },
+        {
+          "text": "A um comandante chamado Lísias",
+          "isCorrect": false
+        },
+        {
+          "text": "A um governador chamado Félix",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que cidade era Aristarco, que estava com Paulo no navio?",
+      "explanation": "Aristarco era o macedônio de Tessalônica que estava com eles.",
+      "bibleReference": "Atos 27:2",
+      "answers": [
+        {
+          "text": "De Alexandria, no Egito",
+          "isCorrect": false
+        },
+        {
+          "text": "De Cnido, na costa",
+          "isCorrect": false
+        },
+        {
+          "text": "De Sidom, a cidade do porto",
+          "isCorrect": false
+        },
+        {
+          "text": "De Tessalônica",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Em quem o centurião acreditou mais do que em Paulo?",
+      "explanation": "O centurião creu mais no capitão e no dono do navio do que no que Paulo dizia.",
+      "bibleReference": "Atos 27:10-11",
+      "answers": [
+        {
+          "text": "Em Aristarco, o macedônio",
+          "isCorrect": false
+        },
+        {
+          "text": "No capitão e no dono do navio",
+          "isCorrect": true
+        },
+        {
+          "text": "Nos soldados do esquadrão",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos moradores de Bons Portos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual era o nome do vento violento que veio contra a ilha de Creta?",
+      "explanation": "Não muito depois houve contra Creta um vento violento, chamado Euroaquilão.",
+      "bibleReference": "Atos 27:14",
+      "answers": [
+        {
+          "text": "Vento do sudoeste",
+          "isCorrect": false
+        },
+        {
+          "text": "Vento brando do sul",
+          "isCorrect": false
+        },
+        {
+          "text": "Euroaquilão",
+          "isCorrect": true
+        },
+        {
+          "text": "Vento do noroeste",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo garantiu a todos no navio, depois de muito tempo sem comer?",
+      "explanation": "Paulo os exortou a ter bom ânimo, porque não haveria perda de vida entre eles, somente a perda do navio.",
+      "bibleReference": "Atos 27:21-22",
+      "answers": [
+        {
+          "text": "Que o navio e a carga seriam salvos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ninguém perderia a vida, só o navio",
+          "isCorrect": true
+        },
+        {
+          "text": "Que só o centurião e os soldados se salvariam",
+          "isCorrect": false
+        },
+        {
+          "text": "Que chegariam a Roma em três dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que um anjo de Deus disse a Paulo naquela noite?",
+      "explanation": "O anjo disse a Paulo que não temesse, pois era necessário que fosse apresentado a César, e que Deus lhe tinha dado a vida de todos que navegavam com ele.",
+      "bibleReference": "Atos 27:23-24",
+      "answers": [
+        {
+          "text": "Que voltasse a Jerusalém depressa",
+          "isCorrect": false
+        },
+        {
+          "text": "Que abandonasse o navio no mesmo dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ficasse em Creta até o inverno",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não temesse, pois seria apresentado a César",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que os soldados fizeram quando os marinheiros tentaram fugir pelo barquinho de reserva?",
+      "explanation": "Os soldados cortaram os cabos do barquinho de reserva e o deixaram cair.",
+      "bibleReference": "Atos 27:30-32",
+      "answers": [
+        {
+          "text": "Cortaram os cabos do barquinho e o largaram",
+          "isCorrect": true
+        },
+        {
+          "text": "Prenderam os marinheiros com correntes",
+          "isCorrect": false
+        },
+        {
+          "text": "Entraram também no barquinho de reserva",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançaram os marinheiros ao mar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo fez diante de todos ao tomar o pão?",
+      "explanation": "Paulo tomou o pão, agradeceu a Deus na presença de todos e, partindo-o, começou a comer.",
+      "bibleReference": "Atos 27:35",
+      "answers": [
+        {
+          "text": "Distribuiu-o primeiro aos soldados",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardou-o para o dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Agradeceu a Deus e começou a comer",
+          "isCorrect": true
+        },
+        {
+          "text": "Orou pedindo vento favorável",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantas pessoas, segundo o texto, estavam no navio?",
+      "explanation": "O texto diz que eram todos no navio duzentas e setenta e seis almas.",
+      "bibleReference": "Atos 27:37",
+      "answers": [
+        {
+          "text": "Setenta e seis",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e setenta e seis",
+          "isCorrect": false
+        },
+        {
+          "text": "Duzentas e setenta e seis",
+          "isCorrect": true
+        },
+        {
+          "text": "Trezentas e setenta e seis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o centurião impediu os soldados de matar os presos?",
+      "explanation": "O centurião, querendo salvar Paulo, impediu a intenção dos soldados, e todos se salvaram em terra.",
+      "bibleReference": "Atos 27:42-44",
+      "answers": [
+        {
+          "text": "Porque queria salvar Paulo",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque o capitão ordenou",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os presos já tinham fugido a nado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque os soldados temiam Lísias",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

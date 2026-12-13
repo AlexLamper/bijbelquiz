@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 4",
+  "description": "Dez perguntas sobre Romanos 4: a fé de Abraão, a justiça imputada e a promessa de Deus.",
+  "slug": "romans-quiz-part-4",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Segundo a Escritura, o que Abraão fez, e isso lhe foi imputado como justiça?",
+      "explanation": "A Escritura diz que Abraão creu em Deus, e isso lhe foi imputado como justiça.",
+      "bibleReference": "Romanos 4:3",
+      "answers": [
+        {
+          "text": "Abraão guardou a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Abraão ofereceu sacrifícios",
+          "isCorrect": false
+        },
+        {
+          "text": "Abraão foi circuncidado",
+          "isCorrect": false
+        },
+        {
+          "text": "Abraão creu em Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem afirma que são benditos aqueles que têm as transgressões perdoadas?",
+      "explanation": "Paulo diz que Davi afirma: \"Benditos são os que têm as transgressões perdoadas\".",
+      "bibleReference": "Romanos 4:6-7",
+      "answers": [
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Davi",
+          "isCorrect": true
+        },
+        {
+          "text": "Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Sara",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando a fé foi reputada a Abraão como justiça?",
+      "explanation": "A fé foi reputada a Abraão como justiça enquanto ele estava na incircuncisão, não na circuncisão.",
+      "bibleReference": "Romanos 4:10",
+      "answers": [
+        {
+          "text": "Depois de circuncidado",
+          "isCorrect": false
+        },
+        {
+          "text": "Quando recebeu a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Quando ainda era incircunciso",
+          "isCorrect": true
+        },
+        {
+          "text": "Quando morreu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que foi o sinal da circuncisão para Abraão?",
+      "explanation": "Abraão recebeu o sinal da circuncisão como selo da justiça da fé que tinha quando ainda era incircunciso.",
+      "bibleReference": "Romanos 4:11",
+      "answers": [
+        {
+          "text": "Selo da justiça da fé",
+          "isCorrect": true
+        },
+        {
+          "text": "Pagamento por suas obras",
+          "isCorrect": false
+        },
+        {
+          "text": "Castigo pelos pecados",
+          "isCorrect": false
+        },
+        {
+          "text": "Prova de que era rei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como foi feita a promessa de ser herdeiro do mundo a Abraão e à sua descendência?",
+      "explanation": "A promessa não foi pela Lei, mas pela justiça da fé.",
+      "bibleReference": "Romanos 4:13",
+      "answers": [
+        {
+          "text": "Pela Lei de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela circuncisão",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelas obras",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela justiça da fé",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que a Lei produz, segundo Paulo?",
+      "explanation": "Paulo diz que a Lei produz ira, porque onde não há Lei, também não há transgressão.",
+      "bibleReference": "Romanos 4:15",
+      "answers": [
+        {
+          "text": "Paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Promessa",
+          "isCorrect": false
+        },
+        {
+          "text": "Ira",
+          "isCorrect": true
+        },
+        {
+          "text": "Herança",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que está escrito que Deus disse a Abraão?",
+      "explanation": "Está escrito: \"Eu te constituí pai de muitas nações\".",
+      "bibleReference": "Romanos 4:17",
+      "answers": [
+        {
+          "text": "Eu te constituí pai de muitas nações",
+          "isCorrect": true
+        },
+        {
+          "text": "Eu te constituí rei de todas as nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Eu te constituí juiz das nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Eu te constituí pai de um só povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que idade Abraão tinha, segundo o texto, quando seu corpo já estava praticamente morto?",
+      "explanation": "O texto diz que Abraão já era de quase cem anos.",
+      "bibleReference": "Romanos 4:19",
+      "answers": [
+        {
+          "text": "Cerca de quarenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quase cem anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Setenta e cinco anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e cinquenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que Abraão teve plena certeza?",
+      "explanation": "Abraão teve plena certeza de que aquele que havia prometido também era poderoso para cumprir.",
+      "bibleReference": "Romanos 4:21",
+      "answers": [
+        {
+          "text": "De que Deus podia cumprir o que prometeu",
+          "isCorrect": true
+        },
+        {
+          "text": "De que ficaria muito rico",
+          "isCorrect": false
+        },
+        {
+          "text": "De que a Lei o salvaria",
+          "isCorrect": false
+        },
+        {
+          "text": "De que viveria para sempre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que Jesus ressuscitou, segundo Paulo?",
+      "explanation": "Jesus foi entregue por nossos pecados e ressuscitou para a nossa justificação.",
+      "bibleReference": "Romanos 4:25",
+      "answers": [
+        {
+          "text": "Para julgar os mortos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a nossa justificação",
+          "isCorrect": true
+        },
+        {
+          "text": "Para fundar um reino na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Para restaurar o Templo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

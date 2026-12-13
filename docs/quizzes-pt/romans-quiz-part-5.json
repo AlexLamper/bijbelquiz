@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 5",
+  "description": "Dez perguntas sobre Romanos 5: paz com Deus, o amor de Cristo e a graça que supera o pecado de Adão.",
+  "slug": "romans-quiz-part-5",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que temos com Deus ao sermos justificados pela fé?",
+      "explanation": "Paulo diz que, justificados pela fé, temos paz com Deus por meio de nosso Senhor Jesus Cristo.",
+      "bibleReference": "Romanos 5:1",
+      "answers": [
+        {
+          "text": "Paz",
+          "isCorrect": true
+        },
+        {
+          "text": "Riquezas",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma herança na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Isenção de sofrimento",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que a tribulação produz, segundo Paulo?",
+      "explanation": "Paulo diz que a tribulação produz paciência.",
+      "bibleReference": "Romanos 5:3",
+      "answers": [
+        {
+          "text": "Ira",
+          "isCorrect": false
+        },
+        {
+          "text": "Orgulho",
+          "isCorrect": false
+        },
+        {
+          "text": "Dúvida",
+          "isCorrect": false
+        },
+        {
+          "text": "Paciência",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por meio de quem o amor de Deus está derramado em nossos corações?",
+      "explanation": "O amor de Deus está derramado em nossos corações pelo Espírito Santo que nos foi dado.",
+      "bibleReference": "Romanos 5:5",
+      "answers": [
+        {
+          "text": "Pela Lei de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo Espírito Santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Pelo batismo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelas obras da Lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quando Cristo morreu por nós, segundo Paulo?",
+      "explanation": "Deus prova seu amor por nós porque Cristo morreu por nós quando ainda éramos pecadores.",
+      "bibleReference": "Romanos 5:8",
+      "answers": [
+        {
+          "text": "Depois de nos tornarmos justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quando já obedecíamos à Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Quando ainda éramos pecadores",
+          "isCorrect": true
+        },
+        {
+          "text": "Quando éramos amigos de Deus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como fomos reconciliados com Deus quando éramos inimigos?",
+      "explanation": "Fomos reconciliados com Deus pela morte do seu Filho.",
+      "bibleReference": "Romanos 5:10",
+      "answers": [
+        {
+          "text": "Pelas nossas obras",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela morte do seu Filho",
+          "isCorrect": true
+        },
+        {
+          "text": "Pela Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelos sacrifícios de animais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como o pecado entrou no mundo, segundo Paulo?",
+      "explanation": "Por um homem o pecado entrou no mundo, e pelo pecado a morte.",
+      "bibleReference": "Romanos 5:12",
+      "answers": [
+        {
+          "text": "Por um anjo",
+          "isCorrect": false
+        },
+        {
+          "text": "Por Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Por toda a humanidade ao mesmo tempo",
+          "isCorrect": false
+        },
+        {
+          "text": "Por um homem",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Desde quem até quem a morte reinou?",
+      "explanation": "A morte reinou desde Adão até Moisés.",
+      "bibleReference": "Romanos 5:14",
+      "answers": [
+        {
+          "text": "Desde Adão até Moisés",
+          "isCorrect": true
+        },
+        {
+          "text": "Desde Noé até Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde Abraão até Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Desde Adão até Noé",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que resultou da desobediência de um só homem?",
+      "explanation": "Pela desobediência de um só homem muitos foram feitos pecadores.",
+      "bibleReference": "Romanos 5:19",
+      "answers": [
+        {
+          "text": "Muitos foram feitos justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos foram libertos da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Muitos foram feitos pecadores",
+          "isCorrect": true
+        },
+        {
+          "text": "Muitos foram feitos sacerdotes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que a Lei veio, segundo Paulo?",
+      "explanation": "A Lei veio para que a transgressão aumentasse, mas onde o pecado aumentou, a graça superabundou.",
+      "bibleReference": "Romanos 5:20",
+      "answers": [
+        {
+          "text": "Para diminuir o pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "Para dar a vida eterna",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que a transgressão aumentasse",
+          "isCorrect": true
+        },
+        {
+          "text": "Para abolir a morte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para o que a graça reina pela justiça, assim como o pecado reinou para a morte?",
+      "explanation": "A graça reina pela justiça para a vida eterna, por meio de Jesus Cristo.",
+      "bibleReference": "Romanos 5:21",
+      "answers": [
+        {
+          "text": "Para a vida eterna",
+          "isCorrect": true
+        },
+        {
+          "text": "Para a glória na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o fim da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a paz entre as nações",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

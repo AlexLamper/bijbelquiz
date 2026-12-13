@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Romanos 1: a saudação de Paulo, o evangelho como poder de Deus e a ira contra a injustiça.",
+  "slug": "romans-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Para que Paulo diz ter sido separado?",
+      "explanation": "Paulo diz que foi chamado para ser apóstolo, separado para o evangelho de Deus.",
+      "bibleReference": "Romanos 1:1",
+      "answers": [
+        {
+          "text": "Para o evangelho de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Para o serviço do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Para a Lei de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Para o governo de Roma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De quem Jesus descendia, quanto à carne?",
+      "explanation": "Quanto à carne, o Filho de Deus nasceu da descendência de Davi.",
+      "bibleReference": "Romanos 1:3",
+      "answers": [
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "De Salomão",
+          "isCorrect": false
+        },
+        {
+          "text": "De Davi",
+          "isCorrect": true
+        },
+        {
+          "text": "De Isaías",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus foi declarado Filho de Deus em poder?",
+      "explanation": "Ele foi declarado Filho de Deus em poder, segundo o Espírito de santidade, pela ressurreição dos mortos.",
+      "bibleReference": "Romanos 1:4",
+      "answers": [
+        {
+          "text": "Pelo seu nascimento em Belém",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela ressurreição dos mortos",
+          "isCorrect": true
+        },
+        {
+          "text": "Pela sua entrada em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela sua coroação em Roma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Paulo agradece a Deus em relação aos cristãos de Roma?",
+      "explanation": "Paulo agradece a Deus por todos eles, porque a fé deles é anunciada no mundo todo.",
+      "bibleReference": "Romanos 1:8",
+      "answers": [
+        {
+          "text": "Porque lhe enviaram dinheiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque construíram um templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque o receberam em casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque a fé deles é anunciada no mundo todo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo diz sobre suas tentativas de visitar os romanos?",
+      "explanation": "Paulo diz que muitas vezes pretendeu ir até eles, mas foi impedido até agora.",
+      "bibleReference": "Romanos 1:13",
+      "answers": [
+        {
+          "text": "Nunca quis ir até eles",
+          "isCorrect": false
+        },
+        {
+          "text": "Muitas vezes quis ir, mas foi impedido",
+          "isCorrect": true
+        },
+        {
+          "text": "Já os tinha visitado duas vezes",
+          "isCorrect": false
+        },
+        {
+          "text": "Foi proibido de ir pelo imperador",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o Evangelho é, segundo Paulo?",
+      "explanation": "Paulo diz que o Evangelho é o poder de Deus para a salvação de todo aquele que crê, primeiramente do judeu e também do grego.",
+      "bibleReference": "Romanos 1:16",
+      "answers": [
+        {
+          "text": "O poder de Deus para salvar todo aquele que crê",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma lei nova somente para os judeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Um costume antigo dos nossos pais",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma obra do esforço dos seres humanos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que está escrito, segundo Paulo, sobre o justo?",
+      "explanation": "Paulo cita que está escrito: \"O justo viverá pela fé\".",
+      "bibleReference": "Romanos 1:17",
+      "answers": [
+        {
+          "text": "O justo viverá pelas obras",
+          "isCorrect": false
+        },
+        {
+          "text": "O justo viverá pela Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "O justo viverá em paz com todos",
+          "isCorrect": false
+        },
+        {
+          "text": "O justo viverá pela fé",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que, desde a criação do mundo, é entendido e claramente visto por meio das coisas criadas?",
+      "explanation": "As características invisíveis de Deus, inclusive o seu eterno poder e divindade, são entendidas e claramente vistas por meio das coisas criadas.",
+      "bibleReference": "Romanos 1:20",
+      "answers": [
+        {
+          "text": "O dia exato do julgamento final",
+          "isCorrect": false
+        },
+        {
+          "text": "A data da ressurreição de Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "O eterno poder e a divindade de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "O nome de cada pessoa na terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que coisa, segundo o texto, trocaram a glória de Deus indestrutível?",
+      "explanation": "Eles trocaram a glória de Deus indestrutível por semelhança de imagem do ser humano destrutível, e de aves, de quadrúpedes e de répteis.",
+      "bibleReference": "Romanos 1:23",
+      "answers": [
+        {
+          "text": "Por imagens de gente, aves e répteis",
+          "isCorrect": true
+        },
+        {
+          "text": "Por ouro e prata trabalhados em joias",
+          "isCorrect": false
+        },
+        {
+          "text": "Por templos de pedra muito grandes",
+          "isCorrect": false
+        },
+        {
+          "text": "Por sacrifícios de animais no altar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o texto diz que eles conhecem sobre os que fazem tais coisas?",
+      "explanation": "Eles conhecem o juízo de Deus, de que os que fazem tais coisas merecem a morte, e mesmo assim as fazem e aprovam os que as praticam.",
+      "bibleReference": "Romanos 1:32",
+      "answers": [
+        {
+          "text": "Que serão perdoados sem arrependimento",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Deus não julga",
+          "isCorrect": false
+        },
+        {
+          "text": "Que são justos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que merecem a morte",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

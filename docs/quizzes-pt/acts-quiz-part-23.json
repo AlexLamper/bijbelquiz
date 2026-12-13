@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 23",
+  "description": "Dez perguntas sobre Atos 23: Paulo diante do conselho, a conspiração contra ele e a viagem a Cesareia.",
+  "slug": "acts-quiz-part-23",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que o sumo sacerdote Ananias mandou fazer aos que estavam perto dele quando Paulo começou a falar?",
+      "explanation": "Ananias mandou que espancassem Paulo na boca.",
+      "bibleReference": "Atos 23:2",
+      "answers": [
+        {
+          "text": "Que espancassem Paulo na boca",
+          "isCorrect": true
+        },
+        {
+          "text": "Que prendessem Paulo com correntes",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tirassem Paulo do conselho",
+          "isCorrect": false
+        },
+        {
+          "text": "Que levassem Paulo ao comandante",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que expressão Paulo usou para se dirigir ao sumo sacerdote depois de ser mandado espancar?",
+      "explanation": "Paulo disse a ele: \"Deus vai te espancar, parede caiada!\"",
+      "bibleReference": "Atos 23:3",
+      "answers": [
+        {
+          "text": "Sepulcro aberto",
+          "isCorrect": false
+        },
+        {
+          "text": "Víbora do deserto",
+          "isCorrect": false
+        },
+        {
+          "text": "Parede caiada",
+          "isCorrect": true
+        },
+        {
+          "text": "Lobo disfarçado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que motivo Paulo disse que estava sendo julgado, quando clamou no conselho?",
+      "explanation": "Paulo disse que era fariseu, filho de fariseu, e que era julgado pela esperança e ressurreição dos mortos.",
+      "bibleReference": "Atos 23:6",
+      "answers": [
+        {
+          "text": "Por ter profanado o Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pela esperança e ressurreição dos mortos",
+          "isCorrect": true
+        },
+        {
+          "text": "Por ter desobedecido a César",
+          "isCorrect": false
+        },
+        {
+          "text": "Por ter falado contra Moisés",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que, segundo o texto, os saduceus dizem?",
+      "explanation": "Os saduceus dizem que não há ressurreição, nem anjo ou espírito, enquanto os fariseus declaram ambas as coisas.",
+      "bibleReference": "Atos 23:8",
+      "answers": [
+        {
+          "text": "Que há ressurreição, anjo e espírito",
+          "isCorrect": false
+        },
+        {
+          "text": "Que somente os anjos existem de fato",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Paulo devia ser solto logo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não há ressurreição, nem anjo, nem espírito",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o Senhor disse a Paulo na noite seguinte, ao aparecer-lhe?",
+      "explanation": "O Senhor disse a Paulo que tivesse bom ânimo, pois, como deu testemunho dele em Jerusalém, era necessário que desse testemunho também em Roma.",
+      "bibleReference": "Atos 23:11",
+      "answers": [
+        {
+          "text": "Que seria solto no dia seguinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que daria testemunho também em Roma",
+          "isCorrect": true
+        },
+        {
+          "text": "Que voltaria à Cilícia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que morreria em Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos eram os que fizeram o juramento de não comer nem beber até matar Paulo?",
+      "explanation": "O texto diz que eram mais de quarenta os que fizeram esse juramento.",
+      "bibleReference": "Atos 23:12-13",
+      "answers": [
+        {
+          "text": "Mais de quarenta homens",
+          "isCorrect": true
+        },
+        {
+          "text": "Cerca de doze homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Exatamente setenta homens",
+          "isCorrect": false
+        },
+        {
+          "text": "Mais de duzentos homens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem avisou Paulo da cilada que preparavam contra ele?",
+      "explanation": "O filho da irmã de Paulo ouviu a cilada, entrou na área fortificada e avisou Paulo.",
+      "bibleReference": "Atos 23:16",
+      "answers": [
+        {
+          "text": "O comandante",
+          "isCorrect": false
+        },
+        {
+          "text": "Um escriba fariseu",
+          "isCorrect": false
+        },
+        {
+          "text": "Um dos centuriões",
+          "isCorrect": false
+        },
+        {
+          "text": "O filho da irmã de Paulo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o comandante pediu ao rapaz depois de ouvi-lo?",
+      "explanation": "O comandante despediu o rapaz e mandou que a ninguém dissesse que lhe tinha revelado aquelas coisas.",
+      "bibleReference": "Atos 23:22",
+      "answers": [
+        {
+          "text": "Que voltasse no dia seguinte com os outros",
+          "isCorrect": false
+        },
+        {
+          "text": "Que avisasse o sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a ninguém dissesse que lhe revelou aquilo",
+          "isCorrect": true
+        },
+        {
+          "text": "Que acompanhasse Paulo a Cesareia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para qual cidade o comandante mandou levar Paulo, com soldados, cavaleiros e arqueiros?",
+      "explanation": "O comandante mandou aprontar duzentos soldados, setenta cavaleiros e duzentos arqueiros para irem até Cesareia, levando Paulo a salvo ao governador Félix.",
+      "bibleReference": "Atos 23:23-24",
+      "answers": [
+        {
+          "text": "Cesareia",
+          "isCorrect": true
+        },
+        {
+          "text": "Antioquia",
+          "isCorrect": false
+        },
+        {
+          "text": "Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Tarso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Onde o governador mandou que guardassem Paulo, depois de ler a carta?",
+      "explanation": "O governador disse que ouviria Paulo quando chegassem seus acusadores e mandou guardá-lo no palácio de Herodes.",
+      "bibleReference": "Atos 23:35",
+      "answers": [
+        {
+          "text": "Na sinagoga de Cesareia",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa do sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Numa prisão de Antipátride",
+          "isCorrect": false
+        },
+        {
+          "text": "No palácio de Herodes",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

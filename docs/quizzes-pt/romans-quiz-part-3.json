@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Romanos 3: a vantagem do judeu, todos debaixo do pecado e a justificação pela fé.",
+  "slug": "romans-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual é a primeira vantagem do judeu, segundo Paulo?",
+      "explanation": "Paulo diz que, em primeiro lugar, as palavras de Deus lhes foram confiadas.",
+      "bibleReference": "Romanos 3:1-2",
+      "answers": [
+        {
+          "text": "Ter mais riquezas do que os outros povos",
+          "isCorrect": false
+        },
+        {
+          "text": "As palavras de Deus foram confiadas a eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Estar livre de todo pecado diante de Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Nunca precisar ser julgado por Deus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem deve ser verdadeiro, ainda que todo ser humano seja mentiroso?",
+      "explanation": "Paulo diz: \"Antes seja Deus verdadeiro, e todo ser humano mentiroso\".",
+      "bibleReference": "Romanos 3:4",
+      "answers": [
+        {
+          "text": "A Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Os profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "O juiz",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que está escrito sobre os justos?",
+      "explanation": "Está escrito: \"Não há justo, nem um sequer\".",
+      "bibleReference": "Romanos 3:10",
+      "answers": [
+        {
+          "text": "Não há justo, nem um sequer",
+          "isCorrect": true
+        },
+        {
+          "text": "Há poucos justos em cada cidade",
+          "isCorrect": false
+        },
+        {
+          "text": "Os justos são só os judeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Os justos são os que cumprem a Lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Com o que as gargantas deles são comparadas?",
+      "explanation": "O texto diz que as gargantas deles são sepulcro aberto.",
+      "bibleReference": "Romanos 3:13",
+      "answers": [
+        {
+          "text": "Com um poço seco",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um fogo ardente",
+          "isCorrect": false
+        },
+        {
+          "text": "Com um sepulcro aberto",
+          "isCorrect": true
+        },
+        {
+          "text": "Com uma espada afiada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que vem pela Lei, segundo Paulo?",
+      "explanation": "Ninguém será justificado pelas obras da Lei, porque o que vem pela Lei é o conhecimento do pecado.",
+      "bibleReference": "Romanos 3:20",
+      "answers": [
+        {
+          "text": "O conhecimento do pecado",
+          "isCorrect": true
+        },
+        {
+          "text": "A justificação diante de Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "A redenção em Cristo",
+          "isCorrect": false
+        },
+        {
+          "text": "A paz com Deus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por meio de que se manifesta a justiça de Deus para todos os que creem?",
+      "explanation": "A justiça de Deus se manifesta por meio da fé em Jesus Cristo, para todos e sobre todos os que creem.",
+      "bibleReference": "Romanos 3:21-22",
+      "answers": [
+        {
+          "text": "Das obras da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Da circuncisão",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos sacrifícios no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Da fé em Jesus Cristo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo diz sobre todos?",
+      "explanation": "Paulo diz que todos pecaram e estão destituídos da glória de Deus.",
+      "bibleReference": "Romanos 3:23",
+      "answers": [
+        {
+          "text": "Só os gentios pecaram contra Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Todos pecaram e estão destituídos da glória de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Os judeus não pecaram, só os gregos",
+          "isCorrect": false
+        },
+        {
+          "text": "Só pecou quem não tem a Lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como as pessoas são justificadas, segundo Paulo?",
+      "explanation": "Elas são justificadas gratuitamente pela graça de Deus, por meio da redenção que há em Cristo Jesus.",
+      "bibleReference": "Romanos 3:24",
+      "answers": [
+        {
+          "text": "Mediante pagamento em dinheiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Pelo seu próprio mérito",
+          "isCorrect": false
+        },
+        {
+          "text": "Gratuitamente, pela graça de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Pelo esforço humano",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deus propôs que Jesus fosse?",
+      "explanation": "Deus propôs Jesus por sacrifício de reconciliação, pela fé em seu sangue.",
+      "bibleReference": "Romanos 3:25",
+      "answers": [
+        {
+          "text": "Juiz de todo o mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Mestre da Lei de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Rei de todo Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacrifício de reconciliação",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo responde à pergunta se anulamos a Lei pela fé?",
+      "explanation": "Paulo responde: \"De maneira nenhuma. Pelo contrário, confirmamos a Lei\".",
+      "bibleReference": "Romanos 3:31",
+      "answers": [
+        {
+          "text": "De maneira nenhuma, antes confirmamos a Lei",
+          "isCorrect": true
+        },
+        {
+          "text": "Sim, a fé substitui a Lei por completo",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente para os gentios, não para os judeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Sim, mas apenas por algum tempo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre Romanos 6: mortos para o pecado, vivos para Deus e o salário do pecado.",
+  "slug": "romans-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual é a resposta de Paulo à pergunta se devemos continuar no pecado para que a graça aumente?",
+      "explanation": "Paulo responde: \"De maneira nenhuma!\", pois morremos para o pecado.",
+      "bibleReference": "Romanos 6:1-2",
+      "answers": [
+        {
+          "text": "Sim, pois a graça aumenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os que estão sob a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "De maneira nenhuma",
+          "isCorrect": true
+        },
+        {
+          "text": "Somente por pouco tempo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que somos batizados ao sermos batizados em Cristo Jesus?",
+      "explanation": "Os que são batizados em Cristo Jesus são batizados em sua morte.",
+      "bibleReference": "Romanos 6:3",
+      "answers": [
+        {
+          "text": "Em sua Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Em sua morte",
+          "isCorrect": true
+        },
+        {
+          "text": "Em seu reino",
+          "isCorrect": false
+        },
+        {
+          "text": "Em sua glória na terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para a glória de quem Cristo ressuscitou dos mortos?",
+      "explanation": "Cristo ressuscitou dos mortos para a glória do Pai.",
+      "bibleReference": "Romanos 6:4",
+      "answers": [
+        {
+          "text": "Do Pai",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "De Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos apóstolos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que o nosso velho ser foi crucificado com Cristo?",
+      "explanation": "O velho ser foi crucificado com ele para que o corpo do pecado seja extinto e não mais sirvamos ao pecado.",
+      "bibleReference": "Romanos 6:6",
+      "answers": [
+        {
+          "text": "Para que cumpramos a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que sirvamos à morte",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que sejamos livres de Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que não mais sirvamos ao pecado",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo diz sobre Cristo depois que foi ressuscitado dos mortos?",
+      "explanation": "Cristo já não morre mais; a morte já não o domina.",
+      "bibleReference": "Romanos 6:9",
+      "answers": [
+        {
+          "text": "Já não morre mais, e a morte não o domina",
+          "isCorrect": true
+        },
+        {
+          "text": "Morrerá de novo a cada ano",
+          "isCorrect": false
+        },
+        {
+          "text": "A morte o dominará até o juízo",
+          "isCorrect": false
+        },
+        {
+          "text": "Morrerá de novo pelo pecado de cada geração",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Paulo diz que devemos nos considerar?",
+      "explanation": "Devemos considerar que estamos mortos para o pecado, mas vivendo para Deus, em Cristo Jesus.",
+      "bibleReference": "Romanos 6:11",
+      "answers": [
+        {
+          "text": "Vivos para o pecado e mortos para Deus",
+          "isCorrect": false
+        },
+        {
+          "text": "Livres para fazer o que desejarmos",
+          "isCorrect": false
+        },
+        {
+          "text": "Mortos para Deus e livres do pecado",
+          "isCorrect": false
+        },
+        {
+          "text": "Mortos para o pecado, mas vivos para Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como devemos apresentar os membros do nosso corpo a Deus?",
+      "explanation": "Devemos apresentar a Deus os membros do corpo como instrumentos de justiça.",
+      "bibleReference": "Romanos 6:13",
+      "answers": [
+        {
+          "text": "Como instrumentos de injustiça",
+          "isCorrect": false
+        },
+        {
+          "text": "Como servos da impureza",
+          "isCorrect": false
+        },
+        {
+          "text": "Como instrumentos de justiça",
+          "isCorrect": true
+        },
+        {
+          "text": "Como instrumentos de guerra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Paulo diz que o pecado não dominará os cristãos?",
+      "explanation": "Paulo diz que o pecado não os dominará porque não estão sob a Lei, mas sob a graça.",
+      "bibleReference": "Romanos 6:14",
+      "answers": [
+        {
+          "text": "Porque estão sob a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estão sob a graça",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque estão sob o Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estão sob a circuncisão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que aconteceu aos que foram libertos do pecado?",
+      "explanation": "Sendo libertos do pecado, tornaram-se servos da justiça.",
+      "bibleReference": "Romanos 6:18",
+      "answers": [
+        {
+          "text": "Tornaram-se servos da justiça",
+          "isCorrect": true
+        },
+        {
+          "text": "Tornaram-se donos de si mesmos",
+          "isCorrect": false
+        },
+        {
+          "text": "Tornaram-se servos da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Tornaram-se servos da morte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual é o salário do pecado?",
+      "explanation": "O salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna em Cristo Jesus.",
+      "bibleReference": "Romanos 6:23",
+      "answers": [
+        {
+          "text": "O cativeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "A morte",
+          "isCorrect": true
+        },
+        {
+          "text": "A pobreza",
+          "isCorrect": false
+        },
+        {
+          "text": "O exílio",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

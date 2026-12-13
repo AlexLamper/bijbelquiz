@@ -1,0 +1,242 @@
+{
+  "title": "Romanos Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Romanos 2: o justo julgamento de Deus, a Lei no coração e a verdadeira circuncisão.",
+  "slug": "romans-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Por que, segundo Paulo, quem julga o outro não tem desculpa?",
+      "explanation": "Quem julga condena a si mesmo naquilo que julga, porque faz as mesmas coisas.",
+      "bibleReference": "Romanos 2:1",
+      "answers": [
+        {
+          "text": "Porque ninguém o ouve",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ignora a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque faz as mesmas coisas",
+          "isCorrect": true
+        },
+        {
+          "text": "Porque julga em segredo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que conduz ao arrependimento, segundo Paulo?",
+      "explanation": "É a bondade de Deus que conduz ao arrependimento.",
+      "bibleReference": "Romanos 2:4",
+      "answers": [
+        {
+          "text": "A bondade de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "O medo do juiz",
+          "isCorrect": false
+        },
+        {
+          "text": "A Lei escrita",
+          "isCorrect": false
+        },
+        {
+          "text": "A pregação dos sábios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deus dará aos que procuram glória, honra e imortalidade, fazendo o bem com perseverança?",
+      "explanation": "Deus recompensará cada um segundo as suas obras: vida eterna aos que procuram glória, honra e imortalidade, fazendo o bem com perseverança.",
+      "bibleReference": "Romanos 2:6-7",
+      "answers": [
+        {
+          "text": "Riquezas na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Isenção da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Um reino na terra",
+          "isCorrect": false
+        },
+        {
+          "text": "Vida eterna",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qual princípio Paulo afirma sobre Deus?",
+      "explanation": "Paulo afirma que com Deus não há acepção de pessoas.",
+      "bibleReference": "Romanos 2:11",
+      "answers": [
+        {
+          "text": "Deus julga somente os gentios",
+          "isCorrect": false
+        },
+        {
+          "text": "Com Deus não há acepção de pessoas",
+          "isCorrect": true
+        },
+        {
+          "text": "Deus julga somente os judeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Deus só julga os que têm a Lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem serão justificados, segundo Paulo?",
+      "explanation": "Não são os que ouvem a Lei que são justos diante de Deus, mas os que a praticam que serão justificados.",
+      "bibleReference": "Romanos 2:13",
+      "answers": [
+        {
+          "text": "Os que ouvem a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que ensinam a Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que se orgulham da Lei",
+          "isCorrect": false
+        },
+        {
+          "text": "Os que praticam a Lei",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Onde os gentios, que não têm a Lei, mostram a obra da Lei escrita?",
+      "explanation": "Eles mostram a obra da Lei escrita em seus corações, com o testemunho de sua consciência.",
+      "bibleReference": "Romanos 2:14-15",
+      "answers": [
+        {
+          "text": "Em tábuas de pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Em seus corações",
+          "isCorrect": true
+        },
+        {
+          "text": "Nas sinagogas",
+          "isCorrect": false
+        },
+        {
+          "text": "Nos livros dos profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por meio de quem Deus julgará os segredos dos seres humanos?",
+      "explanation": "Deus julgará os segredos dos seres humanos por meio de Jesus Cristo.",
+      "bibleReference": "Romanos 2:16",
+      "answers": [
+        {
+          "text": "Por meio de Jesus Cristo",
+          "isCorrect": true
+        },
+        {
+          "text": "Por meio de Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Por meio dos anjos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por meio dos profetas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Paulo pergunta a quem odeia os ídolos?",
+      "explanation": "Paulo pergunta: \"Tu que odeias os ídolos, profanas templos?\"",
+      "bibleReference": "Romanos 2:22",
+      "answers": [
+        {
+          "text": "Se constrói altares",
+          "isCorrect": false
+        },
+        {
+          "text": "Se queima incenso",
+          "isCorrect": false
+        },
+        {
+          "text": "Se profana templos",
+          "isCorrect": true
+        },
+        {
+          "text": "Se quebra imagens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que acontece entre os gentios por causa dos que transgridem a Lei, segundo o que está escrito?",
+      "explanation": "Está escrito: \"O nome de Deus é blasfemado entre os gentios por vossa causa\".",
+      "bibleReference": "Romanos 2:23-24",
+      "answers": [
+        {
+          "text": "Os gentios se convertem",
+          "isCorrect": false
+        },
+        {
+          "text": "O nome de Deus é blasfemado",
+          "isCorrect": true
+        },
+        {
+          "text": "O Templo é honrado",
+          "isCorrect": false
+        },
+        {
+          "text": "A Lei é obedecida",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Paulo descreve a verdadeira circuncisão?",
+      "explanation": "Paulo diz que a circuncisão é a de coração, no espírito, e não em uma norma escrita.",
+      "bibleReference": "Romanos 2:28-29",
+      "answers": [
+        {
+          "text": "A de coração, no espírito",
+          "isCorrect": true
+        },
+        {
+          "text": "A feita na carne",
+          "isCorrect": false
+        },
+        {
+          "text": "A feita por um sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "A de aparência externa",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
