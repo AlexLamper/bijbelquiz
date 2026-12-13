@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 2",
+  "description": "Dez perguntas sobre Atos 2: o dia de Pentecostes, o discurso de Pedro e os primeiros que creram.",
+  "slug": "acts-quiz-part-2",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que encheu toda a casa onde eles estavam sentados no dia de Pentecostes?",
+      "explanation": "De repente houve um ruído do céu, como de um vento forte e violento, que encheu toda a casa.",
+      "bibleReference": "Atos 2:1-2",
+      "answers": [
+        {
+          "text": "Uma luz brilhante, como de relâmpago",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma nuvem de fumaça sobre o telhado",
+          "isCorrect": false
+        },
+        {
+          "text": "Um ruído do céu, como de vento forte",
+          "isCorrect": true
+        },
+        {
+          "text": "Um som de trombetas vindo do Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que foi visto sobre cada um deles?",
+      "explanation": "Foram vistas línguas repartidas como que de fogo, que se puseram sobre cada um.",
+      "bibleReference": "Atos 2:3",
+      "answers": [
+        {
+          "text": "Pombas brancas pousadas nos ombros",
+          "isCorrect": false
+        },
+        {
+          "text": "Pequenas estrelas sobre a cabeça",
+          "isCorrect": false
+        },
+        {
+          "text": "Gotas de óleo escorrendo do teto",
+          "isCorrect": false
+        },
+        {
+          "text": "Línguas repartidas como de fogo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que eles começaram a fazer quando foram cheios do Espírito Santo?",
+      "explanation": "Eles começaram a falar em outras línguas, conforme o Espírito lhes dava.",
+      "bibleReference": "Atos 2:4",
+      "answers": [
+        {
+          "text": "Cantar salmos em silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Falar em outras línguas",
+          "isCorrect": true
+        },
+        {
+          "text": "Sair da casa em procissão",
+          "isCorrect": false
+        },
+        {
+          "text": "Profetizar apenas em hebraico",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que alguns diziam, ridicularizando, sobre os que falavam?",
+      "explanation": "Outros, ridicularizando, diziam que eles estavam cheios de vinho doce.",
+      "bibleReference": "Atos 2:13",
+      "answers": [
+        {
+          "text": "Que estavam cheios de vinho doce",
+          "isCorrect": true
+        },
+        {
+          "text": "Que estavam sonhando",
+          "isCorrect": false
+        },
+        {
+          "text": "Que eram falsos profetas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que tinham perdido o juízo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Pedro disse que eles não estavam bêbados?",
+      "explanation": "Pedro disse que não estavam bêbados, pois era ainda a terceira hora do dia.",
+      "bibleReference": "Atos 2:15",
+      "answers": [
+        {
+          "text": "Porque era dia de jejum para todos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque era o dia de sábado",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque já era noite alta",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque ainda era a terceira hora do dia",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Segundo a profecia de Joel citada por Pedro, quem será salvo?",
+      "explanation": "A citação diz que todo aquele que chamar ao nome do Senhor será salvo.",
+      "bibleReference": "Atos 2:21",
+      "answers": [
+        {
+          "text": "Somente os circuncidados",
+          "isCorrect": false
+        },
+        {
+          "text": "Somente os habitantes de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Todo aquele que chamar ao nome do Senhor",
+          "isCorrect": true
+        },
+        {
+          "text": "Todo aquele que oferecer sacrifícios",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro disse sobre o patriarca Davi?",
+      "explanation": "Pedro disse que Davi morreu, foi sepultado, e que a sepultura dele está entre eles até o dia de hoje.",
+      "bibleReference": "Atos 2:29",
+      "answers": [
+        {
+          "text": "Que foi levado ao céu sem passar pela morte",
+          "isCorrect": false
+        },
+        {
+          "text": "Que morreu e foi sepultado, e a sepultura está entre eles",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ressuscitou ao terceiro dia e subiu ao céu",
+          "isCorrect": false
+        },
+        {
+          "text": "Que foi arrebatado e não foi sepultado",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro respondeu ao ser perguntado: \"Que faremos?\"",
+      "explanation": "Pedro disse: Arrependei-vos, e batize-se cada um de vós no nome de Jesus Cristo, para perdão dos pecados.",
+      "bibleReference": "Atos 2:37-38",
+      "answers": [
+        {
+          "text": "Que oferecessem sacrifícios no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que jejuassem por quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Que voltassem para casa em silêncio",
+          "isCorrect": false
+        },
+        {
+          "text": "Que se arrependessem e fossem batizados em nome de Jesus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quantas almas foram adicionadas naquele dia aos que receberam a palavra?",
+      "explanation": "O texto diz que foram adicionadas naquele dia quase três mil almas.",
+      "bibleReference": "Atos 2:41",
+      "answers": [
+        {
+          "text": "Quase quinhentas",
+          "isCorrect": false
+        },
+        {
+          "text": "Quase cinco mil",
+          "isCorrect": false
+        },
+        {
+          "text": "Quase três mil",
+          "isCorrect": true
+        },
+        {
+          "text": "Cento e vinte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os que criam faziam com suas propriedades e bens?",
+      "explanation": "Eles vendiam suas propriedades e bens e os repartiam com todos, conforme a necessidade de cada um.",
+      "bibleReference": "Atos 2:44-45",
+      "answers": [
+        {
+          "text": "Vendiam e repartiam conforme a necessidade",
+          "isCorrect": true
+        },
+        {
+          "text": "Entregavam tudo ao sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Guardavam tudo para os filhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doavam tudo somente ao Templo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

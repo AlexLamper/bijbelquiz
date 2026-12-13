@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre Atos 3: a cura do homem aleijado à porta do Templo e o discurso de Pedro ao povo.",
+  "slug": "acts-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "A que hora Pedro e João subiam ao Templo?",
+      "explanation": "Eles subiam ao Templo à hora da oração, a nona.",
+      "bibleReference": "Atos 3:1",
+      "answers": [
+        {
+          "text": "À hora terceira, de manhã",
+          "isCorrect": false
+        },
+        {
+          "text": "À hora da oração, a nona",
+          "isCorrect": true
+        },
+        {
+          "text": "À hora sexta, ao meio-dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao nascer do sol, bem cedo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como se chamava a porta do Templo onde colocavam o homem aleijado todo dia?",
+      "explanation": "O homem era posto à porta do Templo chamada Formosa, para pedir esmola.",
+      "bibleReference": "Atos 3:2",
+      "answers": [
+        {
+          "text": "Porta das Ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Porta de Salomão",
+          "isCorrect": false
+        },
+        {
+          "text": "Porta do Oriente",
+          "isCorrect": false
+        },
+        {
+          "text": "Porta Formosa",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro disse que não tinha?",
+      "explanation": "Pedro disse: Prata e ouro eu não tenho; mas o que eu tenho, isso eu te dou.",
+      "bibleReference": "Atos 3:6",
+      "answers": [
+        {
+          "text": "Prata e ouro",
+          "isCorrect": true
+        },
+        {
+          "text": "Pão e vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Terras e casas",
+          "isCorrect": false
+        },
+        {
+          "text": "Roupas e sandálias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o homem curado fez ao entrar com eles no Templo?",
+      "explanation": "Ele entrou com eles no Templo, andando, saltando e louvando a Deus.",
+      "bibleReference": "Atos 3:8",
+      "answers": [
+        {
+          "text": "Pediu esmola outra vez",
+          "isCorrect": false
+        },
+        {
+          "text": "Ofereceu um sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "Andou, saltou e louvou a Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Voltou para casa em silêncio",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para onde correu o povo, maravilhado, ao ver o homem curado agarrado a Pedro e a João?",
+      "explanation": "Todo o povo correu maravilhado a eles ao pórtico que se chama de Salomão.",
+      "bibleReference": "Atos 3:11",
+      "answers": [
+        {
+          "text": "À porta Formosa",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao monte das Oliveiras",
+          "isCorrect": false
+        },
+        {
+          "text": "À casa de Pilatos",
+          "isCorrect": false
+        },
+        {
+          "text": "Ao pórtico de Salomão",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Pedro chamou Jesus, a quem Deus ressuscitou dos mortos?",
+      "explanation": "Pedro disse que mataram o Príncipe da vida, ao qual Deus ressuscitou dos mortos.",
+      "bibleReference": "Atos 3:15",
+      "answers": [
+        {
+          "text": "Príncipe da vida",
+          "isCorrect": true
+        },
+        {
+          "text": "Pastor das ovelhas",
+          "isCorrect": false
+        },
+        {
+          "text": "Rei dos judeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Mestre da Lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro disse que o povo pediu em lugar de Jesus?",
+      "explanation": "Pedro disse que eles negaram o santo e justo e pediram que lhes fosse dado um homem assassino.",
+      "bibleReference": "Atos 3:14",
+      "answers": [
+        {
+          "text": "Que Herodes o julgasse",
+          "isCorrect": false
+        },
+        {
+          "text": "Que lhes fosse dado um homem assassino",
+          "isCorrect": true
+        },
+        {
+          "text": "Que fosse solto um sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "Que César decidisse o caso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que, segundo Pedro, o povo e os líderes agiram assim?",
+      "explanation": "Pedro disse saber que eles fizeram isso por ignorância, assim como os líderes deles.",
+      "bibleReference": "Atos 3:17",
+      "answers": [
+        {
+          "text": "Por inveja",
+          "isCorrect": false
+        },
+        {
+          "text": "Por medo dos romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por ignorância",
+          "isCorrect": true
+        },
+        {
+          "text": "Por dinheiro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Moisés disse que o Senhor levantaria dentre os irmãos?",
+      "explanation": "Moisés disse que o Senhor levantaria dentre os irmãos um profeta como ele.",
+      "bibleReference": "Atos 3:22",
+      "answers": [
+        {
+          "text": "Um profeta como ele",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sacerdote como Arão",
+          "isCorrect": false
+        },
+        {
+          "text": "Um rei como Davi",
+          "isCorrect": false
+        },
+        {
+          "text": "Um juiz como Samuel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Deus disse a Abraão, segundo Pedro?",
+      "explanation": "Deus disse a Abraão: E em tua semente serão abençoadas todas as famílias da terra.",
+      "bibleReference": "Atos 3:25",
+      "answers": [
+        {
+          "text": "Que só a sua família seria abençoada",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a sua semente governaria todas as nações",
+          "isCorrect": false
+        },
+        {
+          "text": "Que a sua semente seria exterminada do povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que na sua semente seriam abençoadas todas as famílias da terra",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

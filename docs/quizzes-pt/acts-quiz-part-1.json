@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 1",
+  "description": "Dez perguntas sobre Atos 1: a promessa do Espírito Santo, a subida de Jesus ao céu e a escolha de Matias.",
+  "slug": "acts-quiz-part-1",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": false,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Durante quantos dias Jesus foi visto pelos apóstolos depois de ter sofrido?",
+      "explanation": "Atos 1:3 diz que ele se apresentou vivo e foi visto por eles durante quarenta dias.",
+      "bibleReference": "Atos 1:3",
+      "answers": [
+        {
+          "text": "Sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Cinquenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Três dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus mandou os apóstolos esperarem em Jerusalém?",
+      "explanation": "Jesus mandou que não saíssem de Jerusalém, mas esperassem a promessa do Pai.",
+      "bibleReference": "Atos 1:4",
+      "answers": [
+        {
+          "text": "O regresso de João Batista",
+          "isCorrect": false
+        },
+        {
+          "text": "A promessa do Pai",
+          "isCorrect": true
+        },
+        {
+          "text": "A restauração do Reino a Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma carta do sumo sacerdote",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus respondeu quando perguntaram se restauraria o Reino a Israel naquele tempo?",
+      "explanation": "Jesus disse que não pertencia a eles saber os tempos ou estações que o Pai pôs em sua própria autoridade.",
+      "bibleReference": "Atos 1:6-7",
+      "answers": [
+        {
+          "text": "Que isso aconteceria em quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o Reino já tinha sido restaurado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não lhes cabia saber os tempos do Pai",
+          "isCorrect": true
+        },
+        {
+          "text": "Que só os doze saberiam o dia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os apóstolos receberiam para serem testemunhas de Jesus?",
+      "explanation": "Jesus disse que receberiam poder do Espírito Santo, que viria sobre eles.",
+      "bibleReference": "Atos 1:8",
+      "answers": [
+        {
+          "text": "Poder do Espírito Santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Cartas de recomendação",
+          "isCorrect": false
+        },
+        {
+          "text": "Autoridade sobre os tempos e estações",
+          "isCorrect": false
+        },
+        {
+          "text": "Dinheiro e bens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que tirou Jesus dos olhos dos discípulos quando ele foi levantado?",
+      "explanation": "Enquanto eles o viam, ele foi levantado e uma nuvem o tirou dos olhos deles.",
+      "bibleReference": "Atos 1:9",
+      "answers": [
+        {
+          "text": "Um carro de fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma nuvem",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma densa escuridão",
+          "isCorrect": false
+        },
+        {
+          "text": "Um redemoinho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os dois homens de roupas brancas disseram sobre Jesus?",
+      "explanation": "Eles disseram que este Jesus, tomado ao céu, assim virá, da maneira como o viram ir ao céu.",
+      "bibleReference": "Atos 1:10-11",
+      "answers": [
+        {
+          "text": "Que ele voltaria em quarenta dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele já os esperava na Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele viria da maneira como o viram ir ao céu",
+          "isCorrect": true
+        },
+        {
+          "text": "Que eles não o veriam mais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que monte os discípulos voltaram a Jerusalém?",
+      "explanation": "Eles voltaram a Jerusalém do monte que se chama das Oliveiras.",
+      "bibleReference": "Atos 1:12",
+      "answers": [
+        {
+          "text": "Do monte Sinai",
+          "isCorrect": false
+        },
+        {
+          "text": "Do monte Carmelo",
+          "isCorrect": false
+        },
+        {
+          "text": "Do monte Hermom",
+          "isCorrect": false
+        },
+        {
+          "text": "Do monte das Oliveiras",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Cerca de quantas pessoas estavam reunidas quando Pedro se levantou no meio dos discípulos?",
+      "explanation": "O texto diz que havia uma multidão reunida de cerca de cento e vinte pessoas.",
+      "bibleReference": "Atos 1:15",
+      "answers": [
+        {
+          "text": "Cerca de cento e vinte",
+          "isCorrect": true
+        },
+        {
+          "text": "Cerca de doze",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de setenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cerca de quinhentas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que quer dizer Aceldama, o nome do campo adquirido por Judas?",
+      "explanation": "O texto diz que o campo se chama, na língua deles, Aceldama, isto é, campo de sangue.",
+      "bibleReference": "Atos 1:18-19",
+      "answers": [
+        {
+          "text": "Campo de paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Campo do oleiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Campo de sangue",
+          "isCorrect": true
+        },
+        {
+          "text": "Campo da sorte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Sobre quem caiu a sorte para ser contado junto com os onze apóstolos?",
+      "explanation": "Lançaram as sortes, a sorte caiu sobre Matias, e ele passou a ser contado com os onze apóstolos.",
+      "bibleReference": "Atos 1:26",
+      "answers": [
+        {
+          "text": "José, chamado Barsabás",
+          "isCorrect": false
+        },
+        {
+          "text": "Matias",
+          "isCorrect": true
+        },
+        {
+          "text": "Judas, irmão de Tiago",
+          "isCorrect": false
+        },
+        {
+          "text": "Teófilo",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

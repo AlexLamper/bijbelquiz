@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 8",
+  "description": "Dez perguntas sobre Atos 8: Filipe em Samaria, Simão, o mago, e o eunuco etíope.",
+  "slug": "acts-quiz-part-8",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem não foi disperso pelas regiões da Judeia e de Samaria na perseguição contra a igreja?",
+      "explanation": "O texto diz que todos foram dispersos pelas regiões da Judeia e de Samaria, exceto os apóstolos.",
+      "bibleReference": "Atos 8:1",
+      "answers": [
+        {
+          "text": "Os apóstolos",
+          "isCorrect": true
+        },
+        {
+          "text": "Os sete escolhidos",
+          "isCorrect": false
+        },
+        {
+          "text": "As mulheres",
+          "isCorrect": false
+        },
+        {
+          "text": "Os levitas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A que cidade Filipe desceu para pregar a Cristo?",
+      "explanation": "Filipe, tendo descido à cidade de Samaria, pregava-lhes a Cristo.",
+      "bibleReference": "Atos 8:5",
+      "answers": [
+        {
+          "text": "Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Samaria",
+          "isCorrect": true
+        },
+        {
+          "text": "Jope",
+          "isCorrect": false
+        },
+        {
+          "text": "Antioquia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Simão fazia antes naquela cidade?",
+      "explanation": "Simão usava de magia e fazia o povo de Samaria ficar admirado, dizendo de si mesmo ser alguém grande.",
+      "bibleReference": "Atos 8:9",
+      "answers": [
+        {
+          "text": "Pregava a Cristo ao povo",
+          "isCorrect": false
+        },
+        {
+          "text": "Era o chefe dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "Cobrava impostos dos samaritanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Usava magia e dizia ser alguém grande",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem os apóstolos enviaram a Samaria quando souberam que ela tinha recebido a palavra de Deus?",
+      "explanation": "Os apóstolos em Jerusalém enviaram a Pedro e a João.",
+      "bibleReference": "Atos 8:14",
+      "answers": [
+        {
+          "text": "Tiago e André",
+          "isCorrect": false
+        },
+        {
+          "text": "Tomé e Mateus",
+          "isCorrect": false
+        },
+        {
+          "text": "Pedro e João",
+          "isCorrect": true
+        },
+        {
+          "text": "Estêvão e Nicolão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que Simão ofereceu dinheiro aos apóstolos?",
+      "explanation": "Ele pediu que lhe dessem este poder, para que qualquer um em quem pusesse as mãos recebesse o Espírito Santo.",
+      "bibleReference": "Atos 8:18-19",
+      "answers": [
+        {
+          "text": "Para ser batizado por Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Para poder dar o Espírito Santo pelas mãos",
+          "isCorrect": true
+        },
+        {
+          "text": "Para sair da prisão pública",
+          "isCorrect": false
+        },
+        {
+          "text": "Para comprar um lugar no Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que caminho o anjo do Senhor mandou Filipe seguir?",
+      "explanation": "O anjo disse a Filipe que fosse para o sul, ao caminho que desce de Jerusalém para Gaza, que é deserto.",
+      "bibleReference": "Atos 8:26",
+      "answers": [
+        {
+          "text": "O caminho que desce de Jerusalém para Gaza",
+          "isCorrect": true
+        },
+        {
+          "text": "O caminho de Jope para Lida",
+          "isCorrect": false
+        },
+        {
+          "text": "O caminho de Jerusalém para Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "O caminho de Samaria para Cesareia",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que profeta o eunuco etíope estava lendo na carruagem?",
+      "explanation": "O eunuco estava voltando, sentado em sua carruagem, e lia ao profeta Isaías.",
+      "bibleReference": "Atos 8:28",
+      "answers": [
+        {
+          "text": "Joel",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés",
+          "isCorrect": false
+        },
+        {
+          "text": "Jeremias",
+          "isCorrect": false
+        },
+        {
+          "text": "Isaías",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o eunuco respondeu quando Filipe perguntou se ele entendia o que lia?",
+      "explanation": "Ele disse: Como eu poderia, se alguém não me ensinar?",
+      "bibleReference": "Atos 8:30-31",
+      "answers": [
+        {
+          "text": "Que entendia tudo o que lia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não entenderia se alguém não o ensinasse",
+          "isCorrect": true
+        },
+        {
+          "text": "Que não queria ser incomodado",
+          "isCorrect": false
+        },
+        {
+          "text": "Que o texto falava dele mesmo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o eunuco declarou antes de ser batizado?",
+      "explanation": "Ele respondeu: Creio que Jesus Cristo é o Filho de Deus.",
+      "bibleReference": "Atos 8:37",
+      "answers": [
+        {
+          "text": "Que Jesus Cristo é o Filho de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Que Jesus é o profeta Isaías",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jesus é o rei de Israel",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jesus é o Deus de Abraão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que lugar Filipe se achou depois que o Espírito do Senhor o arrebatou?",
+      "explanation": "O texto diz que Filipe se achou em Azoto e dali anunciava o Evangelho até chegar a Cesareia.",
+      "bibleReference": "Atos 8:39-40",
+      "answers": [
+        {
+          "text": "Em Gaza",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Damasco",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Azoto",
+          "isCorrect": true
+        },
+        {
+          "text": "Em Antioquia",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

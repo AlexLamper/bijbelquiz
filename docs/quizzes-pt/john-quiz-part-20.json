@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 20",
+  "description": "Dez perguntas sobre João 20: o sepulcro vazio, o encontro de Maria com Jesus e a dúvida de Tomé.",
+  "slug": "john-quiz-part-20",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Quem veio ao sepulcro de madrugada, quando ainda estava escuro?",
+      "explanation": "João 20:1 diz que Maria Madalena veio ao sepulcro de madrugada, sendo ainda escuro.",
+      "bibleReference": "João 20:1",
+      "answers": [
+        {
+          "text": "Maria, mãe de Tiago",
+          "isCorrect": false
+        },
+        {
+          "text": "Maria Madalena",
+          "isCorrect": true
+        },
+        {
+          "text": "Maria, irmã de Marta",
+          "isCorrect": false
+        },
+        {
+          "text": "Joana, mulher de Cuza",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Dos dois discípulos que correram juntos ao sepulcro, quem chegou primeiro?",
+      "explanation": "O outro discípulo correu mais depressa que Pedro e chegou primeiro ao sepulcro.",
+      "bibleReference": "João 20:2-4",
+      "answers": [
+        {
+          "text": "Simão Pedro, o mais velho",
+          "isCorrect": false
+        },
+        {
+          "text": "Tomé, chamado o Dídimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Natanael, o de Caná",
+          "isCorrect": false
+        },
+        {
+          "text": "O discípulo amado de Jesus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Maria viu quando se abaixou para olhar dentro do sepulcro?",
+      "explanation": "Ela viu dois anjos vestidos de branco, sentados um à cabeceira e o outro aos pés, onde estava posto o corpo de Jesus.",
+      "bibleReference": "João 20:11-12",
+      "answers": [
+        {
+          "text": "Dois anjos de branco, um em cada ponta",
+          "isCorrect": true
+        },
+        {
+          "text": "Dois soldados de guarda na entrada",
+          "isCorrect": false
+        },
+        {
+          "text": "Um jovem sentado sobre a pedra",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesus sentado à cabeceira",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem Maria pensou que fosse o homem em pé diante dela, quando ainda não sabia que era Jesus?",
+      "explanation": "Ela pensou que era o jardineiro e lhe pediu que dissesse onde tinham posto o corpo.",
+      "bibleReference": "João 20:14-15",
+      "answers": [
+        {
+          "text": "Um dos guardas",
+          "isCorrect": false
+        },
+        {
+          "text": "O sumo sacerdote",
+          "isCorrect": false
+        },
+        {
+          "text": "O jardineiro",
+          "isCorrect": true
+        },
+        {
+          "text": "Simão Pedro",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que palavra Maria disse quando Jesus a chamou pelo nome?",
+      "explanation": "Jesus disse: Maria! E ela, virando-se, disse: Rabôni!, que quer dizer Mestre.",
+      "bibleReference": "João 20:16",
+      "answers": [
+        {
+          "text": "Rabi, Senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "Abbá",
+          "isCorrect": false
+        },
+        {
+          "text": "Senhor meu",
+          "isCorrect": false
+        },
+        {
+          "text": "Rabôni",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que as portas estavam fechadas onde os discípulos se reuniram, na tarde do primeiro dia da semana?",
+      "explanation": "O texto diz que as portas estavam fechadas por medo dos judeus.",
+      "bibleReference": "João 20:19",
+      "answers": [
+        {
+          "text": "Por medo dos judeus",
+          "isCorrect": true
+        },
+        {
+          "text": "Por medo dos soldados romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa de uma tempestade",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estavam em oração silenciosa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse aos discípulos depois de soprar sobre eles?",
+      "explanation": "Depois de soprar sobre eles, Jesus disse: Recebei o Espírito Santo.",
+      "bibleReference": "João 20:22",
+      "answers": [
+        {
+          "text": "Ide por todo o mundo",
+          "isCorrect": false
+        },
+        {
+          "text": "Recebei o Espírito Santo",
+          "isCorrect": true
+        },
+        {
+          "text": "Esperai em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Lançai a rede do lado direito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Tomé disse que precisava ver e tocar para crer?",
+      "explanation": "Tomé disse que, se não visse nas mãos de Jesus o sinal dos cravos e não pusesse o dedo ali e a mão no lado dele, não creria.",
+      "bibleReference": "João 20:25",
+      "answers": [
+        {
+          "text": "Os anjos dentro do sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "A pedra removida da entrada",
+          "isCorrect": false
+        },
+        {
+          "text": "O sinal dos cravos e o lado de Jesus",
+          "isCorrect": true
+        },
+        {
+          "text": "Os lençóis dobrados no chão",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como Jesus chamou os que não viram e creram?",
+      "explanation": "Jesus disse a Tomé: bem-aventurados aqueles que não virem, e crerem.",
+      "bibleReference": "João 20:29",
+      "answers": [
+        {
+          "text": "Bem-aventurados",
+          "isCorrect": true
+        },
+        {
+          "text": "Filhinhos",
+          "isCorrect": false
+        },
+        {
+          "text": "Servos fiéis",
+          "isCorrect": false
+        },
+        {
+          "text": "Testemunhas escolhidas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Segundo o texto, para que foram escritos os sinais deste livro?",
+      "explanation": "O texto diz que foram escritos para que creiamos que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenhamos vida em seu nome.",
+      "bibleReference": "João 20:30-31",
+      "answers": [
+        {
+          "text": "Para que os judeus deixem de temer os romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que se conheça o nome de todos os apóstolos",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que se lembre o lugar do sepulcro",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que creiam que Jesus é o Cristo, o Filho de Deus",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

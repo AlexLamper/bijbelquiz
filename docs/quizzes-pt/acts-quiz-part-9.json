@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 9",
+  "description": "Dez perguntas sobre Atos 9: a conversão de Saulo no caminho de Damasco, Enéas e Tabita.",
+  "slug": "acts-quiz-part-9",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "easy",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que a voz do céu perguntou a Saulo, que tinha caído em terra?",
+      "explanation": "A voz disse: Saulo, Saulo, por que me persegues?",
+      "bibleReference": "Atos 9:3-4",
+      "answers": [
+        {
+          "text": "Para onde vais, Saulo?",
+          "isCorrect": false
+        },
+        {
+          "text": "Por que te escondes de mim?",
+          "isCorrect": false
+        },
+        {
+          "text": "Quem te enviou a Damasco?",
+          "isCorrect": false
+        },
+        {
+          "text": "Por que me persegues?",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por quantos dias Saulo ficou sem ver, sem comer e sem beber?",
+      "explanation": "O texto diz que ele estava três dias sem ver, e não comeu nem bebeu.",
+      "bibleReference": "Atos 9:9",
+      "answers": [
+        {
+          "text": "Um dia",
+          "isCorrect": false
+        },
+        {
+          "text": "Três dias",
+          "isCorrect": true
+        },
+        {
+          "text": "Sete dias",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Em que casa o Senhor mandou Ananias perguntar por Saulo?",
+      "explanation": "O Senhor mandou Ananias ir à rua chamada Direita e perguntar na casa de Judas por Saulo, de Tarso.",
+      "bibleReference": "Atos 9:11",
+      "answers": [
+        {
+          "text": "Na casa de Simão, o curtidor, em Jope",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de Barnabás, em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Na casa de Judas, na rua chamada Direita",
+          "isCorrect": true
+        },
+        {
+          "text": "Na casa de Dorcas, em Jope",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que o Senhor disse que Saulo era um vaso escolhido?",
+      "explanation": "O Senhor disse que Saulo era um vaso escolhido para levar o nome dele diante dos gentios, dos reis e dos filhos de Israel.",
+      "bibleReference": "Atos 9:15",
+      "answers": [
+        {
+          "text": "Para levar o nome do Senhor aos gentios e reis",
+          "isCorrect": true
+        },
+        {
+          "text": "Para guardar o Templo de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Para governar as igrejas da Judeia",
+          "isCorrect": false
+        },
+        {
+          "text": "Para escrever as Escrituras do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Saulo pregou logo nas sinagogas depois de batizado?",
+      "explanation": "Logo nas sinagogas ele pregava a Cristo, dizendo que aquele era o Filho de Deus.",
+      "bibleReference": "Atos 9:20",
+      "answers": [
+        {
+          "text": "Que o Templo seria destruído",
+          "isCorrect": false
+        },
+        {
+          "text": "Que Jesus é o Filho de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Que os gentios não seriam salvos",
+          "isCorrect": false
+        },
+        {
+          "text": "Que era preciso voltar a Tarso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como os discípulos ajudaram Saulo a escapar dos que vigiavam as portas de Damasco?",
+      "explanation": "Os discípulos o levaram de noite, abaixo pelo muro, em um cesto.",
+      "bibleReference": "Atos 9:25",
+      "answers": [
+        {
+          "text": "Disfarçaram-no de soldado romano",
+          "isCorrect": false
+        },
+        {
+          "text": "Levaram-no escondido num navio",
+          "isCorrect": false
+        },
+        {
+          "text": "Desceram-no de noite pelo muro, num cesto",
+          "isCorrect": true
+        },
+        {
+          "text": "Abriram para ele uma passagem subterrânea",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem trouxe Saulo aos apóstolos em Jerusalém, quando todos tinham medo dele?",
+      "explanation": "Barnabás o tomou consigo e o trouxe aos apóstolos.",
+      "bibleReference": "Atos 9:26-27",
+      "answers": [
+        {
+          "text": "Pedro",
+          "isCorrect": false
+        },
+        {
+          "text": "Ananias",
+          "isCorrect": false
+        },
+        {
+          "text": "Filipe",
+          "isCorrect": false
+        },
+        {
+          "text": "Barnabás",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Havia quantos anos Enéas jazia numa cama, paralítico?",
+      "explanation": "O texto diz que Enéas havia oito anos que jazia numa cama, paralítico.",
+      "bibleReference": "Atos 9:33",
+      "answers": [
+        {
+          "text": "Oito anos",
+          "isCorrect": true
+        },
+        {
+          "text": "Três anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Doze anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarenta anos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual é o outro nome de Tabita, a discípula de Jope, segundo o texto?",
+      "explanation": "O texto diz que Tabita, traduzido, se diz Dorcas.",
+      "bibleReference": "Atos 9:36",
+      "answers": [
+        {
+          "text": "Safira",
+          "isCorrect": false
+        },
+        {
+          "text": "Maria",
+          "isCorrect": false
+        },
+        {
+          "text": "Dorcas",
+          "isCorrect": true
+        },
+        {
+          "text": "Priscila",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Pedro fez antes de dizer: \"Tabita, levanta-te\"?",
+      "explanation": "Pedro pôs para fora todas, pôs-se de joelhos e orou, e então disse ao corpo: Tabita, levanta-te.",
+      "bibleReference": "Atos 9:40",
+      "answers": [
+        {
+          "text": "Ungiu o corpo dela com óleo",
+          "isCorrect": false
+        },
+        {
+          "text": "Pôs todas para fora, ajoelhou-se e orou",
+          "isCorrect": true
+        },
+        {
+          "text": "Esperou três dias ao lado dela",
+          "isCorrect": false
+        },
+        {
+          "text": "Chamou as viúvas para orarem juntas",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

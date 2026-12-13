@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 7",
+  "description": "Dez perguntas sobre Atos 7: o discurso de Estêvão, de Abraão e Moisés até o seu apedrejamento.",
+  "slug": "acts-quiz-part-7",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "hard",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde Abraão estava quando o Deus da glória lhe apareceu?",
+      "explanation": "O texto diz que o Deus da glória apareceu a Abraão na Mesopotâmia, antes de habitar em Harã.",
+      "bibleReference": "Atos 7:2",
+      "answers": [
+        {
+          "text": "Em Siquém, junto aos filhos de Emor",
+          "isCorrect": false
+        },
+        {
+          "text": "Na Mesopotâmia, antes de habitar em Harã",
+          "isCorrect": true
+        },
+        {
+          "text": "No Egito, diante de Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Em Midiã, no deserto do monte Sinai",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por quanto tempo Deus disse que a semente de Abraão seria maltratada em terra alheia?",
+      "explanation": "Deus falou que a semente de Abraão seria escravizada e maltratada por quatrocentos anos.",
+      "bibleReference": "Atos 7:6",
+      "answers": [
+        {
+          "text": "Quarenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Setenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Mil anos",
+          "isCorrect": false
+        },
+        {
+          "text": "Quatrocentos anos",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Por que os patriarcas venderam José ao Egito?",
+      "explanation": "Os patriarcas, tendo inveja de José, venderam-no ao Egito, mas Deus era com ele.",
+      "bibleReference": "Atos 7:9",
+      "answers": [
+        {
+          "text": "Porque tinham inveja dele",
+          "isCorrect": true
+        },
+        {
+          "text": "Por causa de uma dívida",
+          "isCorrect": false
+        },
+        {
+          "text": "Por ordem de Faraó",
+          "isCorrect": false
+        },
+        {
+          "text": "Por causa da fome",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem tomou Moisés, depois que ele foi abandonado, e o criou como filho?",
+      "explanation": "A filha de Faraó o tomou e o criou para si como filho.",
+      "bibleReference": "Atos 7:21",
+      "answers": [
+        {
+          "text": "A irmã dele",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma mulher de Midiã",
+          "isCorrect": false
+        },
+        {
+          "text": "A filha de Faraó",
+          "isCorrect": true
+        },
+        {
+          "text": "Um sacerdote do Egito",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Para que terra Moisés fugiu depois que lhe disseram: \"assim como ontem mataste ao egípcio\"?",
+      "explanation": "Moisés fugiu e foi peregrino na terra de Midiã, onde gerou dois filhos.",
+      "bibleReference": "Atos 7:28-29",
+      "answers": [
+        {
+          "text": "Harã",
+          "isCorrect": false
+        },
+        {
+          "text": "Siquém",
+          "isCorrect": false
+        },
+        {
+          "text": "Babilônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Midiã",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que o Senhor mandou Moisés fazer, dizendo que o lugar era terra santa?",
+      "explanation": "O Senhor lhe disse: Descalça-te as sandálias de teus pés, porque o lugar em que estás é terra santa.",
+      "bibleReference": "Atos 7:33",
+      "answers": [
+        {
+          "text": "Descalçar as sandálias",
+          "isCorrect": true
+        },
+        {
+          "text": "Cobrir o rosto",
+          "isCorrect": false
+        },
+        {
+          "text": "Oferecer um sacrifício",
+          "isCorrect": false
+        },
+        {
+          "text": "Voltar para o Egito de joelhos",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os pais fizeram naqueles dias, oferecendo sacrifício e se alegrando?",
+      "explanation": "Eles fizeram o bezerro, ofereceram sacrifício ao ídolo e se alegraram nas obras de suas mãos.",
+      "bibleReference": "Atos 7:41",
+      "answers": [
+        {
+          "text": "Construíram um altar de pedras brutas",
+          "isCorrect": false
+        },
+        {
+          "text": "Fizeram um bezerro e sacrificaram ao ídolo",
+          "isCorrect": true
+        },
+        {
+          "text": "Fizeram uma serpente de bronze",
+          "isCorrect": false
+        },
+        {
+          "text": "Construíram um templo para o Senhor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Estêvão disse sobre onde o Altíssimo habita?",
+      "explanation": "Estêvão disse que o Altíssimo não habita em templos feitos por mãos.",
+      "bibleReference": "Atos 7:48",
+      "answers": [
+        {
+          "text": "Que habita só no Tabernáculo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que habita no templo de Salomão",
+          "isCorrect": false
+        },
+        {
+          "text": "Que não habita em templos feitos por mãos",
+          "isCorrect": true
+        },
+        {
+          "text": "Que habita apenas em Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Estêvão viu quando, cheio do Espírito Santo, olhou firmemente para o céu?",
+      "explanation": "Ele viu a glória de Deus e Jesus, que estava à direita de Deus.",
+      "bibleReference": "Atos 7:55",
+      "answers": [
+        {
+          "text": "A glória de Deus e Jesus à direita de Deus",
+          "isCorrect": true
+        },
+        {
+          "text": "Um anjo de pé com uma espada",
+          "isCorrect": false
+        },
+        {
+          "text": "O Tabernáculo do testemunho aberto",
+          "isCorrect": false
+        },
+        {
+          "text": "Moisés diante da sarça ardente",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Aos pés de quem as testemunhas puseram as roupas quando apedrejaram Estêvão?",
+      "explanation": "As testemunhas puseram as roupas junto aos pés de um rapaz chamado Saulo.",
+      "bibleReference": "Atos 7:58",
+      "answers": [
+        {
+          "text": "De um rapaz chamado Josué",
+          "isCorrect": false
+        },
+        {
+          "text": "Do chefe dos sacerdotes",
+          "isCorrect": false
+        },
+        {
+          "text": "De Gamaliel",
+          "isCorrect": false
+        },
+        {
+          "text": "De um rapaz chamado Saulo",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "title": "João Quiz bíblico - Capítulo 21",
+  "description": "Dez perguntas sobre João 21: a pesca junto ao mar de Tibérias, o café da manhã na praia e a conversa de Jesus com Pedro.",
+  "slug": "john-quiz-part-21",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Onde Jesus se manifestou outra vez aos discípulos?",
+      "explanation": "João 21:1 diz que Jesus se manifestou junto ao mar de Tibérias.",
+      "bibleReference": "João 21:1",
+      "answers": [
+        {
+          "text": "Junto ao mar de Tibérias",
+          "isCorrect": true
+        },
+        {
+          "text": "Junto ao rio Jordão",
+          "isCorrect": false
+        },
+        {
+          "text": "No monte das Oliveiras",
+          "isCorrect": false
+        },
+        {
+          "text": "Dentro do Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem disse aos outros: \"Vou pescar\"?",
+      "explanation": "Simão Pedro disse: Vou pescar, e os outros responderam que também iam com ele.",
+      "bibleReference": "João 21:3",
+      "answers": [
+        {
+          "text": "Tomé",
+          "isCorrect": false
+        },
+        {
+          "text": "Simão Pedro",
+          "isCorrect": true
+        },
+        {
+          "text": "Natanael",
+          "isCorrect": false
+        },
+        {
+          "text": "Os filhos de Zebedeu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que lado do barco Jesus mandou lançar a rede?",
+      "explanation": "Jesus disse: Lançai a rede do lado direito do barco, e achareis.",
+      "bibleReference": "João 21:6",
+      "answers": [
+        {
+          "text": "Do lado esquerdo",
+          "isCorrect": false
+        },
+        {
+          "text": "Da parte de trás do barco",
+          "isCorrect": false
+        },
+        {
+          "text": "De junto da praia",
+          "isCorrect": false
+        },
+        {
+          "text": "Do lado direito",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem disse a Pedro: \"É o Senhor!\"?",
+      "explanation": "Aquele discípulo a quem Jesus amava disse a Pedro: É o Senhor!",
+      "bibleReference": "João 21:7",
+      "answers": [
+        {
+          "text": "Tomé, chamado o Dídimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Natanael, o de Caná",
+          "isCorrect": false
+        },
+        {
+          "text": "O discípulo amado de Jesus",
+          "isCorrect": true
+        },
+        {
+          "text": "Um pescador de outro barco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os discípulos viram na praia quando desceram à terra?",
+      "explanation": "Viram brasas postas, um peixe posto nelas e mais pão.",
+      "bibleReference": "João 21:9",
+      "answers": [
+        {
+          "text": "Uma mesa posta com vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Brasas com um peixe e pão",
+          "isCorrect": true
+        },
+        {
+          "text": "Uma fogueira com um cordeiro",
+          "isCorrect": false
+        },
+        {
+          "text": "Um cesto de figos e uvas",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quantos grandes peixes havia na rede que Pedro puxou para a terra?",
+      "explanation": "A rede estava cheia de cento e cinquenta e três grandes peixes e não se rompeu.",
+      "bibleReference": "João 21:11",
+      "answers": [
+        {
+          "text": "Cento e cinquenta e três",
+          "isCorrect": true
+        },
+        {
+          "text": "Cento e cinquenta",
+          "isCorrect": false
+        },
+        {
+          "text": "Cento e vinte",
+          "isCorrect": false
+        },
+        {
+          "text": "Duzentos e cinquenta e três",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus perguntou a Simão, filho de Jonas, por três vezes?",
+      "explanation": "Jesus perguntou a Pedro: Tu me amas? Pedro se entristeceu porque ele perguntou pela terceira vez.",
+      "bibleReference": "João 21:15-17",
+      "answers": [
+        {
+          "text": "Se ele tinha fé",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ele o seguiria até a morte",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ele tinha algo para comer",
+          "isCorrect": false
+        },
+        {
+          "text": "Se ele o amava",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus disse que aconteceria a Pedro quando ele fosse velho?",
+      "explanation": "Jesus disse que Pedro estenderia as mãos e outro o vestiria e o levaria para onde ele não queria.",
+      "bibleReference": "João 21:18",
+      "answers": [
+        {
+          "text": "Ele voltaria a pescar no mar de Tibérias",
+          "isCorrect": false
+        },
+        {
+          "text": "Outro o levaria para onde não queria",
+          "isCorrect": true
+        },
+        {
+          "text": "Ele deixaria de seguir a Jesus",
+          "isCorrect": false
+        },
+        {
+          "text": "Ele andaria por onde quisesse",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que Jesus respondeu quando Pedro perguntou o que aconteceria ao discípulo a quem Jesus amava?",
+      "explanation": "Jesus disse: Se eu quero que ele fique até que eu venha, que te importa? Segue-me tu.",
+      "bibleReference": "João 21:21-22",
+      "answers": [
+        {
+          "text": "Que isso não importava a Pedro, que o seguisse",
+          "isCorrect": true
+        },
+        {
+          "text": "Que ele seria preso em Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele iria à frente de Pedro para a Galileia",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele não morreria jamais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que o último versículo diz sobre as outras coisas que Jesus fez?",
+      "explanation": "O texto diz que, se cada uma delas fosse escrita, nem o mundo poderia caber os livros escritos.",
+      "bibleReference": "João 21:25",
+      "answers": [
+        {
+          "text": "Já estão todas escritas neste livro",
+          "isCorrect": false
+        },
+        {
+          "text": "Foram guardadas pelos apóstolos no Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Nem o mundo poderia conter os livros escritos",
+          "isCorrect": true
+        },
+        {
+          "text": "Foram esquecidas pelos discípulos",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

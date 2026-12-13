@@ -1,0 +1,242 @@
+{
+  "title": "Atos Quiz bíblico - Capítulo 6",
+  "description": "Dez perguntas sobre Atos 6: a escolha dos sete e a prisão de Estêvão diante do supremo conselho.",
+  "slug": "acts-quiz-part-6",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "Qual era a queixa dos gregos contra os hebreus?",
+      "explanation": "Eles murmuravam que as viúvas deles estavam sendo desprezadas no serviço diário.",
+      "bibleReference": "Atos 6:1",
+      "answers": [
+        {
+          "text": "Que os hebreus não pagavam o dízimo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que os doze ensinavam coisas erradas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que as viúvas deles eram desprezadas no serviço",
+          "isCorrect": true
+        },
+        {
+          "text": "Que faltava lugar para eles no Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que os doze disseram que não era bom servirem às mesas?",
+      "explanation": "Os doze disseram que não era bom deixarem a palavra de Deus para servirem às mesas.",
+      "bibleReference": "Atos 6:2",
+      "answers": [
+        {
+          "text": "Porque as mesas eram só para os gregos",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque estavam presos pelo conselho",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não havia comida para servir",
+          "isCorrect": false
+        },
+        {
+          "text": "Porque não era bom deixar a palavra de Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como deviam ser os sete homens que os discípulos buscariam?",
+      "explanation": "Os doze pediram homens de bom testemunho, cheios do Espírito Santo e de sabedoria.",
+      "bibleReference": "Atos 6:3",
+      "answers": [
+        {
+          "text": "Anciãos com mais de quarenta anos",
+          "isCorrect": false
+        },
+        {
+          "text": "De bom testemunho, cheios do Espírito e sabedoria",
+          "isCorrect": true
+        },
+        {
+          "text": "Sacerdotes e levitas de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Ricos e muito instruídos na Lei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem, entre os escolhidos, era o prosélito de Antioquia?",
+      "explanation": "O texto diz: Nicolão, o prosélito de Antioquia.",
+      "bibleReference": "Atos 6:5",
+      "answers": [
+        {
+          "text": "Nicolão",
+          "isCorrect": true
+        },
+        {
+          "text": "Prócoro",
+          "isCorrect": false
+        },
+        {
+          "text": "Nicanor",
+          "isCorrect": false
+        },
+        {
+          "text": "Timom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os apóstolos fizeram depois que os sete se apresentaram diante deles?",
+      "explanation": "Eles, orando, puseram as mãos sobre os sete.",
+      "bibleReference": "Atos 6:6",
+      "answers": [
+        {
+          "text": "Jejuaram por três dias seguidos",
+          "isCorrect": false
+        },
+        {
+          "text": "Enviaram-nos logo para Samaria",
+          "isCorrect": false
+        },
+        {
+          "text": "Lavaram os pés de cada um deles",
+          "isCorrect": false
+        },
+        {
+          "text": "Oraram e puseram as mãos sobre eles",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quem, em grande multidão, obedecia à fé, enquanto o número dos discípulos se multiplicava em Jerusalém?",
+      "explanation": "O texto diz que grande multidão dos sacerdotes obedecia à fé.",
+      "bibleReference": "Atos 6:7",
+      "answers": [
+        {
+          "text": "Soldados romanos",
+          "isCorrect": false
+        },
+        {
+          "text": "Escribas",
+          "isCorrect": false
+        },
+        {
+          "text": "Sacerdotes",
+          "isCorrect": true
+        },
+        {
+          "text": "Anciãos do povo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quem se levantou e discutia contra Estêvão?",
+      "explanation": "Levantaram-se alguns da sinagoga chamada dos libertos, de cireneus, alexandrinos e dos da Cilícia e da Ásia, e discutiam contra Estêvão.",
+      "bibleReference": "Atos 6:9",
+      "answers": [
+        {
+          "text": "Os doze apóstolos reunidos",
+          "isCorrect": false
+        },
+        {
+          "text": "Alguns da sinagoga dos libertos",
+          "isCorrect": true
+        },
+        {
+          "text": "Os outros seis escolhidos com ele",
+          "isCorrect": false
+        },
+        {
+          "text": "Os sacerdotes que serviam no Templo",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os homens subornados diziam ter ouvido de Estêvão?",
+      "explanation": "Eles diziam: Nós o ouvimos falando palavras blasfemas contra Moisés e contra Deus.",
+      "bibleReference": "Atos 6:11",
+      "answers": [
+        {
+          "text": "Que ele roubava dinheiro do Templo",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele se dizia rei dos judeus",
+          "isCorrect": false
+        },
+        {
+          "text": "Que ele recusava pagar o tributo",
+          "isCorrect": false
+        },
+        {
+          "text": "Palavras blasfemas contra Moisés e Deus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "O que as falsas testemunhas disseram ter ouvido sobre o que Jesus Nazareno faria?",
+      "explanation": "Elas disseram que o ouviram dizer que Jesus Nazareno vai destruir este lugar e mudar os costumes que Moisés entregou.",
+      "bibleReference": "Atos 6:13-14",
+      "answers": [
+        {
+          "text": "Que fecharia todas as sinagogas",
+          "isCorrect": false
+        },
+        {
+          "text": "Que expulsaria os romanos de Jerusalém",
+          "isCorrect": false
+        },
+        {
+          "text": "Que destruiria este lugar e mudaria os costumes",
+          "isCorrect": true
+        },
+        {
+          "text": "Que reinaria sobre toda Jerusalém",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Como os que estavam sentados no supremo conselho viram o rosto de Estêvão?",
+      "explanation": "Todos observaram Estêvão com atenção e viram o rosto dele como de um anjo.",
+      "bibleReference": "Atos 6:15",
+      "answers": [
+        {
+          "text": "Como o rosto de um anjo",
+          "isCorrect": true
+        },
+        {
+          "text": "Pálido de medo",
+          "isCorrect": false
+        },
+        {
+          "text": "Coberto de lágrimas",
+          "isCorrect": false
+        },
+        {
+          "text": "Brilhante como o sol",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
