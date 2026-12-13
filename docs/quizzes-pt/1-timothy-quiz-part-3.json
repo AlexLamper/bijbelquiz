@@ -1,0 +1,242 @@
+{
+  "title": "1 Timóteo Quiz bíblico - Capítulo 3",
+  "description": "Dez perguntas sobre 1 Timóteo 3: as qualidades do bispo e dos diáconos e o grande mistério da devoção divina.",
+  "slug": "1-timothy-quiz-part-3",
+  "categorySlug": "new-testament",
+  "rewardXp": 100,
+  "difficulty": "medium",
+  "isPremium": true,
+  "status": "draft",
+  "questions": [
+    {
+      "text": "O que Paulo diz de quem deseja ser bispo?",
+      "explanation": "O versículo 1 diz que quem deseja ser bispo deseja uma excelente obra.",
+      "bibleReference": "1 Timóteo 3:1",
+      "answers": [
+        {
+          "text": "Deseja um cargo de honra apenas",
+          "isCorrect": false
+        },
+        {
+          "text": "Deseja uma tarefa fácil",
+          "isCorrect": false
+        },
+        {
+          "text": "Deseja uma excelente obra",
+          "isCorrect": true
+        },
+        {
+          "text": "Deseja deixar o trabalho",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual destas qualidades Paulo pede ao bispo, no versículo 2?",
+      "explanation": "O versículo 2 diz que o bispo deve ser apto para ensinar.",
+      "bibleReference": "1 Timóteo 3:2",
+      "answers": [
+        {
+          "text": "Apto para ensinar",
+          "isCorrect": true
+        },
+        {
+          "text": "Dado ao vinho",
+          "isCorrect": false
+        },
+        {
+          "text": "Ganancioso",
+          "isCorrect": false
+        },
+        {
+          "text": "Um novo convertido",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qual pergunta Paulo faz sobre quem não sabe governar a sua própria casa?",
+      "explanation": "O versículo 5 pergunta: se alguém não sabe governar a sua própria casa, como cuidará da igreja de Deus?",
+      "bibleReference": "1 Timóteo 3:4-5",
+      "answers": [
+        {
+          "text": "Como poderá viajar?",
+          "isCorrect": false
+        },
+        {
+          "text": "Como cuidará da igreja de Deus?",
+          "isCorrect": true
+        },
+        {
+          "text": "Como poderá pregar aos gentios?",
+          "isCorrect": false
+        },
+        {
+          "text": "Como poderá ser rico?",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Por que o bispo não deve ser um novo convertido?",
+      "explanation": "O versículo 6 diz que é para que não se torne arrogante e caia na condenação do diabo.",
+      "bibleReference": "1 Timóteo 3:6",
+      "answers": [
+        {
+          "text": "Para que não se canse do ensino e desista",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que não perca a sua própria casa",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que não seja preso pelos magistrados",
+          "isCorrect": false
+        },
+        {
+          "text": "Para que não se torne arrogante e caia na condenação do diabo",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De quem o bispo deve ter bom testemunho?",
+      "explanation": "O versículo 7 diz que deve ter bom testemunho dos que estão de fora.",
+      "bibleReference": "1 Timóteo 3:7",
+      "answers": [
+        {
+          "text": "Dos que estão de fora",
+          "isCorrect": true
+        },
+        {
+          "text": "Dos reis e governantes",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos escribas e fariseus",
+          "isCorrect": false
+        },
+        {
+          "text": "Dos seus próprios parentes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que deve acontecer com os diáconos antes de servirem, segundo o versículo 10?",
+      "explanation": "O versículo 10 diz que sejam primeiro testados, depois sirvam, se forem irrepreensíveis.",
+      "bibleReference": "1 Timóteo 3:10",
+      "answers": [
+        {
+          "text": "Serem ordenados na Macedônia",
+          "isCorrect": false
+        },
+        {
+          "text": "Serem enviados a Éfeso",
+          "isCorrect": false
+        },
+        {
+          "text": "Serem primeiro testados",
+          "isCorrect": true
+        },
+        {
+          "text": "Serem aprovados pelos reis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que os diáconos devem manter em consciência pura?",
+      "explanation": "O versículo 9 diz que devem manter o mistério da fé em consciência pura.",
+      "bibleReference": "1 Timóteo 3:8-9",
+      "answers": [
+        {
+          "text": "As tradições dos anciãos",
+          "isCorrect": false
+        },
+        {
+          "text": "O mistério da fé",
+          "isCorrect": true
+        },
+        {
+          "text": "Os bens da igreja",
+          "isCorrect": false
+        },
+        {
+          "text": "As leis dos reis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "O que obtêm os que servirem bem, segundo o versículo 13?",
+      "explanation": "O versículo 13 diz que obtêm uma posição honrosa e muita confiança na fé que há em Cristo Jesus.",
+      "bibleReference": "1 Timóteo 3:13",
+      "answers": [
+        {
+          "text": "Muitas riquezas e bens",
+          "isCorrect": false
+        },
+        {
+          "text": "Um lugar de honra no templo",
+          "isCorrect": false
+        },
+        {
+          "text": "A isenção de qualquer prova",
+          "isCorrect": false
+        },
+        {
+          "text": "Uma posição honrosa e muita confiança na fé",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Como Paulo chama a igreja do Deus vivo, no versículo 15?",
+      "explanation": "O versículo 15 diz que a igreja é a coluna e o alicerce da verdade.",
+      "bibleReference": "1 Timóteo 3:15",
+      "answers": [
+        {
+          "text": "O templo de pedra do Senhor",
+          "isCorrect": false
+        },
+        {
+          "text": "O reino de todas as nações",
+          "isCorrect": false
+        },
+        {
+          "text": "A coluna e o alicerce da verdade",
+          "isCorrect": true
+        },
+        {
+          "text": "A casa dos reis da terra",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "De que modo Deus foi revelado, segundo o versículo 16?",
+      "explanation": "O versículo 16 diz que Deus foi revelado em carne.",
+      "bibleReference": "1 Timóteo 3:16",
+      "answers": [
+        {
+          "text": "Em carne",
+          "isCorrect": true
+        },
+        {
+          "text": "Em fogo",
+          "isCorrect": false
+        },
+        {
+          "text": "Em nuvem",
+          "isCorrect": false
+        },
+        {
+          "text": "Em sonho",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
