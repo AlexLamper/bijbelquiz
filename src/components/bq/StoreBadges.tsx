@@ -2,17 +2,17 @@ import * as React from 'react';
 
 import { cn } from '@/lib/utils';
 import { t } from '@/i18n';
+import { APP_STORE_URL, GOOGLE_PLAY_URL } from '@/lib/app-stores';
 
 /**
  * "Download in de App Store" / "Ontdek het op Google Play": 48px white
  * buttons with the 3px edge and the two-line label from the designs.
  *
  * The App Store link is country neutral so it opens the visitor's own
- * storefront. The Google Play link comes from `NEXT_PUBLIC_GOOGLE_PLAY_URL`;
- * until the Android app is published the badge is simply not rendered.
+ * storefront. The Google Play link defaults to the package listing and can be
+ * overridden with `NEXT_PUBLIC_GOOGLE_PLAY_URL`.
  */
-export const APP_STORE_URL = 'https://apps.apple.com/app/id6761718680';
-export const GOOGLE_PLAY_URL = process.env.NEXT_PUBLIC_GOOGLE_PLAY_URL || null;
+export { APP_STORE_URL, GOOGLE_PLAY_URL };
 
 /**
  * `md` is the compact 48px badge (footer, duel page). `lg` is the roomier

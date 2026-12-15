@@ -2,6 +2,7 @@ import { getToken } from "next-auth/jwt"
 import { NextResponse, type NextRequest } from "next/server"
 
 import { siteUrl } from "@/config/routes"
+import { appLinkTarget } from "@/lib/mobile-platform"
 
 /**
  * Signed-out visitors to the pages below are sent to the sign-in page. This was
@@ -13,6 +14,22 @@ import { siteUrl } from "@/config/routes"
  * keeps showing the site the person is on.
  */
 export default async function middleware(request: NextRequest) {
+  // /app is the one link for bios and posts: phones go to their store, desktop
+  // to "/". 307 + no-store: the target changes with the device and when the
+  // Play URL is filled in, and a browser must not remember an old answer.
+  if (request.nextUrl.pathname === "/app") {
+    const target = appLinkTarget(
+      request.headers.get("user-agent") ?? "",
+      request.nextUrl.searchParams.get("toon") === "1",
+    )
+    if (target) {
+      const res = NextResponse.redirect(target.startsWith("/") ? siteUrl(target, request.url) : target, 307)
+      res.headers.set("Cache-Control", "no-store")
+      return res
+    }
+    return NextResponse.next()
+  }
+
   const token = await getToken({ req: request, secret: process.env.NEXTAUTH_SECRET })
   if (token) return NextResponse.next()
 
@@ -38,6 +55,7 @@ export default async function middleware(request: NextRequest) {
 // listings, and has to explain deletion to visitors who are not signed in.
 export const config = {
   matcher: [
+    "/app",
     "/beheer/:path*",
     "/dashboard/:path*",
     "/premium/succes/:path*",
